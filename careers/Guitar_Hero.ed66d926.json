@@ -1,0 +1,579 @@
+{
+  "Title": "Guitar Hero",
+  "Description": "Original 6-tier Guitar Hero (2005) career progression plus all 19 bonus tracks.",
+  "BackgroundImageName": null,
+  "Source": "gh1",
+  "Version": 1,
+  "Name": "Guitar Hero",
+  "Id": "ed66d926-475b-5273-a6d6-52740bab38c7",
+  "Type": "Career",
+  "Tiers": [
+    {
+      "Name": "1. Opening Licks",
+      "Id": "b4af4e1f-8b31-55db-a069-907bcc300b09",
+      "Description": "The Basement — Start your rise to rock stardom.",
+      "Songs": [
+        {
+          "Id": "f1fdc6e5-99ba-5f46-bb25-9432055069e9",
+          "SongId": null,
+          "SongHash": "EAF9C8B6F8EBF5AD33B376029CEA7A6EC3AAC68C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Joan Jett & the Blackhearts - I Love Rock 'n Roll"
+        },
+        {
+          "Id": "b1451d75-12ab-513b-a688-54e4b3ef2e20",
+          "SongId": null,
+          "SongHash": "A115D3386CC44AFEC04E9B1A04F961F4B8AF45D1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Ramones - I Wanna Be Sedated"
+        },
+        {
+          "Id": "939c9fc3-95ec-58a6-99c3-4347b81feef8",
+          "SongId": null,
+          "SongHash": "59374F68B3EB68DE6A58930A960D2DFF63AEA2D2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "White Zombie - Thunder Kiss '65"
+        },
+        {
+          "Id": "b8ebb25e-ae39-502a-bca2-78ac9dc9980e",
+          "SongId": null,
+          "SongHash": "D966C2CF580F0C4976527D84EBA23FE24F3F1CC0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Deep Purple - Smoke on the Water"
+        },
+        {
+          "Id": "5690beb9-c9de-5d0e-a218-cfc3e25b64c9",
+          "SongId": null,
+          "SongHash": "2658F545AA4FF766E3075E35F4E907C0882AAFBF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bad Religion - Infected"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2. Axe-Grinders",
+      "Id": "1c96d4c8-7776-59f5-b29b-b205c85a022f",
+      "Description": "Big House Blues — Tighter riffs, bigger crowd.",
+      "Songs": [
+        {
+          "Id": "9463a4b9-18cf-5415-9823-88bb97d3e639",
+          "SongId": null,
+          "SongHash": "2EAD4B2DA0B203DB03A8AF20AABF07E74E099431",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Black Sabbath - Iron Man"
+        },
+        {
+          "Id": "a94e36ee-8c45-5e77-b2cd-8480122cc096",
+          "SongId": null,
+          "SongHash": "20634B0AFDA90CFADA217712A553E7A7D0E6A4C3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Boston - More Than a Feeling"
+        },
+        {
+          "Id": "4f407eb3-ae04-5b12-b8f5-0b1e1decfecb",
+          "SongId": null,
+          "SongHash": "265BB2C2B11BE21356E875635EDB5D72A499C029",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Judas Priest - You've Got Another Thing Comin'"
+        },
+        {
+          "Id": "089277f2-e60f-5cdc-b45f-faaede915538",
+          "SongId": null,
+          "SongHash": "4C1E26F5E1418C8EB1EFBA18B58B92C9EE5114DB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Franz Ferdinand - Take Me Out"
+        },
+        {
+          "Id": "0ca5b70d-65d1-522b-9c68-d94673c3a48e",
+          "SongId": null,
+          "SongHash": "DCBD0DBD25B4424D7368DB4B633953670D81C97E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "ZZ Top - Sharp Dressed Man"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 4,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3. Thrash and Burn",
+      "Id": "a315e178-a215-5404-aa6f-09e363f9d616",
+      "Description": "The Rat Cellar — Turn up the distortion.",
+      "Songs": [
+        {
+          "Id": "f2f31d7d-46a5-525a-9ffd-c5dbf80d5e73",
+          "SongId": null,
+          "SongHash": "2402F8FDA5BAA83DD3DCD33F8679F67DB20D2FCA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Queen - Killer Queen"
+        },
+        {
+          "Id": "414f3b1c-7345-591e-8e54-98dff6cf8fd0",
+          "SongId": null,
+          "SongHash": "77C20A7494EA6327F4E10E8D4BBEF61297496346",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Exies - Hey You"
+        },
+        {
+          "Id": "c480e579-859f-54a4-b2be-fd41133c0b6d",
+          "SongId": null,
+          "SongHash": "2E6BB61F0D378D8628491AEC7181E42B94922626",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Incubus - Stellar"
+        },
+        {
+          "Id": "a0abd562-1dc7-5c55-a52d-4bd78db59087",
+          "SongId": null,
+          "SongHash": "1000DC7A4F8E0DA0712EC82D68E9D9A31544579D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Burning Brides - Heart Full of Black"
+        },
+        {
+          "Id": "553cc352-94f2-51c4-8a4f-1ce4c78af422",
+          "SongId": null,
+          "SongHash": "9461C148F73920DBF2BC95316843FE2899998E2A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Megadeth - Symphony of Destruction"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 8,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4. Return of the Shred",
+      "Id": "d756ca3e-a9be-5a0f-a71b-5dd7c856b9c8",
+      "Description": "Blackout Bar — Classic rock anthems and solos.",
+      "Songs": [
+        {
+          "Id": "0ac46ecd-e8cc-5e2f-ad68-7e5ef74bebed",
+          "SongId": null,
+          "SongHash": "927A35747DF49566787FD8CBFCDB660A2264DF8C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "David Bowie - Ziggy Stardust"
+        },
+        {
+          "Id": "cc6cbbb9-e419-5fc3-bc37-3e4e40fedb65",
+          "SongId": null,
+          "SongHash": "0D2AD68D87972AF50CFB379ACB29C33243FE773F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Sum 41 - Fat Lip"
+        },
+        {
+          "Id": "8f07d3ac-af18-5e3b-a62d-88e2732de4a3",
+          "SongId": null,
+          "SongHash": "1F391CE629AA2389F40BA0B1280E912C64793544",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Audioslave - Cochise"
+        },
+        {
+          "Id": "285f6a62-a3d5-5b61-a156-3c946362fee2",
+          "SongId": null,
+          "SongHash": "E147526C2A1CA45CA11209E54ACD267B4DC8784D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Donnas - Take it Off"
+        },
+        {
+          "Id": "872e5fee-aaff-5fef-aa9f-a4e278ad405a",
+          "SongId": null,
+          "SongHash": "B63A62891B7A3800F6056D0A2918B24AE1233E27",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Helmet - Unsung"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 12,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5. Fret-Burners",
+      "Id": "06531b8b-7034-52af-9be2-6584773bec32",
+      "Description": "RedOctane Club — Heavy riffs and fast fingers.",
+      "Songs": [
+        {
+          "Id": "6e37c264-991a-5ae6-b464-e88f8200b320",
+          "SongId": null,
+          "SongHash": "67020157D025FC2C8DAD15FE0423518E8BC77A09",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Jimi Hendrix Experience - Spanish Castle Magic"
+        },
+        {
+          "Id": "fda46ae1-a041-5ff9-916d-f813181cf654",
+          "SongId": null,
+          "SongHash": "6115645EEA7B35FBA89677DF3676E8F496EFBC10",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Red Hot Chili Peppers - Higher Ground"
+        },
+        {
+          "Id": "726f3214-e1f2-55b2-8d35-c16f1d2eb0dd",
+          "SongId": null,
+          "SongHash": "8FD2A7E0D9DE8953ABB84A921D24A8B3E38B59AE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Queens of the Stone Age - No One Knows"
+        },
+        {
+          "Id": "25ec6247-ad16-5b25-b8a0-32a4ee0d8c60",
+          "SongId": null,
+          "SongHash": "4B511AE61F3CECC610EF78D3E8D09D70F5F9413E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Motörhead - Ace of Spades"
+        },
+        {
+          "Id": "07226169-0da0-532a-bac3-6502cb0e2227",
+          "SongId": null,
+          "SongHash": "3E71774CB7B9A8D424ADC39E31D2B99196781B42",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Cream - Crossroads"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 16,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6. Face Melters",
+      "Id": "31a9e36d-bee4-5065-aaf1-2f9d7574786a",
+      "Description": "Rock City Theater — The ultimate Guitar Hero finale.",
+      "Songs": [
+        {
+          "Id": "0abe1c8f-2f47-503f-a49c-daecb8b2c705",
+          "SongId": null,
+          "SongHash": "34205EBC44D49A6FDBFD2701E3F708A8E43D6965",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Blue Öyster Cult - Godzilla"
+        },
+        {
+          "Id": "b32b5481-f63c-579d-8ad5-d2150ce24fc9",
+          "SongId": null,
+          "SongHash": "14B9C663E8625AFC62BEFCE8DD4CCCA458DADF90",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Stevie Ray Vaughan - Texas Flood"
+        },
+        {
+          "Id": "6393e8b2-2bdb-5623-900a-bf512f71d248",
+          "SongId": null,
+          "SongHash": "6B7703A0D3C45E7186D38799D039368874C84141",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Edgar Winter Group - Frankenstein"
+        },
+        {
+          "Id": "24ff9701-01b7-5a50-8424-905e8c070188",
+          "SongId": null,
+          "SongHash": "7BA02049D8FC600E3E8045222FBAA4DB91D76EAC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Pantera - Cowboys from Hell"
+        },
+        {
+          "Id": "f9c5adbc-046c-52ad-9bbc-84e206bc72ba",
+          "SongId": null,
+          "SongHash": "134CFBE7F2CD22E3B5C8CE5B4C66E3B284784A66",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Ozzy Osbourne - Bark at the Moon"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 20,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "Bonus Songs",
+      "Id": "f81daed9-d304-53d0-ace1-7319702fa813",
+      "Description": "Unlockable Harmonix & indie bonus tracks.",
+      "Songs": [
+        {
+          "Id": "90db1f89-359e-5380-889e-7cd2994caa55",
+          "SongId": null,
+          "SongHash": "E646704621BD189025EC1248D466CDD873AE30EB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Black Label Society - Fire it Up"
+        },
+        {
+          "Id": "5337897d-83a0-5239-96b7-5e6808d2037e",
+          "SongId": null,
+          "SongHash": "FE645022F9E0C4E800A843DF6DAF1268416BE3A8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Graveyard BBQ - Cheat on the Church"
+        },
+        {
+          "Id": "7ed829bf-e259-5d5d-83cd-8a328a654bb6",
+          "SongId": null,
+          "SongHash": "BAA406E949F6CAF3D7A27C09D4F42C8E7122F64A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Bags - Cavemen Rejoice"
+        },
+        {
+          "Id": "baa7d827-8e7c-5783-9079-f760e132d2f8",
+          "SongId": null,
+          "SongHash": "BF1BE9BF51980D48C9B2A6FD0AC421989413C4F3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Upper Crust - Eureka, I've Found Love"
+        },
+        {
+          "Id": "1ec597c3-3bc1-51f4-8c13-7a36efa3ce79",
+          "SongId": null,
+          "SongHash": "74BC289B40C6E9B30C09C552D5EA55C96CADA2DA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Shaimus - All of This"
+        },
+        {
+          "Id": "b4b46989-9605-5648-9d7a-9f1612243270",
+          "SongId": null,
+          "SongHash": "D4CA6B7EC5AD6B6C2EAFCC0D39B33806F8335199",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Anarchy Club - Behind the Mask"
+        },
+        {
+          "Id": "9de1608f-2598-516e-aece-d4f7e2ac8395",
+          "SongId": null,
+          "SongHash": "1B7E3EAA1452F27BF3394C788ED912FFB9C26EA8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Artillery - The Breaking Wheel"
+        },
+        {
+          "Id": "37575022-a421-5d1e-ac01-dd512df432e6",
+          "SongId": null,
+          "SongHash": "660D6EB42E7A9972E5EDAB69E7BC92B5489888B0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Acro-Brats - Callout"
+        },
+        {
+          "Id": "649cc0a8-512e-5379-bedf-87c9daef6406",
+          "SongId": null,
+          "SongHash": "F8EACA764D93B2B964B216DE1C0B4E51A8511255",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Drist - Decontrol"
+        },
+        {
+          "Id": "8a1ce34c-6505-56f2-91f1-55a9f44a1811",
+          "SongId": null,
+          "SongHash": "C559F189BBC1D60873D74A62D9CF1B499CEC993B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Slip - Even Rats"
+        },
+        {
+          "Id": "a72b26ce-3bce-52f7-b2b2-493eadf5216c",
+          "SongId": null,
+          "SongHash": "613E32785DD864209ED907A416AC7BF6689BC01A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Made in Mexico - Farewell Myth"
+        },
+        {
+          "Id": "155504fe-af07-5399-b011-ce687310fffb",
+          "SongId": null,
+          "SongHash": "497D66BA4E3708A7418A9B66A3710A5F7328391E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Din - Fly on the Wall"
+        },
+        {
+          "Id": "26b944d1-6600-56b8-ae49-839f1f07b4df",
+          "SongId": null,
+          "SongHash": "5CB0E8C33ADF0EA0F03AE0EF310F08DEC41E3B41",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Freezepop - Get Ready 2 Rokk"
+        },
+        {
+          "Id": "029e0c8c-7ee9-5b3d-a1f5-9efd69c1c167",
+          "SongId": null,
+          "SongHash": "339B58BA71631EA83AECA36AC63F8067EF604469",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Monkey Steals the Peach - Guitar Hero"
+        },
+        {
+          "Id": "6c4708ce-31d5-5527-a7da-f11fc9549984",
+          "SongId": null,
+          "SongHash": "5FF904EE9D2D8C284C21FC7E95B7206027B4718E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Honest Bob and the Factory-to-Dealer Incentives - Hey"
+        },
+        {
+          "Id": "e9715367-1272-56d6-8a33-c28aec412366",
+          "SongId": null,
+          "SongHash": "D330B016DE3866CA1828630F46C018E29B656899",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Count Zero - Sail Your Ship By"
+        },
+        {
+          "Id": "abe205bd-305e-5ac9-a892-11af5d7b4542",
+          "SongId": null,
+          "SongHash": "6CC3D2000C3844FDF2F98DCAF13EAFBDC08BE157",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Model Sons - Story of My Love"
+        },
+        {
+          "Id": "80f2cb2c-e407-5ac8-98bf-9d160c7f17b5",
+          "SongId": null,
+          "SongHash": "853FE3CDC126C040E038F695D73E7666205BCCF6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Gurney - Graveyard Shift"
+        },
+        {
+          "Id": "a9c4d64b-1735-597d-a882-45d883d3779d",
+          "SongId": null,
+          "SongHash": "0012DE914CCB20DBA6906F9FB91E3D08DF9B5E47",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Andraleia Buch - Trippolette"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 3,
+      "CompletionMode": "SingleSong",
+      "IsBonus": true
+    }
+  ]
+}

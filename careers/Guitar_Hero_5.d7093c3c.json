@@ -1,0 +1,1092 @@
+{
+  "Title": "Guitar Hero 5",
+  "Description": "14-venue Guitar Hero 5 career tour plus hidden bonus tracks.",
+  "BackgroundImageName": null,
+  "Source": "gh5",
+  "Version": 1,
+  "Name": "Guitar Hero 5",
+  "Id": "d7093c3c-7604-501d-941a-d6d453e2f9e2",
+  "Type": "Career",
+  "Tiers": [
+    {
+      "Name": "1. The 13th Rail",
+      "Id": "62a66023-9515-5824-bc71-7fc63f8ea2b7",
+      "Description": "Set 1 of 14",
+      "Songs": [
+        {
+          "Id": "9fd69078-897d-562a-82f0-46dbcbf0d424",
+          "SongId": null,
+          "SongHash": "44E22954296F772BFD32B484A8C9FBB57988CC9B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "3 Doors Down - Kryptonite"
+        },
+        {
+          "Id": "ce93477c-4b4c-5167-bd0f-6cd44dfff4ce",
+          "SongId": null,
+          "SongHash": "E3781E71C7F44A13BD921F246055A9AF602CAE2B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "A Perfect Circle - Judith"
+        },
+        {
+          "Id": "3dabe767-5cdc-5fb7-991a-a88995f5dc77",
+          "SongId": null,
+          "SongHash": "870AD881CA094FFA92F83E05FC655FF5C1DE5534",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "AFI - Medicate"
+        },
+        {
+          "Id": "f5effaf0-4160-5911-8792-ab91c1e45389",
+          "SongId": null,
+          "SongHash": "6DE535F63E8DF788CBEE9FEF65AFA5D5DACB3877",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Arctic Monkeys - Brianstorm"
+        },
+        {
+          "Id": "7c254154-9518-515b-8c19-915f93fb75d6",
+          "SongId": null,
+          "SongHash": "668CB598C4E06815094DA299EEFC47B641FEAD74",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Attack! Attack! - You and Me"
+        },
+        {
+          "Id": "9f616f00-e29a-506b-854c-2a82454c8f2d",
+          "SongId": null,
+          "SongHash": "9483B73E36CFD747B727E7E2DB69FBCF557B9FA2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Band of Horses - Cigarettes, Wedding Bands"
+        },
+        {
+          "Id": "89d84ee6-1a04-5ef0-9acf-9c369f736911",
+          "SongId": null,
+          "SongHash": "CBA098EAC25C65C2E821747DEF9B78D2CEE56D0B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Beastie Boys - Gratitude"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2. Club Boson",
+      "Id": "730c078c-11a0-53d3-9ca4-742359099b2e",
+      "Description": "Set 2 of 14",
+      "Songs": [
+        {
+          "Id": "9c285fee-c06d-5132-b0b8-c9da4b276f43",
+          "SongId": null,
+          "SongHash": "315342AB7CA17E27E9A9589D63C8154413D8BDF9",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Beck - Gamma Ray"
+        },
+        {
+          "Id": "85b3286b-0427-50ed-97f5-475681f0fcd7",
+          "SongId": null,
+          "SongHash": "D2368907B4D468A922E3724ECEC1BCB540360644",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Billy Idol - Dancing With Myself"
+        },
+        {
+          "Id": "1d927cb1-fcaa-56fb-a02e-ac29deb0f27b",
+          "SongId": null,
+          "SongHash": "1BBC97C072E7DDDFFB78D072476497115200728A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Billy Squier - Lonely Is the Night"
+        },
+        {
+          "Id": "dcea834e-5f86-5d1b-ac88-515a92bf4ab2",
+          "SongId": null,
+          "SongHash": "377DDE21CAD9A99635672B5B0879CD377126E0AD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Blink-182 - The Rock Show"
+        },
+        {
+          "Id": "9e7e0738-b5de-55b1-a350-02a509405553",
+          "SongId": null,
+          "SongHash": "9998D4D90F8E0FB45489D26C5C62377F162A46EA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Blur - Song 2"
+        },
+        {
+          "Id": "2d756a02-c3df-5bc6-a852-d160dcba01ac",
+          "SongId": null,
+          "SongHash": "F123763FE1BBDB5A79F9FF711D91EC630BBEA00A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bob Dylan - All Along the Watchtower"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 5,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3. Sideshow",
+      "Id": "2220cd78-68a3-502f-959e-8a4495ed2a10",
+      "Description": "Set 3 of 14",
+      "Songs": [
+        {
+          "Id": "060c0571-9caf-5bff-82ea-1c36d89bde5b",
+          "SongId": null,
+          "SongHash": "F1AF5A27F820FC763F7CB34EC88302B83D0A8423",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bon Jovi - You Give Love a Bad Name"
+        },
+        {
+          "Id": "779d463e-d170-5f95-a50c-b62bc9b1b488",
+          "SongId": null,
+          "SongHash": "9F5665C13EA40D5D97F43127EF53F98DD8E51048",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Brand New - Sowing Season (Yeah)"
+        },
+        {
+          "Id": "56d165a9-703b-54e4-ab2a-496e2344234b",
+          "SongId": null,
+          "SongHash": "E1858C0B133298BD9F6A99B91077C07982B2F3E5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bush - Comedown"
+        },
+        {
+          "Id": "74e1e1c6-1efd-5202-9389-abe3719f9784",
+          "SongId": null,
+          "SongHash": "9CFEAA7F5EC0FDC19916EBE60AF33848E31EC723",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Children of Bodom - Done With Everything, Die for Nothing"
+        },
+        {
+          "Id": "4a5cd294-b555-5026-a0c5-f1c89cfae2ea",
+          "SongId": null,
+          "SongHash": "0DAD098B3A1A2D8A1AE5D99A5160D616815A1423",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Coldplay - In My Place"
+        },
+        {
+          "Id": "a9305e52-6b8d-5257-aa40-c2d8fda020cb",
+          "SongId": null,
+          "SongHash": "C7B2954104F4549504460D72988574D5ECAF9270",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Darker My Love - Blue Day"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 9,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4. Angel's Crypt",
+      "Id": "103be7d9-03df-5608-829e-93e50bcd5b07",
+      "Description": "Set 4 of 14",
+      "Songs": [
+        {
+          "Id": "f1c0df13-238c-5008-9a11-d7a6459b8a16",
+          "SongId": null,
+          "SongHash": "583DACECC5C8E5D75AFDF1E8219147FB57E4D9FA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Darkest Hour - Demon(s)"
+        },
+        {
+          "Id": "fe3cd2d4-14e6-57fb-810c-d5c87de5f7e8",
+          "SongId": null,
+          "SongHash": "BCD881952DCE7C99D5ACFD8C791A0E261A1D4FDB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "David Bowie - Fame"
+        },
+        {
+          "Id": "4dd5c545-cb77-5db1-8c0c-7a7bf1181ecd",
+          "SongId": null,
+          "SongHash": "2B32D9ADC252B7ABBE33B19CC85F659CC10D4799",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Deep Purple - Woman From Tokyo ('99 Remix)"
+        },
+        {
+          "Id": "9495fc96-afa2-575a-8c87-18ab03e98ec1",
+          "SongId": null,
+          "SongHash": "5C5CF1DD7644DF3ED6A5B56E0FD8BFE85CF8C242",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Dire Straits - Sultans of Swing"
+        },
+        {
+          "Id": "7efed27c-c90d-5e1b-9d63-c18843f76091",
+          "SongId": null,
+          "SongHash": "B7B3E814054BD39C6DE6D1EC91F473E2F7A51E83",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Duran Duran - Hungry Like the Wolf"
+        },
+        {
+          "Id": "f43ab665-166e-52c6-9fbb-740144c6cd9e",
+          "SongId": null,
+          "SongHash": "862FE4E466F6EE9B1AB0E3D7B5C738BC9147F9AF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Eagles of Death Metal - Wannabe In LA"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 13,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5. O'Connell's Corner",
+      "Id": "cd353bb9-a37c-583c-8395-a58d8d3a2397",
+      "Description": "Set 5 of 14",
+      "Songs": [
+        {
+          "Id": "727ce0b0-f77e-53a3-96e4-7a0c75323789",
+          "SongId": null,
+          "SongHash": "02D2C69E132818B50497E52F68ED54EBE2E1E924",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Elliott Smith - L.A"
+        },
+        {
+          "Id": "e2e85e15-75f8-5740-846a-fe75749515fb",
+          "SongId": null,
+          "SongHash": "B46DC90C6B590BDE16CD7EA3DCA91252365F9A66",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Elton John - Saturday Night's Alright (For Fighting)"
+        },
+        {
+          "Id": "4c2f1411-e895-5426-8793-566ca0d0178d",
+          "SongId": null,
+          "SongHash": "061D42F738E0BBD8EF6530C6BB66A64160C713AA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Face to Face - Disconnected"
+        },
+        {
+          "Id": "90d7b6dd-e37d-535a-9f28-2230be251bb0",
+          "SongId": null,
+          "SongHash": "720C82AEC7D8FD68F25C65D6F22FD0BDF14294A8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Garbage - Only Happy When It Rains"
+        },
+        {
+          "Id": "a986ad85-2f99-5347-9478-dd8b4045a3fb",
+          "SongId": null,
+          "SongHash": "834203C74185B3CB849BC44E153E0F4C8B7F3677",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Gorillaz - Feel Good Inc"
+        },
+        {
+          "Id": "cdfeeee7-c65d-58f1-9512-385d98f09d5c",
+          "SongId": null,
+          "SongHash": "1481865DD34E0ADDB2F2001C6B4FB1E1E8892339",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Gov't Mule - Streamline Woman"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 17,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6. The Aqueduct",
+      "Id": "fbea1fd2-7017-54a2-ab48-6b2eec5443a5",
+      "Description": "Set 6 of 14",
+      "Songs": [
+        {
+          "Id": "bca263ab-4227-5102-88b4-e58ca0ebc636",
+          "SongId": null,
+          "SongHash": "B5C69E9CE8DC1A451B6C371163B608AC746568B8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Grand Funk Railroad - We're An American Band"
+        },
+        {
+          "Id": "d3b1c684-cbd4-5681-8dfd-2d6fd78370e3",
+          "SongId": null,
+          "SongHash": "293B961F8E7D0A2B257F9532EFB7B0CBDC531A80",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Iggy Pop - Lust for Life (Live)"
+        },
+        {
+          "Id": "1e3a1c59-8216-5bbe-947c-378288d8e212",
+          "SongId": null,
+          "SongHash": "7188054AC56F109F3BEC8B30E47DBAD1BB4627B2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Iron Maiden - 2 Minutes to Midnight"
+        },
+        {
+          "Id": "39257b89-d43a-55a3-9d97-8290c19b9aba",
+          "SongId": null,
+          "SongHash": "B9CF7C1B7881107F524F184B939BC7EF4960F2EF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Jeff Beck - Scatterbrain (Live)"
+        },
+        {
+          "Id": "24e8a4a9-149c-5597-a586-41b13de34c5a",
+          "SongId": null,
+          "SongHash": "BFF31460F6D12478D0A851DCFEC1AF1B324AF402",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Jimmy Eat World - Bleed American"
+        },
+        {
+          "Id": "6c37e7ae-8022-51d7-89ed-07814aa46f2a",
+          "SongId": null,
+          "SongHash": "246074EC3794E9FED166970BEA65F7D86921E5BE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "John Mellencamp - Hurts So Good"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 21,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "7. Guitarhenge",
+      "Id": "75586d63-f922-5a7a-abf2-d26539a87ae1",
+      "Description": "Set 7 of 14",
+      "Songs": [
+        {
+          "Id": "b5836e78-feac-5896-b647-5d0877fc67c1",
+          "SongId": null,
+          "SongHash": "EE59D8B068843D5562CC0D9C6A07248CDC79057F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Johnny Cash - Ring of Fire"
+        },
+        {
+          "Id": "5a02f7bb-2543-5338-8800-99954f34709e",
+          "SongId": null,
+          "SongHash": "3095D88F9FFA2B7B60E112D3DF1C648474BBCD11",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Kaiser Chiefs - Never Miss a Beat"
+        },
+        {
+          "Id": "dcb3bb8c-fe2e-53d5-a41e-a386eb60cae4",
+          "SongId": null,
+          "SongHash": "FED2C83AE380553A047AD45560D6D80960605CE7",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "King Crimson - 21st Century Schizoid Man"
+        },
+        {
+          "Id": "03fe3a11-c53c-5b63-a489-f211c496204e",
+          "SongId": null,
+          "SongHash": "883C90FCC351ABD8CE58426C8754D6DF9E26C181",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Kings of Leon - Sex On Fire"
+        },
+        {
+          "Id": "e9ec5229-bcaa-5851-8747-cd6aafa6a46e",
+          "SongId": null,
+          "SongHash": "0FECD119D80A8C119B143AA1E23CE3EBBF491369",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Kiss - Shout It Out Loud"
+        },
+        {
+          "Id": "a5b9c2ea-0c9d-519a-ad4c-dd0ccf5b8b29",
+          "SongId": null,
+          "SongHash": "33E4263196C909FE23277672561F45721ACB91A8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Love and Rockets - Mirror People"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 25,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "8. Neon Oasis",
+      "Id": "19964a70-8fb3-5e98-8f5e-cbe3844e148e",
+      "Description": "Set 8 of 14",
+      "Songs": [
+        {
+          "Id": "8aa6936f-82ac-5b95-a22a-46ac1d7904ef",
+          "SongId": null,
+          "SongHash": "15FA64DDB9519616B0952489B3EF75F3F2EF7A0E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Megadeth - Sweating Bullets"
+        },
+        {
+          "Id": "a0d079d1-06e2-513b-bc01-f29855b64071",
+          "SongId": null,
+          "SongHash": "DE705D203FA5FCD538568EA946041019A321A4F4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Muse - Plug In Baby"
+        },
+        {
+          "Id": "2141ba01-04b7-5483-b2e2-5dccdefdfc7a",
+          "SongId": null,
+          "SongHash": "1FDAEEA94DC0C0D27613FD7F2EA8A3800151586A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "My Morning Jacket - One Big Holiday"
+        },
+        {
+          "Id": "e5a429a6-f140-5337-a5d0-aab34ab601d2",
+          "SongId": null,
+          "SongHash": "1F6A1670D67CBC5D8A2ECB825B98587732418063",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Mötley Crüe - Looks That Kill"
+        },
+        {
+          "Id": "16d98aba-8c72-5403-ad42-c3fda5152d01",
+          "SongId": null,
+          "SongHash": "75EC95CDA7666D5EE8AD6ABE6D7799C6C6E9C1D9",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Nirvana - Lithium (Live)"
+        },
+        {
+          "Id": "ae755fe4-b34e-5141-8c43-0b969e7f39ee",
+          "SongId": null,
+          "SongHash": "438CBC6BBC195042306739E6704DB02A409682CD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Nirvana - Smells Like Teen Spirit"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 29,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "9. Electric Honky Tonk",
+      "Id": "723fb2bd-5689-5b88-8d52-2e75692165d0",
+      "Description": "Set 9 of 14",
+      "Songs": [
+        {
+          "Id": "535746ac-2f92-5c06-a309-0e6bfe9ed5e9",
+          "SongId": null,
+          "SongHash": "918CC5E7FA67B046996E2640096EB27B17026679",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "No Doubt - Ex-Girlfriend"
+        },
+        {
+          "Id": "4cea63fe-cf84-5305-85db-5c174a8f2bcf",
+          "SongId": null,
+          "SongHash": "D71772A36027FD03A4EF648460E0CB6CE0772EAD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Peter Frampton - Do You Feel Like We Do (Live)"
+        },
+        {
+          "Id": "1c09ee5b-a73e-579f-bbac-c45d77c7a745",
+          "SongId": null,
+          "SongHash": "4175E1C4350E7F92A03601C7C95D12C4F5F3B11D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Public Enemy Featuring Zakk Wylde - Bring the Noise 20XX"
+        },
+        {
+          "Id": "ee2c5eb3-0c25-5bdd-adbb-413afbe470f4",
+          "SongId": null,
+          "SongHash": "29A45A610CBF80396858ADA00CB8449349EACFAD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Queen & David Bowie - Under Pressure"
+        },
+        {
+          "Id": "216f5f82-c5d6-56a8-8431-05fd0c8ad0b9",
+          "SongId": null,
+          "SongHash": "1A99F001D3235124D090BC9DAF85C3EEF8E730A5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Queens of the Stone Age - Make It Wit Chu"
+        },
+        {
+          "Id": "7a5bf0d0-39ba-5894-8522-462e4a21bf48",
+          "SongId": null,
+          "SongHash": "C008E3F959624B20F86ECE5FA1AA6C81DEEA4023",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rammstein - Du Hast"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 33,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "10. Calavera Square",
+      "Id": "4cf0330a-ff6f-5c61-80da-d7ab38f8c859",
+      "Description": "Set 10 of 14",
+      "Songs": [
+        {
+          "Id": "f56a777a-86e1-532f-b72f-caa1a53b7fcd",
+          "SongId": null,
+          "SongHash": "575F642F62CDD914ACAFF1A64366FB0A5105EB52",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rose Hill Drive - Sneak Out"
+        },
+        {
+          "Id": "649eb908-8343-5165-994e-5ecbc083aca1",
+          "SongId": null,
+          "SongHash": "8EF5939D0710916DCA29B5A9D22B3D19F368A6EA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rush - The Spirit of Radio (Live)"
+        },
+        {
+          "Id": "15de914a-78dc-517e-b2ed-a2ccb49ed65c",
+          "SongId": null,
+          "SongHash": "29FA1D83A57A74042B981389AD915D79E5053E90",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Santana - No One to Depend On (Live)"
+        },
+        {
+          "Id": "8f510cef-445a-5ad5-80e5-0c92b98c65f1",
+          "SongId": null,
+          "SongHash": "1505FD5AE6B844C622F160A86F45620BE148C513",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Scars on Broadway - They Say"
+        },
+        {
+          "Id": "1daf5b76-3461-5e6e-89d6-df33b28d384f",
+          "SongId": null,
+          "SongHash": "A981F56968B2A136CE03536ABD0E9A6C2EB17265",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Screaming Trees - Nearly Lost You"
+        },
+        {
+          "Id": "bc1c26c4-2627-5133-8e24-8a9650321211",
+          "SongId": null,
+          "SongHash": "C1BFA7A1EBF560F77664A3CEA8866FDF5389C2E5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Sonic Youth - Incinerate"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 37,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "11. Golden Gate",
+      "Id": "a0fdc7be-921b-5323-a2dc-432c8f6bddb5",
+      "Description": "Set 11 of 14",
+      "Songs": [
+        {
+          "Id": "19e54467-6086-50b7-9dfd-08ea9c60f8fb",
+          "SongId": null,
+          "SongHash": "E3041E1E87733463AF052B45F35A934EC280A287",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Spacehog - In the Meantime"
+        },
+        {
+          "Id": "23f100f4-af29-5fd4-8d9b-c440a6a7f9e2",
+          "SongId": null,
+          "SongHash": "ACB4CA4774BC3C7B53C345BAC956841645BC9BFA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Stevie Wonder - Superstition"
+        },
+        {
+          "Id": "3ccfcfda-8268-5938-a8eb-3976acf11f79",
+          "SongId": null,
+          "SongHash": "1E5F255CD1818086A4C6889F7AB5C1D5F8F21B25",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Sublime - What I Got"
+        },
+        {
+          "Id": "c32e8f46-2d8c-51dd-8619-6d20131a83c4",
+          "SongId": null,
+          "SongHash": "2264AB5A6E57FADA65333B9CED0668EFCD9122E6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Sunny Day Real Estate - Seven"
+        },
+        {
+          "Id": "29237d53-3fb8-591b-9837-8243f1520fee",
+          "SongId": null,
+          "SongHash": "80624E715C017352DB2F72B0C254633EC164407E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "T. Rex - 20th Century Boy"
+        },
+        {
+          "Id": "2d308994-2f28-550d-868e-e6df89f5c561",
+          "SongId": null,
+          "SongHash": "8203C753F8F4709B90EF6FE37947ABC613987C0A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "TV on the Radio - Wolf Like Me"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 41,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "12. Fjord of Swords",
+      "Id": "567efa56-7a52-5846-8499-76d2df3632c8",
+      "Description": "Set 12 of 14",
+      "Songs": [
+        {
+          "Id": "46747f1f-54ae-502b-9106-39967723e4ba",
+          "SongId": null,
+          "SongHash": "7C473D6259033361B667916ABD363CA9089152DF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Bronx - Six Days a Week"
+        },
+        {
+          "Id": "97fafede-7e52-5f9a-9441-dd932f13391a",
+          "SongId": null,
+          "SongHash": "16B12449934947A01677A4E4413D4AEC388D033E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Derek Trucks Band - Younk Funk"
+        },
+        {
+          "Id": "26833813-65f8-5d4b-868c-948010c1f900",
+          "SongId": null,
+          "SongHash": "92126D565052F910B91EF4C3184262C407D1B4F6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Duke Spirit - Send a Little Love Token"
+        },
+        {
+          "Id": "a1c8aaf8-9a5e-5c3a-b914-edbe56f6de40",
+          "SongId": null,
+          "SongHash": "628890D63F24A412D5ECD42BA275264A92E7F3D4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Killers - All the Pretty Faces"
+        },
+        {
+          "Id": "ea3c4fd2-dcb9-5ecb-9200-7b2a53526213",
+          "SongId": null,
+          "SongHash": "F4F1F4494613C887BB077DA5712C7A1767D57D93",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Police - So Lonely"
+        },
+        {
+          "Id": "e405231c-435e-57bf-a378-2c381a049e91",
+          "SongId": null,
+          "SongHash": "769F48FC2C12A55B9CFD4B1E2471B001E56DB4FD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Raconteurs - Steady, As She Goes"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 45,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "13. Hypersphere",
+      "Id": "0dad17e1-4383-5777-9fe4-12586f56f820",
+      "Description": "Set 13 of 14",
+      "Songs": [
+        {
+          "Id": "847019a2-5384-5a1a-b309-2f0352bc37f8",
+          "SongId": null,
+          "SongHash": "30ED0B1141583E15FAEF4FDF6B54A14CB611AB91",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Rolling Stones - Sympathy for the Devil"
+        },
+        {
+          "Id": "cc2275a4-e755-5b5c-a96d-984275dfd7c3",
+          "SongId": null,
+          "SongHash": "39E85E1F8EAB5588F000F9F659A6D44D5AC39516",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Smashing Pumpkins - Bullet With Butterfly Wings"
+        },
+        {
+          "Id": "462c2703-0349-5362-acf1-13e85d9f68ea",
+          "SongId": null,
+          "SongHash": "2C93969D01FAB8EF46E7AECAC3AC352844AD3703",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Sword - Maiden, Mother & Crone"
+        },
+        {
+          "Id": "c7eb491b-6493-5086-a751-f4f2f68adb3e",
+          "SongId": null,
+          "SongHash": "91EA6FD92D26DB28BCE961AC007EA6613E9A32CC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The White Stripes - Blue Orchid"
+        },
+        {
+          "Id": "f0e49569-252f-5704-a205-93f9de0e9a72",
+          "SongId": null,
+          "SongHash": "53B739DEA71DECA05442C7FDD65C4ABAC3D3B753",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Thin Lizzy - Jailbreak"
+        },
+        {
+          "Id": "c9e6fe1e-e48a-5a89-82e9-d7a58f7d4b19",
+          "SongId": null,
+          "SongHash": "3CEA02C8F18B640F4384DC3FC42847415FBA4315",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Thrice - Deadbolt"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 49,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "14. The Gorge",
+      "Id": "5fd856ba-b011-51b6-bc6b-1cef6bb3ce17",
+      "Description": "Set 14 of 14",
+      "Songs": [
+        {
+          "Id": "f5c330d4-e658-56f7-b3e7-e7ef77cb0a80",
+          "SongId": null,
+          "SongHash": "5660DD8952222A21CC48B2952B44DDEB1778E857",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tom Petty & The Heartbreakers - American Girl"
+        },
+        {
+          "Id": "807981f3-df69-5560-902a-7fdef8e7f260",
+          "SongId": null,
+          "SongHash": "90A3D413FC0023BCF00BE37D5CCEAACA70035034",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tom Petty - Runnin' Down a Dream"
+        },
+        {
+          "Id": "06658c4f-c558-545d-a2b3-f0c55ff92258",
+          "SongId": null,
+          "SongHash": "90C7659CB0DA6E59321F45FB60A0B1C3EB8DB7FC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Vampire Weekend - A-Punk"
+        },
+        {
+          "Id": "eb832a61-11a3-50e6-859c-578da23fd4b6",
+          "SongId": null,
+          "SongHash": "0F360794217FC6629D271060675EED2F7E15CD56",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Weezer - Why Bother"
+        },
+        {
+          "Id": "05cd55ae-4084-5762-aac5-1ce4a42f2e0f",
+          "SongId": null,
+          "SongHash": "CCDDF64B34FCEA8D1E80D26AF5C8EC8D73906A2C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Wild Cherry - Play That Funky Music"
+        },
+        {
+          "Id": "ec8af477-9464-563e-a663-846a658a92ff",
+          "SongId": null,
+          "SongHash": "E7086C01D3E508EBE54F2ACAFE61035042BD6FAD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Wolfmother - Back Round"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 53,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "Hidden & Bonus Songs",
+      "Id": "92d6c640-de99-559a-9230-f771c98b0285",
+      "Description": "Secret GH5 hidden tracks.",
+      "Songs": [
+        {
+          "Id": "0c5a8740-6f9a-5745-92b1-1d41269be1fd",
+          "SongId": null,
+          "SongHash": "C58EA3832803D177749ABAFF0DC415E13DF22A17",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Various - GHWT Medley"
+        },
+        {
+          "Id": "36a8f864-0f2c-520b-9e45-d089c9406174",
+          "SongId": null,
+          "SongHash": "0F549D42B73045B542C38C73FA32D6894446BF9C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Dredg - Bug Eyes"
+        },
+        {
+          "Id": "4751ea5d-056e-52da-9e94-6fbb03e63034",
+          "SongId": null,
+          "SongHash": "6C3E8F8D79FF3765800F1BF7AA58DE2CE0AB248B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Led Zeppelin - Black Dog (Live)"
+        },
+        {
+          "Id": "d231ab50-3836-5897-b32f-2e9d831ffe79",
+          "SongId": null,
+          "SongHash": "DE483629E5B6F8C8FCD0C35F7D06852FDFEB1028",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Live - I Alone"
+        },
+        {
+          "Id": "d640a8d4-050b-50af-a548-7115419d0c13",
+          "SongId": null,
+          "SongHash": "25403F5F36E7BEE5BAFE196D95B1591D6751689F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Nine Inch Nails - March Of The Pigs"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 3,
+      "CompletionMode": "SingleSong",
+      "IsBonus": true
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "Title": "Guitar Hero On Tour: Decades",
+  "Description": "5-era career through Modern, 2000s, 90s, 80s, and 70s rock.",
+  "BackgroundImageName": null,
+  "Source": "ghotd",
+  "Version": 1,
+  "Name": "Guitar Hero On Tour: Decades",
+  "Id": "b28b0485-de9b-5b6e-8941-134eb6876760",
+  "Type": "Career",
+  "Tiers": [
+    {
+      "Name": "1. Modern Era",
+      "Id": "0fbc2b7c-3689-5c4f-b051-2b71438bf147",
+      "Description": "Set 1 of 5",
+      "Songs": [
+        {
+          "Id": "025863c2-286b-5fa1-a0d6-b4c1fae5bb40",
+          "SongId": null,
+          "SongHash": "09410AD971E9009888BE23E2B7A3785A325A16BE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Paramore - Crushcrushcrush"
+        },
+        {
+          "Id": "59a52fbb-5ff1-5ccc-9dc3-75ef0cb2afb8",
+          "SongId": null,
+          "SongHash": "02D3D68CC274DEF33FC2B4F93A9531C980977A37",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The All-American Rejects - Dirty Little Secret"
+        },
+        {
+          "Id": "03965330-6731-5500-822c-5aaf05bd718d",
+          "SongId": null,
+          "SongHash": "6F92F3338AB8BB6106669208DF6613C0F928DEC8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Foo Fighters - The Pretender"
+        },
+        {
+          "Id": "51d55a88-4d8a-5f5c-bcc8-58c74d9afeb0",
+          "SongId": null,
+          "SongHash": "AC7112BC4854494213D1E2C54DF0ACC6296BDDFC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Fall Out Boy - Take Over, The Break's Over"
+        },
+        {
+          "Id": "31738430-21c8-5abe-9050-3f1ceff433dd",
+          "SongId": null,
+          "SongHash": "5487A58E90B1305C807ADB257DEEB1A6DD231F09",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Smashing Pumpkins - Tarantula"
+        },
+        {
+          "Id": "be5cdea9-3ef4-54f2-8312-112e18686812",
+          "SongId": null,
+          "SongHash": "8168D8F67D7B053DEBBACA056524BAC340B2932B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Pereza - Estrella Polar"
+        },
+        {
+          "Id": "d4d663ae-31b4-5952-888c-7e4f4cb18b9c",
+          "SongId": null,
+          "SongHash": "6C4AFD630A7152FF2221B06FB6B199A099A52E8A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Finley - Diventerai Una Star"
+        },
+        {
+          "Id": "2022723b-da61-545c-90d9-dcbb03c03923",
+          "SongId": null,
+          "SongHash": "4A9264FB0FBC3873F97056728BA2843AED76FAC7",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tokio Hotel - Ready, Set, Go!"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2. 2000s Era",
+      "Id": "e986529b-e765-5804-aa70-469df0b87dda",
+      "Description": "Set 2 of 5",
+      "Songs": [
+        {
+          "Id": "62fadced-5774-5be9-b33d-381031806314",
+          "SongId": null,
+          "SongHash": "BFBBB609EC0DA495A24DFE6DEC21CCB518578309",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Jimmy Eat World - The Middle"
+        },
+        {
+          "Id": "1bce2a6a-36ea-5791-9cba-d100f7418263",
+          "SongId": null,
+          "SongHash": "50A0C7FC6ADF08DF6B8CE8BE7501C4D40CF9F8E4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Red Hot Chili Peppers - Can't Stop"
+        },
+        {
+          "Id": "4cc21c84-2ea3-5eb3-9da5-92197facb531",
+          "SongId": null,
+          "SongHash": "257F436A3CD3C20D7D2EDED76DCFF8C2E2D13685",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Seether - Remedy"
+        },
+        {
+          "Id": "1d4b5245-4991-5726-bf42-0cd327732a2b",
+          "SongId": null,
+          "SongHash": "71722AFCC7B16FF5DA73F0F107D7A447AD9496D7",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Linkin Park - One Step Closer"
+        },
+        {
+          "Id": "de3a970c-ef54-5c7c-b1e6-75edac1e35ff",
+          "SongId": null,
+          "SongHash": "7AAEB347073C845CD1C5820DB6B824F32D587744",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Darkness - I Believe In A Thing Called Love"
+        },
+        {
+          "Id": "e77e9b59-0377-5fe3-896a-ece94cf68c76",
+          "SongId": null,
+          "SongHash": "6E7554057F536D99352F9B2FA3AB24EBE5DF604D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Phoenix - Everything Is Everything"
+        },
+        {
+          "Id": "1e7ec053-a34f-5c86-a2ce-78fd92104b53",
+          "SongId": null,
+          "SongHash": "5FC6FDB33038B5D2DBD95DA2F9FF9A0CBE25A954",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Guano Apes - You Can't Stop Me"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 6,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3. 1990s Era",
+      "Id": "6db7ed49-de39-5d4d-a92d-a42d3a2460f0",
+      "Description": "Set 3 of 5",
+      "Songs": [
+        {
+          "Id": "88258570-04d4-5718-989d-f898a9ae21f1",
+          "SongId": null,
+          "SongHash": "65E1C6D57F57118BF29A7AFC22A2E8E6205C26D6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Weezer - Buddy Holly"
+        },
+        {
+          "Id": "08d6c959-6db8-5e3c-808a-c46d68d77ef5",
+          "SongId": null,
+          "SongHash": "5D9C0D63FDEF69146EBD33CD638481FAA366F86F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Lenny Kravitz - Are You Gonna Go My Way"
+        },
+        {
+          "Id": "5b01c959-9bcb-5de2-8812-c6e91a4adbbe",
+          "SongId": null,
+          "SongHash": "56B72657155CD17C059E3FE3F8D348BF0B5228C6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Blind Melon - No Rain"
+        },
+        {
+          "Id": "af77c388-3934-5dc9-bea9-c62b6aabcd42",
+          "SongId": null,
+          "SongHash": "DB2AD4DBA9EEDD9C0AFA160802AF693AC24A59D1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Veruca Salt - Volcano Girls"
+        },
+        {
+          "Id": "dfd48f96-2f30-5a20-a9e9-4a77c4d42a8b",
+          "SongId": null,
+          "SongHash": "9F68F7E7074E250B68F26231D905C8D3AA836ACE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Stone Temple Pilots - Down"
+        },
+        {
+          "Id": "0b01562e-2555-5659-b378-d73d90f59bfa",
+          "SongId": null,
+          "SongHash": "A0606B8E3F747360A6A9D7CCDE6ED557A5CC0428",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Oasis - Some Might Say"
+        },
+        {
+          "Id": "5f99bf76-fe2d-50cc-a481-8a316046aa9c",
+          "SongId": null,
+          "SongHash": "27712185DE0F8134538B34CDCDFDFFE2AE207D9F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Los Lobos - La Bamba"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 11,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4. 1980s Era",
+      "Id": "d28a8704-a677-5f59-9d41-2185f3dcfcf4",
+      "Description": "Set 4 of 5",
+      "Songs": [
+        {
+          "Id": "356c47c3-8c2d-5123-ad84-546fdf823f0a",
+          "SongId": null,
+          "SongHash": "48E6A47EBA3B37CD7113931D86A711F7420180A6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Sammy Hagar - I Can't Drive 55"
+        },
+        {
+          "Id": "bd443209-46ad-509f-9c19-646254c0e78e",
+          "SongId": null,
+          "SongHash": "240D37B17C57842CED3193AFFE30FCE76F322AA0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Journey - Any Way You Want It"
+        },
+        {
+          "Id": "009efed3-fa6a-5b4d-a4a7-7a65921d96b3",
+          "SongId": null,
+          "SongHash": "A28A2FBFBD4FEE50E88A8F2282584BE81F0387D8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "R.E.M. - The One I Love"
+        },
+        {
+          "Id": "bb07e921-212d-582a-afdb-07ce7081ab63",
+          "SongId": null,
+          "SongHash": "AC91E172B0EEDE58D7335763D2FB7E77C63FABF9",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bon Jovi - You Give Love A Bad Name"
+        },
+        {
+          "Id": "96aec66c-a76d-518f-a5c5-7594643d9038",
+          "SongId": null,
+          "SongHash": "92AACDED9018C58508C9F534A0D67DA010946354",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Survivor - Eye Of The Tiger"
+        },
+        {
+          "Id": "307b4aa3-655f-5fd3-9239-6e1f35d8cb33",
+          "SongId": null,
+          "SongHash": "3E8036618A303CB8C5546AD9CCBCF6E430EAAA27",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Edgar Winter Group - Free Ride"
+        },
+        {
+          "Id": "e6e8398a-2d1c-5812-a42c-a4255c9ae09e",
+          "SongId": null,
+          "SongHash": "6102C566CE849AFE25F991488CDCE09FB9FE66DA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Free - All Right Now"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 16,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5. 1970s Era",
+      "Id": "5abd0816-4c1d-56ac-b544-07091268efba",
+      "Description": "Set 5 of 5",
+      "Songs": [
+        {
+          "Id": "1d36ba90-04d7-52b7-84f3-7e7228f29d4c",
+          "SongId": null,
+          "SongHash": "B607E5357323045046440CFF1E9026D834261322",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Boston - Rock and Roll Band"
+        },
+        {
+          "Id": "5a45ae20-862a-58cd-be11-088a8b074b64",
+          "SongId": null,
+          "SongHash": "3E34C46ADC4CCC5E169420F87BE42FF2A0B6F6C1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Blondie - One Way Or Another"
+        },
+        {
+          "Id": "a00cf6a0-05a9-5845-a599-35b28fa92590",
+          "SongId": null,
+          "SongHash": "8D5F7B2587DA288360C85E6A48BE1C70B63E0334",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Lynyrd Skynyrd - Sweet Home Alabama (Live)"
+        },
+        {
+          "Id": "455225dc-07b8-5447-b051-fb08f512ed8d",
+          "SongId": null,
+          "SongHash": "3481D13CEC670D3806D5BF8E379478E79C97795E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Joe Satriani - Satch Boogie"
+        },
+        {
+          "Id": "671262c3-585c-5911-b372-20c2759f1f85",
+          "SongId": null,
+          "SongHash": "D73E22E5520B73757657EB595AD69A26F656B09A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Alien Ant Farm - Smooth Criminal"
+        },
+        {
+          "Id": "2631d710-14b5-54bb-bcb8-6789c2b75d98",
+          "SongId": null,
+          "SongHash": "DED131B78EA2D4B797356A499405826CB0035A08",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Queen - We Are The Champions"
+        },
+        {
+          "Id": "a9a511e2-32b4-5049-b4cd-7416d0ffc155",
+          "SongId": null,
+          "SongHash": "CCF7E368703F080F78AF32BBE6D55D30EEBA638B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Die Happy - Wanna Be Your Girl"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 21,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    }
+  ]
+}

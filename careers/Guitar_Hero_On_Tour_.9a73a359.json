@@ -1,0 +1,498 @@
+{
+  "Title": "Guitar Hero On Tour: Modern Hits",
+  "Description": "5-venue Modern Hits career.",
+  "BackgroundImageName": null,
+  "Source": "ghotmh",
+  "Version": 1,
+  "Name": "Guitar Hero On Tour: Modern Hits",
+  "Id": "9a73a359-174f-588c-85ba-c0eb4e015558",
+  "Type": "Career",
+  "Tiers": [
+    {
+      "Name": "1. Downtown",
+      "Id": "2ed9d5fc-4cd8-5d15-8f4a-1c149155a766",
+      "Description": "Set 1 of 5",
+      "Songs": [
+        {
+          "Id": "5568b419-9634-5c8d-8d5a-86036d3e4c49",
+          "SongId": null,
+          "SongHash": "C821FF28D5E30563D0E1241F3341963A3ED43005",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Endeverafter - I Wanna Be Your Man"
+        },
+        {
+          "Id": "400c00b1-21f1-5efd-859d-d222acb460b6",
+          "SongId": null,
+          "SongHash": "E3EF21C00E9E3A5C2EDD4A6480DA6825CCF5BCA1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Wolfmother - Dimension"
+        },
+        {
+          "Id": "c04bdd6a-7e14-53e1-a922-24c001b52493",
+          "SongId": null,
+          "SongHash": "018C1C780C6B987DFA307A3C6AAC8DA609A1BD33",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Strokes - Reptilia"
+        },
+        {
+          "Id": "3b07fcac-9439-5a97-9f78-5b9b0ca07144",
+          "SongId": null,
+          "SongHash": "E0AE26E5F40DFB8A0B70564DBA75576BD069FFB3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Evanescence - Sweet Sacrifice"
+        },
+        {
+          "Id": "7f6e97cd-c322-5b2e-8ec7-dc8a52696187",
+          "SongId": null,
+          "SongHash": "10874C469D3152F0D54468BAEAC2C17B3ED5FAB8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Coldplay - Violet Hill"
+        },
+        {
+          "Id": "9011c248-7761-5505-9cc3-757ec1296781",
+          "SongId": null,
+          "SongHash": "DCEB9E0B48F2E07FA511F437EE98454EFD416325",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Lenny Kravitz - Where Are We Runnin'"
+        },
+        {
+          "Id": "996d8e40-0e67-5afe-939e-4e89ea536033",
+          "SongId": null,
+          "SongHash": "12B2942716D193119D30F6413269B79356ED6566",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Bravery - Unconditional"
+        },
+        {
+          "Id": "71ede93e-8d1e-5c4e-a336-3f481bb76af8",
+          "SongId": null,
+          "SongHash": "81EF184B2705B8C62AD0739499FA00DDAEE50C89",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Klaxons - Golden Skans"
+        },
+        {
+          "Id": "e61b19a5-b133-5670-9155-60956157b9cf",
+          "SongId": null,
+          "SongHash": "82CDF17BBF804D3272A65971793B6785838F4860",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Kings of Leon - On Call"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2. County Fair",
+      "Id": "9072d5cb-2767-587b-8c22-e4010debb521",
+      "Description": "Set 2 of 5",
+      "Songs": [
+        {
+          "Id": "fa06f23f-41f3-5bd8-94e0-8555e106fa29",
+          "SongId": null,
+          "SongHash": "89097924C7CF7193ECEB9E00ABBB711703315BAF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Deluxe - Que No"
+        },
+        {
+          "Id": "70b70a40-0e61-510c-80dc-af3a1f1e4ffe",
+          "SongId": null,
+          "SongHash": "24F9E1020D60871F558D28A7FC55F4482609C98F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Avril Lavigne - When You're Gone"
+        },
+        {
+          "Id": "90e7da93-65a4-561f-b2b3-9b8fa2303d0d",
+          "SongId": null,
+          "SongHash": "DC48BD6C8A49903EAACFF7DF295A158A1B66B2D4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Dandy Warhols - Bohemian Like You"
+        },
+        {
+          "Id": "dc427f48-2041-5062-be76-391162bccbd4",
+          "SongId": null,
+          "SongHash": "B2907755918665AA19EBF38C4B8D00C5D3B338F3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Fratellis - Chelsea Dagger"
+        },
+        {
+          "Id": "1bca4ee4-e10e-5979-bbb9-a85f3b9f3970",
+          "SongId": null,
+          "SongHash": "2153508F2DAE78BD4B0C2FA09B65F45B71ADDF7E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Modest Mouse - Dashboard"
+        },
+        {
+          "Id": "31f4371b-0b80-5333-b203-b285e0f897fb",
+          "SongId": null,
+          "SongHash": "21919FD426F3F4D8868FD5AB007E2CD8E2F4E3B4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Phantom Planet - Do the Panic"
+        },
+        {
+          "Id": "575a1cd4-2015-5bbd-8d55-61de1424693a",
+          "SongId": null,
+          "SongHash": "86DDD008C94AA1FAEB0CB8153AA7FB3643FF2192",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Duke Spirit - Lassoo"
+        },
+        {
+          "Id": "1799b19f-bad7-526e-af3d-6cb3c140ac13",
+          "SongId": null,
+          "SongHash": "A5571E1B4961A0EF33A4D42BCD915EC5C63986D5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Angels & Airwaves - Call to Arms"
+        },
+        {
+          "Id": "f45e86bc-df75-58b9-afd2-4a8cd6ad59c8",
+          "SongId": null,
+          "SongHash": "19C8F39386837D8C1B647B40847C5A5EB92F8F77",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Rasmus - In the Shadows"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 6,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3. Festival",
+      "Id": "002c535e-d0aa-5746-902a-909158d61d48",
+      "Description": "Set 3 of 5",
+      "Songs": [
+        {
+          "Id": "73bd3fb3-c994-5906-83ba-348f5d2b0e5b",
+          "SongId": null,
+          "SongHash": "1F6D92581BA734D49945BE1DCADCB53EFFE1C51E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Phoenix - Napoleon Says"
+        },
+        {
+          "Id": "a6485071-670f-5795-ad07-ca92f0d54664",
+          "SongId": null,
+          "SongHash": "2FC6B7D3E4A1167BFACBB8A09BEC5EB9ABC66E28",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Maxïmo Park - Our Velocity"
+        },
+        {
+          "Id": "26385bfd-ae80-5191-ba7f-65336313a198",
+          "SongId": null,
+          "SongHash": "5A7347C9FFE0E9B775123A0CCD46ABC278AAC35B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Franz Ferdinand - The Fallen"
+        },
+        {
+          "Id": "9489c25e-3c76-5871-a198-d226bba99ad9",
+          "SongId": null,
+          "SongHash": "BF4725BD80CB902D15DBF38EFB7154B0100B2369",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Offspring - Half-Truism"
+        },
+        {
+          "Id": "812224b2-7cde-57b3-8fa4-6f7501dad48f",
+          "SongId": null,
+          "SongHash": "5C51A7D478F83638EB2B1666DB5E3389AC9CBC35",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Yellowcard - Lights and Sounds"
+        },
+        {
+          "Id": "727a5fb1-e9b7-5ba1-9dd0-9d748ffb3caa",
+          "SongId": null,
+          "SongHash": "760B96009B6B35BB89685142791065C78A542EB5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "AFI - Miss Murder"
+        },
+        {
+          "Id": "db8b5500-16dc-5bfa-8211-ad2ddbcec4ab",
+          "SongId": null,
+          "SongHash": "85DF35CC8D3C26231DBBF155D94DCFB651B3D279",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Sum 41 - Still Waiting"
+        },
+        {
+          "Id": "d7900d79-ad98-515d-9a7e-1dc420b12d8e",
+          "SongId": null,
+          "SongHash": "313A3D281BCE5B9F31609EC591CE11695A67F1EA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Sportfreunde Stiller - '54, '74, '90, 2010"
+        },
+        {
+          "Id": "38b9909b-c723-54f4-8e08-05cd8a901f0e",
+          "SongId": null,
+          "SongHash": "E66A77122202C2249BE6B0A6A9EE5D25826AF54F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Negramaro - Via Le Mani Dagli Occhi"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 12,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4. Arena",
+      "Id": "34730495-55c6-5909-83b2-55fe81d7afe8",
+      "Description": "Set 4 of 5",
+      "Songs": [
+        {
+          "Id": "cdd52f4e-4f97-5546-b35c-d7918d09105d",
+          "SongId": null,
+          "SongHash": "5054FC87DF4C858419B6D070A462E9FA39795EC3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "12 Stones - Adrenaline"
+        },
+        {
+          "Id": "9ec1228d-5701-56f0-9fde-32f1fc54c4ba",
+          "SongId": null,
+          "SongHash": "963B3189F485722D1EFEBDFB406CC7A661B5F65C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Weezer - Everybody Get Dangerous"
+        },
+        {
+          "Id": "ba1763a1-f7af-5e10-b405-46cab4bf7859",
+          "SongId": null,
+          "SongHash": "69E42CC6DB0114E740B102B302DBB0AAA455D021",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tenacious D - The Metal"
+        },
+        {
+          "Id": "89ed429c-faa2-56f7-82d2-af2b58af39f7",
+          "SongId": null,
+          "SongHash": "C87809CD2BF85F38CCDC9ABE2859C8E388EBBF90",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Kaiser Chiefs - Ruby"
+        },
+        {
+          "Id": "592edaef-5f04-532e-a4fd-73f79da39c72",
+          "SongId": null,
+          "SongHash": "9D3788FFE7A138791EDEC4FDE2A25E178C798E57",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Fall Out Boy - This Ain't a Scene, It's an Arms Race"
+        },
+        {
+          "Id": "cf4b42dc-5bf0-5443-a95a-2b6a6dbc7811",
+          "SongId": null,
+          "SongHash": "F246F8F9FE51519252400DB97D87C5248E34D48F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Atreyu - Falling Down"
+        },
+        {
+          "Id": "ffb95a89-7810-56f2-af82-b8db75d198f7",
+          "SongId": null,
+          "SongHash": "8B70BC1456CEAC697827C7579C4B738E2EDF5260",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Placebo - The Bitter End"
+        },
+        {
+          "Id": "d82d270b-6155-5e8d-a5c9-30386d2594ea",
+          "SongId": null,
+          "SongHash": "F1374BC51DB60D567BFC25546EEC39D05B7311EF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Foo Fighters - All My Life"
+        },
+        {
+          "Id": "d13d1121-17b5-5344-8ac4-38e8cb9f767d",
+          "SongId": null,
+          "SongHash": "5CCE40D8AB5C6F51BCE9F4C00AFF7551A2F6763A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Kooks - Always Where I Need to Be"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 18,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5. World Stage",
+      "Id": "ece982b2-1cf0-589e-a8c8-8e5086696950",
+      "Description": "Set 5 of 5",
+      "Songs": [
+        {
+          "Id": "336b6ac1-514c-5c10-9b24-fd23c9dc0685",
+          "SongId": null,
+          "SongHash": "31CAC5E1CE414D5DBA123C191A7ACAD038F4DDE7",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Finger Eleven - Paralyzer"
+        },
+        {
+          "Id": "0153c451-70b5-5bab-9a6d-e3898e476e6e",
+          "SongId": null,
+          "SongHash": "ECFBEEA3548E1BCF9EE2209576C6E1DEBAFB8AB3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Donnas - What Do I Have to Do"
+        },
+        {
+          "Id": "9b7a8261-0d82-5867-bebb-2c65270980c7",
+          "SongId": null,
+          "SongHash": "AF258CEC01FA62D853C0BC9BBE4C768E6319B857",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Black Tide - Shockwave"
+        },
+        {
+          "Id": "ce9b3b4f-bed9-525b-9e1f-b029191e2928",
+          "SongId": null,
+          "SongHash": "B1CFD563173C543E3F9048EAB838CD2F3EF2504D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bullet For My Valentine - Scream Aim Fire"
+        },
+        {
+          "Id": "282eeac0-dd3e-5680-b6bf-6fd589103622",
+          "SongId": null,
+          "SongHash": "712741D6CAE27F21870288CAD223B17FA125E4E7",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Holloways - Generator"
+        },
+        {
+          "Id": "4da75ef6-c6e2-5c02-ae5f-37369eec8187",
+          "SongId": null,
+          "SongHash": "D85286DA9C2AE264A059CEF21C777239C8474A62",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Electric Touch - Give Me A Sign"
+        },
+        {
+          "Id": "a0a7f102-7eb8-52f7-a463-35649720a4ba",
+          "SongId": null,
+          "SongHash": "1D8BECA482E5378ABA648A25676659E82B362187",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Godsmack - I Stand Alone"
+        },
+        {
+          "Id": "d488173d-d285-5002-9299-721c58356bf4",
+          "SongId": null,
+          "SongHash": "BCAB9B46D03C1DBC94A968F88360F25D08BA0B95",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Velvet Revolver - Slither"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 24,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    }
+  ]
+}

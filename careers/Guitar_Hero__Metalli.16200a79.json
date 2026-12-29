@@ -1,0 +1,597 @@
+{
+  "Title": "Guitar Hero: Metallica",
+  "Description": "All 49 songs from Guitar Hero: Metallica across 8 classic tour venues.",
+  "BackgroundImageName": null,
+  "Source": "ghm",
+  "Version": 1,
+  "Name": "Guitar Hero: Metallica",
+  "Id": "16200a79-2cff-5652-89f1-704efc51c0c3",
+  "Type": "Career",
+  "Tiers": [
+    {
+      "Name": "1. The Forum",
+      "Id": "0a69e38e-9fbe-5b5b-800a-7bf2c3995af2",
+      "Description": "Set 1 of 8",
+      "Songs": [
+        {
+          "Id": "df044bc3-800a-5841-a6e2-a880eed73ab2",
+          "SongId": null,
+          "SongHash": "F2311F9853C62CD81ABB2FA73D9BC44F816013C1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - For Whom the Bell Tolls"
+        },
+        {
+          "Id": "32dc6623-fb82-5336-be8b-f6979a099874",
+          "SongId": null,
+          "SongHash": "22CF747B07866F038136B1FCCF529C47E9DC2B56",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - The Unforgiven"
+        },
+        {
+          "Id": "5ba6aed8-c4f0-5bd8-8639-0dd512cfcaa2",
+          "SongId": null,
+          "SongHash": "AC5812993178ADDD161504634C723DE76FD33C25",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Samhain - Mother of Mercy"
+        },
+        {
+          "Id": "e6945ce6-885b-5de3-9611-27f20d718513",
+          "SongId": null,
+          "SongHash": "B0D4DC4C56405518DA32DB293E02C930836BA906",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bob Seger and the Silver Bullet Band - Turn the Page (Live)"
+        },
+        {
+          "Id": "eef3bab0-b3c9-59f1-afa5-5f1643c0e2f1",
+          "SongId": null,
+          "SongHash": "1DE39F8B079B09B642F1C4197B72EB2E56264940",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Alice In Chains - No Excuses"
+        },
+        {
+          "Id": "a269074d-6998-5772-b410-87907ada0e76",
+          "SongId": null,
+          "SongHash": "12642A953522423C14A6DF1EC8D1DBADBD980376",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Lynyrd Skynyrd - Tuesday's Gone"
+        },
+        {
+          "Id": "f167e0ec-a89b-55fc-81a0-b7a7f42db6ac",
+          "SongId": null,
+          "SongHash": "98E62B570BA2111A3282FAB89A9F553E0BC24DAB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Corrosion of Conformity - Albatross"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2. Tushino Air Field",
+      "Id": "e96c1bc5-3772-5dfc-88c3-221b8a6ff823",
+      "Description": "Set 2 of 8",
+      "Songs": [
+        {
+          "Id": "6b664ec9-b56f-5b15-b3db-7a9931320e80",
+          "SongId": null,
+          "SongHash": "F707BB545E3FEAF40C350A1706B3128A4F31F848",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Nothing Else Matters"
+        },
+        {
+          "Id": "1c28ed84-1a5a-532d-89a7-012f162981e3",
+          "SongId": null,
+          "SongHash": "96EB72D52F4447E5E07D9B30A82E64F77B18D959",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - King Nothing"
+        },
+        {
+          "Id": "70000899-0a87-5939-ae4f-ff46a44d6264",
+          "SongId": null,
+          "SongHash": "A09A5E2791C5D7E625CDDA3FD5694023FCCBA86E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Enter Sandman"
+        },
+        {
+          "Id": "238dd875-dc37-52f9-b8c0-9c2b06b4aac7",
+          "SongId": null,
+          "SongHash": "8F2D7D684A6E25ED4F85D2AE77564663902DDEEB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Orion"
+        },
+        {
+          "Id": "e258bd6a-6e99-5354-8df9-598e9446d926",
+          "SongId": null,
+          "SongHash": "1BF5F5B3ABAEC97ADD91260587F25F8AEDE32936",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - No Leaf Clover"
+        },
+        {
+          "Id": "66665473-59f0-5eb7-9bc7-0fcffd9ef204",
+          "SongId": null,
+          "SongHash": "D55B9439380A4E5BEE572565608CDAB5BE714479",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Thin Lizzy - The Boys Are Back In Town"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 5,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3. Metallica's Garage",
+      "Id": "ce6407cd-5bc4-5a19-b38c-07eaddf33221",
+      "Description": "Set 3 of 8",
+      "Songs": [
+        {
+          "Id": "265e4606-fa6e-5f7f-8d8b-e9285a99ad16",
+          "SongId": null,
+          "SongHash": "88E2DCA811D5474BC3A10E21674F9BBF3854C5C8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Foo Fighters - Stacked Actors"
+        },
+        {
+          "Id": "267bdb46-0280-5b0f-831e-634482777ea7",
+          "SongId": null,
+          "SongHash": "A33F2B555284FE4DA090075C64276369AC0BCE82",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Sword - The Black River"
+        },
+        {
+          "Id": "1b54c48d-fb41-5a20-ba1f-9e81f5395914",
+          "SongId": null,
+          "SongHash": "BC9C32DBC33DA11A3FCE8E54916DAE60603DC806",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Suicidal Tendencies - War Inside My Head"
+        },
+        {
+          "Id": "a1b25c54-6b95-5f0e-81fd-f99507c76371",
+          "SongId": null,
+          "SongHash": "A839C99664A71F07987DB50E8A18C875FEC44793",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "System of a Down - Toxicity"
+        },
+        {
+          "Id": "4ceed892-5ed4-50f7-9d8f-0f749d6d108b",
+          "SongId": null,
+          "SongHash": "B6582888450A6B22F5E799700C8A73322E3F35CB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Sad But True"
+        },
+        {
+          "Id": "ea16775f-012d-57cf-a7db-fa2bf9ec632c",
+          "SongId": null,
+          "SongHash": "13383BB6465CFDD763E7DAA71BBE42103D615B08",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - The Memory Remains"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 9,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4. Hammersmith Apollo",
+      "Id": "020a5c7e-c5f5-508f-8e85-80a718f5a175",
+      "Description": "Set 4 of 8",
+      "Songs": [
+        {
+          "Id": "4f90f3d6-432e-5c4c-b57b-4853ae6bec88",
+          "SongId": null,
+          "SongHash": "7E5B050EF3236CC6A6000626EB210F3F423081AA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Fuel"
+        },
+        {
+          "Id": "04c7be63-8bb8-5df3-8323-9b5427fc8d74",
+          "SongId": null,
+          "SongHash": "BD4E367B2E1AC15A57F3DB6301BB09DD71942F5F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Wherever I May Roam"
+        },
+        {
+          "Id": "4cf3cecf-2094-5c07-9515-ef35dabb16f8",
+          "SongId": null,
+          "SongHash": "8F39DA51E377B63FB15771BA44F1875A6390FE8A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Welcome Home (Sanitarium)"
+        },
+        {
+          "Id": "70f4146b-2b2c-5cc4-a6ff-9f7cffd78bd1",
+          "SongId": null,
+          "SongHash": "C538B45C3D0AA88262C2B63C4BE24329F5B85464",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Kyuss - Demon Cleaner"
+        },
+        {
+          "Id": "849a37af-82ca-5362-b346-e4362b967d2e",
+          "SongId": null,
+          "SongHash": "D9A782854FA50DF0B17863EE3FA567BA0A2E2D26",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Queen - Stone Cold Crazy"
+        },
+        {
+          "Id": "210f7c58-81bf-505e-9e15-91a96e49827c",
+          "SongId": null,
+          "SongHash": "24C6DB0ACE30942F08EA1F631546BAC085FAB485",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Social Distortion - Mommy's Little Monster (Live)"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 13,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5. Damaged Justice Tour",
+      "Id": "4a3b00f9-0212-52d9-826f-8aa918184097",
+      "Description": "Set 5 of 8",
+      "Songs": [
+        {
+          "Id": "c97c86de-1564-585a-bce5-1a432c409cad",
+          "SongId": null,
+          "SongHash": "149528488CE60D1737D311C628F5333B2ABB6463",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Michael Schenker Group - Armed and Ready"
+        },
+        {
+          "Id": "ea79c2ef-92fd-5219-aa8e-35f4a1d8699f",
+          "SongId": null,
+          "SongHash": "BC46E5F80F5E3FD419D655C65AD26642B2F87D83",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Judas Priest - Hell Bent for Leather"
+        },
+        {
+          "Id": "3126ca43-2c73-516a-b6c6-4670df892253",
+          "SongId": null,
+          "SongHash": "B923C1D93594CAD4DCC0387B562E7DD41504D01C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Frantic"
+        },
+        {
+          "Id": "261dd9b1-776b-52fd-aa2c-e1879c16fbc6",
+          "SongId": null,
+          "SongHash": "14C740CCF6F95F35F77CBDD3FAC96CD03333B133",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Fade to Black"
+        },
+        {
+          "Id": "d05e45ea-013c-54c8-b6d3-3f38aa25c939",
+          "SongId": null,
+          "SongHash": "BC589AC9EF68346028BB99792155C6C849E5FC01",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - All Nightmare Long"
+        },
+        {
+          "Id": "abcf5db2-c4b2-58c9-bf25-1d80f853370e",
+          "SongId": null,
+          "SongHash": "A997DA04FD38723192BAA53BA230CE8B5353F626",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Mercyful Fate"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 17,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6. The Meadowlands",
+      "Id": "2d68bfe4-cf60-57f4-8e53-9546641d6eec",
+      "Description": "Set 6 of 8",
+      "Songs": [
+        {
+          "Id": "96eff7dd-d6f4-57ba-a123-5bdea7d3ec6a",
+          "SongId": null,
+          "SongHash": "66F988548790919AC7A0E67B7D0B31CBCBB22E77",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Whiplash"
+        },
+        {
+          "Id": "390b9a51-1dc1-5ddc-9008-4d071386a066",
+          "SongId": null,
+          "SongHash": "FCE847698C2B7CE771683BB86FA2DE3559225D4C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Mastodon - Blood and Thunder"
+        },
+        {
+          "Id": "e79cb9b8-2b0d-5d8f-afed-a02ba988f296",
+          "SongId": null,
+          "SongHash": "2FAEAD0C7DF395306C6A23440E4DC0513DF6D025",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Machine Head - Beautiful Mourning"
+        },
+        {
+          "Id": "dba9a24e-c02a-575e-8555-f1e8aab61e0d",
+          "SongId": null,
+          "SongHash": "0743DE58A48FCC78FC7D6E780EBEC2CDDE8DCE3B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Motörhead - Ace of Spades"
+        },
+        {
+          "Id": "91983f6f-8045-5660-afa6-4b870bd2844c",
+          "SongId": null,
+          "SongHash": "5116B1309CE998417DEE54401E76B2016F38C75D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Hit the Lights"
+        },
+        {
+          "Id": "dd9bdee4-b314-5437-b1fa-ecb37c32e00e",
+          "SongId": null,
+          "SongHash": "46C21696F7C63C075568AFEFE59F7A328D9D0C86",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Seek and Destroy"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 21,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "7. The Ice Cave",
+      "Id": "86b643c9-06c5-5b45-b539-89014d8aa117",
+      "Description": "Set 7 of 8",
+      "Songs": [
+        {
+          "Id": "73422bc7-7e15-57d6-8a1c-f0cd87e389f1",
+          "SongId": null,
+          "SongHash": "4B1F8BA62437A9DE34F816EAC35C268377B19590",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Creeping Death"
+        },
+        {
+          "Id": "778e6ec3-0188-5601-9535-5e85ef454da6",
+          "SongId": null,
+          "SongHash": "E2C594952D6D509E6F56E4A2D059DD943ACFF914",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Master of Puppets"
+        },
+        {
+          "Id": "d5cc97b0-ef62-5648-a855-ea313590b89d",
+          "SongId": null,
+          "SongHash": "49CF18F326EAB92E8DEB82AC1C7A77824E77B3F6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Battery"
+        },
+        {
+          "Id": "de526f8d-c322-5f64-bb1a-a75b3abb9d9a",
+          "SongId": null,
+          "SongHash": "D9356327E36792F2A1F88AF976503B68D7AACB83",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Diamond Head - Am I Evil"
+        },
+        {
+          "Id": "dea07b00-2bc2-51f4-a33a-7504344f5abf",
+          "SongId": null,
+          "SongHash": "DAB3C9918D4531DCC819B3330E5D4F5E589D8AE2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Mercyful Fate - Evil"
+        },
+        {
+          "Id": "0b1825d7-78bc-5467-a9ad-2398a26d77bc",
+          "SongId": null,
+          "SongHash": "2F53C08FC482C2AFE4DEBEF87934FE0990237D2C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Slayer - War Ensemble"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 25,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "8. The Stone Nightclub",
+      "Id": "cbc23c64-db12-5438-b069-2e63c20b081f",
+      "Description": "Set 8 of 8",
+      "Songs": [
+        {
+          "Id": "3148599d-4121-5967-b5de-f3e447dc810f",
+          "SongId": null,
+          "SongHash": "4CB61F1AC9C27E53B8BF24E53382E3ABC5CB6A1B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - One"
+        },
+        {
+          "Id": "8e6125eb-71d9-5f67-be30-334d039d93ea",
+          "SongId": null,
+          "SongHash": "39B0DC986F3FB21D2B03F6DE77C315EF31D1BDCD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - The Shortest Straw"
+        },
+        {
+          "Id": "567b45c3-4fd5-596e-9152-c4b4c80e5464",
+          "SongId": null,
+          "SongHash": "B1590DF9B11BB204902A5F71A9CEC40DCD647F48",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Dyer's Eve"
+        },
+        {
+          "Id": "10a5b6dd-177a-5e9d-b290-d9edd6306baf",
+          "SongId": null,
+          "SongHash": "2A172E1364E2BB47E9B81F4108216E28806EF585",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Disposable Heroes"
+        },
+        {
+          "Id": "c796c430-b5cb-5979-887e-fed8f746feae",
+          "SongId": null,
+          "SongHash": "868E90911AD1FCF66636047B22BE2211C12523A3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Fight Fire with Fire"
+        },
+        {
+          "Id": "d6ac1444-90eb-5113-a4dd-58961693303e",
+          "SongId": null,
+          "SongHash": "FA35869C7AA40981EC2E2C12170B21BF09D0A3F2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - The Thing That Should Not Be"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 29,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    }
+  ]
+}

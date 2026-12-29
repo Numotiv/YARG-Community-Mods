@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>Yarg.GameStyleSwitcher</AssemblyName>
+    <RootNamespace>Yarg.GameStyleSwitcher</RootNamespace>
+    <Version>1.0.0</Version>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <NoWarn>MSB3277</NoWarn>
+    <!-- Pass -p:YargDir="C:\Path\To\YARG\Nightly\installation" when building from source -->
+    <YargDir Condition="'$(YargDir)' == ''">$(YARG_DIR)</YargDir>
+  </PropertyGroup>
+
+  <Target Name="CheckYargDir" BeforeTargets="ResolveAssemblyReferences" Condition="'$(YargDir)' == '' Or !Exists('$(YargDir)\YARG_Data\Managed\Assembly-CSharp.dll')">
+    <Error Text="YargDir is not set or invalid. Pass -p:YargDir=&quot;C:\Path\To\YARG\Nightly\installation&quot; (the folder containing YARG.exe and BepInEx)." />
+  </Target>
+
+  <ItemGroup>
+    <Reference Include="$(YargDir)\BepInEx\core\BepInEx.dll" Private="false" />
+    <Reference Include="$(YargDir)\BepInEx\core\0Harmony.dll" Private="false" />
+    <Reference Include="$(YargDir)\YARG_Data\Managed\UnityEngine.dll" Private="false" />
+    <Reference Include="$(YargDir)\YARG_Data\Managed\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="$(YargDir)\YARG_Data\Managed\UnityEngine.UI.dll" Private="false" />
+    <Reference Include="$(YargDir)\YARG_Data\Managed\UnityEngine.UIModule.dll" Private="false" />
+    <Reference Include="$(YargDir)\YARG_Data\Managed\Unity.TextMeshPro.dll" Private="false" />
+    <Reference Include="$(YargDir)\YARG_Data\Managed\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="$(YargDir)\YARG_Data\Managed\YARG.Core.Package.dll" Private="false" />
+  </ItemGroup>
+
+</Project>

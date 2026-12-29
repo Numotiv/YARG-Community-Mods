@@ -1,0 +1,678 @@
+{
+  "Title": "Rock Band 1",
+  "Description": "Original Rock Band (2007) career progression from Warmup to Impossible, plus all 13 unlockable bonus songs.",
+  "BackgroundImageName": null,
+  "Source": "rb1",
+  "Version": 1,
+  "Name": "Rock Band 1",
+  "Id": "1104b3ed-3a61-5595-8816-907aa7f7edc5",
+  "Type": "Career",
+  "Tiers": [
+    {
+      "Name": "1. Warmup",
+      "Id": "be7ac07b-78af-57b4-a74d-52087cd36c0f",
+      "Description": "Difficulty Tier 1 (9 songs)",
+      "Songs": [
+        {
+          "Id": "4213af76-e730-58c4-9a76-5bd3e9aa7251",
+          "SongId": null,
+          "SongHash": "5C78B15CF8AF53B44590FEB2947429F76509196E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Garbage - I Think I'm Paranoid"
+        },
+        {
+          "Id": "c62eb03b-6f60-573d-abbd-3927fe6feaad",
+          "SongId": null,
+          "SongHash": "B94A13E455F5662969CFEB11177BBE1D6E8328EF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Weezer - Say It Ain't So"
+        },
+        {
+          "Id": "a6b3dcb8-867e-504f-abf9-688463686899",
+          "SongId": null,
+          "SongHash": "7B9EDB2690E05E25C448B246358A40B062FCB736",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Radiohead - Creep"
+        },
+        {
+          "Id": "3f80af8c-5d5d-58c9-9979-9e46eeca81f6",
+          "SongId": null,
+          "SongHash": "1F316C830A669CA90A2C98E604A6AEE53CE1E4A9",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Nirvana - In Bloom"
+        },
+        {
+          "Id": "af0ccf51-7664-5658-9150-4a75b3d7a98b",
+          "SongId": null,
+          "SongHash": "E416B370C1B54A92C5D060398D56791E0EF461CD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Pixies - Wave of Mutilation"
+        },
+        {
+          "Id": "468ecf36-6a46-5996-91b1-6fdb9e576beb",
+          "SongId": null,
+          "SongHash": "8EE773A26118D6CA0262227405E05E93A0EFCFDA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Mountain (WaveGroup) - Mississippi Queen"
+        },
+        {
+          "Id": "bbf11ce0-e662-5d11-9eba-445e03790453",
+          "SongId": null,
+          "SongHash": "F26B959CF524413BCE3BC29D8B5CD35663339917",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "OK Go - Here It Goes Again"
+        },
+        {
+          "Id": "779a182c-0b7f-5d24-94d7-00d65e1a1728",
+          "SongId": null,
+          "SongHash": "876FD7522D849C07FB1DE22A53A3DD58C3A30E57",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Clash - Should I Stay or Should I Go"
+        },
+        {
+          "Id": "07369310-75ac-5a08-a21f-2d5ebd8e0678",
+          "SongId": null,
+          "SongHash": "49C3F53B22B81E6DFF1733047E5C387B2C17F864",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Yeah Yeah Yeahs - Maps"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2. Apprentice",
+      "Id": "12f72bb4-ee88-507a-a658-e2fdc6665163",
+      "Description": "Difficulty Tier 2 (6 songs)",
+      "Songs": [
+        {
+          "Id": "5a7e71cd-cef1-5228-992b-a10afb1a3587",
+          "SongId": null,
+          "SongHash": "F1DB2B184D0145CEE36F009C71FA6AECA092C734",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Rolling Stones - Gimme Shelter"
+        },
+        {
+          "Id": "61b85aa0-fd5c-50a2-9b52-dd4d86263475",
+          "SongId": null,
+          "SongHash": "088A601B573243BC54A86AECE1475F624C1E8F70",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Hole - Celebrity Skin"
+        },
+        {
+          "Id": "c17d11d3-3c74-559e-ac1b-69169fc73073",
+          "SongId": null,
+          "SongHash": "813028C7DCA9E3E606FA8F62474AE61E6198F57F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Ramones - Blitzkrieg Bop"
+        },
+        {
+          "Id": "2b033537-6e63-56d1-a67e-95753814ecd2",
+          "SongId": null,
+          "SongHash": "A7E823A17EA6F08CF02C7AB3D7FE9BCEBFC44E7B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Soundgarden - Black Hole Sun"
+        },
+        {
+          "Id": "2e003467-7d36-598c-86c4-1c4c5392654b",
+          "SongId": null,
+          "SongHash": "BC7724832C917F1BF24C7290C925896FF7A1CEFB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Beastie Boys - Sabotage"
+        },
+        {
+          "Id": "aa0679f9-3edb-5afb-8682-6b0e25d0be1d",
+          "SongId": null,
+          "SongHash": "431B05D92E3CF10550545B913DB8FD53CC1A299C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Killers - When You Were Young"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 6,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3. Solid",
+      "Id": "bd31aac5-f686-5ca0-96a9-a518d0de083e",
+      "Description": "Difficulty Tier 3 (3 songs)",
+      "Songs": [
+        {
+          "Id": "3a7d7a95-836f-54b2-a547-feb03ea516a2",
+          "SongId": null,
+          "SongHash": "7D6F4ED1E3088949E82DB6E84B096015E1BAC2FA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bon Jovi - Wanted Dead or Alive"
+        },
+        {
+          "Id": "4d5b7bf9-d57b-5011-8f00-12ad6948db70",
+          "SongId": null,
+          "SongHash": "023B7D9020FD30BDA60BED46A7A87BB51C22D66D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Foo Fighters - Learn to Fly"
+        },
+        {
+          "Id": "2631e4a5-df03-50bb-b0c7-94c027d4f457",
+          "SongId": null,
+          "SongHash": "0C9EA4BEBBC6355C8461CE5D881244684C97A198",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "R.E.M. - Orange Crush"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 10,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4. Moderate",
+      "Id": "f82abebd-6e2e-5bcd-a29a-9e5bc837925f",
+      "Description": "Difficulty Tier 4 (4 songs)",
+      "Songs": [
+        {
+          "Id": "90c10866-4002-5dc1-a0d8-f325551ba69e",
+          "SongId": null,
+          "SongHash": "40557314785E803681CD250F140471CBA65425B5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Black Sabbath (WaveGroup) - Paranoid"
+        },
+        {
+          "Id": "f32a6cf2-9e24-56cf-a17d-f6accc5ac3ef",
+          "SongId": null,
+          "SongHash": "737B3A2F225B136044F7C1DC08A414C8E50F08DD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Faith No More - Epic"
+        },
+        {
+          "Id": "88939fa1-e606-59dc-b7a0-2d0f62fb43e6",
+          "SongId": null,
+          "SongHash": "16B8EC73A41DE4B0ADF16F2857E9C54C428984C6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Hives - Main Offender"
+        },
+        {
+          "Id": "79f60fd3-7cd2-50d9-8854-3bbe440a7245",
+          "SongId": null,
+          "SongHash": "2AAB8C8F85E5FAFBDDB782FBFE1E34E552868774",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Nine Inch Nails - The Hand That Feeds"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 12,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5. Challenging",
+      "Id": "70b615b4-26bb-5ffe-8847-bfc62f33c545",
+      "Description": "Difficulty Tier 5 (3 songs)",
+      "Songs": [
+        {
+          "Id": "4568e121-c1f1-5380-b6df-e08ace1f87a4",
+          "SongId": null,
+          "SongHash": "C1138400CD405FB519D036BF302DB8F1A69D5A7A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "David Bowie - Suffragette City"
+        },
+        {
+          "Id": "a84c2e4e-fd15-5bdd-9364-b4f38f9de9d2",
+          "SongId": null,
+          "SongHash": "D2D4C3445D780B2A1DEA109048B4FEC4F80156C3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Fall Out Boy - Dead on Arrival"
+        },
+        {
+          "Id": "4f2df949-0057-5ab3-9cce-ad67382b3f15",
+          "SongId": null,
+          "SongHash": "6E73EAE77625A758CFD04EAAC638919B6EE35CE9",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Sweet (WaveGroup) - Ballroom Blitz"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 15,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6. Nightmare",
+      "Id": "09411474-e299-5c61-9a50-8538e4851f80",
+      "Description": "Difficulty Tier 6 (6 songs)",
+      "Songs": [
+        {
+          "Id": "73377f9b-6eb9-5c1e-b670-421c66b01494",
+          "SongId": null,
+          "SongHash": "012D741F84ECD7E306F1F92BA6D4220769BD5FC1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Jet - Are You Gonna Be My Girl"
+        },
+        {
+          "Id": "e40071fa-6b36-5731-aabc-fe8b6cca7d5a",
+          "SongId": null,
+          "SongHash": "86D71E88BE29CB64229E2BDA9D98D06202C02846",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Red Hot Chili Peppers - Dani California"
+        },
+        {
+          "Id": "316755bf-b824-53b6-abd7-93ea9e12ac11",
+          "SongId": null,
+          "SongHash": "8D427FA32F979507C4272CC503921F61A01A04D1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Coheed and Cambria - Welcome Home (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "2dc53d88-ae67-584e-8428-f4b04f00bdf2",
+          "SongId": null,
+          "SongHash": "37ADAA93BDF2C44075169FAAB183188C37EF3B67",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Queens of the Stone Age - Go with the Flow"
+        },
+        {
+          "Id": "6140cc5c-946f-5a0a-96e0-5c04a9f4f9e6",
+          "SongId": null,
+          "SongHash": "1562718C0562C48C58510C2D758958E869DE7CD2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith (WaveGroup) - Train Kept A-Rollin'"
+        },
+        {
+          "Id": "f0c2f4d9-a6d1-5e43-ba7d-bd31e248cb36",
+          "SongId": null,
+          "SongHash": "32F27250CF57BA895B758EC1925132D946BC8C72",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Enter Sandman"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 17,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "7. Impossible",
+      "Id": "8e27b957-b7c3-5b2e-84b9-81b4b3269885",
+      "Description": "Difficulty Tier 7 (14 songs)",
+      "Songs": [
+        {
+          "Id": "73ed6132-e7c3-589e-b3f1-a47db90c6c2e",
+          "SongId": null,
+          "SongHash": "756CFE666FC8D91F2C959D9E0EEC36A36B67233B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Strokes - Reptilia"
+        },
+        {
+          "Id": "7d65a575-0ff0-5a95-97a6-34598251a069",
+          "SongId": null,
+          "SongHash": "B726164B2B87600B4B9AF5F5FAF7DF997EA178ED",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The New Pornographers - Electric Version"
+        },
+        {
+          "Id": "dd3dff40-0f4b-588b-90bd-b4359e95542e",
+          "SongId": null,
+          "SongHash": "779B17FE5730EFB3D279C09CA49DFAFC67978026",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Stone Temple Pilots - Vasoline"
+        },
+        {
+          "Id": "3334bed9-584d-5012-9fc3-b0e4b93a2029",
+          "SongId": null,
+          "SongHash": "83A9DC9E89FE59E0DC284B8B8E3C8720AC251124",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Outlaws (WaveGroup) - Green Grass and High Tides"
+        },
+        {
+          "Id": "618e889d-12d0-58b4-ae35-647f049f1659",
+          "SongId": null,
+          "SongHash": "1C86E0E0E23321F0D3FFC8A83D8B8CC17D68EA90",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "KISS - Detroit Rock City"
+        },
+        {
+          "Id": "0b9a6012-af7e-57a9-bc5e-0fbe2a7d0d19",
+          "SongId": null,
+          "SongHash": "4DCB53E1E8F2CA7689C66460D2D99FEFFFB30028",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Blue Öyster Cult - (Don't Fear) The Reaper"
+        },
+        {
+          "Id": "a32cb732-a73a-5fbe-982b-673d30c30ab7",
+          "SongId": null,
+          "SongHash": "E26CDA56BA28C6D4D6D6C854B745C6457FB8ED32",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Deep Purple - Highway Star"
+        },
+        {
+          "Id": "68b82bb0-9cb3-532b-8294-a32f8bfc3441",
+          "SongId": null,
+          "SongHash": "9E1580D4AD79AD9076518DF4E7F028F2E76A9173",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Smashing Pumpkins - Cherub Rock"
+        },
+        {
+          "Id": "a438b6c8-8287-5b1f-964a-d0de5acfee94",
+          "SongId": null,
+          "SongHash": "77D873CF2DDB1CDBD3ADBF353383577554D9CA3A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Boston - Foreplay Long Time"
+        },
+        {
+          "Id": "8b088814-407d-55d9-a9cf-2a40c4a32f6a",
+          "SongId": null,
+          "SongHash": "478361F86E4B72E3B4AA3F3430FF1E54A018031B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Molly Hatchet - Flirtin' with Disaster"
+        },
+        {
+          "Id": "ee177829-1f86-5c4f-b704-70f6e170a5eb",
+          "SongId": null,
+          "SongHash": "C425749EEBCDE94E24D98741307D8960A58F9451",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rush (WaveGroup) - Tom Sawyer (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "a7554e9f-6715-5601-82b0-5689a3a93588",
+          "SongId": null,
+          "SongHash": "6C07D4C0BC353DAA24AB50A1BDC3A840451DDE17",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Police - Next to You"
+        },
+        {
+          "Id": "3bf26a3f-5eea-5ce5-93d0-60e87119dab0",
+          "SongId": null,
+          "SongHash": "6A3C72E5A19BC331A91CF60CA39F544D53F67005",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Who - Won't Get Fooled Again"
+        },
+        {
+          "Id": "c6ab6f1f-ef91-5aaa-b0f8-4e8d221dffd9",
+          "SongId": null,
+          "SongHash": "7E3766BA6B3970473B9834C4C6A681F1FD20F046",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Iron Maiden (WaveGroup) - Run to the Hills"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 21,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "Bonus Songs",
+      "Id": "1deb05a3-16c2-55b2-b70c-b51cb6c83fa6",
+      "Description": "The 13 original Harmonix / indie unlockable Rock Band 1 bonus tracks.",
+      "Songs": [
+        {
+          "Id": "851a00ad-949f-5c16-bf13-14738c677fbf",
+          "SongId": null,
+          "SongHash": "A4181B0D4D7FC76C9388514F1ECFC1E1C160BF64",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "VAGIANT - Seven"
+        },
+        {
+          "Id": "7c6d5f14-2062-5cf0-b098-4e30e3bf550d",
+          "SongId": null,
+          "SongHash": "2EC1F0636C9E0124D70F40DA29D460828D07B5CE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Anarchy Club - Blood Doll"
+        },
+        {
+          "Id": "d09d8fa4-3192-546e-8b31-8ea58580d665",
+          "SongId": null,
+          "SongHash": "D526FC8B200BDFE0B8D8B2C69B9B086FEF27CA25",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Flyleaf - I'm So Sick"
+        },
+        {
+          "Id": "0e589ff1-bba1-5e18-98bf-4939b223e1e9",
+          "SongId": null,
+          "SongHash": "C914E2F89F7BB988139DF0EC7E5B1BE90B2A12D0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Konks - 29 Fingers"
+        },
+        {
+          "Id": "aa5c1ff2-156f-5bfd-a604-1d6a3ab0eafc",
+          "SongId": null,
+          "SongHash": "A8D475F6147CCF05CF5864A6A05E4CCE2C6B0175",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Mother Hips - Time We Had"
+        },
+        {
+          "Id": "5ed7f288-11fe-5e02-8852-e71bf9edbff3",
+          "SongId": null,
+          "SongHash": "51B04BCC4205D663C13A63FFCBF2D9A0ED95B16D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Crooked X - Nightmare (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "557cca09-3134-58eb-9a5a-e18dcf1a4e3d",
+          "SongId": null,
+          "SongHash": "F592E9888DA803191B7E2DF5D36253660EC7EF33",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Acro-brats - Day Late, Dollar Short"
+        },
+        {
+          "Id": "a1246936-5174-59d6-ba28-dbf30cb87806",
+          "SongId": null,
+          "SongHash": "6DEEC1EA48ED78B94975810F46B0FA959707A18D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bang Camaro - Pleasure (Pleasure)"
+        },
+        {
+          "Id": "3b8a91a0-944e-52e0-bc35-fd3ea3469164",
+          "SongId": null,
+          "SongHash": "3E1B9D42F7B070C64E7A305295BD381A4BB49EDE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Death of the Cool - Can't Let Go"
+        },
+        {
+          "Id": "29e87baf-7bc6-5a69-8fce-6e625f6ffb86",
+          "SongId": null,
+          "SongHash": "73D78D86656163235C1FE4F255E2FE3430FBEC35",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Freezepop - Brainpower"
+        },
+        {
+          "Id": "0917b29e-f5d7-53ad-ac9d-63a975433288",
+          "SongId": null,
+          "SongHash": "820FBB2EDC178380E22A34CF220F25FD7ECE01F8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Honest Bob and the Factory-to-Dealer Incentives - I Get By"
+        },
+        {
+          "Id": "0d086b0e-39cf-5997-874d-b822bf9ea107",
+          "SongId": null,
+          "SongHash": "A16936E6F73134DBC707A48520FC9ACA4A575C50",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Timmy & the Lords of the Underworld - Timmy & the Lords of the Underworld"
+        },
+        {
+          "Id": "56c3edbc-a082-5c36-bb23-441df076a76a",
+          "SongId": null,
+          "SongHash": "EE6F9FDD16F02536EAB5E188BF23BB112E06CBBC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tribe - Outside"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 3,
+      "CompletionMode": "SingleSong",
+      "IsBonus": true
+    }
+  ]
+}

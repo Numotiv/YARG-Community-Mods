@@ -1,0 +1,10 @@
+# Build artifacts
+bin/
+obj/
+.vs/
+.cache/
+*.user
+*.suo
+
+# Release zips are uploaded to GitHub Releases instead of tracked in git
+releases/

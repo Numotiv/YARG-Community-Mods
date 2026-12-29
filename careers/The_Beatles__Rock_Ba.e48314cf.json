@@ -1,0 +1,831 @@
+{
+  "Title": "The Beatles: Rock Band",
+  "Description": "Chronological Story Mode from The Cavern Club (1963) to the Rooftop Concert (1969), plus a Bonus DLC chapter.",
+  "BackgroundImageName": null,
+  "Source": "tbrb",
+  "Version": 1,
+  "Name": "The Beatles: Rock Band",
+  "Id": "e48314cf-3f82-55d9-87cb-d31040e251c2",
+  "Type": "Career",
+  "Tiers": [
+    {
+      "Name": "1. The Cavern Club (1963)",
+      "Id": "5d491c30-335b-5288-bf27-9408cf64b65d",
+      "Description": "Liverpool — Where it all began.",
+      "Songs": [
+        {
+          "Id": "187df4d5-a5f9-5b5b-a447-c79cf78dc65e",
+          "SongId": null,
+          "SongHash": "DD4D936B486DC23F0A4FA0613E30DE2DA7E29F78",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - I Saw Her Standing There"
+        },
+        {
+          "Id": "f31090b1-1e47-58e3-8dd6-377168d2c464",
+          "SongId": null,
+          "SongHash": "D0739A48AEFE6DD2E215A946704FB4E103536CC0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Boys"
+        },
+        {
+          "Id": "85fd22d2-357d-50c8-a77f-cb08467de185",
+          "SongId": null,
+          "SongHash": "EA8A09832EC105128819924A15D4CCA899CF06AB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Do You Want to Know a Secret"
+        },
+        {
+          "Id": "f3bad45e-7b9d-5dfb-a3d9-576c5291b4f5",
+          "SongId": null,
+          "SongHash": "438F1551F325ACFB40EBF205B5CCE9090CE7F04B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Twist and Shout"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2. The Ed Sullivan Show (1964)",
+      "Id": "5cdb2405-6155-5779-91dc-406e9e2bbe94",
+      "Description": "New York City — Beatlemania hits America.",
+      "Songs": [
+        {
+          "Id": "e190c695-afcf-51aa-aa86-84d43cc534ab",
+          "SongId": null,
+          "SongHash": "E56B9617C5621D607106512C29F6A7DAF57BB2F5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - I Want to Hold Your Hand"
+        },
+        {
+          "Id": "dd9dddd6-5a0a-54df-b9a5-b178408f5382",
+          "SongId": null,
+          "SongHash": "D91158208328397A46A27194EA6E17125DCCDFC6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - I Wanna Be Your Man"
+        },
+        {
+          "Id": "36651b9c-5db5-513a-b1c7-fcabdf45f245",
+          "SongId": null,
+          "SongHash": "E5E0E57474EC70060CE8939399007085811D7B05",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Can't Buy Me Love"
+        },
+        {
+          "Id": "7a8f5a85-9f6e-5c13-873a-301e5468839e",
+          "SongId": null,
+          "SongHash": "5FD92304FAF42B015FB9E993EFC1FC003A25B197",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - A Hard Day's Night"
+        },
+        {
+          "Id": "7b82baa8-fc1e-5b26-ac07-1933c776974b",
+          "SongId": null,
+          "SongHash": "948617F8D1830E6604853FA2537C6B9966FE870B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Eight Days a Week"
+        },
+        {
+          "Id": "232d0481-59a5-5598-8e19-74988d70bfb4",
+          "SongId": null,
+          "SongHash": "CA679E1538947E2E54530F7BF0165F8DA39AD6F1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - I Feel Fine"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 3,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3. Shea Stadium (1965)",
+      "Id": "bdec0a48-5bf4-56c8-abd4-1dc4168cc19a",
+      "Description": "First stadium rock concert in history.",
+      "Songs": [
+        {
+          "Id": "4ffb7999-6c58-5633-b44c-6ef2eebaef36",
+          "SongId": null,
+          "SongHash": "714EE29CC996DBC52CBAEA0121037719E91D6950",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Ticket to Ride"
+        },
+        {
+          "Id": "b09fa2ba-d513-5e5f-bd26-b02b185805c0",
+          "SongId": null,
+          "SongHash": "3CB26A8ED34497BC578AAF35B32AF8C261FC2D4C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Day Tripper"
+        },
+        {
+          "Id": "56c06971-e5d5-52aa-b6ff-013abd3b1507",
+          "SongId": null,
+          "SongHash": "9251FE812257CCFE956ABC5C7DD7AD5235DD05FA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Drive My Car"
+        },
+        {
+          "Id": "6aea5c94-263d-555b-b90f-bc4666e59e5c",
+          "SongId": null,
+          "SongHash": "32F7FC2D1A4850A7A093382CE27684865C80BD97",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - I'm Looking Through You"
+        },
+        {
+          "Id": "085679c8-c7cb-5670-a588-c4e1c74b1151",
+          "SongId": null,
+          "SongHash": "3E4FDC4A5A109457DA77EBE5BC873A74B9DCB66B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - If I Needed Someone"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 7,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4. Budokan (1966)",
+      "Id": "47ae16a1-825e-5dd9-88c7-48bfdf542854",
+      "Description": "Tokyo — The final world tour.",
+      "Songs": [
+        {
+          "Id": "256bdece-8dec-52a1-a14d-49b35370644f",
+          "SongId": null,
+          "SongHash": "A8861B6ECCDF6958C47733C8EBD0B56CC47A3B46",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Taxman"
+        },
+        {
+          "Id": "86bb2f2d-8c92-577b-b752-24c8bf210eba",
+          "SongId": null,
+          "SongHash": "9ECFEF79E95C9D584D846253C3610CC537111B83",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Yellow Submarine"
+        },
+        {
+          "Id": "89afa8cd-77b7-5ea8-986d-dbf0aa02fbbb",
+          "SongId": null,
+          "SongHash": "A5CA6091673AC6CD4F62A8E1F16E2E5F11EC0E72",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - And Your Bird Can Sing"
+        },
+        {
+          "Id": "dd19cb64-7699-531e-90fd-8161163b6bf4",
+          "SongId": null,
+          "SongHash": "57F34A6F81474A1C6485A79AC5FE5A899C17EF83",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Paperback Writer"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 11,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5. Abbey Road (1966–67)",
+      "Id": "e6c8d07f-673c-55a5-85ed-bf75d211f593",
+      "Description": "Sgt. Pepper & Magical Mystery Tour studio dreamscapes.",
+      "Songs": [
+        {
+          "Id": "bed914c5-d5ad-5430-a6e2-2926b2bb0c31",
+          "SongId": null,
+          "SongHash": "EFAECAB932581BE299521BC5035DB09BFCFA1859",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Sgt Pepper's Lonely Hearts Club Band-With a Little Help from My Friends"
+        },
+        {
+          "Id": "7d89aaaa-869f-5754-8b06-e2dfb6bbf799",
+          "SongId": null,
+          "SongHash": "658D39881E1DF8C6B0EE9A2CC10B314C497EB537",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Lucy in the Sky with Diamonds"
+        },
+        {
+          "Id": "60991bfb-0f36-51a8-ae09-559ce875800c",
+          "SongId": null,
+          "SongHash": "C34B81220E433C0C1657B1E367763B2AC271BEDE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Getting Better"
+        },
+        {
+          "Id": "d86baa92-7ab0-5a54-aefa-e61c0f45238f",
+          "SongId": null,
+          "SongHash": "8187FC03060CDAB779903E333ADEA793D33FFAA6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Good Morning Good Morning"
+        },
+        {
+          "Id": "d5846342-2fc6-5d2d-acee-bc7b77899e35",
+          "SongId": null,
+          "SongHash": "489CB56759FC670D253CE32FCC00A435F77D1A59",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Within You Without-You Tomorrow Never Knows"
+        },
+        {
+          "Id": "c47b5978-d76e-5edf-80d5-caf6fac217db",
+          "SongId": null,
+          "SongHash": "AF260729CFF75D73269B41F4FA5EC7782F7CF8B6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - I Am the Walrus"
+        },
+        {
+          "Id": "57dadc6d-800d-59d3-aef4-860060ff0ecc",
+          "SongId": null,
+          "SongHash": "11C7836CDEB110BCFF5B83351007BC8F76FF8443",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Hello Goodbye"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 14,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6. Abbey Road (1967–68)",
+      "Id": "64616e24-1773-54f7-9b97-c940a0cbf0fe",
+      "Description": "The White Album sessions.",
+      "Songs": [
+        {
+          "Id": "51651ae7-4ccd-50bc-b223-21284e4dd8be",
+          "SongId": null,
+          "SongHash": "8EEBC56C3266EEE8EA438DAD5C1B306C5F082AE0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Hey Bulldog"
+        },
+        {
+          "Id": "ea60fa2d-cb8b-5859-812c-0db05b310919",
+          "SongId": null,
+          "SongHash": "B180AAD8BCE643FA26F2EED385D926DAC3ED33CC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Revolution"
+        },
+        {
+          "Id": "28566d1c-00f2-52b9-bc14-8270cd0e2bb0",
+          "SongId": null,
+          "SongHash": "C478F19EB2BC8C822F6C5819429A73DE2FA5F36D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Back in the U.S.S.R"
+        },
+        {
+          "Id": "3401f04a-add7-50b8-bb4b-ee1746c1da1a",
+          "SongId": null,
+          "SongHash": "4300FB05CFF634E69A618D66F150D1B171A8933E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Dear Prudence"
+        },
+        {
+          "Id": "a7643505-5525-55bb-9670-16a846910d52",
+          "SongId": null,
+          "SongHash": "0CBED217AA05D25925536EBB57CDB6019F7FDB5C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - While My Guitar Gently Weeps"
+        },
+        {
+          "Id": "7b9f4e0b-06ce-5e93-958f-80d3b99adecf",
+          "SongId": null,
+          "SongHash": "C8F2AECC75B724C23F6D9B8CF6622F204BB8A0BC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Birthday"
+        },
+        {
+          "Id": "12697427-a9b8-518a-a658-9bb33fcd822e",
+          "SongId": null,
+          "SongHash": "AF2C45CD1F8667904821E7F98F3017ABE0519DFF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Helter Skelter"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 19,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "7. Abbey Road (1968–69)",
+      "Id": "55ccb570-9796-550e-a6e6-7f65dc4697ee",
+      "Description": "The Abbey Road studio masterpiece.",
+      "Songs": [
+        {
+          "Id": "02bc6741-aaf5-582d-a557-c345bc1d86a5",
+          "SongId": null,
+          "SongHash": "4F78D58F65DEA8FEC4F3A0256DD770B877067817",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Come Together"
+        },
+        {
+          "Id": "2315401f-9bcb-579d-ba00-f21a6b32ac37",
+          "SongId": null,
+          "SongHash": "E350C6F1B452C397E142D5C9400841E6B554039D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Something"
+        },
+        {
+          "Id": "f6a033fd-fb5f-5326-a46b-1dfcbb113d70",
+          "SongId": null,
+          "SongHash": "7B714A792BB54251B23DDACD3E5DBAED96C34705",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Octopus's Garden"
+        },
+        {
+          "Id": "9b5313bd-43f4-5874-bf1c-5b27c26c1ee0",
+          "SongId": null,
+          "SongHash": "E3478B19B58E19918BDC8CA7EB84FEFA246B70DE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - I Want You (She's So Heavy)"
+        },
+        {
+          "Id": "c1400fbd-7ed4-5b93-8ae7-f4dd4d0a6ac1",
+          "SongId": null,
+          "SongHash": "F37AD53E6FBD8E5F32ED1AA659F51720391C1854",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Here Comes the Sun"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 24,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "8. The Rooftop Concert (1969)",
+      "Id": "7bfdcc4f-59c8-5d10-8311-135613de910a",
+      "Description": "Apple Corps Rooftop & The End.",
+      "Songs": [
+        {
+          "Id": "92ea848c-e678-5812-8b7f-db94d7a8b5d9",
+          "SongId": null,
+          "SongHash": "852C7847C629FB8F1C522045C18CE1EA52318D65",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Get Back"
+        },
+        {
+          "Id": "4bb81987-ad10-5dd4-aa02-8a84ad38af92",
+          "SongId": null,
+          "SongHash": "1A41C214BDE27C6CE3C208C6CB010AAFADBC6A5D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Don't Let Me Down"
+        },
+        {
+          "Id": "d5eab823-3953-589d-9091-775de2793ee0",
+          "SongId": null,
+          "SongHash": "067E2BF3F16D3BEC36CDBAA70B5B3EEEA4D9C124",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - I've Got a Feeling"
+        },
+        {
+          "Id": "b99b7b3c-baf6-5cbc-aeb8-dce3971cba93",
+          "SongId": null,
+          "SongHash": "95E4575B2D79DEA42A5E7FB0A598D96F628E8F1E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Dig a Pony"
+        },
+        {
+          "Id": "2cb2068a-b771-5d16-97ab-ac8843f9d3f6",
+          "SongId": null,
+          "SongHash": "380FC66D2C869AE6B65B9FD6DD22D4D9B0FEB5B8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - I Me Mine"
+        },
+        {
+          "Id": "2582a183-89be-5aef-a4a9-7d61022b8b64",
+          "SongId": null,
+          "SongHash": "C78512F6651D782DAAA11E2ED76E9C8C7EFB742D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - The End"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 28,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "Bonus: Abbey Road & Sgt. Pepper DLC",
+      "Id": "eaf2ab4a-d202-5965-a20a-e8e00a5cbada",
+      "Description": "All 29 Beatles Rock Band DLC tracks.",
+      "Songs": [
+        {
+          "Id": "5c972a51-4fa8-56db-ae2c-e77e41650719",
+          "SongId": null,
+          "SongHash": "5115BBC8DB3314925AADE49D30B5EB000ABA2F2B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - A Day in the Life"
+        },
+        {
+          "Id": "12ad253e-3673-5960-a9b3-1f6f97a106f2",
+          "SongId": null,
+          "SongHash": "0DB00FB15B3E64A1A22F07488DD2B06922EB1D05",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Abbey Road Medley"
+        },
+        {
+          "Id": "a7db2be3-647a-57af-ab21-163b761d97c2",
+          "SongId": null,
+          "SongHash": "B64BB2D6CA2C1C771AC0FE62F65351192AB62CDA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - All You Need Is Love"
+        },
+        {
+          "Id": "9d856c7a-dfb5-51b7-85a0-3bd06193740b",
+          "SongId": null,
+          "SongHash": "0596F6C9E97B218939FF5EC42B99E6FF6FE35E89",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Because"
+        },
+        {
+          "Id": "8447411c-33d5-5bf5-a8d0-25f5bff955f4",
+          "SongId": null,
+          "SongHash": "5FBA5536D35D79226CD44BEDA77D698DF23A200C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Being for the Benefit of Mr. Kite!"
+        },
+        {
+          "Id": "5925adf7-538c-5725-bb95-6b577dd6ba8d",
+          "SongId": null,
+          "SongHash": "8E7EA561EABD0AE34979A0B65515A24304368E2D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Fixing a Hole"
+        },
+        {
+          "Id": "9b2c2c66-cbe3-5a91-82a4-5bacc5da29d4",
+          "SongId": null,
+          "SongHash": "BA869A6DB2907408D48300724B39C9F35C7AFD85",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Girl"
+        },
+        {
+          "Id": "83600598-26a6-5cc4-9596-645e40e58b2d",
+          "SongId": null,
+          "SongHash": "A0EDE80282DCEA74BBFC10D70785579F49FE28FB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Golden Slumbers-Carry That Weight-The End"
+        },
+        {
+          "Id": "89e17e81-367d-5892-a7a1-09e7722f4434",
+          "SongId": null,
+          "SongHash": "F0ADD9986318DD8F37EDA76F784556CB289F4573",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Her Majesty"
+        },
+        {
+          "Id": "df290f39-d7fa-554a-9440-e30d9ccc89d8",
+          "SongId": null,
+          "SongHash": "09CF311872BE43CF2C1799FB05EEA4D3FE4B1C2B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - In My Life"
+        },
+        {
+          "Id": "4a6bd1ff-0e6e-5f60-899e-a59a188a2113",
+          "SongId": null,
+          "SongHash": "900CABF184301B3AAF2FF2EC67CB93581525B350",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Lovely Rita"
+        },
+        {
+          "Id": "f63bdf18-2697-5a43-b614-7a24a79d2a14",
+          "SongId": null,
+          "SongHash": "A14D93667B2BD21A559EA2D272D64FC00E0534B6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Maxwells Silver Hammer"
+        },
+        {
+          "Id": "5d982948-e363-5743-8d7c-3ef99e118461",
+          "SongId": null,
+          "SongHash": "BAAE30FA20C3453CE40E2ACFE24F64A7301C612F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Michelle"
+        },
+        {
+          "Id": "55de2666-e50d-5391-8c1f-d37f6fda8973",
+          "SongId": null,
+          "SongHash": "F6C6D5992E4D2D07F1A5567E317052037693A8BA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Norwegian Wood (This Bird Has Flown)"
+        },
+        {
+          "Id": "653ef4c7-7784-5793-a153-e16304755b92",
+          "SongId": null,
+          "SongHash": "08F49A007EFA7F63C5AF92E14374E715E7737E81",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Nowhere Man"
+        },
+        {
+          "Id": "7cca87e4-139b-589b-b4b5-540a8cf2fc47",
+          "SongId": null,
+          "SongHash": "6EAC7F8A8AE189B9C25D9B8A3D98693C98EEE14E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Oh! Darling"
+        },
+        {
+          "Id": "4d50a1a8-e1b1-5ee6-b8f6-0c1116987bb5",
+          "SongId": null,
+          "SongHash": "82BF74414193F36FDD25CE2A9AC66B86EBF8FEA8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Polythene Pam-She Came In Through the Bathroom Window"
+        },
+        {
+          "Id": "b0a9b214-3d66-548f-96c9-e0e19fc08ed8",
+          "SongId": null,
+          "SongHash": "0236EEDC53EF88C855DA690EE295B177DDEB54D5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Run for Your Life"
+        },
+        {
+          "Id": "bc13f315-aaf1-52fb-bc4c-bacd7676bc5f",
+          "SongId": null,
+          "SongHash": "1CC3E1DD37BBD5367CDA575834CB554FEF65D6D5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Sgt. Pepper’s Lonely Hearts Club Band (Reprise)"
+        },
+        {
+          "Id": "9d169c09-25da-519f-9856-350ba3da3ecf",
+          "SongId": null,
+          "SongHash": "0E89E61C2C95CA1797C33C90C5E3DACA8AA700E5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - She's Leaving Home"
+        },
+        {
+          "Id": "ac1e12f0-3309-5e43-9528-c27ceed5ef35",
+          "SongId": null,
+          "SongHash": "57C2B51C8C577699084CAB6BFCC147B8F5D004F8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Sun King-Mean Mr. Mustard"
+        },
+        {
+          "Id": "aa8ff670-9fee-510c-b204-82a0b0690b71",
+          "SongId": null,
+          "SongHash": "3FAEDEC0508C510F5034BB9FA6981F161F7B9413",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - The Word"
+        },
+        {
+          "Id": "c1e55490-e655-5daf-ab9b-cad84c3b6cc4",
+          "SongId": null,
+          "SongHash": "91DFA14904DD42E4D8882E73F8DA8F6F8D0D14DC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Think for Yourself"
+        },
+        {
+          "Id": "d075439b-925e-5259-8ad7-212aa3bc0fea",
+          "SongId": null,
+          "SongHash": "45BC77E49A92A41627B9CF95F29B0A61DC7E18B8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Wait"
+        },
+        {
+          "Id": "28a64809-142b-5b5d-a50c-23c800b84e87",
+          "SongId": null,
+          "SongHash": "88823E4C8E07F9F6559D4A80F7819AADDA04CC50",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - What Goes On"
+        },
+        {
+          "Id": "74a794a9-2d40-50fd-bad6-59f4a4aed74e",
+          "SongId": null,
+          "SongHash": "BD306F4E2B8323CBF75ADD683C03C3BED7EC76BB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - When I'm Sixty-Four"
+        },
+        {
+          "Id": "27981385-c2cd-5285-9e14-2dfb60c4f294",
+          "SongId": null,
+          "SongHash": "A7751A25FD2136BBA40ACADADE0A9EC901AC11F0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - Within You Without You"
+        },
+        {
+          "Id": "982966eb-45d9-50ee-ba86-d241c8ab2478",
+          "SongId": null,
+          "SongHash": "A818FCB1D496BA17A30A9060C96B0CE32B017157",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - You Never Give Me Your Money"
+        },
+        {
+          "Id": "c115cdff-c992-5230-a5d6-4e8de3b71ce6",
+          "SongId": null,
+          "SongHash": "6579778E64F6617EA7C6308E3064AD7DBC2D0501",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beatles - You Won't See Me"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 3,
+      "CompletionMode": "SingleSong",
+      "IsBonus": true
+    }
+  ]
+}

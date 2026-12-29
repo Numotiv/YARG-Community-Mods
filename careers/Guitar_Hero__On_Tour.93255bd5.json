@@ -1,0 +1,381 @@
+{
+  "Title": "Guitar Hero: On Tour",
+  "Description": "5-venue Guitar Hero: On Tour career.",
+  "BackgroundImageName": null,
+  "Source": "ghot",
+  "Version": 1,
+  "Name": "Guitar Hero: On Tour",
+  "Id": "93255bd5-a6e5-5613-b955-e3ec50eb8a60",
+  "Type": "Career",
+  "Tiers": [
+    {
+      "Name": "1. Subway",
+      "Id": "7a703f52-7764-5ae3-8768-4ab7aad56b83",
+      "Description": "Set 1 of 5",
+      "Songs": [
+        {
+          "Id": "dd1d1116-e96c-5e32-8321-39693792c1c2",
+          "SongId": null,
+          "SongHash": "C987064356E61255CCB9B27908E91ED386D2FD61",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Blink 182 - All The Small Things"
+        },
+        {
+          "Id": "69ed43fb-b5e6-53cd-b849-769044e50357",
+          "SongId": null,
+          "SongHash": "06459A6C31502E18992A12603A1FCD4BE7E3C7CD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Jet - Are You Gonna Be My Girl"
+        },
+        {
+          "Id": "b26ed945-0f61-50c8-ab00-138581986158",
+          "SongId": null,
+          "SongHash": "F86037883E812D8C5675D1347228EB53221720AC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "No Doubt - Spiderwebs"
+        },
+        {
+          "Id": "3ca71709-e88d-58e4-a06c-1c4a1df81f12",
+          "SongId": null,
+          "SongHash": "3C57C3A41F8321571BC35195B08DCE813DBFFDEE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "OK Go - Do What You Want"
+        },
+        {
+          "Id": "91486214-99b0-518f-b14b-47f88deef6da",
+          "SongId": null,
+          "SongHash": "7C54EE45C151BA5EB8CD9FD10A5FC71756B0C72F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Twisted Sister - We're Not Gonna Take It"
+        },
+        {
+          "Id": "e7541263-4d26-534c-a1ae-1dc6832daf02",
+          "SongId": null,
+          "SongHash": "1BA1EED58F09028128F8C2570F615FAA5DE7C36A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rick Springfield - Jessie's Girl"
+        },
+        {
+          "Id": "7447fa94-2d33-531b-bb2f-a4f31abeb133",
+          "SongId": null,
+          "SongHash": "BBEA39864A79FC4F24B5EA5E11D3B70EF57DA428",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Nirvana - Breed"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2. Rooftop",
+      "Id": "dcb41c36-b6e3-5c60-933e-db224a8e5334",
+      "Description": "Set 2 of 5",
+      "Songs": [
+        {
+          "Id": "07579f84-054a-507d-9ca2-0def63950bab",
+          "SongId": null,
+          "SongHash": "9B27C9EA8D85896D37583744EC0D8382109FEC9A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Pat Benatar - Hit Me With Your Best Shot"
+        },
+        {
+          "Id": "5f882e8c-1774-5600-93a4-96956cb0a3ce",
+          "SongId": null,
+          "SongHash": "A55F9FAF3DE1AAD17DC1C328ED7007A1AF3DF728",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Smash Mouth - All Star"
+        },
+        {
+          "Id": "5efb8e2f-df44-54fa-b786-1a41dac49a64",
+          "SongId": null,
+          "SongHash": "B2D01A920B9C67D933255E473A6ABE3372C78F2A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Maroon 5 - This Love"
+        },
+        {
+          "Id": "2530a86e-2bb5-575f-8ac8-1edfe7ea7cb1",
+          "SongId": null,
+          "SongHash": "21CE8456A6E59D7275D15BDD723256ED8627F6B2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Beatsteaks - Monster"
+        },
+        {
+          "Id": "719be5c6-e291-55f9-96de-600d3bc44abe",
+          "SongId": null,
+          "SongHash": "71903DC5E3237246E3195F2606B471A0562DDDC8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Doobie Brothers - China Grove"
+        },
+        {
+          "Id": "e6b075da-79b2-5570-a914-a2040f3361d6",
+          "SongId": null,
+          "SongHash": "12B0E3252151187597D4209045255B3CBDF2AAB0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Los Lonely Boys - Heaven"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 5,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3. Parade",
+      "Id": "bbc13dab-f29c-521a-9b99-e2b6650b9dcd",
+      "Description": "Set 3 of 5",
+      "Songs": [
+        {
+          "Id": "77c42815-d359-5aaa-a776-c06518ea9b7f",
+          "SongId": null,
+          "SongHash": "CDA809B510DE3FFED9017A07402E09AD7F37C638",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bloc Party - Helicopter"
+        },
+        {
+          "Id": "c41e4c71-164a-537d-bb85-01973b8b8312",
+          "SongId": null,
+          "SongHash": "0A68505FA87D125A96F0C89B8ECF0866E39BDB1E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "KISS - Rock & Roll All Nite"
+        },
+        {
+          "Id": "a6eb0939-ab1c-5f6b-a2a3-765abf8bd037",
+          "SongId": null,
+          "SongHash": "FD2ED2AA9EA69E0FDD38DB98CC6BFFB7B96E6FE0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Daughtry featuring Slash - What I Want"
+        },
+        {
+          "Id": "b167ed1c-22ff-57cb-b1ec-543d51d0d8dd",
+          "SongId": null,
+          "SongHash": "BDC9186A49C0610AF80626FB9C29FF181760E169",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Mademoiselle K - Ça Me Vexe"
+        },
+        {
+          "Id": "67e3c14b-1dd8-5c57-80b3-cb7f08edaadc",
+          "SongId": null,
+          "SongHash": "5572BB3A1D28E81A908D389902059694C7E6A26D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tokio Hotel - Monsoon"
+        },
+        {
+          "Id": "d467f2b5-2adc-5643-bf8b-8eb1044a7c4f",
+          "SongId": null,
+          "SongHash": "AC444D8C034B209509F8A5C5B1942DCB92E24344",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Steve Miller Band - Jet Airliner"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 9,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4. Greek Arena",
+      "Id": "1cbf4148-64ab-56c0-afcf-130ee2bb0074",
+      "Description": "Set 4 of 5",
+      "Songs": [
+        {
+          "Id": "2d42a787-5b61-5a3e-92a4-53d3bf152cd4",
+          "SongId": null,
+          "SongHash": "0D173AF5D4FD6FECF97E1A17382F3AD3E774E9B2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Santana - Black Magic Woman"
+        },
+        {
+          "Id": "4da2b42c-486a-5d3d-848f-7bed1d9c09fe",
+          "SongId": null,
+          "SongHash": "6ABAC7103583C41B51919FB651D90E49ED355CDC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Stray Cats - Stray Cat Strut"
+        },
+        {
+          "Id": "e013c30c-adb6-5118-9df6-2499790c39c4",
+          "SongId": null,
+          "SongHash": "991299A1793CC559F2F4579514768C8F39A081DE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "ZZ Top - La Grange"
+        },
+        {
+          "Id": "27e02b76-ed9a-523c-942f-82edb2f8ae2f",
+          "SongId": null,
+          "SongHash": "D8E3140F23641F60D131C5F89DC0177E1B75A0FB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Skid Row - Youth Gone Wild"
+        },
+        {
+          "Id": "a4d546ae-8008-5e2f-ad96-bfc44fd629f9",
+          "SongId": null,
+          "SongHash": "B2E88DA298CA0F079AD185511998D8DBFE99CCEA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Europe - Rock The Night"
+        },
+        {
+          "Id": "d6aa990c-082c-558e-b012-f42cdbac863b",
+          "SongId": null,
+          "SongHash": "4F844EF763CF1A6B50146B7E4EC56F45F347EDDE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Héroes Del Silencio - Avalancha"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 13,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5. Battleship",
+      "Id": "eb4cca33-b653-5553-a77e-8950df7115a7",
+      "Description": "Set 5 of 5",
+      "Songs": [
+        {
+          "Id": "6a70f89f-1cc7-5ef3-9a34-9bbc9a720689",
+          "SongId": null,
+          "SongHash": "C2126F946B9A8D02BA7FB800D36DA83F95CF562F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Incubus - Anna Molly"
+        },
+        {
+          "Id": "8d328d42-06f8-57be-b30b-42026426a05a",
+          "SongId": null,
+          "SongHash": "71FC7549E63F878B4667B0E8BE69D6122A697682",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Ozzy Osbourne - I Don't Wanna Stop"
+        },
+        {
+          "Id": "67a83157-d223-5884-8be1-e800a5952027",
+          "SongId": null,
+          "SongHash": "EA1633450596AADB8BDFB9EE94DFF1B92B2D4818",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Red Hot Chili Peppers - Knock Me Down"
+        },
+        {
+          "Id": "66663978-1480-5417-88dc-0d1bc9e71924",
+          "SongId": null,
+          "SongHash": "052B7A9AB03283C728445A2309E953A93C054F57",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Stevie Ray Vaughan - Pride & Joy"
+        },
+        {
+          "Id": "515b239d-0c33-5d43-a92f-9cf7cb9707b3",
+          "SongId": null,
+          "SongHash": "020193E16FED93B087F496AD3CE2CCD7C1E1CAAB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Lynyrd Skynyrd - I Know A Little"
+        },
+        {
+          "Id": "229e89e5-76ff-5c4b-b341-f2317787cddc",
+          "SongId": null,
+          "SongHash": "6F733E2B7D9209E735C4B73F19C5F256132EA389",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Freezepop - I Am Not Your Gameboy"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 17,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    }
+  ]
+}

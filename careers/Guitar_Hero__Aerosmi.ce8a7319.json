@@ -1,0 +1,534 @@
+{
+  "Title": "Guitar Hero: Aerosmith",
+  "Description": "Follow Aerosmith from Nipmuc High to the Hall of Fame, featuring the Joe Perry Guitar Battle and Vault bonus songs.",
+  "BackgroundImageName": null,
+  "Source": "gha",
+  "Version": 1,
+  "Name": "Guitar Hero: Aerosmith",
+  "Id": "ce8a7319-b71c-54bf-b929-e7c77b8dd622",
+  "Type": "Career",
+  "Tiers": [
+    {
+      "Name": "1. Getting the Band Together",
+      "Id": "1c5bb7c5-8ce6-5f21-beea-60772761860b",
+      "Description": "Nipmuc High School (1970)",
+      "Songs": [
+        {
+          "Id": "3eb0e7a6-f7d8-5254-af59-b24ff14bc58d",
+          "SongId": null,
+          "SongHash": "557E3DED660A6E9BCBCF8A93F0D8EF5177611A48",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Cheap Trick - Dream Police"
+        },
+        {
+          "Id": "165ed4e4-94b6-5c00-a093-69b29606395c",
+          "SongId": null,
+          "SongHash": "A492BE214A66ABE836FFA57C79D0B77325AFC7A6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Mott the Hoople (WaveGroup) - All the Young Dudes"
+        },
+        {
+          "Id": "646b9f26-dcae-5bcb-9cb2-aee6745bd601",
+          "SongId": null,
+          "SongHash": "E4A77E95CE8F0E475B75B2C998891C2AFB084E02",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Make It"
+        },
+        {
+          "Id": "17330133-ee68-5e17-b70c-a538af701cff",
+          "SongId": null,
+          "SongHash": "36073BF3793F38F47D568A12B34CB625AE091197",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Uncle Salty"
+        },
+        {
+          "Id": "09f6e177-bb5f-5972-9975-52ed2c757753",
+          "SongId": null,
+          "SongHash": "6685712ADD7E3EF768BD8469EA0514C6115CFD21",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Draw the Line"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2. First Taste of Success",
+      "Id": "cc993593-2f94-5878-bbe7-537d435dc22d",
+      "Description": "Max's Kansas City (1973)",
+      "Songs": [
+        {
+          "Id": "8a9f90ed-02fe-502d-80cd-fc6806129169",
+          "SongId": null,
+          "SongHash": "709777980C2A7F3E42F0F1700F0B06E48B1A3943",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Joan Jett and the Blackhearts - I Hate Myself For Loving You"
+        },
+        {
+          "Id": "be89d920-688e-50a9-8025-bc22708d8f1c",
+          "SongId": null,
+          "SongHash": "2C2180F7955955DFA2403D2100AE12B6307B28F5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Kinks (WaveGroup) - All Day and All of the Night"
+        },
+        {
+          "Id": "6857d420-cb74-5cd4-8bcd-ac8325f5053d",
+          "SongId": null,
+          "SongHash": "F7AD3058EDD0FEE8FDB7212CEC38F335E35B1519",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - No Suprize"
+        },
+        {
+          "Id": "efe08846-5d2b-50c4-a88b-dc2e7257db2f",
+          "SongId": null,
+          "SongHash": "84DE080B892DB73BCCC1581B98BA29A8D6DF11F0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Movin' Out"
+        },
+        {
+          "Id": "290bcf9a-0d54-5772-b773-d70d32ddbdec",
+          "SongId": null,
+          "SongHash": "03C56D12C7E53D16754C3CE03253B28E0AC79B45",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Sweet Emotion"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 4,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3. The Triumphant Return",
+      "Id": "15255fa0-70bf-5c38-afae-099829c8eff6",
+      "Description": "The Orpheum (1975)",
+      "Songs": [
+        {
+          "Id": "7ee67f22-e355-5e3b-8bf9-0958c1df29d0",
+          "SongId": null,
+          "SongHash": "02DDA942CFEF29B1FACF9085F6FC186A528CF3BD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Clash - Complete Control"
+        },
+        {
+          "Id": "649fffcc-acab-5ed9-9e02-45f38a6121f8",
+          "SongId": null,
+          "SongHash": "6A31BBEC4D6A82EC45F5DC5808C01EC0A3FD2E26",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "New York Dolls (Steve Ouimette) - Personality Crisis"
+        },
+        {
+          "Id": "909b96a2-0d78-5fd9-bbf3-70885996a794",
+          "SongId": null,
+          "SongHash": "E1CD054E143FF46E2136DB8371DBE6CC59D48F76",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Livin' on the Edge"
+        },
+        {
+          "Id": "dcffe84d-cc0a-530d-8eaa-dcba85a1e24c",
+          "SongId": null,
+          "SongHash": "070504CA1EE91B31EAE82589BE6B4A23A3CDBDD1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Rag Doll"
+        },
+        {
+          "Id": "32f24bc8-8472-5c8b-b6b1-5f415b477011",
+          "SongId": null,
+          "SongHash": "463C40B1324A53B1D31CFD73FCCD21BB0A250686",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Love in an Elevator"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 8,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4. International Superstars",
+      "Id": "6674bca8-53f6-518a-9713-b39c76934207",
+      "Description": "Moscow (1998)",
+      "Songs": [
+        {
+          "Id": "ae79366c-706b-5005-b234-5352fcc17373",
+          "SongId": null,
+          "SongHash": "D8C1B970B4B3678FBFED1FD681833727341E0ED1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Cult - She Sells Sanctuary"
+        },
+        {
+          "Id": "9cf417b3-0dc5-5eba-a497-b6279856ede1",
+          "SongId": null,
+          "SongHash": "AE3B909E42492AB95C6138C847F58EAD6F283D61",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Run-D.M.C - King of Rock"
+        },
+        {
+          "Id": "b60aa5b7-8135-5258-bf4d-def23d34983c",
+          "SongId": null,
+          "SongHash": "469B436AFDB21C578690559B8AAC537EF8F17544",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Nobody's Fault"
+        },
+        {
+          "Id": "6c5335f7-5b2e-59c9-b052-1d9a8158f544",
+          "SongId": null,
+          "SongHash": "14BAD9D4FB2CEB523A817F57636F46EBAFA8C2D3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Bright Light Fright"
+        },
+        {
+          "Id": "31098dc4-dddb-5de1-81b2-b4f728b11e52",
+          "SongId": null,
+          "SongHash": "69A4886873A9932683071D0B61DBFDF182E5EFFF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Run-D.M.C - Walk This Way (Run-D.M.C.)"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 12,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5. The Great American Band",
+      "Id": "0a576586-dc77-5b8c-bf3c-ac2181005a50",
+      "Description": "Half Time Show (2001)",
+      "Songs": [
+        {
+          "Id": "1f8fbf44-1be8-5214-b65c-30fd646ac8d5",
+          "SongId": null,
+          "SongHash": "CAC551DF73019D153B5C869BFE15BE886474EE43",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Black Crowes (Steve Ouimette) - Hard To Handle"
+        },
+        {
+          "Id": "68d0774f-40a7-5581-aad6-1cb283e542a5",
+          "SongId": null,
+          "SongHash": "849C3A5A1EC03B88793A1D01BFEF1EF0D34772B7",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Lenny Kravitz (Featuring Slash) - Always On The Run"
+        },
+        {
+          "Id": "788b462e-1b4a-5fc5-b20c-08a9b6b6e1cd",
+          "SongId": null,
+          "SongHash": "464D4268C4FC3005F147B90CA1B77E1F1EFB87C9",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Back In The Saddle"
+        },
+        {
+          "Id": "5b070319-52b0-500b-8f12-555b4eba2c96",
+          "SongId": null,
+          "SongHash": "1059BDA8857EF10A84DB9566AADDBBA57264D9F1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Beyond Beautiful"
+        },
+        {
+          "Id": "ae810345-1468-5107-ae7c-51ecaa72533b",
+          "SongId": null,
+          "SongHash": "096E03C22B0C2BC0F76AB808AC39DBE788F6707E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Dream On"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 16,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6. Rock N' Roll Legends",
+      "Id": "d422ebe1-98b3-51a6-9719-46eb60790168",
+      "Description": "Rock and Roll Hall of Fame",
+      "Songs": [
+        {
+          "Id": "0b5ac24c-3b80-5988-9a57-d0cbe67bb2f9",
+          "SongId": null,
+          "SongHash": "6FFB543992802F1F77EA03E33CDF469C2E4CFFAB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Ted Nugent - Cat Scratch Fever"
+        },
+        {
+          "Id": "280f47b1-4cfb-5db9-9789-34cdd210ff5a",
+          "SongId": null,
+          "SongHash": "D2087ACC36184785BD6CAB9919E2E4FEEC2A515A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Stone Temple Pilots - Sex Type Thing"
+        },
+        {
+          "Id": "63a01744-4382-5552-983d-05dd1ca1ba68",
+          "SongId": null,
+          "SongHash": "88B56681599B06F78FABF9217D35E7EFC3AF6B79",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Mama Kin"
+        },
+        {
+          "Id": "f5a692ee-e00f-563a-b24e-b05abe58e35f",
+          "SongId": null,
+          "SongHash": "96F5267FC3C18750676A70D5EE106148CD915661",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Toys in the Attic"
+        },
+        {
+          "Id": "3009eecd-7635-5ad1-a9b4-41611a24d6be",
+          "SongId": null,
+          "SongHash": "CBC1A1CC91FD52A11252DE34F9A4E2E2AD40E2F4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Train Kept A Rollin'"
+        },
+        {
+          "Id": "b7e57ee0-efc9-5f4c-a68a-9094c75abe25",
+          "SongId": null,
+          "SongHash": "048925DE1C189E3292305EE8AE4A022EFBC5027C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Walk This Way"
+        },
+        {
+          "Id": "6ae4105c-ebe4-5dd2-9067-1187ca65349e",
+          "SongId": null,
+          "SongHash": "BEBD8F8B5ED8AD1BBC485950C6D6A7F14344E573",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Rats in the Cellar"
+        },
+        {
+          "Id": "80fb1956-ecd6-5331-96d0-ae04fe9c739b",
+          "SongId": null,
+          "SongHash": "F8921CE3DCF99B798D4E530642B3F6998EAAB30F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Kings and Queens"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 20,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "Boss Battle: Joe Perry",
+      "Id": "99645373-6df5-5b6f-b42c-729234a85eb5",
+      "Description": "Go head-to-head in the Joe Perry Guitar Battle!",
+      "Songs": [
+        {
+          "Id": "1b021b4c-2348-5c83-be48-9434c9d2a710",
+          "SongId": null,
+          "SongHash": "D56C24E4FEBCF50F40299F1740BF10996B56253B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Joe Perry - Guitar Battle vs. Joe Perry"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 26,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "The Vault (Bonus Songs)",
+      "Id": "852763df-8062-5624-8ed5-17a1de471d32",
+      "Description": "Unlockable Aerosmith & Joe Perry Vault tracks.",
+      "Songs": [
+        {
+          "Id": "2d158600-e8c8-5c8a-b593-a40f11e1257e",
+          "SongId": null,
+          "SongHash": "798220CB1593E873CC370AC32CDD6E722A00DECD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Combination"
+        },
+        {
+          "Id": "bc651a89-b4cd-5daf-a1e4-0991ef45be2f",
+          "SongId": null,
+          "SongHash": "EF9EDD19D0121B580A3CFCD173B0F69763CEA904",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Let the Music Do the Talking"
+        },
+        {
+          "Id": "34505f55-d352-572b-9915-20ffbe53422e",
+          "SongId": null,
+          "SongHash": "B5B0A8AD89FF46B75303756179F077B618E19BFD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Joe Perry - Shakin' My Cage"
+        },
+        {
+          "Id": "d40c6f0c-5e74-59a9-b51a-9d2e64fd1d82",
+          "SongId": null,
+          "SongHash": "380AF06367E04492657AD1687B664E7FB3B09E08",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Pink"
+        },
+        {
+          "Id": "99097d2a-fdba-565a-804e-5e1d29abf1dc",
+          "SongId": null,
+          "SongHash": "16F9D58863F5C82F127B0294CE4FF9402E4F6DA4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Joe Perry - Talk Talkin'"
+        },
+        {
+          "Id": "2632c9f7-9213-5cf9-887b-eee255ad45e3",
+          "SongId": null,
+          "SongHash": "71315592EA08224244DAE9BDBD189F45725C68C5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Joe Perry - Mercy"
+        },
+        {
+          "Id": "7a248bca-74e8-5326-8b57-6399bf93e0f6",
+          "SongId": null,
+          "SongHash": "C91F49AC3D639C97D82FEB08E7DB68ABB117220A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Pandora's Box"
+        },
+        {
+          "Id": "912899e4-8f6b-5b0c-bad9-ba3823251112",
+          "SongId": null,
+          "SongHash": "3983A4CFCC0A700D0C582369E8C2DF9E9AD20F16",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Joe Perry - Joe Perry Guitar Battle"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 1,
+      "CompletionMode": "SingleSong",
+      "IsBonus": true
+    }
+  ]
+}

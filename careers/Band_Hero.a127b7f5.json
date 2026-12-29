@@ -1,0 +1,795 @@
+{
+  "Title": "Band Hero",
+  "Description": "65-song Band Hero career across 11 venues ordered by band intensity.",
+  "BackgroundImageName": null,
+  "Source": "bh",
+  "Version": 1,
+  "Name": "Band Hero",
+  "Id": "a127b7f5-9c2f-5d38-b6b5-8c19b449dc0a",
+  "Type": "Career",
+  "Tiers": [
+    {
+      "Name": "1. Mall of Fame Tour",
+      "Id": "bcb8837f-3cab-5ca5-9757-9da54cbdb262",
+      "Description": "Set 1 of 11",
+      "Songs": [
+        {
+          "Id": "0a259c5a-0ce5-552c-a0bb-954a1e052e5f",
+          "SongId": null,
+          "SongHash": "2F41BD595B70228E52BF6E9C474E623D1FD729AC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Cold War Kids - Hang Me Up To Dry"
+        },
+        {
+          "Id": "bc075edf-ad16-5caf-9d5d-52d0729384c1",
+          "SongId": null,
+          "SongHash": "B836B1659ECBDA435DD2746D00A0C7B43B77ED15",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Culture Club - Do You Really Want To Hurt Me"
+        },
+        {
+          "Id": "65b00c0d-1069-537f-8636-3ddcd566f148",
+          "SongId": null,
+          "SongHash": "C81728E9690A02F423D75CB2DF01FC584B858473",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Lily Allen - Take What You Take"
+        },
+        {
+          "Id": "8b8db1ec-7076-5e28-a530-825e46559ab0",
+          "SongId": null,
+          "SongHash": "7AAFFC74B05568F2983C5E20C85E79F4B560C2F7",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "David Bowie - Let's Dance"
+        },
+        {
+          "Id": "c9769ebc-eecc-5e87-b7cf-25b84f725c16",
+          "SongId": null,
+          "SongHash": "3E08C5D9E11477FDABF7C21F4F905D8818DCC893",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Jackson 5 - ABC"
+        },
+        {
+          "Id": "1147fff3-e350-5de9-8c01-985cd51f4c24",
+          "SongId": null,
+          "SongHash": "FA6B5F819128970E66CA668E711824C5ED1E1918",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Spice Girls - Wannabe"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2. Smoke Stack",
+      "Id": "f960704a-e891-5e44-9f15-31e086b2b738",
+      "Description": "Set 2 of 11",
+      "Songs": [
+        {
+          "Id": "005f3104-ca64-5894-8008-21c0d271a09d",
+          "SongId": null,
+          "SongHash": "69D16E4BDBA6FF5E19027544A6A9B7E42D5DEAF2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Big Country - In A Big Country"
+        },
+        {
+          "Id": "42af582c-945f-5541-b4b8-f4a0e8ef8b47",
+          "SongId": null,
+          "SongHash": "2AF59A3EEDDDD1B03D7A5969D650F34EFDE8E136",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Corinne Bailey Rae - Put Your Records On"
+        },
+        {
+          "Id": "6ce2e41a-9afd-51e1-8229-9d80f34a70a6",
+          "SongId": null,
+          "SongHash": "C64217EB63576AF6F92883A3976637724F96BF59",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Don McLean - American Pie"
+        },
+        {
+          "Id": "81ac8fa2-e6ad-597d-94f3-48b463db7578",
+          "SongId": null,
+          "SongHash": "F0CD195CD269117A015F110A7D24F7FB8BFF7F57",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Janet Jackson - Black Cat"
+        },
+        {
+          "Id": "0a21e179-9992-5371-b61f-311b631dadd3",
+          "SongId": null,
+          "SongHash": "240F2C0EBE93831F65F9DAE609C57E02F7394F55",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Poison - Every Rose Has Its Thorn"
+        },
+        {
+          "Id": "bda26e22-29b8-5791-9c45-e486087e36bc",
+          "SongId": null,
+          "SongHash": "52244ABBAC354DEA95FD71896F23B57BC4E6DAFA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Roy Orbison - Oh Pretty Woman"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 4,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3. Club La Noia",
+      "Id": "fcc707dd-4608-5c21-8af1-2a291d32c07f",
+      "Description": "Set 3 of 11",
+      "Songs": [
+        {
+          "Id": "ef13b131-d762-5891-b916-cd9546e2c3cb",
+          "SongId": null,
+          "SongHash": "309100A2714C38027546AB7D27F2AF874789C25D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Rolling Stones - Honky Tonk Women"
+        },
+        {
+          "Id": "78df6ca2-f53c-56ba-95f9-0f625c2b9763",
+          "SongId": null,
+          "SongHash": "10AB8FF2C990FC51C513E3E0DE6B0BCE7FB43689",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Cheap Trick - I Want You To Want Me (Live)"
+        },
+        {
+          "Id": "3b2081c8-d91a-5d92-b04a-bddaf7a67245",
+          "SongId": null,
+          "SongHash": "C7EC38640D96C028AEF33A7CFAEBF5CECFAAC246",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Pat Benatar - Love Is A Battlefield"
+        },
+        {
+          "Id": "4801636f-f3b1-5a90-8410-560ee03f4449",
+          "SongId": null,
+          "SongHash": "692B03AA770D00F7DF60D93F1F1605DEF2DA2B23",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Ben Harper and the Innocent Criminals - Steal My Kisses"
+        },
+        {
+          "Id": "66fb0665-e731-5372-826b-053036c1157e",
+          "SongId": null,
+          "SongHash": "08B99A25B3D5C1E875A23134BBAD25F16BF8EA89",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Santigold - LES Artistes"
+        },
+        {
+          "Id": "06f1a1f9-2498-591e-b019-5a91bc9a69ba",
+          "SongId": null,
+          "SongHash": "087FD5ACE280458249782FACD2338CA4CBF0BC98",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Turtles - Happy Together"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 8,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4. Harajuku",
+      "Id": "1953e886-fe55-5ef2-a2bd-ab449ef42608",
+      "Description": "Set 4 of 11",
+      "Songs": [
+        {
+          "Id": "03ac6296-75f7-5588-8835-eba4d2eb4773",
+          "SongId": null,
+          "SongHash": "EDFFA0B0263CC355085FA0C7692B236DA84D26A5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "3 Doors Down - When I'm Gone"
+        },
+        {
+          "Id": "07986e53-688b-5340-8c6f-5cd534175025",
+          "SongId": null,
+          "SongHash": "9CF37310553B3280396BC1B756601EC1044DDB56",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Counting Crows - Angels Of The Sliences"
+        },
+        {
+          "Id": "f726ff03-ef5c-5adc-9b3b-cfea1a2944ab",
+          "SongId": null,
+          "SongHash": "A4F17DDA7824E957B0172069581C92FD9EFE7D0A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Duffy - Warwick Avenue"
+        },
+        {
+          "Id": "cc07a634-159a-5f7c-8907-6d2aae7abd2f",
+          "SongId": null,
+          "SongHash": "C9E8A288172BA35D4125F9EC2436080F1B996D82",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Everclear - Santa Monica"
+        },
+        {
+          "Id": "20899d61-b801-5f17-9787-b2cdb7089015",
+          "SongId": null,
+          "SongHash": "50AD1227A4AE642A89291973AB3BD4E7B2034720",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Go-Go's - Our Lips Are Sealed"
+        },
+        {
+          "Id": "c1c5fa88-bb39-59b9-ae6d-726bce615729",
+          "SongId": null,
+          "SongHash": "F143F4965FAF3A794F4E8346F15E966BC281969C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Hilary Duff - So Yesterday"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 12,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5. Summer Park",
+      "Id": "a31e2192-82ad-5b10-9a85-b3476230d9a5",
+      "Description": "Set 5 of 11",
+      "Songs": [
+        {
+          "Id": "5ac7d281-4cc6-57fe-b585-24baca0e6371",
+          "SongId": null,
+          "SongHash": "24AA8FEF22B165A30F75A86D2F02CEE7A799A425",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Hinder - Lips Of An Angel"
+        },
+        {
+          "Id": "ca9296c0-b0a0-5d56-8617-78a94e4c78c2",
+          "SongId": null,
+          "SongHash": "0A23D0947CADBD11C65D2E2A563B9570FE0AC137",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Jesse McCartney - Beautiful Soul"
+        },
+        {
+          "Id": "c2e0f8a4-341e-5264-8933-4e92da8255f4",
+          "SongId": null,
+          "SongHash": "010EBE383D99AAA31A898C32B5ADD00710723F8B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Katrina and the Waves - Walking On Sunshine"
+        },
+        {
+          "Id": "4adb3f71-e0aa-5a46-a5bb-4bf0fe045187",
+          "SongId": null,
+          "SongHash": "B25F6878D363283F0D098BEDAD1265BA89DE344F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Marvin Gaye - I Heard It Through The Grapevine"
+        },
+        {
+          "Id": "2563526a-aadf-539c-adc1-26b4dbb3aaf1",
+          "SongId": null,
+          "SongHash": "6A6522A4E93A619F576A0A0E4DCB564448063D91",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "No Doubt - Don't Speak"
+        },
+        {
+          "Id": "279a04f1-2b04-5b8b-bdb2-3f54e3c4851d",
+          "SongId": null,
+          "SongHash": "8D8B133562D95BABE2951FAD2939589C9E1771A8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "No Doubt - Just A Girl"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 16,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6. Paris",
+      "Id": "0ad802d7-59e8-5c52-b761-158759af9bc5",
+      "Description": "Set 6 of 11",
+      "Songs": [
+        {
+          "Id": "65313bc5-869b-5fd2-82f6-59059e50ff5c",
+          "SongId": null,
+          "SongHash": "CA6818E88A8865AF8AB34434A862CB07FF09239F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "OK Go - A Million Ways"
+        },
+        {
+          "Id": "a60e2441-b544-51ea-b2cd-1401fd8901ba",
+          "SongId": null,
+          "SongHash": "807B5C1530170C2EBC0AECCD80E179EF3A953ACB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Taylor Swift - Love Story"
+        },
+        {
+          "Id": "c0b9b0fa-8474-5cd1-b368-6d917ae08e02",
+          "SongId": null,
+          "SongHash": "D830CD69A30BBF8EC795C94E83FFAA7F7D642302",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The All-American Rejects - Dirty Little Secret"
+        },
+        {
+          "Id": "8eb56c67-ef01-5186-a425-0cdb6580c132",
+          "SongId": null,
+          "SongHash": "80C5063A396459A48567D93A89D7AA9E1C0A4DC9",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Bravery - Believe"
+        },
+        {
+          "Id": "29c37ae8-fb70-5ab0-9ff3-a87e80924b2d",
+          "SongId": null,
+          "SongHash": "560C1EC63C81FF55A02C859577255A14633C69F5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tonic - If You Could Only See"
+        },
+        {
+          "Id": "00233a94-dcef-5be6-999b-b85449fa6a4d",
+          "SongId": null,
+          "SongHash": "67D8EE125BFD8D925D01A6E1585884DE2AA22961",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Taylor Swift - Picture To Burn"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 20,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "7. Everglade",
+      "Id": "ea7bdbc1-47d6-5178-8f1d-059d0fcc0e82",
+      "Description": "Set 7 of 11",
+      "Songs": [
+        {
+          "Id": "f8bf8abf-76f2-51b8-a8bb-9c21277f4d25",
+          "SongId": null,
+          "SongHash": "B8D7C73AFB7A13E4CFB284D0D0A468D9C376BE4E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Maroon 5 - She Will Be Loved"
+        },
+        {
+          "Id": "345ca1e9-5eb3-53e4-b8a9-45b52035c30d",
+          "SongId": null,
+          "SongHash": "D6D2448336EBCE59FFEE62D5F86416B91AB9788A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Devo - Whip It"
+        },
+        {
+          "Id": "b7a31440-ea5b-5f1f-9bec-3a7aef02022d",
+          "SongId": null,
+          "SongHash": "6DC1BF33B37DB33539B58CECD86F69F4424F4408",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Evanescence - Bring Me To Life"
+        },
+        {
+          "Id": "2af7e247-1770-5ba6-beee-5ad131dfaa7a",
+          "SongId": null,
+          "SongHash": "50AA31C9CDF99F3876CAD1861C4F634B780EB4C2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Fall Out Boy - Sugar, We're Goin Down"
+        },
+        {
+          "Id": "6da6e846-85de-5569-84ef-fd894e5e7495",
+          "SongId": null,
+          "SongHash": "6227B025D80DB68AE04F3B3C6427F6C42EA48E30",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Snow Patrol - Take Back The City"
+        },
+        {
+          "Id": "7f5ab183-5b87-591c-8742-49773c6c110e",
+          "SongId": null,
+          "SongHash": "59CCDBEB7EBFCCCECB3BC39D8275568E2EDCA952",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Styx - Mr Roboto"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 24,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "8. Red River Canyon",
+      "Id": "a28b8089-6356-50b4-827a-306a663668a1",
+      "Description": "Set 8 of 11",
+      "Songs": [
+        {
+          "Id": "e4d5dc8d-af35-5490-9050-76e9b20d4c72",
+          "SongId": null,
+          "SongHash": "1F45243F83A4C8A0A03527E966CBDCD8BA7BC2A1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Last Goodnight - Pictures Of You"
+        },
+        {
+          "Id": "e9c84983-a25d-5847-8cc8-c8184c1c9f5e",
+          "SongId": null,
+          "SongHash": "F8D33075EF4240EBF247B2D771BDCCBB76C11291",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Finger Eleven - Paralyzer"
+        },
+        {
+          "Id": "cfaa6391-23dd-5781-920a-fecf7664bb6b",
+          "SongId": null,
+          "SongHash": "926010D7065CF1B0F76897CB97B466C079CADE98",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Nelly Furtado - Turn Off The Light"
+        },
+        {
+          "Id": "1188aa1c-a462-5dc7-9cbf-827367ef7781",
+          "SongId": null,
+          "SongHash": "3A57C8FF78BCF92CE07A6B41F7B8446256B4D07C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Joss Stone - You Had Me"
+        },
+        {
+          "Id": "f0c9200f-3ab9-5224-aed6-e35c452a8c45",
+          "SongId": null,
+          "SongHash": "F909F6647D73F2737AE68B24A2508D7B27F3897F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Paracute - Back Again"
+        },
+        {
+          "Id": "de7c1292-7573-55d2-b850-6b2d5d28df59",
+          "SongId": null,
+          "SongHash": "6430513AC7099F159CB8F6F05A03F8C611048018",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Robbie Williams and Kylie Minogue - Kids"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 28,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "9. Hypersphere",
+      "Id": "d3b7f315-6c45-5bc0-8169-ea9e5394efda",
+      "Description": "Set 9 of 11",
+      "Songs": [
+        {
+          "Id": "6a90494e-195f-5382-a886-db7a3a255440",
+          "SongId": null,
+          "SongHash": "0D0ED47270AE23E1CE3A226779D08C97E25C3CE7",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Taylor Swift - You Belong With Me"
+        },
+        {
+          "Id": "4ae34f74-4bb7-5dea-9d0d-b8b05a2b8890",
+          "SongId": null,
+          "SongHash": "3B7DDCB106468A51BE3FD93A52F9A62769154403",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Airborne Toxic Event - Gasoline"
+        },
+        {
+          "Id": "7cad512e-6500-56be-9e0d-69ad05439b04",
+          "SongId": null,
+          "SongHash": "3B32D4C09325172309CD238E3483342CA43E1174",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Carl Douglas - Kung Fu Fighting"
+        },
+        {
+          "Id": "d99ebd57-0375-59d1-8adb-076022b3afa6",
+          "SongId": null,
+          "SongHash": "B170D8C93ECB468883155A409B737B03B7A98EE6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Filter - Take A Picture"
+        },
+        {
+          "Id": "03d049dc-cea0-57e6-8d8f-3dce07c7684f",
+          "SongId": null,
+          "SongHash": "3AD8DF3B1B544B798649B3E074864429B4C989BA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Papa Roach - Lifeline"
+        },
+        {
+          "Id": "d84d38c7-de93-5174-9a1a-6f12092027b9",
+          "SongId": null,
+          "SongHash": "FA91019F3759783896423B88A601EA7D8B113FCA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Alphabeat - Fascination"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 32,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "10. Vegas",
+      "Id": "de227129-7fbd-5a1a-b50b-d6a7c8a73e59",
+      "Description": "Set 10 of 11",
+      "Songs": [
+        {
+          "Id": "5b0e67b0-e07e-5df5-bd3e-ca2949a8ec79",
+          "SongId": null,
+          "SongHash": "CA95E277FFA9EF857138AF90D05AB2633BF451AE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aly & AJ - Like Whoa"
+        },
+        {
+          "Id": "82eb7fe2-dffd-55f8-87b6-0a193c26021d",
+          "SongId": null,
+          "SongHash": "22F3876399D881BDD613738194B86F171026DCFC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Joan Jett - Bad Reputation"
+        },
+        {
+          "Id": "06ba7ea8-fcc4-5d83-91cf-a94e539d35b8",
+          "SongId": null,
+          "SongHash": "7C97651AB6BAABBA9509BCA14F7929F70A2B7FFF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "NERD - Rock Star"
+        },
+        {
+          "Id": "be68ec08-d2ba-5863-819a-171ab3a93dab",
+          "SongId": null,
+          "SongHash": "2B0BBC7054E0531DBCBF6E6FA2CFD9E7A20CDE70",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "KT Tunstall - Black Horse and The Cherry Tree"
+        },
+        {
+          "Id": "5072a279-7ad0-55b8-946d-2c591c14daff",
+          "SongId": null,
+          "SongHash": "7DD5E2B6E8B83A5716388A6F11C9F3E15AB06AF0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Kooks - Naive"
+        },
+        {
+          "Id": "aba404f6-2013-5e57-9ad1-51c12ccb6e1c",
+          "SongId": null,
+          "SongHash": "0A5AE637E3FAA5C058B8E560A3CAC8201401B1DD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Mighty Mighty Bosstones - The Impression That I Get"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 36,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "11. Amphitheater",
+      "Id": "93b5c9e0-731b-53e2-bdd7-15e6818f4a1d",
+      "Description": "Set 11 of 11",
+      "Songs": [
+        {
+          "Id": "755b70cb-ebdb-5300-bb1f-36e76d3903e1",
+          "SongId": null,
+          "SongHash": "930A1A82E6524DFF0DCBD9D2503B3A48F949FF3D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Village People - YMCA"
+        },
+        {
+          "Id": "ceb5cd88-0faa-56db-8c3d-3c7ed6cafcb0",
+          "SongId": null,
+          "SongHash": "61119A2FFC4A986630D461F9AFB4F62D1E444AF2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Dashboard Confessional - Hands Down"
+        },
+        {
+          "Id": "25b958a7-66d6-542a-82e5-7475674f9621",
+          "SongId": null,
+          "SongHash": "2A87F87A490A7504D846BB5F71C2CF499E448AB9",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Duran Duran - Rio"
+        },
+        {
+          "Id": "09ca6336-c5ba-5470-b4e2-2e6d3cd2bc97",
+          "SongId": null,
+          "SongHash": "4CF083CB617E5EA0DA3FB3844443C4A7B73C1E20",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Angels & Airwaves - The Adventure"
+        },
+        {
+          "Id": "35860b56-fb80-5e50-9219-10d85acb277f",
+          "SongId": null,
+          "SongHash": "3F4C9936C0526154B133B1B7B59DAB513F46B081",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Yellowcard - Ocean Avenue"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 40,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    }
+  ]
+}

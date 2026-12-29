@@ -1,0 +1,115 @@
+# YARG Community Mods & Classic Careers Pack
+
+Clean, plug-and-play community mods and progression-based Career Mode setlists for **YARG (Yet Another Rhythm Game)**.
+
+👉 **[Download the Latest Release (.zip) Here](https://github.com/Numotiv/YARG-Community-Mods/releases/latest)** — includes pre-built `.dll` plugins and a 1-click Windows installer (**no `.NET SDK` or coding tools required!**).
+
+| Component | What It Does | YARG Version | Requires BepInEx? |
+| :--- | :--- | :--- | :--- |
+| **[1. Pro Cymbal Toggles](#1-yarg-pro-cymbal-toggles-yargcymbaltogglesdll)** | Rock Band-style selective Pro Drum cymbal toggles (play Pro Drums with 1 or 2 cymbals!) + anti-static burst & noise filter | **Stable & Nightly** | Yes (auto-installed) |
+| **[2. Game Style Switcher](#2-yarg-game-style-switcher-yarggamestyleswitcherdll)** | Auto-switches authentic visuals (round vs rectangular gems, camera, fretboard, Star Power colors) **and** authentic era timing engines per GH/RB game + keeps the classic blue multiplier circle + auto-hides overlapping intro text on Rock Band videos | **Nightly** | Yes (auto-installed) |
+| **[3. 21 Classic Careers](#3-21-classic-career-mode-campaigns-careers)** | Authentic tier-by-tier progression campaigns for Guitar Hero 1–Van Halen (incl. GH3/GHA Boss Battles), GH On Tour trilogy, and Rock Band 1–4, LEGO, Beatles & Green Day | **Nightly** | No |
+
+---
+
+## 1-Click Install (Windows — Easiest Method)
+
+1. Download whichever `.zip` you want from **[Releases](https://github.com/Numotiv/YARG-Community-Mods/releases/latest)**:
+   - `YARG-Complete-Community-Pack-v1.0.0.zip` *(all 3 together — pick what you want in the installer)*
+   - `YARG-Pro-Cymbal-Toggles-v1.0.0.zip` *(just the 1/2/3-cymbal Pro Drums & anti-static mod)*
+   - `YARG-Game-Style-Switcher-v1.0.0.zip` *(just the era style/timing switcher & video HUD fix)*
+   - `YARG-Classic-Careers-Pack-v1.0.0.zip` *(just the 21 Career Mode setlists)*
+2. **Close YARG** if it is currently running.
+3. Extract the `.zip` anywhere (Desktop, Downloads, etc.) and double-click **`Install.bat`**.
+4. Pick your YARG installation (auto-detected from YARC Launcher, or paste a custom path) and choose what to install!
+   - Automatically downloads and installs **BepInEx 5.4.23.6** and **ConfigurationManager v19.1** if you don't already have them.
+   - Installs pre-compiled `.dll`s directly — no Visual Studio or `.NET SDK` needed.
+5. Launch YARG and press **`F1`** anywhere (Main Menu, Song Select, or Pause) to configure either mod live!
+
+> **Uninstall anytime:** Double-click `Install.bat` and choose `[U] Uninstall` to cleanly remove the mods or career pack while keeping your YARG settings and scores untouched.
+
+---
+
+## Component Details
+
+### 1. YARG Pro Cymbal Toggles (`Yarg.CymbalToggles.dll`)
+Finally play **Pro Drums** on a 1-cymbal or 2-cymbal drum kit (such as Hi-Hat + Crash without a Ride cymbal), just like in Rock Band!
+
+- **Selective Pro Drum Cymbals (`F1` → `YARG Pro Cymbal Toggles`):**
+  - Independently toggle **Yellow Cymbal (Hi-Hat)**, **Blue Cymbal (Ride)**, and **Green Cymbal (Crash)** ON or OFF.
+  - Disabled cymbals automatically convert to their matching tom/pad on the highway, in chords, in activations/lanes, and in `YargDrumsEngine` — and disabled cymbal inputs remap to the matching pad.
+  - **2-cymbal kit tip (Hi-Hat + Crash):** Set **Blue Cymbal = OFF** and keep Yellow & Green ON!
+  - Changes take effect on song start or restart.
+- **Anti-Static & Crosstalk Filter (works on 4-Lane & Pro Drums):**
+  - **Block Multi-Pad Static Bursts:** Drops impossible simultaneous bursts when 3+ non-kick pads/cymbals trigger at once (common with static discharge across drum racks; 0 ms added latency).
+  - **Velocity Threshold (Noise Gate) & Pad Debounce (ms):** Optional extra filters alongside YARG's built-in profile settings.
+  - **Log Drum Hits (Diagnostic):** Briefly toggle on to inspect raw pad velocities, time deltas, and simultaneous pad masks in `BepInEx/LogOutput.log`.
+
+---
+
+### 2. YARG Game Style Switcher (`Yarg.GameStyleSwitcher.dll`)
+Automatically hot-swaps YARG Nightly's **look and timing feel** to match whichever Guitar Hero or Rock Band game you're playing — and cleanly restores your default profile when you exit back to menus (never overwrites your saved profile on disk!).
+
+| Detected Game Era | Gems / Theme | Camera | Fretboard & Star Power | Authentic Timing Engine |
+| :--- | :--- | :--- | :--- | :--- |
+| **GH1 / GH2 / GH80s / On Tour** | `Circular (Beta)` | `Hero 2` | Dark PS2 GH + Cyan SP | Strict `±70 ms` (no infinite FE) |
+| **GH3 / GH: Aerosmith** | `Circular (Beta)` | `Hero 3` | Obsidian/Crimson GH3 + Cyan SP | Classic loose `±90 ms` + Infinite FE |
+| **GHWT / GHM / GHSH / GH5 / Band Hero / GHVH / WoR** | `Circular (Beta)` | `Hero Traveling the World` | Steel-Blue GH + Cyan SP | `±80 ms` Guitar / `±75 ms` Drums + Infinite FE |
+| **Rock Band 1 / AC/DC** | `Rectangular` | `The Band 1` | Matte Charcoal RB1 + Gold/White OD | Tight `±50 ms` (no lanes) |
+| **Rock Band 2 / Beatles / LEGO / Green Day** | `Rectangular` | `The Band 2` | Custom game-themed fretboards | `±55 ms` (no lanes) |
+| **Rock Band 3 / Blitz** | `Rectangular` | `The Band 3` | Deep Navy RB3 + Gold/White OD | `±55 ms` + **Lanes enabled** |
+| **Rock Band 4 / Rivals / VR** | `Rectangular` | `The Band 4` | Clean Slate RB4 + Gold/White OD | `±60 ms` + **Lanes enabled** |
+
+- **Classic Blue Multiplier Circle Fix:** YARG normally tints the `1x / 2x / 3x / 4x` streak circle red whenever a custom timing engine is active. **`Keep Classic Blue Multiplier Circle`** (ON by default in `F1`) keeps the normal blue multiplier circle while keeping the authentic era timing engine active.
+- **Pro Drums Safe:** On Guitar Hero games, 4-Lane / Pro Drums keeps standard Rock Band pad/cymbal & Orange kick colors while turning Star Power cyan.
+- **Smart Video Intro Banner Fix:** Pre-recorded Rock Band venue videos bake their own top-left song title card into the video, overlapping YARG's `SongInfoText` banner. This mod **automatically hides YARG's top-left intro text on Rock Band per-song videos** while keeping it visible on Guitar Hero videos (which have clean stage footage without baked-in text) and non-video songs.
+- **Live `F1` Settings:**
+  - `Switch Scope`: **Always** (Career + Quickplay) or **CareerOnly**
+  - Independently toggle **Switch Visuals**, **Switch Timing Engine**, and **Keep Classic Blue Multiplier Circle**
+  - `Auto-Hide Song Intro Banner on Videos`: **RockBandVideosOnly** (default) / **AllSongVideos** / **Never**
+
+---
+
+### 3. 21 Classic Career Mode Campaigns (`careers/`)
+Includes authentic tier-by-tier career progressions for **21 Guitar Hero & Rock Band games** (see [careers/CAREERS.md](careers/CAREERS.md) for the full table):
+- **Guitar Hero (14):** GH1, GH II (w/ *Free Bird* encore), GH Encore: Rocks the 80s, GH III: Legends of Rock (w/ Tom Morello, Slash & Lou Boss Battles + *TTFAF* credits encore), GH: Aerosmith (w/ Joe Perry battle), GH World Tour, GH: Metallica, GH: Smash Hits, GH 5, Band Hero, GH: Van Halen, and the GH On Tour trilogy (On Tour, Decades, Modern Hits).
+- **Rock Band (7):** Rock Band 1, Rock Band 2, Rock Band 3, Rock Band 4, LEGO Rock Band, The Beatles: Rock Band (chronological story), and Green Day: Rock Band (chronological story).
+
+> **Song Pack Note:** These careers match songs by their exact chart SHA-1 `SongHash` from the standard official Clone Hero / Rhythmverse spreadsheet song packs. Only songs you have in your library will be playable. *(Contains JSON career definitions only — **no copyrighted songs, audio, or charts** are included!)*
+
+---
+
+## Manual Install (Linux / macOS / Advanced Users)
+
+1. Install [BepInEx 5 (x64)](https://github.com/BepInEx/BepInEx/releases) and [BepInEx.ConfigurationManager](https://github.com/BepInEx/BepInEx.ConfigurationManager/releases) into your YARG installation directory.
+2. Copy the `.dll` file(s) from `plugins/` into `<YARG Install>/BepInEx/plugins/`.
+3. For the Career Pack (YARG Nightly), copy the `.json` files from `careers/` into:
+   - **Windows:** `%LOCALAPPDATA%Low\YARC\YARG\nightly\custom\careers\`
+   - **Linux:** `~/.config/unity3d/YARC/YARG/nightly/custom/careers/`
+   - **macOS:** `~/Library/Application Support/YARC/YARG/nightly/custom/careers/`
+
+---
+
+## Building from Source
+
+Requires the **.NET SDK** (`.NET 8+` or `.NET 10`) and a local YARG installation with BepInEx 5 installed:
+
+```powershell
+# Build Pro Cymbal Toggles (Stable or Nightly)
+dotnet build src/Yarg.CymbalToggles/Yarg.CymbalToggles.csproj -c Release -p:YargDir="C:\Path\To\YARG\installation"
+
+# Build Game Style Switcher (Nightly)
+dotnet build src/Yarg.GameStyleSwitcher/Yarg.GameStyleSwitcher.csproj -c Release -p:YargDir="C:\Path\To\YARG\Nightly\installation"
+```
+
+---
+
+## About This Project (AI Transparency)
+
+**Made with AI, driven and tested by a human.**  
+The C# plugin code, Harmony patches, PowerShell installer, and Career Mode JSON setlists in this repository were written with AI assistance. All feature ideas, design direction, authentic gameplay tuning, bug catching (like the custom-engine red multiplier circle and Rock Band vs. Guitar Hero video intro differences), and live in-game verification on real drum hardware, YARG Stable, and YARG Nightly were driven and tested by a human player.
+
+Bug reports, suggestions, and pull requests are very welcome!
+
+## License
+Released under the [MIT License](LICENSE). Community project — not affiliated with YARC or YARG Official.

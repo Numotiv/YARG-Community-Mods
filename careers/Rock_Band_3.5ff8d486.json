@@ -1,0 +1,885 @@
+{
+  "Title": "Rock Band 3",
+  "Description": "All 83 Rock Band 3 songs progressing from Warmup through Impossible.",
+  "BackgroundImageName": null,
+  "Source": "rb3",
+  "Version": 1,
+  "Name": "Rock Band 3",
+  "Id": "5ff8d486-638e-5a14-b4b1-3e7ec01e31db",
+  "Type": "Career",
+  "Tiers": [
+    {
+      "Name": "1. Warmup",
+      "Id": "7f1d2306-0062-5158-8da7-269caa09ff5c",
+      "Description": "Difficulty Tier 1 (12 songs)",
+      "Songs": [
+        {
+          "Id": "8f9837ed-8839-5fbc-a3fe-85f5255ee89b",
+          "SongId": null,
+          "SongHash": "30060867781FF0C2C2BCC9A8CDC2B300BCD197E9",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "John Lennon - Imagine"
+        },
+        {
+          "Id": "f71e4b29-b78e-5cc2-86be-6e58500fd4ef",
+          "SongId": null,
+          "SongHash": "CB67B7A5BEA5AD3E7E91F63C48A7BE3B155393A0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Smash Mouth - Walking on the Sun"
+        },
+        {
+          "Id": "73f12eb7-e34b-5300-9462-02764819a10c",
+          "SongId": null,
+          "SongHash": "A25226848D1CEE7D1E6B0658ABAD6EED67C73A94",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Muffs - Outer Space"
+        },
+        {
+          "Id": "775bb14d-cd88-5103-889c-68bf7b51e3ab",
+          "SongId": null,
+          "SongHash": "D54C1B06038E4B561C6321D56942F3C663630B77",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "WAR - Low Rider"
+        },
+        {
+          "Id": "080c544f-b842-5893-8dc3-0565b29e0852",
+          "SongId": null,
+          "SongHash": "15E19ED18E6800414DF73EA2401CB93B0BA7C75E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Joan Jett & The Blackhearts - I Love Rock N' Roll"
+        },
+        {
+          "Id": "ecc96942-47df-5a9a-99a5-82adfdda9b92",
+          "SongId": null,
+          "SongHash": "FE5CB1517057B68085C92D2E0264CD9DAE00CDF3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Cure - Just Like Heaven"
+        },
+        {
+          "Id": "9e61cac7-b49b-5f3b-b8e7-fef1737e7dce",
+          "SongId": null,
+          "SongHash": "C55A8B1B7C0245A61E24378BD4D6BE1BD1E5FB66",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Ramones - I Wanna Be Sedated"
+        },
+        {
+          "Id": "4ab729e6-ba59-5307-91a0-2565d5288c18",
+          "SongId": null,
+          "SongHash": "77DE1AB06CC21C973A05B7128953D6A9AE9FD433",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Raveonettes - Last Dance"
+        },
+        {
+          "Id": "8db309ea-f902-51bb-86a7-62edd9e1ceea",
+          "SongId": null,
+          "SongHash": "DE0CB4FD8EADF7B716F083F91350D42A537BB29C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "David Bowie - Space Oddity"
+        },
+        {
+          "Id": "dfcc1fe5-3a74-5485-a845-ffd5afa0d79a",
+          "SongId": null,
+          "SongHash": "B863762F51E7104EDCC28970E6A25BF109031F2B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Flaming Lips - Yoshimi Battles the Pink Robots Pt. 1"
+        },
+        {
+          "Id": "1bb323db-0739-5f19-98cd-2ab599dd3707",
+          "SongId": null,
+          "SongHash": "B5F567A54B92239C329D9F010BCB34197ED9B01E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The White Stripes - The Hardest Button to Button"
+        },
+        {
+          "Id": "d11d5a11-851f-5b0d-9c29-97466e88c646",
+          "SongId": null,
+          "SongHash": "0E1B656128476562BF0D0A90F80F7D3931155071",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Maná - Oye Mi Amor"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2. Apprentice",
+      "Id": "f9b81edc-4118-57da-8f33-79c96d9a6462",
+      "Description": "Difficulty Tier 2 (10 songs)",
+      "Songs": [
+        {
+          "Id": "06aa264d-3f68-5591-8564-a4ae56770162",
+          "SongId": null,
+          "SongHash": "538C3A1AE854B4C828B7880D8F19D472CD2EDD52",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Warren Zevon - Werewolves of London"
+        },
+        {
+          "Id": "4c383b6c-652c-59d4-a953-fa85f511a357",
+          "SongId": null,
+          "SongHash": "55B119D0BDB7D196C343BA672CD9E3BC967AFFCE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tom Petty and the Heartbreakers - I Need to Know"
+        },
+        {
+          "Id": "3118695c-48d1-526a-aa94-54b32ffb96e4",
+          "SongId": null,
+          "SongHash": "A53D500A4F784F0B0CF11ED3E51A42532CBBE6F3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Police - Don't Stand So Close to Me"
+        },
+        {
+          "Id": "8a1f01b3-54d8-5395-9cbb-d9e9fc41b566",
+          "SongId": null,
+          "SongHash": "B434948D0B905B1398377AD497BDADE08ECA8AE3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "HIM - Killing Loneliness"
+        },
+        {
+          "Id": "88ea6a55-b660-56bf-a0fa-11cd6d50f49c",
+          "SongId": null,
+          "SongHash": "0157D4BB57034CB4947542120408C0927F468883",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Sounds - Living in America"
+        },
+        {
+          "Id": "b33ab867-a888-5447-bfb7-4bf3906c025a",
+          "SongId": null,
+          "SongHash": "CEA1A087695B9E35E81223CB08F0080F18CC6ACE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bob Marley and the Wailers - Get Up, Stand Up"
+        },
+        {
+          "Id": "0e60abaa-c604-5902-8ed7-4095749bbde9",
+          "SongId": null,
+          "SongHash": "04DF942997BBF247C1523C3794B4D15105A67A9D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tegan and Sara - The Con"
+        },
+        {
+          "Id": "6fba3c4c-0516-5aad-b82b-1380c6af5cd8",
+          "SongId": null,
+          "SongHash": "CEFD303A921185F11EF57943D1E6C71EFC6722D7",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Roxette - The Look"
+        },
+        {
+          "Id": "10d2ef3e-03f9-53e7-9087-5a2cdda9f4be",
+          "SongId": null,
+          "SongHash": "6040D875F22E77E20AFB0515D16D7D029DC2E83B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Faith No More - MidLife Crisis"
+        },
+        {
+          "Id": "ba31e399-3d35-5f23-a0c9-f04887f96cb6",
+          "SongId": null,
+          "SongHash": "7A12E5D9DC332D31D22CBD0CECDB0B7B74359EC2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metric - Combat Baby"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 8,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3. Solid",
+      "Id": "93e5f223-3b27-5e63-87c3-45667f10dc19",
+      "Description": "Difficulty Tier 3 (13 songs)",
+      "Songs": [
+        {
+          "Id": "2abfc19a-fc70-535d-8142-ad1e6042776d",
+          "SongId": null,
+          "SongHash": "DFF2CCE6C0C2EFD135D995ABF951BC69BDD2A819",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Huey Lewis and the News - The Power of Love"
+        },
+        {
+          "Id": "a2966488-0a89-5a42-af92-252b61747d74",
+          "SongId": null,
+          "SongHash": "360770A548830900D4589F7D466C1A4A74C17863",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Dire Straits - Walk of Life"
+        },
+        {
+          "Id": "1699dd4e-335d-5d1d-afcc-715abbb7efab",
+          "SongId": null,
+          "SongHash": "C728A0ABACF0C3CBD5403B278F6C8BE92FC2499D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Swingin' Utters - This Bastard's Life"
+        },
+        {
+          "Id": "7e19fd77-a3c9-5690-b677-7813c1bebd53",
+          "SongId": null,
+          "SongHash": "7D7862034F05E48270EB98A309A7EE83C255B731",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Big Country - In a Big Country"
+        },
+        {
+          "Id": "59020f56-50ca-5c7e-99e3-6ebb0a4318ed",
+          "SongId": null,
+          "SongHash": "65B150D8499D5B26A82D1C63DFC37DE744A3301D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Vines - Get Free"
+        },
+        {
+          "Id": "f5728f24-7387-51c8-a635-990db28393d7",
+          "SongId": null,
+          "SongHash": "F9954A74B4D273879B39A850F76E9BFBC0CF5F14",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Stone Temple Pilots - Plush"
+        },
+        {
+          "Id": "378c9c95-297a-5769-a0cb-c81de8107900",
+          "SongId": null,
+          "SongHash": "D4FCF401F2D9846BE5DA0963708F7ADF1BFEFA62",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Def Leppard - Foolin'"
+        },
+        {
+          "Id": "45a5b4bf-59d4-5cb9-bca4-6b3cdc3845f4",
+          "SongId": null,
+          "SongHash": "03AA8985CC8D447D5CCF4D73EEA6F7E9A432FC15",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Devo - Whip It"
+        },
+        {
+          "Id": "76693e61-9e62-50d1-a314-996ccbc6536f",
+          "SongId": null,
+          "SongHash": "F029A9E61561E1327D8FFDD067E4613B058A5FE6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "INXS - Need You Tonight"
+        },
+        {
+          "Id": "bb6336e1-a72b-599e-9fc9-383cd90d2da4",
+          "SongId": null,
+          "SongHash": "2A641AD68A9DE0BD11A62432DB64E5538171DA19",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Blondie - Heart of Glass"
+        },
+        {
+          "Id": "ba2b33cf-ae65-5fa0-b223-50434af6233c",
+          "SongId": null,
+          "SongHash": "81CFE6E009A90A23E2B131EDA74E4622CDB1C6E1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Dover - King George"
+        },
+        {
+          "Id": "cebfc733-5e2a-50fd-b4c2-459d4134ed7e",
+          "SongId": null,
+          "SongHash": "8AF9BB2ECBFFB18F1B2D3A7E1E00EBBC6A5BD7EE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tears for Fears - Everybody Wants to Rule the World"
+        },
+        {
+          "Id": "9b6fffc7-3973-576a-991d-9ef39ba4e04a",
+          "SongId": null,
+          "SongHash": "6DBB3A7BB1E1561B709455865290C29269FFA2F9",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Who - I Can See for Miles"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 15,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4. Moderate",
+      "Id": "08e523fc-4f59-54b8-9f8b-82a1dc792a40",
+      "Description": "Difficulty Tier 4 (12 songs)",
+      "Songs": [
+        {
+          "Id": "7a997807-faa8-5c89-8c04-125eeb561d6e",
+          "SongId": null,
+          "SongHash": "94D2CA6F1E18990778037A5330530B063E6D5EC5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The J. Geils Band - Centerfold"
+        },
+        {
+          "Id": "843dc8ac-547d-51eb-9100-26c9dc9a8157",
+          "SongId": null,
+          "SongHash": "7B87F8E36FEA74A8336738BB1B949A80963154BC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Smiths - Stop Me if You Think You've Heard This One Before"
+        },
+        {
+          "Id": "7082f235-3bab-5174-a9fb-7a039087de32",
+          "SongId": null,
+          "SongHash": "BC008431A225F4D272F6FE03B0EF382B1BE8D694",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Beach Boys - Good Vibrations (Live)"
+        },
+        {
+          "Id": "37c9724d-3eaf-512a-b71f-465077f1d2a7",
+          "SongId": null,
+          "SongHash": "78EB4A33627CBAD89B3E78EB946C57A801FCDA42",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Whitesnake - Here I Go Again"
+        },
+        {
+          "Id": "4363119c-16a6-52ce-815b-7edcd4ad1e49",
+          "SongId": null,
+          "SongHash": "46B8E9B5C7CE3EC11902929A4A83D18546506F17",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rilo Kiley - Portions for Foxes"
+        },
+        {
+          "Id": "d3272266-d39e-5497-bdde-a6f9a5e41025",
+          "SongId": null,
+          "SongHash": "1B960E29F87CDE25CB06E33ACB466B3B3F64DC04",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Amy Winehouse - Rehab"
+        },
+        {
+          "Id": "2596c704-5d80-5c49-b062-485a794a5b9c",
+          "SongId": null,
+          "SongHash": "6FC754031D30A3D2590C052276E00959C50071E6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Ida Maria - Oh My God"
+        },
+        {
+          "Id": "3d37ab3c-50c8-5fa7-9a8e-5c726806de2e",
+          "SongId": null,
+          "SongHash": "FE154313DBC206C5B4028FBAD19938A60448D9DE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Riverboat Gamblers - Don't Bury Me__ I'm Still Not Dead"
+        },
+        {
+          "Id": "d0315f50-a155-5846-a7af-aed92f897a27",
+          "SongId": null,
+          "SongHash": "88CDC13E5E51D4117B0EE9D4F39B276FFDA3311E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Steve Miller Band - Fly Like an Eagle"
+        },
+        {
+          "Id": "258da467-d9dc-55c2-9767-7de91d7ee240",
+          "SongId": null,
+          "SongHash": "D47A93B0A34D369693EA976ED76B79AEE820EC6E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Marilyn Manson - The Beautiful People"
+        },
+        {
+          "Id": "f017ac8a-ef4c-560e-acee-8c94a5ef0a94",
+          "SongId": null,
+          "SongHash": "C7BC8C41D34BE74468B7DC45A965DC9311667E5D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Echo & The Bunnymen - The Killing Moon"
+        },
+        {
+          "Id": "965ca435-0659-5148-b551-de9da41824c8",
+          "SongId": null,
+          "SongHash": "81937822C35F8CD49E5AF48A4FF6FB40818E9B17",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The B-52's - Rock Lobster"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 24,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5. Challenging",
+      "Id": "f0d2eb61-a70b-50af-bd82-8c54e205b734",
+      "Description": "Difficulty Tier 5 (12 songs)",
+      "Songs": [
+        {
+          "Id": "6d9a1e53-0490-5300-93ea-2b7b77aa0e39",
+          "SongId": null,
+          "SongHash": "29A7A4238498BBAB10B80D818571FDD01AB37584",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Filter - Hey Man Nice Shot"
+        },
+        {
+          "Id": "24210d3b-5fe1-5b5f-a68a-f090b5b5b713",
+          "SongId": null,
+          "SongHash": "596E9194B7BF0C9DF320D87A97F90DF848141AB8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Night Ranger - Sister Christian"
+        },
+        {
+          "Id": "78c5d538-c6c4-5a80-b991-85b0924e113d",
+          "SongId": null,
+          "SongHash": "1BA654ADD6B57A38AD97B2644906C266A9E8F317",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "T. Rex - 20th Century Boy"
+        },
+        {
+          "Id": "aaf762e2-63ef-5db8-80a8-a5992b8aa28a",
+          "SongId": null,
+          "SongHash": "E40FDE0C508B8C27444D450D578EEC48B0FA8DEF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Foreigner - Cold as Ice"
+        },
+        {
+          "Id": "b783e13e-501c-5ecc-b1a0-9961bc0ca262",
+          "SongId": null,
+          "SongHash": "D4EFD00ED90263846D792276A8831216081F437E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Poni Hoax - Antibodies"
+        },
+        {
+          "Id": "04e42a64-cc71-5783-bd11-c9bc43a18c9c",
+          "SongId": null,
+          "SongHash": "D2704F01DE18AB4FDC4EA9B85E2C3B11730B78C7",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Doobie Brothers - China Grove"
+        },
+        {
+          "Id": "abdad251-7f64-55f5-9509-73226ea6170d",
+          "SongId": null,
+          "SongHash": "8EDCF84D6F41884AF982E12DB713524783B204A4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Pretty Girls Make Graves - Something Bigger, Something Brighter"
+        },
+        {
+          "Id": "f24e898d-e3c3-5d18-a9a5-53b483726d80",
+          "SongId": null,
+          "SongHash": "4D81BF948D8D7903CA98BB8B276C9CF5A6F95E1A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Juanes - Me Enamora"
+        },
+        {
+          "Id": "d1aea0e1-fc50-52e3-8da6-1fdfa566e606",
+          "SongId": null,
+          "SongHash": "E8B33EC5AABF083655A0F34442A06508302B885C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rammstein - Du Hast"
+        },
+        {
+          "Id": "d02aaeb9-8f9d-576d-bf2e-081e687632c2",
+          "SongId": null,
+          "SongHash": "1D3786EFCBAFA9AA002C5BBC148021B5047981AC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Doors - Break on Through (To the Other Side)"
+        },
+        {
+          "Id": "7aab9974-8fd6-5e0b-b594-4a009ab13baa",
+          "SongId": null,
+          "SongHash": "B750E9C9FDC62536CD5F781BE124DEA04DB679C1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Spacehog - In the Meantime"
+        },
+        {
+          "Id": "d532b953-779c-589d-99db-929394a4b77f",
+          "SongId": null,
+          "SongHash": "26D6DDB9A9529488C7A69EE5B5E124CBAD45C6ED",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Bronx - False Alarm"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 32,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6. Nightmare",
+      "Id": "17d35aee-e3f4-515c-9a07-9e9661b28afa",
+      "Description": "Difficulty Tier 6 (12 songs)",
+      "Songs": [
+        {
+          "Id": "690675cf-7b5b-5efc-819c-7dd0daf56f77",
+          "SongId": null,
+          "SongHash": "27B298A5567077D47D7FD1FF4F718EBF3B9AFD91",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Elton John - Saturday Night's Alright for Fighting"
+        },
+        {
+          "Id": "9ea0b878-d0e2-5209-b533-8c070b355e11",
+          "SongId": null,
+          "SongHash": "07128D2084E054CDF16076128F0EFBAA6777D8C3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "James Brown - I Got You (I Feel Good)"
+        },
+        {
+          "Id": "c760020c-8c70-57a6-8bf6-beca048d203e",
+          "SongId": null,
+          "SongHash": "967F1215CA606AAEDAE713A0EBDF7FBED9ECB6B0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Phoenix - Lasso"
+        },
+        {
+          "Id": "424d7f73-7fd1-5b3f-9d7c-2f5c4fa1ae20",
+          "SongId": null,
+          "SongHash": "B3153D5F59141DE503E9796B66307181440D9BB1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Jimi Hendrix Experience - Crosstown Traffic"
+        },
+        {
+          "Id": "ca4f4fed-e013-52c2-adac-d3fc10df82b8",
+          "SongId": null,
+          "SongHash": "D45215B42077500480CEAE5A172A87C03C5A592F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Paramore - Misery Business"
+        },
+        {
+          "Id": "8267cbea-e8d1-5f1e-8bad-9e7a4f273feb",
+          "SongId": null,
+          "SongHash": "0A93EA0ED6FE57E8461C68AA7CA6D1EC436F1C6F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tokio Hotel - Humanoid"
+        },
+        {
+          "Id": "fe4e0719-e57b-590a-8c2a-311a6f12528a",
+          "SongId": null,
+          "SongHash": "0A8C678946A75E64E15ECABCCAD1009A964E2837",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "At the Drive-In - One Armed Scissor"
+        },
+        {
+          "Id": "61ef63d7-037b-5f28-bd91-8b633061880a",
+          "SongId": null,
+          "SongHash": "440B8EFEEED32AEB6596B8E35BE01CF02F5D7AB0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Them Crooked Vultures - Dead End Friends"
+        },
+        {
+          "Id": "c4c77957-3ca4-5363-9c88-4225918ba7b6",
+          "SongId": null,
+          "SongHash": "3C9B64624D58C6E5D95096BBFBCFC2305A4B4B94",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Jane's Addiction - Been Caught Stealing"
+        },
+        {
+          "Id": "e2812b3b-0c8b-5e5d-b25c-00d76f7b9492",
+          "SongId": null,
+          "SongHash": "ADF90DD17AE153DEA62DC614B3BE41805BE37999",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Slipknot - Before I Forget (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "3cc6daa8-e528-5f05-8e9f-ad53b2d1f8d7",
+          "SongId": null,
+          "SongHash": "FC0EFDD6D2BBBC6D9E69778D0E05883C431073FC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Primus - Jerry Was a Race Car Driver (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "4443eeeb-a1c1-58fc-a46d-3bf2437c839d",
+          "SongId": null,
+          "SongHash": "1A0EC31EE2FE7E41A1A30A358EBA96FFED0B7A32",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Hypernova - Viva la Resistance"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 40,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "7. Impossible",
+      "Id": "b66c5e35-0547-5f2c-83c3-3b8eb63e395e",
+      "Description": "Difficulty Tier 7 (12 songs)",
+      "Songs": [
+        {
+          "Id": "5c4d91f5-9b88-56c4-b652-10f1322b588d",
+          "SongId": null,
+          "SongHash": "71AD2E670AF059161A333E8685F550BA468C9C8D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Dio - Rainbow in the Dark"
+        },
+        {
+          "Id": "673ce7cf-b063-59ef-b61a-1804e3d8cef7",
+          "SongId": null,
+          "SongHash": "FB698DB17591B05F11A7677198D2B603A62957B3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Queen - Bohemian Rhapsody"
+        },
+        {
+          "Id": "0b2ddcbb-96ca-5d28-bfef-72e498cc1e66",
+          "SongId": null,
+          "SongHash": "667ED89C214A5D06E763870AD6D8B720671848FC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Lynyrd Skynyrd - Free Bird"
+        },
+        {
+          "Id": "6559dcd6-9324-5b5d-97ae-3edee5bfbfc7",
+          "SongId": null,
+          "SongHash": "2DA4CC86D0B9C2D4E8CFA63E1E79A7924E651650",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Deep Purple - Smoke on the Water"
+        },
+        {
+          "Id": "6ccc034a-3b89-50e0-b602-fbd7aff48a06",
+          "SongId": null,
+          "SongHash": "0264FA40C6167F92FC1EDCB4248823DDF7466B52",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Avenged Sevenfold - Beast and the Harlot (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "2c89518f-4f7a-5860-9e82-87b617f232ce",
+          "SongId": null,
+          "SongHash": "7581E535AC0155A2A3F137B0C6392F4B3FA6C84E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Queens of the Stone Age - No One Knows"
+        },
+        {
+          "Id": "889f82a2-a93a-5bc3-89df-e5e398b83486",
+          "SongId": null,
+          "SongHash": "7A46AD33F757BD4241D491A59796DEA6323D90AC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Anthrax - Caught in a Mosh (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "32454d25-e7fb-563a-9a06-ef2d690ddf20",
+          "SongId": null,
+          "SongHash": "16DE144D89B53AE8054786686D1918613D7710CF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Chicago - 25 or 6 to 4"
+        },
+        {
+          "Id": "cc85c980-762e-5c20-8156-57c7a1d8631d",
+          "SongId": null,
+          "SongHash": "1B4D445886507F84426D8B4F93E34D8876D833F2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Golden Earring - Radar Love"
+        },
+        {
+          "Id": "a0f191bb-d4cb-55f5-b1c0-07f02a48ea5f",
+          "SongId": null,
+          "SongHash": "5DBF1B359067EA365547B3080039C308FD934B1F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Ozzy Osbourne - Crazy Train"
+        },
+        {
+          "Id": "8476c22a-8b1b-58e4-b6a9-204ce9c9a5b0",
+          "SongId": null,
+          "SongHash": "1108CEC16BD76B95597E17965A9B58F8A92A90D4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Phish - Llama"
+        },
+        {
+          "Id": "e4723fba-9fd7-5de2-9223-0704b437ac53",
+          "SongId": null,
+          "SongHash": "F113C31B39AA4C113785CCA4B6B9D1435771D818",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Yes - Roundabout"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 48,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    }
+  ]
+}

@@ -1,0 +1,894 @@
+{
+  "Title": "Rock Band 2",
+  "Description": "All 84 Rock Band 2 songs progressing from Warmup through Impossible.",
+  "BackgroundImageName": null,
+  "Source": "rb2",
+  "Version": 1,
+  "Name": "Rock Band 2",
+  "Id": "19243451-589b-5d2b-9feb-d8002f998b60",
+  "Type": "Career",
+  "Tiers": [
+    {
+      "Name": "1. Warmup",
+      "Id": "223ea41e-b52f-56ea-96f4-71a84b0411ec",
+      "Description": "Difficulty Tier 1 (12 songs)",
+      "Songs": [
+        {
+          "Id": "3310bb9c-0923-5baf-b81e-77be08f87f81",
+          "SongId": null,
+          "SongHash": "0E4D114085B7773E56701FB060B030CA8207B9F6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Duran Duran - Hungry Like the Wolf"
+        },
+        {
+          "Id": "eb4010db-f12f-5b85-81bd-3fb95e56d5da",
+          "SongId": null,
+          "SongHash": "08D4DFE7AEC96276F19820CD00CC7C4E2B8DFB2C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Lit - My Own Worst Enemy"
+        },
+        {
+          "Id": "2797780c-74ec-5314-9984-37c981fb0046",
+          "SongId": null,
+          "SongHash": "B7612F25495556F9581E02C6EEEB81235E16CB3C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Survivor - Eye of the Tiger"
+        },
+        {
+          "Id": "02c14599-39c6-58d5-a88d-dcc3b8ce6104",
+          "SongId": null,
+          "SongHash": "FAA4949B5D87B8FC0DFF557E6664C9FEC7E180C4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bikini Kill - Rebel Girl"
+        },
+        {
+          "Id": "223e33ee-733c-5a6e-8cd2-48895660d3b3",
+          "SongId": null,
+          "SongHash": "2DFBADE71F2C3D7FEAAAEB87286251F6B617AAF6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Panic! At the Disco - Nine in the Afternoon"
+        },
+        {
+          "Id": "dc7eee9f-41e0-5e3d-a9ac-bad678d620f2",
+          "SongId": null,
+          "SongHash": "CDE1534706833B3871C72C605C82307EF4964C0D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Social Distortion - I Was Wrong"
+        },
+        {
+          "Id": "5e2e2a05-e5b7-5989-9c25-3f54c4ca40a8",
+          "SongId": null,
+          "SongHash": "90EDFB242EDA810DEA434FF4E62228A7407E1B4D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "L7 - Pretend We're Dead"
+        },
+        {
+          "Id": "b32367d7-7261-5130-8bf1-f0d24d987cec",
+          "SongId": null,
+          "SongHash": "48701CDF2BC81CDDDE38501704F6E479A3F3A9AE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Modest Mouse - Float On"
+        },
+        {
+          "Id": "0bf1d96f-cf07-55e5-97e9-3b1e8248ee19",
+          "SongId": null,
+          "SongHash": "8BDCE52D56DC856071854E83B9F693EBDDA620F4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Beastie Boys - So What'cha Want"
+        },
+        {
+          "Id": "b330ee7e-1938-548f-9239-3bc31cd932e4",
+          "SongId": null,
+          "SongHash": "8A14C9E86CE182CA7A1DE550D84C5FAF1AEE9634",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Nirvana - Drain You"
+        },
+        {
+          "Id": "d5d6a32d-73aa-5b93-937f-4d44dc7e89c0",
+          "SongId": null,
+          "SongHash": "5D7B6A0E8CC3E40572F8FDAAFA58D98DF3874668",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Beck - E-Pro"
+        },
+        {
+          "Id": "14f68bac-10fd-55b2-a354-fff374fb5208",
+          "SongId": null,
+          "SongHash": "A13F5E60CA31EA43ABAAA05BBA9CB17A57652EC1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Interpol - PDA"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2. Apprentice",
+      "Id": "9d3d8f7a-9b3f-524b-8af4-05e2d8c0ab5a",
+      "Description": "Difficulty Tier 2 (11 songs)",
+      "Songs": [
+        {
+          "Id": "60d79587-b430-5685-a732-59a0ad56b71d",
+          "SongId": null,
+          "SongHash": "87BF7CB9A92F7E74E41474481347FC8B71A8E6E8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Donnas - New Kid in School"
+        },
+        {
+          "Id": "b9820635-2ca2-5f74-9263-ba530ac90c18",
+          "SongId": null,
+          "SongHash": "BF29F956C44959A8EBC357D3C67EE4D1ED1D82F9",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Squeeze - Cool for Cats"
+        },
+        {
+          "Id": "110a90af-58b4-5720-9b5d-a3d6f9b7505a",
+          "SongId": null,
+          "SongHash": "99C4C11C2D3736249D328A10AA5862C08DA4B32E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Cheap Trick - Hello There"
+        },
+        {
+          "Id": "ab057c59-5568-5940-952c-44ab35a65570",
+          "SongId": null,
+          "SongHash": "BB6D2F4821366D8868842983A4FC7D6084BE87E1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Alice in Chains - Man in the Box"
+        },
+        {
+          "Id": "074c69b6-92f6-5df2-84f8-19744dc093d8",
+          "SongId": null,
+          "SongHash": "7BF24676F3056D10D2BA3C548E501AC6AC965A13",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Paramore - That's What You Get"
+        },
+        {
+          "Id": "27f8a189-6036-57c7-9b4e-ed04ffd891a2",
+          "SongId": null,
+          "SongHash": "68B4EA4A76AAA8C4C17677047500A4C203D37989",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Norman Greenbaum - Spirit in the Sky"
+        },
+        {
+          "Id": "f0670a36-45f1-5899-977b-2d3b47767149",
+          "SongId": null,
+          "SongHash": "5CA826CD17AECFB054F5E61C172C39A627D1A42C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Go-Go's - We Got the Beat"
+        },
+        {
+          "Id": "deb8d16b-2bb8-5f30-8908-4500453cfd43",
+          "SongId": null,
+          "SongHash": "028A7F3BF9BA945CD49975FC23C6FAED1C779A92",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Smashing Pumpkins - Today"
+        },
+        {
+          "Id": "b5bc33d7-c0ad-5df4-93fe-26277e4bdd08",
+          "SongId": null,
+          "SongHash": "7C5F2F42DF3D6A8C310A28F4E9CF20D7DE8EAC27",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Dinosaur Jr. - Feel the Pain"
+        },
+        {
+          "Id": "f2953b8e-304d-52d8-b62b-0560fc0869ff",
+          "SongId": null,
+          "SongHash": "35C91158EB75AC0117B37F26A2E432EF312F225F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Elvis Costello - Pump It Up"
+        },
+        {
+          "Id": "dfcb6501-76f4-5115-a2a4-c60d0dd3d5bd",
+          "SongId": null,
+          "SongHash": "39E13208FB19ACCD0F639CFAF0A7577E3CB5C97D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Linkin Park - One Step Closer"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 8,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3. Solid",
+      "Id": "e0be682f-acd8-563c-bc25-be04454643f1",
+      "Description": "Difficulty Tier 3 (6 songs)",
+      "Songs": [
+        {
+          "Id": "f0ac2ccf-833b-5fe0-b2a6-40ea0a1c9c5a",
+          "SongId": null,
+          "SongHash": "E7E0F0559F215A010942AB08C7A3B4ABCF89C924",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Talking Heads - Psycho Killer"
+        },
+        {
+          "Id": "0018a0e0-2c9b-5475-b3d3-f1925353e700",
+          "SongId": null,
+          "SongHash": "DA71B5F628A3F7C0748A1D34C0DFAFFF6F133AA5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Billy Idol - White Wedding (Part 1)"
+        },
+        {
+          "Id": "5aef11ec-9566-5d19-ab8c-97538bdeb5ba",
+          "SongId": null,
+          "SongHash": "3D8C048F21A651F405E66DFF5D465CDD693F9C53",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Speck - Conventional Lover"
+        },
+        {
+          "Id": "21738bda-3190-5abe-a3e7-329cb98aeae7",
+          "SongId": null,
+          "SongHash": "61D8571869A0C60BE3AC057CE0313789913E5156",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Lush - De-luxe"
+        },
+        {
+          "Id": "302a0aeb-2d34-5d47-87a8-ee1de423e0fa",
+          "SongId": null,
+          "SongHash": "212219F3DB5C63827B76D8FB471286B37A526346",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Libyans - Welcome to the Neighborhood"
+        },
+        {
+          "Id": "9469cdc4-fb22-55e0-b667-136c19601285",
+          "SongId": null,
+          "SongHash": "87B97D849F9EF958AF47FD0BF586347030BD3288",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Presidents of the United States of America - Lump"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 16,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4. Moderate",
+      "Id": "0ce51cae-a051-5861-9cb8-a22d77708905",
+      "Description": "Difficulty Tier 4 (5 songs)",
+      "Songs": [
+        {
+          "Id": "6c03d7b4-9235-5456-b8dc-6fb6f049e1bb",
+          "SongId": null,
+          "SongHash": "B78378CA6E77874DA6367B8D20EB05D9E7BA58AF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Red Hot Chili Peppers - Give it Away"
+        },
+        {
+          "Id": "a6329145-587c-5f68-860e-5887071398a5",
+          "SongId": null,
+          "SongHash": "685B58FE61C55049FA63FF8D04BD687E2D292667",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bad Company - Shooting Star"
+        },
+        {
+          "Id": "025c86b0-5920-51bf-9809-0c5fb7aa2aa1",
+          "SongId": null,
+          "SongHash": "0608A66BA35D071C58D59FFA8BE5C8444D6F9820",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bon Jovi - Livin' on a Prayer"
+        },
+        {
+          "Id": "327bd4ff-458a-5984-9c0d-7ad9860e64a2",
+          "SongId": null,
+          "SongHash": "04EF80BF9F5FEC928746030799C5B92BC41671FF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Guess Who - American Woman"
+        },
+        {
+          "Id": "31d1446b-ed7a-59be-898d-5713d24c9d89",
+          "SongId": null,
+          "SongHash": "03CFA86B5029A2C2FCE465A0427DFA4998C524DF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Jimmy Eat World - The Middle"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 20,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5. Challenging",
+      "Id": "98f80b77-e25b-58aa-b2e8-fab51abb43a7",
+      "Description": "Difficulty Tier 5 (6 songs)",
+      "Songs": [
+        {
+          "Id": "d2885c4c-c367-555a-92e6-bc828b120bf5",
+          "SongId": null,
+          "SongHash": "50C34905A6E212A98DF9AFA941730085300122A4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Fleetwood Mac - Go Your Own Way"
+        },
+        {
+          "Id": "cde2a9b0-d395-556b-b11c-931a7abefd1e",
+          "SongId": null,
+          "SongHash": "7E948D075124AF9BC2B80E8B986397BDEAC365E5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Blondie - One Way or Another"
+        },
+        {
+          "Id": "226c8683-1bae-5b90-803c-a05b6a763063",
+          "SongId": null,
+          "SongHash": "425D34A08EA445A668D76C7B0D321E927D0266DD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Silversun Pickups - Lazy Eye"
+        },
+        {
+          "Id": "ad540eac-93c2-5549-9eb5-38081aa3767d",
+          "SongId": null,
+          "SongHash": "2575E168C8398D900ABEA25BA84FAD45A2490C21",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Main Drag - A Jagged Gorgeous Winter"
+        },
+        {
+          "Id": "b2a69a2d-743d-5688-a1c5-46b522e55eec",
+          "SongId": null,
+          "SongHash": "F489195F04394ECEA1E4B062F06DE037FD49170F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "AFI - Girl's Not Grey"
+        },
+        {
+          "Id": "f4503d0a-0835-52ec-961b-2343b30368b2",
+          "SongId": null,
+          "SongHash": "7B92B0F5821077D10FEFB1236984D299C43CB7C4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Muffs - Kids in America"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 24,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6. Nightmare",
+      "Id": "b3b18b64-6b53-52db-a27a-665bd765bf7e",
+      "Description": "Difficulty Tier 6 (11 songs)",
+      "Songs": [
+        {
+          "Id": "96be0471-bea7-5012-8b5a-ae60a3083516",
+          "SongId": null,
+          "SongHash": "B5C5F1F5035FD3DAACA0FA827369C4998C251219",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bob Dylan - Tangled Up in Blue"
+        },
+        {
+          "Id": "eb3bd768-370b-54c0-8fa5-04430fe3d03b",
+          "SongId": null,
+          "SongHash": "B760F5B7220E19D6AAF2771A0C262C2282021E63",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Mighty Mighty Bosstones - Where'd You Go"
+        },
+        {
+          "Id": "ec05bbf9-9b22-5149-aace-86fd3b01605d",
+          "SongId": null,
+          "SongHash": "BA6DA92C7CC17EBA421EC4DC0DD508CEB58AA7D9",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Steve Miller Band - Rock'n Me"
+        },
+        {
+          "Id": "33631aa1-b5b1-5d6c-a78e-03799914da68",
+          "SongId": null,
+          "SongHash": "91551AF8CD5BD52FD87CB621B5ED2CFF79A3FEBF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Alanis Morissette - You Oughta Know"
+        },
+        {
+          "Id": "5d80745f-1e82-5030-81a5-7cb028ff2ac9",
+          "SongId": null,
+          "SongHash": "5EFCDA401C0BD3CD8DD96D76A7E8D27EAAC59EA3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Offspring - Come Out and Play (Keep 'Em Separated)"
+        },
+        {
+          "Id": "1cda5813-cbaa-5801-a4aa-3d0348d0597a",
+          "SongId": null,
+          "SongHash": "97D7E19E1936AC7588B5A0D1FE5DB8C0162934DF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Ratt - Round and Round"
+        },
+        {
+          "Id": "1d4a01b7-1e70-5b2e-b99a-5905f9daaf8b",
+          "SongId": null,
+          "SongHash": "1639483EF4FA1DA1E6A35333C8D41124189A9997",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Jane's Addiction - Mountain Song"
+        },
+        {
+          "Id": "1f575f85-8a6c-5668-a528-ba77f0ee55d9",
+          "SongId": null,
+          "SongHash": "A6276ABFE339D8C08BD18B6E9F30F94BB4B2BFCF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Pearl Jam - Alive"
+        },
+        {
+          "Id": "db312676-bbd3-5230-89c6-5191384c5a5d",
+          "SongId": null,
+          "SongHash": "4BFACFEAB2F0057685A1FDDE2FFC323F612F3FAE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Replacements - Alex Chilton"
+        },
+        {
+          "Id": "2efff84a-6a24-52a9-9112-cffe6696efcb",
+          "SongId": null,
+          "SongHash": "4DDB5ED5721F65EBB635FA336935119206675A0D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Grateful Dead - Alabama Getaway"
+        },
+        {
+          "Id": "4bc92d75-0b9d-5c40-aa8c-878823352d43",
+          "SongId": null,
+          "SongHash": "0690FB50F1530230A7F1F73E2A09DF63DA6FC9B0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rage Against the Machine - Testify"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 28,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "7. Impossible",
+      "Id": "117aa24a-24a2-52de-9bfb-38f5f0d7181e",
+      "Description": "Difficulty Tier 7 (33 songs)",
+      "Songs": [
+        {
+          "Id": "d49bbf65-f49a-5336-bc33-3a1a69befc55",
+          "SongId": null,
+          "SongHash": "62289318D9FC2C0C0A798B5D6F4A4FA30858BC6F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "ACDC - Let There Be Rock"
+        },
+        {
+          "Id": "b72971b7-9ae9-5ccc-8fa8-93b890b73bf1",
+          "SongId": null,
+          "SongHash": "5FC70024D82FE70C770647A7486BB7CA98344C83",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Kansas - Carry on Wayward Son"
+        },
+        {
+          "Id": "e1169d1e-8eff-52c6-8f68-c14e14458e3a",
+          "SongId": null,
+          "SongHash": "E12A45AE200D5750619E2E999B814B9E2F4F3DC0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Guns N' Roses - Shackler's Revenge"
+        },
+        {
+          "Id": "1476018d-f221-56e3-b21f-b0b306356bc3",
+          "SongId": null,
+          "SongHash": "46F759555EE4D3A85FA42317E580937B99352B98",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Lacuna Coil - Our Truth"
+        },
+        {
+          "Id": "b57475f2-cca0-5530-9a4b-7f1bc778bc3e",
+          "SongId": null,
+          "SongHash": "C74E8C17B9D78B2281A5C4BF013B2E234F2CC945",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Disturbed - Down with the Sickness"
+        },
+        {
+          "Id": "4aa6d857-92fb-5049-bc07-35edda6d8715",
+          "SongId": null,
+          "SongHash": "4945FA13CE4CF85D1C1F673EF9311DFAA6D64338",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Sterns - Supreme Girl"
+        },
+        {
+          "Id": "dc42517b-733a-5d80-aa50-c472834b0eac",
+          "SongId": null,
+          "SongHash": "015EFDE02D5934CD63FDE580679EEA150460E7B1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bang Camaro - Night Lies"
+        },
+        {
+          "Id": "f25a0ec9-6074-5b7f-a493-05f200f4735a",
+          "SongId": null,
+          "SongHash": "87BE3D849085FF261C732C5E7A931127C031801B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Devo - Uncontrollable Urge"
+        },
+        {
+          "Id": "31e35ee6-3846-5128-90ec-f47ed6d0a1aa",
+          "SongId": null,
+          "SongHash": "1886257A77019F17232DD8D2D15F1B0ACB018182",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Journey - Any Way You Want It"
+        },
+        {
+          "Id": "f7cfd6a9-9f2c-5c73-b3ae-e0922123e899",
+          "SongId": null,
+          "SongHash": "1F11AB67F3923F4BAF8E0B9AB9C21B5D1AEE124F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "System of a Down - Chop Suey"
+        },
+        {
+          "Id": "6f210878-391b-50f4-9b11-16ef433f1650",
+          "SongId": null,
+          "SongHash": "E9AC4D07D95FAB3D044E78B8747E4E9C5FA9B8E9",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Joan Jett - Bad Reputation"
+        },
+        {
+          "Id": "55b61e09-1415-5983-8251-b507305d5cd8",
+          "SongId": null,
+          "SongHash": "D51C0055EED4792D8AA8F8A66C0BE533BE22F75C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Jethro Tull - Aqualung"
+        },
+        {
+          "Id": "8d285fe0-311a-5c5b-b2ee-54d702ac4efb",
+          "SongId": null,
+          "SongHash": "E20DAADC1E60AAECE952185CDD129202A8BE742C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "That Handsome Devil - Rob the Prez-O-Dent"
+        },
+        {
+          "Id": "317e7257-3e31-5bd3-a2c7-1bd769868ce6",
+          "SongId": null,
+          "SongHash": "C934E83F518AF1D6FC78C4F5E7643FF50D2AE272",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Who - Pinball Wizard"
+        },
+        {
+          "Id": "2b1407d4-fbfd-5931-918a-d06ee3f7be2a",
+          "SongId": null,
+          "SongHash": "E0BC30A8A275FCC360C16AE24485F1C5348ABE66",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Avenged Sevenfold - Almost Easy (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "90fd781f-31cd-590d-8b75-4a01ce272ca5",
+          "SongId": null,
+          "SongHash": "29889D7C42CEB6DC90F72E18AAD401630AA0D6F7",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Sonic Youth - Teen Age Riot"
+        },
+        {
+          "Id": "826ef8d3-840a-5792-ba2f-53402b8bcef5",
+          "SongId": null,
+          "SongHash": "8285842BECE17EA14929192A00B021BAE036B390",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Soundgarden - Spoonman"
+        },
+        {
+          "Id": "4a8da60a-6e60-5884-95fe-d6c2fd1197fd",
+          "SongId": null,
+          "SongHash": "DD9FD38B1881B5A294D14E39FBFCF8A82B7C6804",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Anarchy Club - Get Clean (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "3d70f573-8a59-5d96-a8b5-4bba2a96740e",
+          "SongId": null,
+          "SongHash": "E737B453E3D12D93D9237A87C9DFF8CC9A593C30",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Mastodon - Colony of Birchmen (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "76d3f13f-9fb1-5993-9544-7643f9564745",
+          "SongId": null,
+          "SongHash": "ECF7F194AF6D8AF123CAC771748F25FD1414D443",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Steely Dan - Bodhisattva"
+        },
+        {
+          "Id": "540e8a73-a01c-5090-bb4c-34630f50b9eb",
+          "SongId": null,
+          "SongHash": "FD0ABAD862471B7BC5F07B36448E6C0BB7BDFA01",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tenacious D - Master Exploder (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "8361379a-be6e-5973-b69b-56dda38daf9a",
+          "SongId": null,
+          "SongHash": "773D155E240967360279D8B3A0C053169AA44888",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Testament - Souls of Black (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "53dc9d70-f3fb-52ca-a1d7-755edec3eac1",
+          "SongId": null,
+          "SongHash": "2683B937241E30379AEC804E139BCEF925D56A7F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Allman Brothers Band - Ramblin' Man"
+        },
+        {
+          "Id": "328579c5-bddb-564a-8fa2-a7bf0f001df0",
+          "SongId": null,
+          "SongHash": "F32D6F0AA3627980D0713D6BBF60487C35E71B2B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Foo Fighters - Everlong"
+        },
+        {
+          "Id": "b96ee88d-d4ef-5c36-8e9e-a2acfdbc8aec",
+          "SongId": null,
+          "SongHash": "D193ED1AEB99FC3C8AFF748350F9BCF7F29B6CC0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rise Against - Give it All"
+        },
+        {
+          "Id": "74415656-a64c-5d11-8f68-abae80f54d70",
+          "SongId": null,
+          "SongHash": "A02E61A4E007041BCA2B5FB6AEC9B4B9FD0F37E6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Motörhead - Ace of Spades '08"
+        },
+        {
+          "Id": "0bbca5a1-6076-54d5-ba8b-b65adf1b9fea",
+          "SongId": null,
+          "SongHash": "6CD4F6E5217BE2156EB1AE72FFCE62E7560F752C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rush - The Trees (Vault Edition)"
+        },
+        {
+          "Id": "20bc87e8-ecac-57ea-9b7a-04a4fd8b5ca1",
+          "SongId": null,
+          "SongHash": "2FC0AC4CB950CACC29AFCBBE97F73620013F7079",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Abnormality - Visions (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "99076e8c-39e7-5270-895f-efaa20e99dbf",
+          "SongId": null,
+          "SongHash": "E4A2773000F82A5A406E3D79BD622524A6993156",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Breaking Wheel - Shoulder to the Plow (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "a0e466a7-0696-55a6-8e92-da547e94e95b",
+          "SongId": null,
+          "SongHash": "6C36175EA81C0DB8E8AAA6566CDEDC5416D1F86A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Dream Theater - Panic Attack (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "98dec3ca-0765-514f-8236-34106c91ce4d",
+          "SongId": null,
+          "SongHash": "8E584E3B13CF6ECE7CF347034D38257113B1E129",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Judas Priest - Painkiller (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "f4b8c1af-d9d5-5c53-a781-0231e99860d1",
+          "SongId": null,
+          "SongHash": "9A5CFC2F3D9853D4216A05E931F42DF2A18D0A77",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Megadeth - Peace Sells (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "76ec0b8e-1a56-5ac7-b399-224436ac986d",
+          "SongId": null,
+          "SongHash": "592E452ECA63ED1E2FDF8AA2A76F098308F701D1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Battery (2x Bass Pedal Expert+)"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 36,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    }
+  ]
+}

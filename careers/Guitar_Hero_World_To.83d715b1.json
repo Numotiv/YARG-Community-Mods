@@ -1,0 +1,1074 @@
+{
+  "Title": "Guitar Hero World Tour",
+  "Description": "Full 86-song Guitar Hero World Tour venue progression ordered from Phi Psi Kappa to Sunna's Chariot.",
+  "BackgroundImageName": null,
+  "Source": "ghwt",
+  "Version": 1,
+  "Name": "Guitar Hero World Tour",
+  "Id": "83d715b1-503d-5960-a0bc-b4b33e1bcab2",
+  "Type": "Career",
+  "Tiers": [
+    {
+      "Name": "1. Phi Psi Kappa",
+      "Id": "c2c46f5d-94f6-5212-a3e6-f4e55a990ed1",
+      "Description": "Set 1 of 16",
+      "Songs": [
+        {
+          "Id": "ffa1eab6-ec6d-5e32-89e6-0d633e8c5731",
+          "SongId": null,
+          "SongHash": "3341BFB10A5305C0481F714E3B7D1F437623CC4D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "30 Seconds to Mars - The Kill"
+        },
+        {
+          "Id": "7747d151-fb1c-5c49-a3ec-8d8498ce8203",
+          "SongId": null,
+          "SongHash": "45F55FF0747F596AC6DF12B30D871D1D3A384CC6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "311 - Beautiful Disaster"
+        },
+        {
+          "Id": "0af95dd2-49a0-5b4d-8892-13fb04522ba0",
+          "SongId": null,
+          "SongHash": "871B882A109633B26BC9D10A603EFE4A05C4F1B7",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Airbourne - Too Much, Too Young, Too Fast"
+        },
+        {
+          "Id": "c35df20e-80d9-5a13-9d6d-88be384616dc",
+          "SongId": null,
+          "SongHash": "0E2D35E08C99E9E51AEA6F598E713A2EDA3E8C0C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Anouk - Good God"
+        },
+        {
+          "Id": "bb641f25-7659-5841-9958-255c0b05e377",
+          "SongId": null,
+          "SongHash": "8497889FE38E3684BAE872443695D2FC29BD85F6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "At the Drive-In - One Armed Scissor"
+        },
+        {
+          "Id": "7d32b58b-0737-5745-9d63-aa3c15a5b6ea",
+          "SongId": null,
+          "SongHash": "D308EC0F4F5085D9AAD5AA32FB76787C452D970C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Beastie Boys ft. Kerry King - No Sleep Till Brooklyn"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2. Wiltern Theater",
+      "Id": "cf7ca4e3-6942-5475-b61d-4dedbdb9f2e3",
+      "Description": "Set 2 of 16",
+      "Songs": [
+        {
+          "Id": "1fabf637-fa6d-58fa-8bd5-2d81d33a7fe6",
+          "SongId": null,
+          "SongHash": "53E45FC0CCA3019C87D646CAD09C3548ECED31B3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Beatsteaks - Hail to the Freaks"
+        },
+        {
+          "Id": "8be48f6c-7041-5944-b981-1c9845fe36ab",
+          "SongId": null,
+          "SongHash": "E0EC598D857054805EA7A6D2A5F3832EF13F625A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Billy Idol - Rebel Yell"
+        },
+        {
+          "Id": "9f1eaec4-6692-5722-b343-c0b7feeaa0f1",
+          "SongId": null,
+          "SongHash": "47396643C1CFDCAD009B446CB2B729C380C7F223",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Black Label Society - Stillborn"
+        },
+        {
+          "Id": "3abf054a-8c15-58fa-a9fa-394fbacbda11",
+          "SongId": null,
+          "SongHash": "376C07EBC478C5584D20E880C4B8C19F38C38C40",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Black Rebel Motorcycle Club - Weapon of Choice"
+        },
+        {
+          "Id": "74fd3688-fccf-542a-bb9d-2d764cd31ffa",
+          "SongId": null,
+          "SongHash": "80890333F9106FD95D15945AB7696FA4EB1E45D9",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Blink-182 - Dammit"
+        },
+        {
+          "Id": "d0b35bf0-b70a-55db-9b40-c6d9be6fba84",
+          "SongId": null,
+          "SongHash": "4CEC5806B91872F76B282A09A57083AE478D8777",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Blondie - One Way or Another"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 4,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3. House of Blues",
+      "Id": "e560c4c1-1752-5709-adc3-ca2316c5ca16",
+      "Description": "Set 3 of 16",
+      "Songs": [
+        {
+          "Id": "0450fa9c-f9de-53ea-aeb4-78213c97b183",
+          "SongId": null,
+          "SongHash": "7EA4B977D6A3DDDDDED114BA024A0E257B90E54C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bob Seger & the Silver Bullet Band - Hollywood Nights"
+        },
+        {
+          "Id": "547af64d-9dfe-56f5-9dff-39485c9641a2",
+          "SongId": null,
+          "SongHash": "416DC5AF18E1029C8BA618ED6B0296C63E0FEEB1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bon Jovi - Livin' on a Prayer"
+        },
+        {
+          "Id": "6ae67ced-4c92-5856-9354-8e7441c4328d",
+          "SongId": null,
+          "SongHash": "BEA6D150AA57F7380E877F558FC2C0DC6EBE4BBA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bullet for My Valentine - Scream Aim Fire"
+        },
+        {
+          "Id": "f67c9986-9275-5844-be4d-a46e89fab32e",
+          "SongId": null,
+          "SongHash": "5C02571D87A0466391BEE7226FE7215ED59FBC6D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Coldplay - Shiver"
+        },
+        {
+          "Id": "a6f424ea-9b45-58ef-bcd6-6bae228193d1",
+          "SongId": null,
+          "SongHash": "AD2FF94EFEAEFC4AE1EE4FC851871E923C975ABD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Creedence Clearwater Revival - Up Around the Bend"
+        },
+        {
+          "Id": "2a038b9f-209d-5f42-8e68-0cdbef9f936c",
+          "SongId": null,
+          "SongHash": "303CE95A1C8BD5B7E6479F1BDCB6F4F7B04B3618",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Dinosaur Jr. - Feel the Pain"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 8,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4. Pang Tang Bay",
+      "Id": "a652909c-beb2-55e6-a315-8f9ea6bc431e",
+      "Description": "Set 4 of 16",
+      "Songs": [
+        {
+          "Id": "e0c697b7-362a-572d-9970-0f158d02b7d1",
+          "SongId": null,
+          "SongHash": "174D5D44B24E0787663D722B4B5ED0DCC6E32440",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Dream Theater - Pull Me Under"
+        },
+        {
+          "Id": "abce8b76-dd41-5789-9727-6718bfd19f52",
+          "SongId": null,
+          "SongHash": "FBE3E1C6119D392D6681F29480EA5FE140CFB85C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Eagles - Hotel California"
+        },
+        {
+          "Id": "f59a465c-a665-55a7-bc0d-109a7dfb4c7b",
+          "SongId": null,
+          "SongHash": "7A22BC1ED8E68E9C75CE62F5A2841726400A0BB0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Filter - Hey Man, Nice Shot"
+        },
+        {
+          "Id": "69b800de-29a1-5015-8761-d52620173a4d",
+          "SongId": null,
+          "SongHash": "66274E5AA3893B8BE525DAE8CA8C49F8BEB3961A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Fleetwood Mac - Go Your Own Way"
+        },
+        {
+          "Id": "a81ba8dd-e31b-5264-ab04-36a4386b15ef",
+          "SongId": null,
+          "SongHash": "286CE45884E8811CD37C98F0899D6427A4C6E7AE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Foo Fighters - Everlong"
+        },
+        {
+          "Id": "775f2f57-54e7-5c67-81de-f769ea9f9421",
+          "SongId": null,
+          "SongHash": "1412547B682619CEB1337BF8E434FF8EC90DC4AB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "HushPuppies - You're Gonna Say Yeah!"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 12,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5. Amoeba Records",
+      "Id": "676e2a67-d895-5d4e-98c0-f0095adcfdbb",
+      "Description": "Set 5 of 16",
+      "Songs": [
+        {
+          "Id": "570cb49c-8760-5e91-9492-0c2c50a59793",
+          "SongId": null,
+          "SongHash": "CAD6725193B0CF03491ADD208808B86E4C7A25CE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Interpol - Obstacle 1"
+        },
+        {
+          "Id": "4f48ecc2-ce90-50e6-9456-d3cb1334362e",
+          "SongId": null,
+          "SongHash": "5FD5DE5D608409BCCDAD6A51072079D5ADC3602A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Jane's Addiction - Mountain Song"
+        },
+        {
+          "Id": "aed5ba18-115d-5c95-b78d-2ea9b93c17a9",
+          "SongId": null,
+          "SongHash": "59297A39339988D2317739409BD08B62731082E2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Jimmy Eat World - The Middle"
+        },
+        {
+          "Id": "7929ac85-c3a6-5e70-8ad4-1dbb158ce09b",
+          "SongId": null,
+          "SongHash": "CC93256EBB5C80D0C2DFAB122569F25916136071",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Joe Satriani - Satch Boogie"
+        },
+        {
+          "Id": "40cbff59-75ad-5bd4-9045-a778a778eb23",
+          "SongId": null,
+          "SongHash": "898FAB870B10A6E071A0071C8D321FAF3098C37E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Kent - Vinternoll2"
+        },
+        {
+          "Id": "61ddd602-05a7-571e-b0ba-a5d0eaa2827f",
+          "SongId": null,
+          "SongHash": "CE2C2265C5980A19CB82141D3ED4ADBA6FDF9AF3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Korn - Freak on a Leash"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 16,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6. Strutter's Farm",
+      "Id": "55ef0e99-3d2b-5c34-a68d-5d2b2bb72f9b",
+      "Description": "Set 6 of 16",
+      "Songs": [
+        {
+          "Id": "e5c3ee3c-1021-56b0-892a-5380d8c048ae",
+          "SongId": null,
+          "SongHash": "6431B9160EF6C2E0E53387AE0020AE18A0F29622",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Lacuna Coil - Our Truth"
+        },
+        {
+          "Id": "0c97e794-02a3-521c-b3db-efa9b7a5f223",
+          "SongId": null,
+          "SongHash": "0C4E9C75894AFC3530B6A74B43A0BDAF47B6B340",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Lenny Kravitz - Are You Gonna Go My Way"
+        },
+        {
+          "Id": "b281bb41-c0ba-5c91-8aa3-9110be4fb9d0",
+          "SongId": null,
+          "SongHash": "897E36AF4B1F7494E7F48225BE41853934A9E72A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Linkin Park - What I've Done"
+        },
+        {
+          "Id": "811a144e-3d2a-5852-af56-dc9237dc54d3",
+          "SongId": null,
+          "SongHash": "81B6C10F9436A4DE0E51E8E74D1AA42CEDDF5FF4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Los Lobos - La Bamba"
+        },
+        {
+          "Id": "6ca1a46c-601e-5b72-a17b-723cd2bd6d60",
+          "SongId": null,
+          "SongHash": "5F8D35C0C25423460E6861A3A1DBE97CDFB5DB5E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Lostprophets - Rooftops (A Liberation Broadcast)"
+        },
+        {
+          "Id": "4595dc78-2f11-5bf5-aacd-6a3c1c163628",
+          "SongId": null,
+          "SongHash": "AA549773BCCF9B010E7631B20733E12C10432A7E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Lynyrd Skynyrd - Sweet Home Alabama (Live)"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 20,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "7. Bone Church",
+      "Id": "f28a5e02-bcbe-5548-8653-41a0a75130c5",
+      "Description": "Set 7 of 16",
+      "Songs": [
+        {
+          "Id": "052bd7da-96fe-51cd-bc8d-daa264b69623",
+          "SongId": null,
+          "SongHash": "F7C91185E1C9E2EFFC8FA4EEB3F53EA8DB8CC917",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "MC5's Wayne Kramer - Kick Out the Jams"
+        },
+        {
+          "Id": "5749bf9f-440e-5222-98e8-4b3a23afa266",
+          "SongId": null,
+          "SongHash": "5A2984A8F7331CBE1E06B05D31A8E990BCFFB8AB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Trapped Under Ice"
+        },
+        {
+          "Id": "985c239c-c2da-5a68-a4f4-775c429f30d8",
+          "SongId": null,
+          "SongHash": "777B4E11CD9DDD6A4C44775B4067B69D94BCC9D2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Michael Jackson - Beat It"
+        },
+        {
+          "Id": "4a259270-59be-5b17-a020-2119ef9f65d2",
+          "SongId": null,
+          "SongHash": "0DAA78448DD80DF0CB130C139B33295EF4417955",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Modest Mouse - Float On"
+        },
+        {
+          "Id": "f6625287-8739-5d98-b91b-f7b2ce91c9cd",
+          "SongId": null,
+          "SongHash": "58C9F7D009A38B8BB9ACFBC259E60D1DD39A9DF9",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Motörhead - Overkill"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 24,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "8. Recording Studio",
+      "Id": "a2108546-4b84-595a-be23-81733546d204",
+      "Description": "Set 8 of 16",
+      "Songs": [
+        {
+          "Id": "e6ccbb37-7041-5b43-8165-36ec72779192",
+          "SongId": null,
+          "SongHash": "46A3594A2043370BED9C39124095CBA8D10F7544",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Muse - Assassin"
+        },
+        {
+          "Id": "8697f86d-94d9-5a0b-9bd0-d51231e7a59b",
+          "SongId": null,
+          "SongHash": "09852B31A312BFD1FC7A566328FB148820336EF5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "NOFX - Soul Doubt"
+        },
+        {
+          "Id": "cf907022-7f7b-54a2-8330-162ef9c8c971",
+          "SongId": null,
+          "SongHash": "17B727FD901B2E4833A2D43A2013A735AA6C65B0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Negramaro - Nuvole e Lenzuola"
+        },
+        {
+          "Id": "9ae391aa-cb48-5d69-b8c3-141271491882",
+          "SongId": null,
+          "SongHash": "DF4FB048F0A08AB30FADB705E4032CD64C384DC6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Nirvana - About a Girl (Unplugged)"
+        },
+        {
+          "Id": "d7650ccb-577d-57b4-b274-c10625248606",
+          "SongId": null,
+          "SongHash": "EAC842EB17F5D9C7FB16CDCDE3A565189E7C8E46",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "No Doubt - Spiderwebs"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 28,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "9. Will Heilm's Keep",
+      "Id": "114c01ba-ce52-5b1b-a8bf-dd309fc29711",
+      "Description": "Set 9 of 16",
+      "Songs": [
+        {
+          "Id": "4d125a9b-32f6-5d0c-9533-2b564ba423f3",
+          "SongId": null,
+          "SongHash": "65FF843D35B4A50229BC440718DEAE2B5C29D2A7",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Oasis - Some Might Say"
+        },
+        {
+          "Id": "2c9041de-a93e-5077-b7c2-6f9115749dd3",
+          "SongId": null,
+          "SongHash": "FE11D27D21527A9A4F5D5F31C290DE35AFA51520",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Ozzy Osbourne - Crazy Train"
+        },
+        {
+          "Id": "3c415961-4fe6-5302-869a-653913dccbb7",
+          "SongId": null,
+          "SongHash": "339086D0F4413ECCC245490A4493458DF162834E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Ozzy Osbourne - Mr. Crowley"
+        },
+        {
+          "Id": "ad41da83-85e3-5af3-abfc-5b08b684b948",
+          "SongId": null,
+          "SongHash": "D4F0D4DCF23EC23D022451E6F160400EDDB035D4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Paramore - Misery Business"
+        },
+        {
+          "Id": "73b120a3-baef-56d1-8ec9-2b84d1e529f4",
+          "SongId": null,
+          "SongHash": "ADD85254E7AB4B3F7C907563476ACC5F7229CEBF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Pat Benatar - Heartbreaker"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 32,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "10. Swamp Shack",
+      "Id": "bfa4a88f-2c2b-54b2-bae8-15042f5c04cc",
+      "Description": "Set 10 of 16",
+      "Songs": [
+        {
+          "Id": "d47a23ae-4d3a-5509-ad49-9884e6d05822",
+          "SongId": null,
+          "SongHash": "5837F3C31558C231ED44DD6FC03005FD2DC57E3F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "R.E.M. - The One I Love"
+        },
+        {
+          "Id": "44072fe8-9f18-588d-848f-e777690bd760",
+          "SongId": null,
+          "SongHash": "70F9E3AE0A452AB7927A51E78AECBF1EBD1D2D57",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Radio Futura - Escuela de Calor"
+        },
+        {
+          "Id": "3d4de2ba-4e94-5209-8c8d-de37702ed676",
+          "SongId": null,
+          "SongHash": "C608E8CF4429F8A7FD72ADC065FEE92816DFE3F8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rise Against - Re-Education (Through Labor)"
+        },
+        {
+          "Id": "19c22c73-af89-583b-b24a-368ae502c6cb",
+          "SongId": null,
+          "SongHash": "8C1E5C176B8A648EAC3FF19A69090998B1A53840",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Silversun Pickups - Lazy Eye"
+        },
+        {
+          "Id": "618dabbb-1998-5232-abd3-588ba4dd6316",
+          "SongId": null,
+          "SongHash": "A7A0216C162651E2702A5027E553B4DD54B220C8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Steely Dan - Do It Again"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 36,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "11. Rock Brigade",
+      "Id": "34afc300-bb3f-5636-8778-712d95d93246",
+      "Description": "Set 11 of 16",
+      "Songs": [
+        {
+          "Id": "f57f423c-4f0b-5e23-bb73-b9912d40fd1b",
+          "SongId": null,
+          "SongHash": "04C8427936B82DEBB6BB8BF5D325C89561AE374B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Steve Miller Band - The Joker"
+        },
+        {
+          "Id": "262ce784-e75d-54e5-8991-e15a5744b784",
+          "SongId": null,
+          "SongHash": "1F47B7D15A7817F17ED2EE393F8B57EBE6AFA341",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Stuck in the Sound - Toy Boy"
+        },
+        {
+          "Id": "e8d63d9f-14fd-581a-bff3-2dec605510d6",
+          "SongId": null,
+          "SongHash": "7CE55ABFDEAB05A0F34D44D970C02FFD387A91E3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Sublime - Santeria"
+        },
+        {
+          "Id": "30f553d2-f894-5133-8044-5e113f166eaf",
+          "SongId": null,
+          "SongHash": "F5614C19B23672F4ECDFFCE07576E0844489F172",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Survivor - Eye of the Tiger"
+        },
+        {
+          "Id": "cd4473bc-0ef8-5d03-9586-8aad233cb829",
+          "SongId": null,
+          "SongHash": "5D80BC502CAFBFAE8F7573FAF78D791CF49EA06C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "System of a Down - B.Y.O.B"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 40,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "12. Ted's Tiki Hut",
+      "Id": "ba2e5e6d-7543-56ec-8028-1c0067d9f5df",
+      "Description": "Set 12 of 16",
+      "Songs": [
+        {
+          "Id": "8a385ec7-c5f4-53e6-8fc6-f3a5d8e97a2f",
+          "SongId": null,
+          "SongHash": "CA198EF1F1955EDA13F3F2C551F4A891D4B6133E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Ted Nugent - Stranglehold"
+        },
+        {
+          "Id": "e134b123-5288-5226-9881-cf9fcb22288f",
+          "SongId": null,
+          "SongHash": "FCB43840EBA8411FDB4DD1BBFD74B0DBCB9219F8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Ted Nugent - Ted Nugent Guitar Battle (Career)"
+        },
+        {
+          "Id": "d38c65bf-3473-574a-8773-8c6253d95ef6",
+          "SongId": null,
+          "SongHash": "F3D8AC7E1E1FA32D6AFA94FF700FF7CB75490DA8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Allman Brothers Band - Ramblin' Man"
+        },
+        {
+          "Id": "213bdaad-3d90-56e0-a685-31f498dec289",
+          "SongId": null,
+          "SongHash": "9174BDDB4B40BE880FAF200F6AB58C0898B10ED8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Answer - Never Too Late"
+        },
+        {
+          "Id": "3112ac37-f605-5907-a738-0f8894ea6c83",
+          "SongId": null,
+          "SongHash": "AB1C5D2D5C4D2F699EAE2C621C489B8A38B80AE7",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Cult - Love Removal Machine"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 44,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "13. AT&T Park",
+      "Id": "7a4ecdae-2244-5c74-8411-13d5bc731d12",
+      "Description": "Set 13 of 16",
+      "Songs": [
+        {
+          "Id": "ab2b3eec-be9e-52f0-b887-ab3befc0a147",
+          "SongId": null,
+          "SongHash": "A7B81D326322409A84E105F4AEEBB3F5D29F5DBE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Doors - Love Me Two Times"
+        },
+        {
+          "Id": "d235352a-ba10-595e-8c40-07e204de4901",
+          "SongId": null,
+          "SongHash": "C6FC99E2F7119CE107D843E414FAF6C11895A4D0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Enemy - Aggro"
+        },
+        {
+          "Id": "efeb506f-8363-59f3-9b39-5035bea35c12",
+          "SongId": null,
+          "SongHash": "D455B4A7327573F81E07A15B096C98BA2AB03659",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Guess Who - American Woman"
+        },
+        {
+          "Id": "824447bb-91a4-5bf1-ba3d-84f951114be2",
+          "SongId": null,
+          "SongHash": "EFE99FB38E46460908980E62A6F1FC612D66AD6A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Jimi Hendrix Experience - Purple Haze (Live)"
+        },
+        {
+          "Id": "1ed3dca1-d58f-54ad-bbb3-e42988af548a",
+          "SongId": null,
+          "SongHash": "8E36C15950C298A9B1A0F85AAFD48D373E893A3A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Jimi Hendrix Experience - The Wind Cries Mary"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 48,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "14. Ozzfest",
+      "Id": "af2dabf6-bd1e-5200-a3f9-6235063507c8",
+      "Description": "Set 14 of 16",
+      "Songs": [
+        {
+          "Id": "3292b405-982e-5e63-8da7-2ae4abe02fd1",
+          "SongId": null,
+          "SongHash": "95FA523E26AF0A25D61C701D36474AD07541EFA0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Living End - Prisoner of Society"
+        },
+        {
+          "Id": "94599eb8-ec1c-5f95-945d-2450b75f63a3",
+          "SongId": null,
+          "SongHash": "B9AC55F3CEF64CF26149AD5FC8B8DE5ACBFC05BB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Mars Volta - L'Via L'Viaquez"
+        },
+        {
+          "Id": "13802d34-3425-5709-aef8-94c638d945e1",
+          "SongId": null,
+          "SongHash": "6F95D889169283F9DA57A4089BE2AFF737602125",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Police - Demolition Man (Live)"
+        },
+        {
+          "Id": "025d548c-883c-56be-a671-ed49b43862fd",
+          "SongId": null,
+          "SongHash": "A15F6FE3F12D2449205C335DC72FD0332EB4AF26",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Sex Pistols - Pretty Vacant"
+        },
+        {
+          "Id": "82025d17-7956-5122-9e15-055fe8c4d53a",
+          "SongId": null,
+          "SongHash": "F1000A3A9D823349BB274AA166D7AA3196ABF4C7",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Smashing Pumpkins - Today"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 52,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "15. Times Square",
+      "Id": "4b84f0f9-647a-5847-8c51-b5050c3c1c96",
+      "Description": "Set 15 of 16",
+      "Songs": [
+        {
+          "Id": "30223418-269e-5ff0-95d6-434da6e80cb5",
+          "SongId": null,
+          "SongHash": "241292C711243EB4573B33C88AECDC92A11C8058",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Stone Roses - Love Spreads"
+        },
+        {
+          "Id": "15ed9595-f433-58da-bd83-a4c085ecfaac",
+          "SongId": null,
+          "SongHash": "E943654C7471EDB2D1044FFB4D34020944591D47",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tokio Hotel - Monsoon"
+        },
+        {
+          "Id": "cb3745a6-18f6-5830-bf51-f8c3bd1d7320",
+          "SongId": null,
+          "SongHash": "5B68827D67C39EF8F861A5C458AEE65BB2B0E5A3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tool - Parabola"
+        },
+        {
+          "Id": "c9778103-4621-5d8d-9f65-7ab20dc86e4b",
+          "SongId": null,
+          "SongHash": "E0FDC901F90370BA611B0244AF3E7544A8363334",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tool - Schism"
+        },
+        {
+          "Id": "688eb2fc-5878-5e73-9a8a-c9a7d6d38cde",
+          "SongId": null,
+          "SongHash": "E952A0D301AB2BFE67BA75FB906D1441C6404723",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tool - Vicarious"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 56,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "16. Sunna's Chariot",
+      "Id": "439e4c4a-bfdb-5515-a8e2-5e7013dddd41",
+      "Description": "Set 16 of 16",
+      "Songs": [
+        {
+          "Id": "08af7e70-6200-51c6-a67e-73a632653588",
+          "SongId": null,
+          "SongHash": "FFAC39C39B07C3639F4FAC44B4C8DF606651E66A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Trust - Antisocial"
+        },
+        {
+          "Id": "2d199982-39dd-515c-8067-e82fc2895ef3",
+          "SongId": null,
+          "SongHash": "8BB6FA45576D249FBC7CDD0CFCC40158FC18DA06",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Hot for Teacher"
+        },
+        {
+          "Id": "33e8b303-22e0-5b4e-861b-eb27da0a0371",
+          "SongId": null,
+          "SongHash": "AC6BD22719D126E198B1B5CB26C42008B0413ECC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Willie Nelson - On the Road Again (Live)"
+        },
+        {
+          "Id": "f42442ec-7994-5148-95ce-c36605cf38e0",
+          "SongId": null,
+          "SongHash": "72A49B82F95FF4A7D947BB66BD951649029F7D50",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Wings - Band on the Run"
+        },
+        {
+          "Id": "9c116904-92aa-5d1c-ac8e-c17a67d0a875",
+          "SongId": null,
+          "SongHash": "C8EFDD72F117A6B84A2068893ADDBEBE114E95CB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Zakk Wylde - Zakk Wylde Guitar Battle (Career)"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 60,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    }
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "Title": "Green Day: Rock Band",
+  "Description": "Chronological 3-venue Green Day Story Mode: The Warehouse (1994) → Milton Keynes (2005) → The Fox Theater (2009).",
+  "BackgroundImageName": null,
+  "Source": "gdrb",
+  "Version": 1,
+  "Name": "Green Day: Rock Band",
+  "Id": "481a5850-351c-5dbd-9835-b0d7e873d0cc",
+  "Type": "Career",
+  "Tiers": [
+    {
+      "Name": "1. The Warehouse (1994) — Opening Set",
+      "Id": "05afe16a-ce8c-568d-ade0-92568be2a3af",
+      "Description": "Oakland, CA — Dookie era warmups.",
+      "Songs": [
+        {
+          "Id": "49b68e85-8b2a-5aec-ba6e-761970ca4376",
+          "SongId": null,
+          "SongHash": "B81F5F691C8185CC1430AB6E947C45E23223D47A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Pulling Teeth"
+        },
+        {
+          "Id": "c953cc01-f968-5405-a869-c54893ef3c3d",
+          "SongId": null,
+          "SongHash": "7A8338135F5FC794C48C6731992F4B3C5C3CFAD4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - When I Come Around"
+        },
+        {
+          "Id": "09e4c09c-5507-5d55-87ea-cc0bcffcc8f0",
+          "SongId": null,
+          "SongHash": "A2D6F2C3B272CAED5D124FFDB37D91DD9833C1CF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Coming Clean"
+        },
+        {
+          "Id": "f6925b77-d47c-52eb-b609-fd702f80da4a",
+          "SongId": null,
+          "SongHash": "7DC1291919F17A301EBA9DFD769BF19838106CF0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - F.O.D"
+        },
+        {
+          "Id": "ace65270-bdfd-579c-b688-6d8b29a0e037",
+          "SongId": null,
+          "SongHash": "BE939AF5020F66F2621A98DF90B60781BED5B4AB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Having a Blast"
+        },
+        {
+          "Id": "c2e1dcd8-e9ea-565e-8ac9-f10921d6e8b9",
+          "SongId": null,
+          "SongHash": "5EB4F2C24F5E6D50EC618DA1B1BEEFBB7B53703A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Sassafrass Roots"
+        },
+        {
+          "Id": "d91be87d-6450-5cde-b34c-ad4ec76232bc",
+          "SongId": null,
+          "SongHash": "C7FCA15871ED76866F7A80315BC5A48EEAEB9926",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Basket Case"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2. The Warehouse (1994) — Headliner",
+      "Id": "0d2215de-1e67-5ca4-a819-f931095b03bc",
+      "Description": "Oakland, CA — Classic Dookie anthems.",
+      "Songs": [
+        {
+          "Id": "3be01be3-5bb2-5bcf-8512-67b48283afef",
+          "SongId": null,
+          "SongHash": "3B72CCCF478F8E5F94A91D7520F034478A0949D2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Longview"
+        },
+        {
+          "Id": "abb085e1-1c0a-5af2-a043-b2edbb3434d5",
+          "SongId": null,
+          "SongHash": "5BB47DA3B63E0E4CA21F11E144502DA23B81E96C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - She"
+        },
+        {
+          "Id": "ba46640d-38bf-5e0b-88ef-5a0abdd351c7",
+          "SongId": null,
+          "SongHash": "4804CD4420BDD75C2444AE6D85A9C141C9F0C15A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Burnout"
+        },
+        {
+          "Id": "bed11f83-d1fe-58bb-901f-0a1f6df21c60",
+          "SongId": null,
+          "SongHash": "1CC4C4277D96D78928DD543D4C9945226E17726D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Emenius Sleepus"
+        },
+        {
+          "Id": "cb145d43-eb33-5fda-8de5-ee8a678e6a9e",
+          "SongId": null,
+          "SongHash": "512ACF26AA5A3C9C9D274AA3D67313D26F96C765",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - In the End"
+        },
+        {
+          "Id": "6caa186c-308e-53c0-9d7a-ab04bdb46038",
+          "SongId": null,
+          "SongHash": "F7066B922A35133FB9D0A4E00981B40F96B4B015",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Welcome to Paradise"
+        },
+        {
+          "Id": "168e65fe-03de-50a6-bfed-d6d06d8bcfe4",
+          "SongId": null,
+          "SongHash": "B85298953D1F6E60179EEC09EE4B39C634D15194",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Chump"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 5,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3. Milton Keynes (2005) — Act I",
+      "Id": "5b961e72-4275-5587-b55a-0441e3183a13",
+      "Description": "National Bowl, UK — Bullet in a Bible & American Idiot.",
+      "Songs": [
+        {
+          "Id": "f779352b-ce86-55e9-8ab2-4fe61ad34f01",
+          "SongId": null,
+          "SongHash": "DFF40ED218C131D56819053E5236D246279E95AA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Boulevard of Broken Dreams"
+        },
+        {
+          "Id": "9af3c382-ae09-53b6-899c-1091f95effe1",
+          "SongId": null,
+          "SongHash": "273583117B1843F4BFFA2894D94962237538A9FA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Warning"
+        },
+        {
+          "Id": "9c137fc5-1ba8-59c3-ae5b-41fda2d367cc",
+          "SongId": null,
+          "SongHash": "4B37766A2E92BDA538A15FBD5780ED43A8833FD7",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Wake Me Up When September Ends"
+        },
+        {
+          "Id": "6c999384-d560-55e1-a7fa-97b65d3f20af",
+          "SongId": null,
+          "SongHash": "245965EF7F68873CEDFB56CABDB686D1391C43DD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Whatsername"
+        },
+        {
+          "Id": "2d0bec1c-4b23-515d-8f65-21e029adf93d",
+          "SongId": null,
+          "SongHash": "EECF3203B15CF6154EE28887EF6B4F90E9B8C3D4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Extraordinary Girl"
+        },
+        {
+          "Id": "c63f89dd-b2e0-579c-8983-fc66d0437bc6",
+          "SongId": null,
+          "SongHash": "78ADD3CDD6CCCD1E240C4F976CD8F248D26156F5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Geek Stink Breath"
+        },
+        {
+          "Id": "9589440f-756f-533b-a7d5-c1f1629e9df1",
+          "SongId": null,
+          "SongHash": "4DE0D36C3D21F346CE73CAA26D324F1D4BB7BAE7",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Holiday"
+        },
+        {
+          "Id": "10fc7863-d8c4-5150-8389-3f155325ac07",
+          "SongId": null,
+          "SongHash": "5E8430A81FFAE0BFF986DB532B383828FE2BF1CE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - American Idiot"
+        },
+        {
+          "Id": "d137af02-7855-5ef8-87e1-d75dadef1489",
+          "SongId": null,
+          "SongHash": "5D2EB45666F830CB70A55600B7956BAFF883B945",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Give Me Novacaine, She's a Rebel"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 10,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4. Milton Keynes (2005) — Act II",
+      "Id": "8c6ec572-bbd2-562e-9c04-3be882e56b03",
+      "Description": "National Bowl, UK — Jesus of Suburbia, Homecoming & classics.",
+      "Songs": [
+        {
+          "Id": "2662d0b6-2723-52f5-9dcf-a4f0efc0c80b",
+          "SongId": null,
+          "SongHash": "ACDA98D85F6F9460EB75C53479340715E46D0727",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Minority"
+        },
+        {
+          "Id": "5dda2953-cd67-5b66-9198-94be28ea1fef",
+          "SongId": null,
+          "SongHash": "AB5BEF1A36651857FC2B01499A2B5771A1CA6C4A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Good Riddance (Time of Your Life)"
+        },
+        {
+          "Id": "b4b8b939-2c46-508d-a350-28f7b5a6faaf",
+          "SongId": null,
+          "SongHash": "B225D3DC5AD56B719B50EC18F0D4ABE4CFE92DAC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Hitchin' a Ride"
+        },
+        {
+          "Id": "0a23a7a1-b194-50ea-8dba-ebebb8dbbe01",
+          "SongId": null,
+          "SongHash": "13066352D0265F6FB66FE88C3CD0927D3203E3FA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Jesus of Suburbia"
+        },
+        {
+          "Id": "6a1d8f55-22e7-5bfc-8c44-bccdc059d21b",
+          "SongId": null,
+          "SongHash": "6B4051E52581D38B20EAAFBC39E5473E9F3CE54C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Nice Guys Finish Last"
+        },
+        {
+          "Id": "10ffd424-b677-514b-ba96-a1b476c3411c",
+          "SongId": null,
+          "SongHash": "2BB78299AD958DF5E256FDBE5D0D9AAC0BE4E0CA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Letterbomb"
+        },
+        {
+          "Id": "f6429fb5-a153-5cb0-9ae9-01d6520e327a",
+          "SongId": null,
+          "SongHash": "85B2798BF1F6580CDF207F68EB9C8862D6E05101",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Are We the Waiting St. Jimmy"
+        },
+        {
+          "Id": "d45f20b0-05a2-55c4-8b8a-9ee4a5d289b9",
+          "SongId": null,
+          "SongHash": "4A976EBB8456DA371C505D2C28010653830A49FA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Brain Stew Jaded"
+        },
+        {
+          "Id": "62fd97e7-1126-50c1-843d-d676da4d4d68",
+          "SongId": null,
+          "SongHash": "23C78665CFF684166FE995FC73A568F5F60865F6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Homecoming"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 16,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5. The Fox Theater (2009) — Act I",
+      "Id": "9a5a83c3-0444-5cd7-aaa2-b97d19fdf538",
+      "Description": "Oakland, CA — 21st Century Breakdown.",
+      "Songs": [
+        {
+          "Id": "d7bf8f7d-3fa0-5368-99b7-f0e9ce9c9054",
+          "SongId": null,
+          "SongHash": "3FB50D5E4EADF998B2931D50D39AD039069580A1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Song of the Century"
+        },
+        {
+          "Id": "bff2135c-83cc-5927-b35a-5cc6dbfd7188",
+          "SongId": null,
+          "SongHash": "57626B0759BCD7DD2298004493C53CCA98BC93B3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Last Night on Earth"
+        },
+        {
+          "Id": "863d5295-8e2f-5cc4-963a-44f81c7df5ec",
+          "SongId": null,
+          "SongHash": "7A692D37EAFEF2A947228D85B95ADCB09D1B2E33",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Viva la Gloria (Little Girl)"
+        },
+        {
+          "Id": "1462b866-dcf9-5bae-9376-488b356e5e72",
+          "SongId": null,
+          "SongHash": "8513F27E6C058059BEB26C2C2B264B5A0D29D18D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Last of the American Girls"
+        },
+        {
+          "Id": "0d7d2134-ac66-577e-8847-a0c26824f6be",
+          "SongId": null,
+          "SongHash": "40173365B991E5BAC985A775B20FEB98D4DB7EB0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Restless Heart Syndrome"
+        },
+        {
+          "Id": "57ff29cc-062b-589d-8373-1f8b36feeacd",
+          "SongId": null,
+          "SongHash": "0D53BFCBF40A2F280D051B31186016F5835CADB4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - 21 Guns"
+        },
+        {
+          "Id": "3c796049-3e42-5e9c-9de6-9f7a06830825",
+          "SongId": null,
+          "SongHash": "2AA0FA909A46347CEC0386F29B12B9E0FAA9CB15",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Christian's Inferno"
+        },
+        {
+          "Id": "1f200a51-5be9-5d1b-b3d0-bc2419ed066a",
+          "SongId": null,
+          "SongHash": "AA27B17831AAD79E80D053B5F2983D076D69BE89",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - East Jesus Nowhere"
+        },
+        {
+          "Id": "1880fdb6-1b71-5d88-ade9-d82449a7e50d",
+          "SongId": null,
+          "SongHash": "568EA955DFEAC834F5AD3E69A44724A8E9A6395C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Know Your Enemy"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 22,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6. The Fox Theater (2009) — Finale",
+      "Id": "83e8ee15-0c9b-54be-933b-2b092a754eca",
+      "Description": "Oakland, CA — 21st Century Breakdown finale.",
+      "Songs": [
+        {
+          "Id": "3f4e6a1a-20c5-5d46-8995-35bd7fe1f6fa",
+          "SongId": null,
+          "SongHash": "D7C7B734BE51DF07253817F3F45BA8A7E3E48F8D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Horseshoes and Handgrenades"
+        },
+        {
+          "Id": "19ebbf55-adca-57e7-96c4-d4142720a308",
+          "SongId": null,
+          "SongHash": "9410CEEBE821A5E32311F7548E9A759C773CD581",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - American Eulogy"
+        },
+        {
+          "Id": "2d7efc92-02a9-5458-a74d-b29577cd760e",
+          "SongId": null,
+          "SongHash": "9824C9C32D8F36A10EE7CADB650C41F7FDCABD6E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Before the Lobotomy"
+        },
+        {
+          "Id": "9c88096f-b0d5-59d1-bce2-11986d07a1b5",
+          "SongId": null,
+          "SongHash": "382F8ED50C1A313E600706EAEA12E7AB747D17A1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Murder City"
+        },
+        {
+          "Id": "da055760-6e97-5b0a-a1ca-50267b49bdac",
+          "SongId": null,
+          "SongHash": "E8C681FFCE9549C4F4D57F9C50E285772B97F129",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - See the Light"
+        },
+        {
+          "Id": "66634252-eb53-55d1-84ce-79362029f462",
+          "SongId": null,
+          "SongHash": "B594B88B4451F543A28FF057FFE01A599F0236C4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - ¡Viva la Gloria!"
+        },
+        {
+          "Id": "fa29f394-9fd1-591b-a50b-f3e1d8711000",
+          "SongId": null,
+          "SongHash": "9269F23752F5DC07FD04DDB2820EAD9E5D7E3FD2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - The Static Age"
+        },
+        {
+          "Id": "a44c8fb1-6deb-52b5-9b58-d742cb68648a",
+          "SongId": null,
+          "SongHash": "57407445CB024B9A80C7462AD08B534C51D76E37",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - 21st Century Breakdown"
+        },
+        {
+          "Id": "e0714132-d60f-5aa0-b322-7bbd93fbb7ac",
+          "SongId": null,
+          "SongHash": "B4654A92C36588288165092737847A34EAF634FF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Green Day - Peacemaker"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 28,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    }
+  ]
+}
