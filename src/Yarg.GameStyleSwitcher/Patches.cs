@@ -67,6 +67,7 @@ internal static class Patches
     private static readonly FieldInfo TextNotifBgField = AccessTools.Field(typeof(TextNotifications), "_notificationBackground");
     private static readonly FieldInfo TextNotifTextField = AccessTools.Field(typeof(TextNotifications), "_text");
     private static readonly FieldInfo ScoreTextField = AccessTools.Field(typeof(ScoreBox), "_scoreText");
+    private static readonly FieldInfo ScoreBandComboTextField = AccessTools.Field(typeof(ScoreBox), "_bandComboText");
     private static readonly FieldInfo StarScoreCurrentField = AccessTools.Field(typeof(StarScoreDisplay), "_currentStar");
     private static readonly FieldInfo StarScoreGoldField = AccessTools.Field(typeof(StarScoreDisplay), "_isGoldAchieved");
 
@@ -518,7 +519,7 @@ internal static class Patches
         if (__instance == null)
             return;
 
-        // Apply per-game Band Streak visibility & GH ScoreBox hiding independently of custom 2D HUD skins
+        // Apply per-game Band Streak visibility & GH native HUD styling
         try
         {
             if (_activeGameplayBundle != null && Plugin.Instance?.EnableStyleSwitching.Value == true)
@@ -531,26 +532,33 @@ internal static class Patches
                     bandComboObj.SetActive(bandCombo != BandComboType.Off);
                 }
 
-                // On Guitar Hero single-player, visually hide YARG's default top-right ScoreBox via CanvasGroup
-                // (keeps StarScoreDisplay audio & logic running cleanly while our GH Score Amp owns the screen!)
                 var ghTheme = ResolveActiveGhTheme();
                 if (ghTheme != null)
                 {
                     GuitarHeroOverlayFx.EnsureForCurrentSong(ghTheme, _activeGameManager);
-                    if (Plugin.Instance.HideDefaultHudOnGuitarHero.Value && IsSinglePlayerGameplay())
+
+                    // Style YARG's native ScoreBox digits in era-authentic GH colors & bold condensed rock numerals!
+                    var counterFont = HudSkinManager.TryLoadFont(_activeSpecificGameKey, "gh_counter.ttf")
+                        ?? HudSkinManager.TryLoadFont("GH3", "gh_counter.ttf");
+
+                    if (ScoreTextField?.GetValue(__instance) is TextMeshProUGUI scTmp && scTmp != null)
                     {
-                        var cg = __instance.gameObject.GetComponent<CanvasGroup>()
-                            ?? __instance.gameObject.AddComponent<CanvasGroup>();
-                        cg.alpha = 0f;
-                        cg.blocksRaycasts = false;
-                        cg.interactable = false;
+                        scTmp.color = ghTheme.ScoreDigits;
+                        if (counterFont != null)
+                            scTmp.font = counterFont;
+                    }
+                    if (ScoreBandComboTextField?.GetValue(__instance) is TextMeshProUGUI bcTmp && bcTmp != null)
+                    {
+                        bcTmp.color = Color.Lerp(Color.white, ghTheme.ScoreDigits, 0.35f);
+                        if (counterFont != null)
+                            bcTmp.font = counterFont;
                     }
                 }
             }
         }
         catch (Exception ex)
         {
-            Plugin.Log?.LogWarning($"ScoreBox era layout error: {ex.Message}");
+            Plugin.Log?.LogWarning($"ScoreBox era styling error: {ex.Message}");
         }
 
         string key = ResolveCurrentHudGameKey();
@@ -618,6 +626,54 @@ internal static class Patches
         }
     }
 
+    // Reposition YARG's own native ScoreDisplay (lower-left) and FailMeter (right flank) on Guitar Hero single-player!
+    // Runs right after DraggableHudElement.OnSongStarted so it cleanly overrides layout for this song only without saving to disk.
+    [HarmonyPostfix]
+    [HarmonyPatch(typeof(DraggableHudElement), "OnSongStarted")]
+    private static void DraggableHudElement_OnSongStarted_Postfix(DraggableHudElement __instance)
+    {
+        if (__instance == null)
+            return;
+
+        var ghTheme = ResolveActiveGhTheme();
+        if (ghTheme == null || Plugin.Instance?.RepositionHudForGuitarHero.Value != true || !IsSinglePlayerGameplay())
+            return;
+
+        try
+        {
+            var rt = __instance.RectTransform ?? __instance.GetComponent<RectTransform>();
+            if (rt == null)
+                return;
+
+            bool isScore = __instance.GetComponentInChildren<ScoreBox>(true) != null
+                || __instance.gameObject.name.IndexOf("Score", StringComparison.OrdinalIgnoreCase) >= 0;
+            bool isFail = __instance.GetComponentInChildren<FailMeter>(true) != null
+                || __instance.gameObject.name.IndexOf("Fail", StringComparison.OrdinalIgnoreCase) >= 0
+                || __instance.gameObject.name.IndexOf("Rock", StringComparison.OrdinalIgnoreCase) >= 0;
+
+            if (isScore)
+            {
+                // Guitar Hero iconic lower-left flank: Score + 5 GH Stars + Note Streak bar!
+                rt.anchorMin = new Vector2(0.035f, 0.27f);
+                rt.anchorMax = new Vector2(0.035f, 0.27f);
+                rt.pivot = new Vector2(0f, 0.5f);
+                rt.anchoredPosition = Vector2.zero;
+            }
+            else if (isFail)
+            {
+                // Guitar Hero iconic right flank: GH-skinned vertical Rock Meter + glowing cyan SP aura!
+                rt.anchorMin = new Vector2(0.885f, 0.44f);
+                rt.anchorMax = new Vector2(0.885f, 0.44f);
+                rt.pivot = new Vector2(0.5f, 0.5f);
+                rt.anchoredPosition = Vector2.zero;
+            }
+        }
+        catch (Exception ex)
+        {
+            Plugin.Log?.LogWarning($"GH HUD reposition error: {ex.Message}");
+        }
+    }
+
     [HarmonyPostfix]
     [HarmonyPatch(typeof(FailMeter), nameof(FailMeter.Initialize))]
     private static void FailMeter_Initialize_Postfix(FailMeter __instance)
@@ -625,29 +681,9 @@ internal static class Patches
         if (__instance == null)
             return;
 
-        // On Guitar Hero single-player, visually hide YARG's vertical FailMeter via CanvasGroup
-        // so the authentic GH Curved Speedometer Rock Meter + 6 Star Power Bulbs take its place cleanly!
-        try
-        {
-            var ghTheme = ResolveActiveGhTheme();
-            if (ghTheme != null)
-            {
-                GuitarHeroOverlayFx.EnsureForCurrentSong(ghTheme, _activeGameManager);
-                if (Plugin.Instance?.HideDefaultHudOnGuitarHero.Value == true && IsSinglePlayerGameplay())
-                {
-                    var targetGo = (FailMeterContainerField?.GetValue(__instance) as GameObject) ?? __instance.gameObject;
-                    var cg = targetGo.GetComponent<CanvasGroup>() ?? targetGo.AddComponent<CanvasGroup>();
-                    cg.alpha = 0f;
-                    cg.blocksRaycasts = false;
-                    cg.interactable = false;
-                    return;
-                }
-            }
-        }
-        catch (Exception ex)
-        {
-            Plugin.Log?.LogWarning($"GH FailMeter hide error: {ex.Message}");
-        }
+        var ghTheme = ResolveActiveGhTheme();
+        if (ghTheme != null)
+            GuitarHeroOverlayFx.EnsureForCurrentSong(ghTheme, _activeGameManager);
 
         string key = ResolveCurrentHudGameKey();
         if (string.IsNullOrEmpty(key))
@@ -688,12 +724,14 @@ internal static class Patches
                 }
             }
 
-            // Authentic Rock Band Crowd Meter Overdrive glow tint + circular instrument medallions
+            // Authentic Overdrive / Star Power glow tint + circular instrument medallions (both RB Gold & GH Cyan!)
             var rbTheme = ResolveActiveRbTheme();
-            if (rbTheme != null)
+            Color? spAccent = rbTheme != null ? rbTheme.AccentGold : (ghTheme != null ? ghTheme.SpCyan : (Color?)null);
+            if (spAccent.HasValue)
             {
+                var acc = spAccent.Value;
                 if (FailSpGlowField?.GetValue(__instance) is Image spGlow && spGlow != null)
-                    spGlow.color = new Color(rbTheme.AccentGold.r, rbTheme.AccentGold.g, rbTheme.AccentGold.b, spGlow.color.a > 0.05f ? spGlow.color.a : 0.9f);
+                    spGlow.color = new Color(acc.r, acc.g, acc.b, spGlow.color.a > 0.05f ? spGlow.color.a : 0.9f);
 
                 ActiveFailMedallionRings.Clear();
                 var ringSprite = RockBandOverlayFx.GetMedallionSprite(key);
@@ -1007,24 +1045,26 @@ internal static class Patches
         }
     }
 
-    // 5. Animate Crowd Meter Instrument Medallion Glow During Overdrive
+    // 5. Animate Crowd / Rock Meter Instrument Medallion Glow During Overdrive (Gold) or GH Star Power (Cyan)
     [HarmonyPostfix]
     [HarmonyPatch(typeof(FailMeter), "Update")]
     private static void FailMeter_Update_Postfix(FailMeter __instance)
     {
-        if (ActiveFailMedallionRings.Count == 0)
+        if (ActiveFailMedallionRings.Count == 0 || __instance == null)
             return;
 
         var rbTheme = ResolveActiveRbTheme();
-        if (rbTheme == null || __instance == null)
+        var ghTheme = rbTheme == null ? ResolveActiveGhTheme() : null;
+        if (rbTheme == null && ghTheme == null)
             return;
 
         try
         {
             bool sp = FailSpActiveField != null && (bool)FailSpActiveField.GetValue(__instance);
             float pulse = 0.80f + 0.20f * Mathf.Sin(Time.unscaledTime * 7.5f);
+            Color spCol = rbTheme != null ? rbTheme.AccentGold : ghTheme.SpCyan;
             Color target = sp
-                ? Color.Lerp(rbTheme.AccentGold, Color.white, 0.20f * pulse)
+                ? Color.Lerp(spCol, Color.white, 0.20f * pulse)
                 : Color.white;
             float scale = sp ? (1.04f + 0.05f * pulse) : 1.0f;
 

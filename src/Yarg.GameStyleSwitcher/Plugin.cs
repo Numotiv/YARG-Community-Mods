@@ -30,7 +30,7 @@ public sealed class Plugin : BaseUnityPlugin
 {
     public const string PluginGuid = "community.yarg.gamestyleswitcher";
     public const string PluginName = "YARG Game Style Switcher";
-    public const string PluginVersion = "1.5.2";
+    public const string PluginVersion = "1.6.0";
 
     internal static ManualLogSource Log { get; private set; }
     internal static Plugin Instance { get; private set; }
@@ -52,7 +52,7 @@ public sealed class Plugin : BaseUnityPlugin
     internal ConfigEntry<bool> EnableCustomHudSkins { get; private set; }
     internal ConfigEntry<bool> EnableRockBandEraFx { get; private set; }
     internal ConfigEntry<bool> EnableGuitarHeroEraFx { get; private set; }
-    internal ConfigEntry<bool> HideDefaultHudOnGuitarHero { get; private set; }
+    internal ConfigEntry<bool> RepositionHudForGuitarHero { get; private set; }
     internal ConfigEntry<bool> EnableOverdriveScreenAura { get; private set; }
     internal ConfigEntry<SongInfoVideoMode> HideSongInfoOnVideo { get; private set; }
     internal ConfigEntry<bool> LogStyleChanges { get; private set; }
@@ -156,15 +156,15 @@ public sealed class Plugin : BaseUnityPlugin
 
         EnableGuitarHeroEraFx = Config.Bind(
             "3. Custom HUD Skins",
-            "Authentic Guitar Hero Era HUD & Lightning FX",
+            "Authentic Guitar Hero Era FX & Lightning",
             true,
-            "On Guitar Hero games: curved speedometer Rock Meter with swinging needle & 6 glowing Star Power bulbs, flanking GH Score Amp with 10-pip streak column & glowing multiplier orb, blazing electric-cyan 3D rails, live crackling moving lightning bolts along the highway, and 'STAR POWER!' callout.");
+            "On Guitar Hero games: era-themed native ScoreBox/Stars/Rock Meter styling, blazing electric-cyan 3D rails, rail-calibrated crackling lightning bolts with forks, cyan Star Power bar & multiplier colors, and animated 'STAR POWER!' callout.");
 
-        HideDefaultHudOnGuitarHero = Config.Bind(
+        RepositionHudForGuitarHero = Config.Bind(
             "3. Custom HUD Skins",
-            "Hide Default YARG ScoreBox & FailMeter on Guitar Hero",
+            "Reposition Native HUD to Guitar Hero Sides (Left Score / Right Rock Meter)",
             true,
-            "When Authentic Guitar Hero Era HUD is active (single-player), hide YARG's default vertical FailMeter and top-right ScoreBox so the GH Speedometer & Score Amp own the screen cleanly.");
+            "In Guitar Hero single-player, move YARG's native ScoreBox (Score, Stars & Streak) to the lower-left highway flank and native FailMeter (Rock Meter) to the right flank — era-authentic layout with zero duplicate widgets! Never overwrites saved HUD positions.");
 
         EnableOverdriveScreenAura = Config.Bind(
             "3. Custom HUD Skins",
