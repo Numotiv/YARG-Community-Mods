@@ -54,6 +54,7 @@ internal static class Patches
     private static readonly FieldInfo FailFillImageField = AccessTools.Field(typeof(FailMeter), "_fillImage");
     private static readonly FieldInfo FailSpGlowField = AccessTools.Field(typeof(FailMeter), "_meterSpGlow");
     private static readonly FieldInfo FailPlayerSlidersField = AccessTools.Field(typeof(FailMeter), "_playerSliders");
+    private static readonly FieldInfo FailPlayersListField = AccessTools.Field(typeof(FailMeter), "_players");
     private static readonly FieldInfo FailSpActiveField = AccessTools.Field(typeof(FailMeter), "_sp");
     private static readonly FieldInfo FailMeterContainerField = AccessTools.Field(typeof(FailMeter), "_meterContainer");
 
@@ -66,6 +67,7 @@ internal static class Patches
     private static readonly FieldInfo ComboMultiplierTextField = AccessTools.Field(typeof(ComboMeter), "_multiplierText");
     private static readonly FieldInfo TextNotifBgField = AccessTools.Field(typeof(TextNotifications), "_notificationBackground");
     private static readonly FieldInfo TextNotifTextField = AccessTools.Field(typeof(TextNotifications), "_text");
+    private static readonly MethodInfo TextNotifForceResetMethod = AccessTools.Method(typeof(TextNotifications), "ForceReset");
     private static readonly FieldInfo ScoreTextField = AccessTools.Field(typeof(ScoreBox), "_scoreText");
     private static readonly FieldInfo ScoreBandComboTextField = AccessTools.Field(typeof(ScoreBox), "_bandComboText");
     private static readonly FieldInfo StarScoreCurrentField = AccessTools.Field(typeof(StarScoreDisplay), "_currentStar");
@@ -735,13 +737,45 @@ internal static class Patches
 
                 ActiveFailMedallionRings.Clear();
                 var ringSprite = RockBandOverlayFx.GetMedallionSprite(key);
-                if (ringSprite != null && FailPlayerSlidersField?.GetValue(__instance) is Slider[] pSliders && pSliders != null)
+                var playersList = FailPlayersListField?.GetValue(__instance) as List<EngineManager.EngineContainer>;
+                if (FailPlayerSlidersField?.GetValue(__instance) is Slider[] pSliders && pSliders != null)
                 {
-                    foreach (var ps in pSliders)
+                    for (int i = 0; i < pSliders.Length; i++)
                     {
+                        var ps = pSliders[i];
                         if (ps == null || ps.handleRect == null)
                             continue;
-                        if (ps.handleRect.Find("GSS_MedallionRing") != null)
+
+                        // Locate the original instrument icon Image BEFORE inserting GSS_MedallionRing behind it!
+                        Image iconImg = null;
+                        var imgs = ps.handleRect.GetComponentsInChildren<Image>(true);
+                        for (int j = 0; j < imgs.Length; j++)
+                        {
+                            if (imgs[j] != null && imgs[j].gameObject.name != "GSS_MedallionRing")
+                            {
+                                iconImg = imgs[j];
+                                break;
+                            }
+                        }
+
+                        // Swap in era-authentic instrument silhouette (Strat vs Les Paul, drums, bass, mic, keys)!
+                        if (iconImg != null && playersList != null && i < playersList.Count && playersList[i] != null)
+                        {
+                            var inst = playersList[i].Instrument;
+                            string iconFile = MapInstrumentToIconFile(inst);
+                            var customIcon = HudSkinManager.TryLoadSprite(key, iconFile, Vector4.zero);
+                            if (customIcon != null)
+                            {
+                                iconImg.sprite = customIcon;
+                                iconImg.preserveAspect = true;
+                                // Keep our pre-inked black-on-white (RB1/2/3/Beatles/GD) or bright-on-dark (RB4/LEGO/GH) contrast crisp!
+                                if (inst != Instrument.Harmony || IsLightMedallionGame(key))
+                                    iconImg.color = Color.white;
+                                iconImg.rectTransform.localScale = new Vector3(0.84f, 0.84f, 1f);
+                            }
+                        }
+
+                        if (ringSprite == null || ps.handleRect.Find("GSS_MedallionRing") != null)
                             continue;
 
                         var ringGo = new GameObject("GSS_MedallionRing", typeof(RectTransform), typeof(Image));
@@ -751,7 +785,7 @@ internal static class Patches
                         rr.anchorMin = new Vector2(0.5f, 0.5f);
                         rr.anchorMax = new Vector2(0.5f, 0.5f);
                         rr.anchoredPosition = Vector2.zero;
-                        rr.sizeDelta = new Vector2(46f, 46f);
+                        rr.sizeDelta = new Vector2(48f, 48f);
                         var rImg = ringGo.GetComponent<Image>();
                         rImg.sprite = ringSprite;
                         rImg.raycastTarget = false;
@@ -1123,6 +1157,76 @@ internal static class Patches
         {
             // Non-fatal
         }
+    }
+
+    // Cleanly dismiss Star Power lightning / Overdrive aura the instant the highway lowers at song end (or mid-song break)
+    [HarmonyPrefix]
+    [HarmonyPatch(typeof(CameraPositioner), nameof(CameraPositioner.Lower))]
+    private static void CameraPositioner_Lower_Prefix(bool isGameplayEnd)
+    {
+        try
+        {
+            RockBandOverlayFx.Active?.ForceStopEffects(permanent: isGameplayEnd);
+            GuitarHeroOverlayFx.Active?.ForceStopEffects(permanent: isGameplayEnd);
+        }
+        catch
+        {
+            // Non-fatal
+        }
+    }
+
+    internal static void ClearActiveReadyNotifications()
+    {
+        if (TextNotifForceResetMethod == null || TextNotifTextField == null)
+            return;
+
+        try
+        {
+            var all = UnityEngine.Object.FindObjectsByType<TextNotifications>(FindObjectsSortMode.None);
+            for (int i = 0; i < all.Length; i++)
+            {
+                var tn = all[i];
+                if (tn == null || !tn.isActiveAndEnabled)
+                    continue;
+
+                if (TextNotifTextField.GetValue(tn) is TextMeshProUGUI tmp && tmp != null)
+                {
+                    string txt = tmp.text ?? string.Empty;
+                    if (txt.IndexOf("READY", StringComparison.OrdinalIgnoreCase) >= 0
+                        || txt.IndexOf("STAR POWER", StringComparison.OrdinalIgnoreCase) >= 0
+                        || txt.IndexOf("OVERDRIVE", StringComparison.OrdinalIgnoreCase) >= 0
+                        || txt.IndexOf("BEATLEMANIA", StringComparison.OrdinalIgnoreCase) >= 0)
+                    {
+                        TextNotifForceResetMethod.Invoke(tn, null);
+                    }
+                }
+            }
+        }
+        catch
+        {
+            // Non-fatal
+        }
+    }
+
+    private static string MapInstrumentToIconFile(Instrument inst)
+    {
+        return inst switch
+        {
+            Instrument.FiveFretBass or Instrument.SixFretBass or Instrument.ProBass_17Fret or Instrument.ProBass_22Fret => "icon_bass.png",
+            Instrument.FourLaneDrums or Instrument.FiveLaneDrums or Instrument.ProDrums or Instrument.EliteDrums => "icon_drums.png",
+            Instrument.Vocals or Instrument.Harmony => "icon_vocals.png",
+            Instrument.Keys or Instrument.ProKeys => "icon_keys.png",
+            _ => "icon_guitar.png",
+        };
+    }
+
+    private static bool IsLightMedallionGame(string key)
+    {
+        return string.Equals(key, "RB1", StringComparison.OrdinalIgnoreCase)
+            || string.Equals(key, "RB2", StringComparison.OrdinalIgnoreCase)
+            || string.Equals(key, "RB3", StringComparison.OrdinalIgnoreCase)
+            || string.Equals(key, "Beatles", StringComparison.OrdinalIgnoreCase)
+            || string.Equals(key, "GreenDay", StringComparison.OrdinalIgnoreCase);
     }
 
     private static void HideSongInfoImmediate(SongInfoText songInfo, string reason)

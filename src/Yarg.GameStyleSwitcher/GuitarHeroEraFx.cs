@@ -361,6 +361,7 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
 
     private bool _spActive;
     private bool _wasSpActive;
+    private bool _songEnded;
 
     private sealed class SparkSlot
     {
@@ -424,14 +425,53 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
         }
     }
 
+    public void ForceStopEffects(bool permanent = true)
+    {
+        if (permanent)
+            _songEnded = true;
+
+        _spActive = false;
+        _wasSpActive = false;
+        _spIntensity = 0f;
+        _deployFlash = 0f;
+        _calloutTimer = 0f;
+        _sparkAccum = 0f;
+
+        if (_calloutGroup != null)
+            _calloutGroup.alpha = 0f;
+
+        if (_auraImage != null && _theme != null)
+            _auraImage.color = new Color(_theme.SpCyan.r, _theme.SpCyan.g, _theme.SpCyan.b, 0f);
+
+        if (_lightning != null && _theme != null)
+            _lightning.SetState(0f, _theme.SpCyan);
+
+        for (int i = 0; i < SparkPoolSize; i++)
+        {
+            var s = _sparks[i];
+            if (s == null)
+                continue;
+            s.Alive = false;
+            if (s.Img != null && s.Img.gameObject.activeSelf)
+                s.Img.gameObject.SetActive(false);
+        }
+
+        if (permanent && _canvas != null)
+            _canvas.enabled = false;
+    }
+
     public void UpdateStarPower(float amount, bool active)
     {
+        if (_songEnded)
+            return;
+
         _spActive = active;
 
         if (active && !_wasSpActive)
         {
             _wasSpActive = true;
             _deployFlash = 1.0f;
+            Patches.ClearActiveReadyNotifications();
             TriggerStarPowerBanner();
             for (int i = 0; i < 10; i++)
                 SpawnElectricSpark();
@@ -560,8 +600,20 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
 
     private void Update()
     {
+        if (_songEnded)
+            return;
+
         if (_gameManager == null)
             _gameManager = FindFirstObjectByType<GameManager>();
+
+        bool songEnding = _gameManager != null
+            && (_gameManager.PlayerHasFailed
+                || (_gameManager.SongLength > 1.0 && _gameManager.SongTime >= _gameManager.SongLength - 0.15));
+        if (songEnding)
+        {
+            ForceStopEffects(permanent: true);
+            return;
+        }
 
         bool paused = _gameManager != null && _gameManager.Paused;
         if (_canvas != null && _canvas.enabled == paused)

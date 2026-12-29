@@ -238,6 +238,7 @@ internal sealed class RockBandOverlayFx : MonoBehaviour
 
     // Overdrive state & edge aura
     private bool _overdriveActive;
+    private bool _songEnded;
     private float _auraAlpha;
     private float _deployFlash;
 
@@ -485,12 +486,51 @@ internal sealed class RockBandOverlayFx : MonoBehaviour
         _starFxText.raycastTarget = false;
     }
 
+    public void ForceStopEffects(bool permanent = true)
+    {
+        if (permanent)
+            _songEnded = true;
+
+        _overdriveActive = false;
+        _auraAlpha = 0f;
+        _deployFlash = 0f;
+        _calloutTimer = 0f;
+        _starFxTimer = 0f;
+        _sparkleSpawnAccum = 0f;
+
+        if (_calloutGroup != null)
+            _calloutGroup.alpha = 0f;
+
+        if (_starFxGroup != null)
+            _starFxGroup.alpha = 0f;
+
+        if (_auraImage != null && _theme != null)
+            _auraImage.color = new Color(_theme.AuraColor.r, _theme.AuraColor.g, _theme.AuraColor.b, 0f);
+
+        for (int i = 0; i < SparklePoolSize; i++)
+        {
+            var s = _sparkles[i];
+            if (s == null)
+                continue;
+            s.Alive = false;
+            if (s.Img != null && s.Img.gameObject.activeSelf)
+                s.Img.gameObject.SetActive(false);
+        }
+
+        if (permanent && _canvas != null)
+            _canvas.enabled = false;
+    }
+
     public void SetOverdriveActive(bool active)
     {
+        if (_songEnded)
+            return;
+
         if (active && !_overdriveActive)
         {
             _overdriveActive = true;
             _deployFlash = 1.0f;
+            Patches.ClearActiveReadyNotifications();
             TriggerOverdriveBanner();
             BurstSparkles(10);
         }
@@ -560,8 +600,20 @@ internal sealed class RockBandOverlayFx : MonoBehaviour
 
     private void Update()
     {
+        if (_songEnded)
+            return;
+
         if (_gameManager == null)
             _gameManager = FindFirstObjectByType<GameManager>();
+
+        bool songEnding = _gameManager != null
+            && (_gameManager.PlayerHasFailed
+                || (_gameManager.SongLength > 1.0 && _gameManager.SongTime >= _gameManager.SongLength - 0.15));
+        if (songEnding)
+        {
+            ForceStopEffects(permanent: true);
+            return;
+        }
 
         bool paused = _gameManager != null && _gameManager.Paused;
         if (_canvas != null && _canvas.enabled == paused)
