@@ -4,6 +4,9 @@
   "BackgroundImageName": null,
   "Source": "ghot",
   "Version": 1,
+  "Name": "Guitar Hero: On Tour",
+  "Id": "93255bd5-a6e5-5613-b955-e3ec50eb8a60",
+  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Subway",
@@ -197,7 +200,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Mademoiselle K - \u00c7a Me Vexe"
+          "Description": "Mademoiselle K - Ça Me Vexe"
         },
         {
           "Id": "67e3c14b-1dd8-5c57-80b3-cb7f08edaadc",
@@ -287,7 +290,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "H\u00e9roes Del Silencio - Avalancha"
+          "Description": "Héroes Del Silencio - Avalancha"
         }
       ],
       "CustomUnlockText": null,
@@ -374,8 +377,5 @@
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ],
-  "Name": "Guitar Hero: On Tour",
-  "Id": "93255bd5-a6e5-5613-b955-e3ec50eb8a60",
-  "Type": "Career"
+  ]
 }

@@ -1,14 +1,17 @@
 {
-  "Title": "Guitar Hero: Smash Hits \u2014 Drum Career",
+  "Title": "Guitar Hero: Smash Hits — Drum Career",
   "Description": "Authentic Guitar Hero: Smash Hits Drum Solo Career across the 8 Wonders of the World with Encores.",
   "BackgroundImageName": null,
   "Source": "ghsh",
   "Version": 1,
+  "Name": "Guitar Hero: Smash Hits — Drum Career",
+  "Id": "900eaa7a-01bb-5d6f-890f-4288a1c4bae8",
+  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Amazon Rain Forest",
       "Id": "903a7dfa-074c-5158-b671-0c3014c89ce8",
-      "Description": "Venue 1 \u2014 Amazon Rain Forest (beat set to unlock Encore!)",
+      "Description": "Venue 1 — Amazon Rain Forest (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "9f60a099-b3c0-5322-badf-c8311d4a29eb",
@@ -107,7 +110,7 @@
     {
       "Name": "2. Grand Canyon",
       "Id": "a5639a7a-da44-5402-851f-fa6d85bb423d",
-      "Description": "Venue 2 \u2014 Grand Canyon (beat set to unlock Encore!)",
+      "Description": "Venue 2 — Grand Canyon (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "b058493d-b858-57c1-94c0-57ba92f6d126",
@@ -206,7 +209,7 @@
     {
       "Name": "3. Polar Ice Cap",
       "Id": "e5636ca3-e48b-5e0a-bdc9-0f926ffe5159",
-      "Description": "Venue 3 \u2014 Polar Ice Cap (beat set to unlock Encore!)",
+      "Description": "Venue 3 — Polar Ice Cap (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "6cca6380-a945-5ad1-81b5-9b16de795ef0",
@@ -305,7 +308,7 @@
     {
       "Name": "4. London Sewerage System",
       "Id": "6d8ea3ea-e8fc-5060-9339-f6aaad54f582",
-      "Description": "Venue 4 \u2014 London Sewerage System (beat set to unlock Encore!)",
+      "Description": "Venue 4 — London Sewerage System (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "e7274205-b4e2-519c-b51d-33e20187c5d5",
@@ -404,7 +407,7 @@
     {
       "Name": "5. The Sphinx",
       "Id": "9b8d054f-16bb-5955-9215-39d76e9d1864",
-      "Description": "Venue 5 \u2014 The Sphinx (beat set to unlock Encore!)",
+      "Description": "Venue 5 — The Sphinx (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "d236d446-5093-55af-a81b-ef4e869415ea",
@@ -503,7 +506,7 @@
     {
       "Name": "6. The Great Wall of China",
       "Id": "c0bd08f0-df63-5fc1-bbf3-8807458be604",
-      "Description": "Venue 6 \u2014 The Great Wall of China (beat set to unlock Encore!)",
+      "Description": "Venue 6 — The Great Wall of China (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "c6dad809-c1b8-5774-97b6-2ce5688817af",
@@ -602,7 +605,7 @@
     {
       "Name": "7. The Lost City of Atlantis",
       "Id": "08174a89-8327-59c7-a649-bc12c44aa572",
-      "Description": "Venue 7 \u2014 The Lost City of Atlantis",
+      "Description": "Venue 7 — The Lost City of Atlantis",
       "Songs": [
         {
           "Id": "fd8875ef-b3c2-5a65-9091-8bec4c5304de",
@@ -665,7 +668,7 @@
     {
       "Name": "8. Quebec City",
       "Id": "eefc04f6-65ad-58fd-82ce-d54fb94099c4",
-      "Description": "Venue 8 \u2014 Quebec City",
+      "Description": "Venue 8 — Quebec City",
       "Songs": [
         {
           "Id": "17e30b2c-68e6-5fec-9496-c671b9f93e86",
@@ -701,7 +704,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Fran\u00e7ois Jalbert - Beenox Logo"
+          "Description": "François Jalbert - Beenox Logo"
         },
         {
           "Id": "476a2297-6e4b-5d59-b940-532ba08b7573",
@@ -725,8 +728,5 @@
       "CompletionMode": "SingleSong",
       "IsBonus": true
     }
-  ],
-  "Name": "Guitar Hero: Smash Hits \u2014 Drum Career",
-  "Id": "900eaa7a-01bb-5d6f-890f-4288a1c4bae8",
-  "Type": "Career"
+  ]
 }

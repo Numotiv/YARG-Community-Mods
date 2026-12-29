@@ -4,11 +4,14 @@
   "BackgroundImageName": null,
   "Source": "gdrb",
   "Version": 1,
+  "Name": "Green Day: Rock Band",
+  "Id": "481a5850-351c-5dbd-9835-b0d7e873d0cc",
+  "Type": "Career",
   "Tiers": [
     {
-      "Name": "1. The Warehouse (1994 \u2014 Dookie)",
+      "Name": "1. The Warehouse (1994 — Dookie)",
       "Id": "93fad693-335e-5307-a3af-ea4f6a534fd7",
-      "Description": "Oakland, CA \u2014 Play through Dookie start to finish!",
+      "Description": "Oakland, CA — Play through Dookie start to finish!",
       "Songs": [
         {
           "Id": "59ec4d75-276d-5903-aa04-8a6eb6083ccb",
@@ -204,9 +207,9 @@
       "IsBonus": false
     },
     {
-      "Name": "2. Milton Keynes National Bowl (2005 \u2014 American Idiot)",
+      "Name": "2. Milton Keynes National Bowl (2005 — American Idiot)",
       "Id": "f0a82573-7393-53d3-913a-2549b3b7d4c2",
-      "Description": "England \u2014 The full American Idiot rock opera!",
+      "Description": "England — The full American Idiot rock opera!",
       "Songs": [
         {
           "Id": "76cd8725-7e83-5fcd-aaec-d33c50c9aaaf",
@@ -321,9 +324,9 @@
       "IsBonus": false
     },
     {
-      "Name": "3. The Fox Theater (2009 \u2014 21st Century Breakdown)",
+      "Name": "3. The Fox Theater (2009 — 21st Century Breakdown)",
       "Id": "92ecd612-908d-5b41-861f-cd24eae428f4",
-      "Description": "Oakland, CA \u2014 The 21st Century Breakdown finale!",
+      "Description": "Oakland, CA — The 21st Century Breakdown finale!",
       "Songs": [
         {
           "Id": "6c0b3c01-9f68-58b4-aa47-847d38332576",
@@ -494,7 +497,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Green Day - \u00a1Viva la Gloria!"
+          "Description": "Green Day - ¡Viva la Gloria!"
         }
       ],
       "CustomUnlockText": null,
@@ -509,8 +512,5 @@
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ],
-  "Name": "Green Day: Rock Band",
-  "Id": "481a5850-351c-5dbd-9835-b0d7e873d0cc",
-  "Type": "Career"
+  ]
 }

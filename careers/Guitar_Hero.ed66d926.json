@@ -4,9 +4,12 @@
   "BackgroundImageName": null,
   "Source": "gh1",
   "Version": 1,
+  "Name": "Guitar Hero",
+  "Id": "ed66d926-475b-5273-a6d6-52740bab38c7",
+  "Type": "Career",
   "Tiers": [
     {
-      "Name": "1. The Basement \u2014 Opening Licks",
+      "Name": "1. The Basement — Opening Licks",
       "Id": "682816e4-c066-58f7-b50d-5032e7bf1291",
       "Description": "Start your rise to rock stardom (beat 4 of 5 to advance).",
       "Songs": [
@@ -69,7 +72,7 @@
       "IsBonus": false
     },
     {
-      "Name": "2. Big House Blues \u2014 Axe-Grinders",
+      "Name": "2. Big House Blues — Axe-Grinders",
       "Id": "23bd4ec3-3006-5c5a-8a69-fa85c4d70cb0",
       "Description": "Tighter riffs, bigger crowd.",
       "Songs": [
@@ -132,7 +135,7 @@
       "IsBonus": false
     },
     {
-      "Name": "3. The Rat Cellar \u2014 Thrash and Burn",
+      "Name": "3. The Rat Cellar — Thrash and Burn",
       "Id": "842762c5-e276-5edb-84df-63b77ea1819e",
       "Description": "Turn up the distortion.",
       "Songs": [
@@ -195,7 +198,7 @@
       "IsBonus": false
     },
     {
-      "Name": "4. Blackout Bar \u2014 Return of the Shred",
+      "Name": "4. Blackout Bar — Return of the Shred",
       "Id": "17a30b5f-6ac2-588e-a2a7-40b31408b837",
       "Description": "Classic rock anthems and solos.",
       "Songs": [
@@ -258,7 +261,7 @@
       "IsBonus": false
     },
     {
-      "Name": "5. RedOctane Club \u2014 Fret-Burners",
+      "Name": "5. RedOctane Club — Fret-Burners",
       "Id": "c7b383f2-0901-5663-98bf-731847603fa3",
       "Description": "Heavy riffs and fast fingers.",
       "Songs": [
@@ -296,7 +299,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Mot\u00f6rhead - Ace of Spades"
+          "Description": "Motörhead - Ace of Spades"
         },
         {
           "Id": "cf3e4bdb-66ff-5c28-99ea-bf9b2242e40b",
@@ -321,7 +324,7 @@
       "IsBonus": false
     },
     {
-      "Name": "6. Rock City Theater \u2014 Face Melters",
+      "Name": "6. Rock City Theater — Face Melters",
       "Id": "1a7f0947-a0d4-535b-b90a-0a4c2d7f03a7",
       "Description": "The ultimate Guitar Hero finale.",
       "Songs": [
@@ -332,7 +335,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Blue \u00d6yster Cult - Godzilla"
+          "Description": "Blue Öyster Cult - Godzilla"
         },
         {
           "Id": "ef46ec93-2cbc-572e-b3a5-89533877826a",
@@ -572,8 +575,5 @@
       "CompletionMode": "SingleSong",
       "IsBonus": true
     }
-  ],
-  "Name": "Guitar Hero",
-  "Id": "ed66d926-475b-5273-a6d6-52740bab38c7",
-  "Type": "Career"
+  ]
 }

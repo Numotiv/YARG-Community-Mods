@@ -4,6 +4,9 @@
   "BackgroundImageName": null,
   "Source": "ghotmh",
   "Version": 1,
+  "Name": "Guitar Hero On Tour: Modern Hits",
+  "Id": "9a73a359-174f-588c-85ba-c0eb4e015558",
+  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Downtown",
@@ -224,7 +227,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Max\u00efmo Park - Our Velocity"
+          "Description": "Maxïmo Park - Our Velocity"
         },
         {
           "Id": "26385bfd-ae80-5191-ba7f-65336313a198",
@@ -491,8 +494,5 @@
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ],
-  "Name": "Guitar Hero On Tour: Modern Hits",
-  "Id": "9a73a359-174f-588c-85ba-c0eb4e015558",
-  "Type": "Career"
+  ]
 }

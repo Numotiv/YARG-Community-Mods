@@ -4,11 +4,14 @@
   "BackgroundImageName": null,
   "Source": "gh80s",
   "Version": 1,
+  "Name": "Guitar Hero Encore: Rocks the 80s",
+  "Id": "b9ca3e88-6260-5750-a191-87f57699c19e",
+  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Opening Licks (The Basement)",
       "Id": "a6d719ed-6c63-516a-8283-2c652afe7850",
-      "Description": "The Basement \u2014 Clear all 4 songs to trigger the Encore!",
+      "Description": "The Basement — Clear all 4 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "dd18790a-760c-5990-af92-c86549d5b661",
@@ -62,7 +65,7 @@
     {
       "Name": "1E. Encore: 18 And Life",
       "Id": "f207fe67-eaf0-5671-9d71-01979814ba46",
-      "Description": "The Basement Encore \u2014 Skid Row (WaveGroup) - 18 And Life",
+      "Description": "The Basement Encore — Skid Row (WaveGroup) - 18 And Life",
       "Songs": [
         {
           "Id": "ef2b1767-806d-51f5-83ac-5d432b34f770",
@@ -89,7 +92,7 @@
     {
       "Name": "2. Amp Warmers (The Rat Cellar)",
       "Id": "b605d1f4-8f2c-511a-bd67-b0a492f25c6b",
-      "Description": "The Rat Cellar \u2014 Clear all 4 songs to trigger the Encore!",
+      "Description": "The Rat Cellar — Clear all 4 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "591c5832-e75e-51a2-b232-944ae6aa9b70",
@@ -143,7 +146,7 @@
     {
       "Name": "2E. Encore: Because, It's Midnite",
       "Id": "2bb5e68a-1f5c-5023-ac35-acadda4bb855",
-      "Description": "The Rat Cellar Encore \u2014 Limozeen - Because, It's Midnite",
+      "Description": "The Rat Cellar Encore — Limozeen - Because, It's Midnite",
       "Songs": [
         {
           "Id": "3e56dccd-08a6-5cf3-966d-7f2c6713bce4",
@@ -170,7 +173,7 @@
     {
       "Name": "3. String Snappers (Blackout Bar)",
       "Id": "1b781185-033b-55d5-baa2-3f439ca426b7",
-      "Description": "Blackout Bar \u2014 Clear all 4 songs to trigger the Encore!",
+      "Description": "Blackout Bar — Clear all 4 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "9bf72aba-460a-563d-bf57-1fda0def4244",
@@ -224,7 +227,7 @@
     {
       "Name": "3E. Encore: I Wanna Rock",
       "Id": "99bd7323-fbc5-5820-aad2-cc6af3fce022",
-      "Description": "Blackout Bar Encore \u2014 Twisted Sister - I Wanna Rock",
+      "Description": "Blackout Bar Encore — Twisted Sister - I Wanna Rock",
       "Songs": [
         {
           "Id": "65600299-65ee-593c-9dff-42da0d016acd",
@@ -251,7 +254,7 @@
     {
       "Name": "4. Return of the Shred (RedOctane Club)",
       "Id": "f4d9bffd-e898-520b-9c41-7db1611ca37d",
-      "Description": "RedOctane Club \u2014 Clear all 4 songs to trigger the Encore!",
+      "Description": "RedOctane Club — Clear all 4 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "0e642d63-e5cb-5c9e-a6f5-08f4e27182d7",
@@ -305,7 +308,7 @@
     {
       "Name": "4E. Encore: Round And Round",
       "Id": "7ef19eb4-5b08-5b72-a688-909224bc799c",
-      "Description": "RedOctane Club Encore \u2014 Ratt (WaveGroup) - Round And Round",
+      "Description": "RedOctane Club Encore — Ratt (WaveGroup) - Round And Round",
       "Songs": [
         {
           "Id": "e4a7d7ab-828b-5480-80ba-43ecdf3b39a8",
@@ -332,7 +335,7 @@
     {
       "Name": "5. Relentless Riffs (Rock City Theater)",
       "Id": "a833d8ec-7b03-57a1-83d1-166555b9ac6e",
-      "Description": "Rock City Theater \u2014 Clear all 4 songs to trigger the Encore!",
+      "Description": "Rock City Theater — Clear all 4 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "9aa3b8bd-f302-516b-a4e4-92ba2dea2f57",
@@ -386,7 +389,7 @@
     {
       "Name": "5E. Encore: Wrathchild",
       "Id": "5c3449aa-1a84-569a-96f5-7ab2a76a4386",
-      "Description": "Rock City Theater Encore \u2014 Iron Maiden (WaveGroup) - Wrathchild",
+      "Description": "Rock City Theater Encore — Iron Maiden (WaveGroup) - Wrathchild",
       "Songs": [
         {
           "Id": "060ee924-0b73-5c39-8d22-4c4994948005",
@@ -413,7 +416,7 @@
     {
       "Name": "6. Furious Fretwork (Stonehenge)",
       "Id": "cc5be6c4-8c63-5eeb-bbf3-093ec2281417",
-      "Description": "Stonehenge \u2014 Clear all 4 songs to trigger the Encore!",
+      "Description": "Stonehenge — Clear all 4 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "efb350b3-2e90-5399-be0f-507492f43f8e",
@@ -467,7 +470,7 @@
     {
       "Name": "6E. Encore: Play With Me",
       "Id": "f224dd5b-00d7-5f59-a3d7-07190b584496",
-      "Description": "Stonehenge Encore \u2014 Extreme (WaveGroup) - Play With Me",
+      "Description": "Stonehenge Encore — Extreme (WaveGroup) - Play With Me",
       "Songs": [
         {
           "Id": "0385c183-219b-5bdf-9342-bc189a3566c3",
@@ -491,8 +494,5 @@
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ],
-  "Name": "Guitar Hero Encore: Rocks the 80s",
-  "Id": "b9ca3e88-6260-5750-a191-87f57699c19e",
-  "Type": "Career"
+  ]
 }

@@ -4,9 +4,12 @@
   "BackgroundImageName": null,
   "Source": "gh3",
   "Version": 1,
+  "Name": "Guitar Hero III: Legends of Rock",
+  "Id": "94017f06-3823-5509-8ee4-732f63e98833",
+  "Type": "Career",
   "Tiers": [
     {
-      "Name": "1. Backyard Bash \u2014 Starting Out Small",
+      "Name": "1. Backyard Bash — Starting Out Small",
       "Id": "f6ba8135-56b2-5c80-85d4-3a54656c99f2",
       "Description": "Clear all 4 songs to trigger the KISS Encore!",
       "Songs": [
@@ -62,7 +65,7 @@
     {
       "Name": "1E. Encore: Rock and Roll All Nite",
       "Id": "a8f4bae7-ec86-5280-b053-0a8842af8af3",
-      "Description": "Backyard Bash Encore \u2014 KISS",
+      "Description": "Backyard Bash Encore — KISS",
       "Songs": [
         {
           "Id": "343e83db-a5b8-5e04-9411-63adbaf644fc",
@@ -87,7 +90,7 @@
       "IsBonus": false
     },
     {
-      "Name": "2. Mitch's Moose Lounge \u2014 Your First Real Gig",
+      "Name": "2. Mitch's Moose Lounge — Your First Real Gig",
       "Id": "d1a123fb-9892-53b5-89a7-9c39603258c1",
       "Description": "Earn your shot at Tom Morello!",
       "Songs": [
@@ -177,7 +180,7 @@
       "IsBonus": false
     },
     {
-      "Name": "3. Video Shoot \u2014 Making the Video",
+      "Name": "3. Video Shoot — Making the Video",
       "Id": "3e5c8963-3341-5868-b1be-6c20251d9356",
       "Description": "Clear all 4 songs to trigger Paint It Black!",
       "Songs": [
@@ -233,7 +236,7 @@
     {
       "Name": "3E. Encore: Paint It Black",
       "Id": "69a15644-0435-5712-8359-fc00a1182f03",
-      "Description": "Video Shoot Encore \u2014 The Rolling Stones",
+      "Description": "Video Shoot Encore — The Rolling Stones",
       "Songs": [
         {
           "Id": "b923af62-7506-5024-b551-499e732146cf",
@@ -258,7 +261,7 @@
       "IsBonus": false
     },
     {
-      "Name": "4. Ye Olde Royal Odeon \u2014 European Invasion",
+      "Name": "4. Ye Olde Royal Odeon — European Invasion",
       "Id": "0682ea74-c93f-5c5e-b2b2-df5142dae0cb",
       "Description": "Tour Europe from Sabbath to Weezer to unlock Even Flow!",
       "Songs": [
@@ -314,7 +317,7 @@
     {
       "Name": "4E. Encore: Even Flow",
       "Id": "d42865b7-71e9-5a29-892a-3da03c0b0b6c",
-      "Description": "Ye Olde Royal Odeon Encore \u2014 Pearl Jam",
+      "Description": "Ye Olde Royal Odeon Encore — Pearl Jam",
       "Songs": [
         {
           "Id": "1b2b87e5-4892-5f7e-a999-1d947453de6f",
@@ -339,7 +342,7 @@
       "IsBonus": false
     },
     {
-      "Name": "5. Shanker's Island \u2014 Bighouse Blues",
+      "Name": "5. Shanker's Island — Bighouse Blues",
       "Id": "9725c368-cfdd-5646-ae6d-a972bb8aa521",
       "Description": "Rock the prison yard to face Slash!",
       "Songs": [
@@ -429,7 +432,7 @@
       "IsBonus": false
     },
     {
-      "Name": "6. Desert Rock Tour \u2014 The Hottest Band on Earth",
+      "Name": "6. Desert Rock Tour — The Hottest Band on Earth",
       "Id": "e4b24900-fb91-57e3-b461-d2f366d1ca5e",
       "Description": "Festival headliner setlist leading to Stevie Ray Vaughan!",
       "Songs": [
@@ -485,7 +488,7 @@
     {
       "Name": "6E. Encore: Pride and Joy",
       "Id": "e10d8357-83de-5847-a63b-a8b0bfe6edf7",
-      "Description": "Desert Rock Tour Encore \u2014 Stevie Ray Vaughan",
+      "Description": "Desert Rock Tour Encore — Stevie Ray Vaughan",
       "Songs": [
         {
           "Id": "a154e384-92a3-52b1-9374-3232ff5ac38e",
@@ -510,7 +513,7 @@
       "IsBonus": false
     },
     {
-      "Name": "7. Kaiju Megadome \u2014 Live in Japan",
+      "Name": "7. Kaiju Megadome — Live in Japan",
       "Id": "0eeb77f9-920f-59a2-b8b4-0865da21b32e",
       "Description": "Relentless riffs in Tokyo to trigger Cult of Personality!",
       "Songs": [
@@ -566,7 +569,7 @@
     {
       "Name": "7E. Encore: Cult of Personality",
       "Id": "f2cb47ca-3984-573f-befb-0aceb72d2ee9",
-      "Description": "Kaiju Megadome Encore \u2014 Living Colour",
+      "Description": "Kaiju Megadome Encore — Living Colour",
       "Songs": [
         {
           "Id": "7bb105dc-9a95-55e7-b87f-358056625c7f",
@@ -591,7 +594,7 @@
       "IsBonus": false
     },
     {
-      "Name": "8. Lou's Inferno \u2014 Battle for Your Soul",
+      "Name": "8. Lou's Inferno — Battle for Your Soul",
       "Id": "560c8d7b-ff51-5c0a-94b9-9a1e704cf670",
       "Description": "Survive Slayer, Eric Johnson, Iron Maiden & Metallica!",
       "Songs": [
@@ -737,7 +740,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Blue \u00d6yster Cult - Cities On Flame With Rock & Roll"
+          "Description": "Blue Öyster Cult - Cities On Flame With Rock & Roll"
         },
         {
           "Id": "3fb09e00-0047-5bc9-a3c1-75da62fd72fd",
@@ -782,7 +785,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "H\u00e9roes Del Silencio - Avalancha"
+          "Description": "Héroes Del Silencio - Avalancha"
         },
         {
           "Id": "b5ab2c32-b469-5660-ae06-2fcf6ca583a1",
@@ -899,7 +902,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Naast - Mauvais Gar\u00e7on"
+          "Description": "Naast - Mauvais Garçon"
         },
         {
           "Id": "dae6b98f-c21d-54a5-9cfc-9449f6e62e46",
@@ -1004,8 +1007,5 @@
       "CompletionMode": "SingleSong",
       "IsBonus": true
     }
-  ],
-  "Name": "Guitar Hero III: Legends of Rock",
-  "Id": "94017f06-3823-5509-8ee4-732f63e98833",
-  "Type": "Career"
+  ]
 }

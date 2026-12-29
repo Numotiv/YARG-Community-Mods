@@ -349,19 +349,25 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
             }
 
             var clone = (HighwayPreset)basePreset.CopyWithNewName($"{basePreset.Name} ({bgStem})");
+            // Keep DefaultPreset = true so TrackMaterial.Preset.FromHighwayPreset uses our exact FileInfo path
+            // without trying to rebase it into YARG's custom/highwayPresets extra-content directory!
+            clone.DefaultPreset = true;
             clone.BackgroundImage = new FileInfo(chosenBg);
-            if (chosenSide != null)
-                clone.SideImage = new FileInfo(chosenSide);
+            clone.SideImage = chosenSide != null ? new FileInfo(chosenSide) : null;
 
-            // Keep colors neutral/bright so custom highway artwork & rails render cleanly without tinting
-            clone.BackgroundBaseColor1 = Hex("FFFFFFFF");
-            clone.BackgroundBaseColor2 = Hex("FFFFFF00");
+            // In YARG's TrackMaterial shader:
+            //   Layer 1 = solid dark backing color
+            //   Layer 2 = BackgroundImage (_Layer_2_Texture) -> MUST be FFFFFFFF (100% opacity!) to be visible!
+            //   Layer 3 = unused overlay -> 0% alpha
+            //   Layer 4 = SideImage (_Layer_4_Texture) -> 0% alpha unless a dedicated YARG side pattern is present
+            clone.BackgroundBaseColor1 = Hex("08080CFF");
+            clone.BackgroundBaseColor2 = Hex("FFFFFFFF");
             clone.BackgroundBaseColor3 = Hex("FFFFFF00");
-            clone.BackgroundPatternColor = chosenSide != null ? Hex("FFFFFFFF") : Hex("FFFFFF40");
-            clone.BackgroundGrooveBaseColor1 = Hex("FFFFFFFF");
-            clone.BackgroundGrooveBaseColor2 = Hex("FFFFFF00");
+            clone.BackgroundPatternColor = chosenSide != null ? Hex("FFFFFFFF") : Hex("FFFFFF00");
+            clone.BackgroundGrooveBaseColor1 = Hex("08080CFF");
+            clone.BackgroundGrooveBaseColor2 = Hex("FFFFFFFF");
             clone.BackgroundGrooveBaseColor3 = Hex("FFFFFF00");
-            clone.BackgroundGroovePatternColor = chosenSide != null ? Hex("FFFFFFFF") : Hex("FFFFFF60");
+            clone.BackgroundGroovePatternColor = chosenSide != null ? Hex("FFFFFFFF") : Hex("FFFFFF00");
             clone.BaseWaviness = 0f;
             clone.SideWaviness = 0f;
 
