@@ -371,7 +371,7 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
             string base1Rgb = gameFolderKey switch
             {
                 "Beatles" => "0E1812",
-                "Lego" => "101836",
+                "Lego" => "07080D",
                 "RB3" => "080C18",
                 "RB4" => "090B11",
                 "GreenDay" => "060A08",
@@ -379,11 +379,10 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
             };
             string groove1Rgb = (isBass || isRb) ? "001E5C" : base1Rgb;
 
-            // Normal-play Layer 2 tint: keep bright crisp lane lines, subtle cool sheen on RB3/LEGO, warm sage on Beatles
+            // Normal-play Layer 2 tint: keep bright crisp lane lines, subtle cool sheen on RB3, warm sage on Beatles
             string base2Rgba = gameFolderKey switch
             {
                 "RB3" => "DCE6FFFF",
-                "Lego" => "E6F0FFFF",
                 "Beatles" => "ECF5E8FF",
                 _ => "FFFFFFFF",
             };
@@ -613,10 +612,10 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
         return gameFolderKey switch
         {
             "RB1" or "RB2" => "A6",                                // ~72% opaque smoked glass
+            "Lego" => "A8",                                        // ~73% opaque clean smoked-glass black LEGO highway
             "Beatles" => "AA",                                     // ~74% opaque warm sage glass
             "GreenDay" => "AE",                                    // ~76% opaque glossy near-black glass
             "RB3" => "BA",                                         // ~82% opaque deep smoky navy glass
-            "Lego" => "C4",                                        // ~86% opaque glossy midnight-indigo LEGO baseplate
             "RB4" => "CA",                                         // ~89% opaque sleek dark modern glass
             "GH1" or "GH2" or "GH80s" or "GH3" or "GHA" => "FF",   // 100% solid opaque classic GH fretboard
             "GHWT" or "GHM" or "GHSH" or "GHVH" => "E4",           // ~97% opaque dark band-era fretboard

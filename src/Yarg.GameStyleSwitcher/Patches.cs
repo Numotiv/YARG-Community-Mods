@@ -75,6 +75,7 @@ internal static class Patches
     private static readonly FieldInfo ScoreBandComboTextField = AccessTools.Field(typeof(ScoreBox), "_bandComboText");
     private static readonly FieldInfo StarScoreCurrentField = AccessTools.Field(typeof(StarScoreDisplay), "_currentStar");
     private static readonly FieldInfo StarScoreGoldField = AccessTools.Field(typeof(StarScoreDisplay), "_isGoldAchieved");
+    private static readonly FieldInfo FretTopColorField = AccessTools.Field(typeof(Fret), "_originalUnityTopColor");
 
     private static readonly int BaseColorPropId = Shader.PropertyToID("_BaseColor");
     private static readonly int ColorPropId = Shader.PropertyToID("_Color");
@@ -87,7 +88,7 @@ internal static class Patches
 
     private static readonly Dictionary<int, int> LastComboDisplayMult = new();
     private static readonly Dictionary<int, bool> LastStarpowerBarActive = new();
-    private static readonly List<Image> ActiveFailMedallionRings = new();
+    private static readonly List<(Image Img, Color BaseColor)> ActiveFailMedallionRings = new();
     private static readonly List<Image> ActiveFailMedallionGlows = new();
     private static bool _anyStarpowerActiveCache;
     private static int _lastStarCount = -1;
@@ -840,6 +841,12 @@ internal static class Patches
                             ActiveFailMedallionGlows.Add(gImg);
                         }
 
+                        bool isLegoGame = string.Equals(key, "Lego", StringComparison.OrdinalIgnoreCase);
+                        Instrument slotInst = (playersList != null && i < playersList.Count && playersList[i] != null)
+                            ? playersList[i].Instrument
+                            : Instrument.FiveFretGuitar;
+                        Color legoInstColor = isLegoGame ? GetLegoInstrumentColor(slotInst) : Color.white;
+
                         if (ringSprite != null && ps.handleRect.Find("GSS_MedallionRing") == null)
                         {
                             var ringGo = new GameObject("GSS_MedallionRing", typeof(RectTransform), typeof(Image));
@@ -848,12 +855,12 @@ internal static class Patches
                             rr.anchorMin = new Vector2(0.5f, 0.5f);
                             rr.anchorMax = new Vector2(0.5f, 0.5f);
                             rr.anchoredPosition = Vector2.zero;
-                            rr.sizeDelta = new Vector2(52f, 52f);
+                            rr.sizeDelta = new Vector2(54f, 54f);
                             var rImg = ringGo.GetComponent<Image>();
                             rImg.sprite = ringSprite;
                             rImg.raycastTarget = false;
-                            rImg.color = Color.white;
-                            ActiveFailMedallionRings.Add(rImg);
+                            rImg.color = legoInstColor;
+                            ActiveFailMedallionRings.Add((rImg, legoInstColor));
                         }
 
                         if (ps.handleRect.Find("GSS_InstrumentIcon") == null)
@@ -862,12 +869,11 @@ internal static class Patches
                             bool keepHarmonyTint = false;
                             if (playersList != null && i < playersList.Count && playersList[i] != null)
                             {
-                                var inst = playersList[i].Instrument;
-                                string iconFile = MapInstrumentToIconFile(inst);
+                                string iconFile = MapInstrumentToIconFile(slotInst);
                                 var customIcon = HudSkinManager.TryLoadSprite(key, iconFile, Vector4.zero);
                                 if (customIcon != null)
                                     chosenIcon = customIcon;
-                                keepHarmonyTint = inst == Instrument.Harmony;
+                                keepHarmonyTint = !isLegoGame && slotInst == Instrument.Harmony;
                             }
 
                             var iconGo = new GameObject("GSS_InstrumentIcon", typeof(RectTransform), typeof(Image));
@@ -877,12 +883,12 @@ internal static class Patches
                             ir.anchorMin = new Vector2(0.5f, 0.5f);
                             ir.anchorMax = new Vector2(0.5f, 0.5f);
                             ir.anchoredPosition = Vector2.zero;
-                            ir.sizeDelta = new Vector2(34f, 34f);
+                            ir.sizeDelta = new Vector2(38f, 38f);
                             var iImg = iconGo.GetComponent<Image>();
                             iImg.sprite = chosenIcon;
                             iImg.preserveAspect = true;
                             iImg.raycastTarget = false;
-                            iImg.color = keepHarmonyTint ? origColor : Color.white;
+                            iImg.color = keepHarmonyTint ? origColor : legoInstColor;
                         }
                     }
                 }
@@ -1197,14 +1203,14 @@ internal static class Patches
 
             for (int i = ActiveFailMedallionRings.Count - 1; i >= 0; i--)
             {
-                var img = ActiveFailMedallionRings[i];
-                if (img == null)
+                var entry = ActiveFailMedallionRings[i];
+                if (entry.Img == null)
                 {
                     ActiveFailMedallionRings.RemoveAt(i);
                     continue;
                 }
-                img.color = target;
-                img.rectTransform.localScale = new Vector3(scale, scale, 1f);
+                entry.Img.color = sp ? Color.Lerp(entry.BaseColor, target, 0.65f) : entry.BaseColor;
+                entry.Img.rectTransform.localScale = new Vector3(scale, scale, 1f);
             }
 
             for (int i = ActiveFailMedallionGlows.Count - 1; i >= 0; i--)
@@ -1231,7 +1237,7 @@ internal static class Patches
         }
     }
 
-    // 7. Authentic 3D LEGO 1x2 Brick Notes (plus 1x6 Open bars & round Cymbal dishes) on LEGO Rock Band!
+    // 7. Authentic 3D Satin-Plastic LEGO 1x2 Brick Notes + Live Color Sync + Exploding LEGO Brick Hit Effects!
     [HarmonyPostfix]
     [HarmonyPatch(typeof(NoteGroup), nameof(NoteGroup.Initialize))]
     private static void NoteGroup_Initialize_Postfix(NoteGroup __instance)
@@ -1245,6 +1251,96 @@ internal static class Patches
         }
 
         LegoNoteBuilder.ApplyToNoteGroup(__instance);
+    }
+
+    [HarmonyPostfix]
+    [HarmonyPatch(typeof(NoteGroup), nameof(NoteGroup.SetColorWithEmission))]
+    private static void NoteGroup_SetColorWithEmission_Postfix(NoteGroup __instance, Color color)
+    {
+        if (__instance == null
+            || !string.Equals(_activeSpecificGameKey, "Lego", StringComparison.OrdinalIgnoreCase)
+            || Plugin.Instance?.EnableLegoBrickNotes.Value != true)
+        {
+            return;
+        }
+
+        LegoNoteBuilder.SyncBrickColor(__instance, color);
+    }
+
+    [HarmonyPostfix]
+    [HarmonyPatch(typeof(Fret), nameof(Fret.PlayHitAnimation))]
+    private static void Fret_PlayHitAnimation_Postfix(Fret __instance)
+    {
+        TryTriggerLegoFretBurst(__instance);
+    }
+
+    [HarmonyPostfix]
+    [HarmonyPatch(typeof(Fret), nameof(Fret.PlayCymbalHitAnimation))]
+    private static void Fret_PlayCymbalHitAnimation_Postfix(Fret __instance)
+    {
+        TryTriggerLegoFretBurst(__instance);
+    }
+
+    private static void TryTriggerLegoFretBurst(Fret fret)
+    {
+        if (fret == null
+            || !string.Equals(_activeSpecificGameKey, "Lego", StringComparison.OrdinalIgnoreCase)
+            || Plugin.Instance?.EnableStyleSwitching.Value != true
+            || Plugin.Instance?.EnableLegoBrickNotes.Value != true
+            || !IsSinglePlayerGameplay())
+        {
+            return;
+        }
+
+        try
+        {
+            Color col = FretTopColorField != null
+                ? (Color)FretTopColorField.GetValue(fret)
+                : new Color(1f, 0.85f, 0.2f, 1f);
+
+            // Compute normalized horizontal lane slot (-1..+1) from sibling Frets under the same FretArray
+            float normX = 0f;
+            var parent = fret.transform.parent;
+            if (parent != null)
+            {
+                float minX = float.MaxValue;
+                float maxX = float.MinValue;
+                var siblings = parent.GetComponentsInChildren<Fret>(false);
+                for (int i = 0; i < siblings.Length; i++)
+                {
+                    if (siblings[i] == null) continue;
+                    float sx = siblings[i].transform.localPosition.x;
+                    if (sx < minX) minX = sx;
+                    if (sx > maxX) maxX = sx;
+                }
+                if (maxX > minX + 0.01f)
+                    normX = ((fret.transform.localPosition.x - minX) / (maxX - minX)) * 2f - 1f;
+            }
+
+            RockBandOverlayFx.Active?.BurstLegoHit(normX, col);
+        }
+        catch
+        {
+            // Keep per-hit rendering safe
+        }
+    }
+
+    private static Color GetLegoInstrumentColor(Instrument inst)
+    {
+        // Authentic LEGO Rock Band color-coded instrument medallions (Yellow Vocals, Blue Drums, Red Guitar, Green Bass!)
+        return inst switch
+        {
+            Instrument.FiveFretBass or Instrument.SixFretBass or Instrument.ProBass_17Fret or Instrument.ProBass_22Fret
+                => new Color(0.14f, 0.85f, 0.28f, 1f), // LEGO Green
+            Instrument.FourLaneDrums or Instrument.FiveLaneDrums or Instrument.ProDrums or Instrument.EliteDrums
+                => new Color(0.14f, 0.54f, 1.00f, 1f), // LEGO Blue
+            Instrument.Vocals or Instrument.Harmony
+                => new Color(1.00f, 0.84f, 0.14f, 1f), // LEGO Yellow
+            Instrument.Keys or Instrument.ProKeys
+                => new Color(1.00f, 0.55f, 0.10f, 1f), // LEGO Orange
+            _
+                => new Color(0.94f, 0.17f, 0.14f, 1f), // LEGO Red (Guitar)
+        };
     }
 
     // 6. Star Gain Sparkles & "GOLD STARS!" Celebratory Burst

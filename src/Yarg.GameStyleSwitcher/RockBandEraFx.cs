@@ -260,6 +260,26 @@ internal sealed class RockBandOverlayFx : MonoBehaviour
     private float _sparkleSpawnAccum;
     private readonly System.Random _rng = new();
 
+    // Exploding LEGO brick hit particle pool (LEGO Rock Band signature hit explosion!)
+    private sealed class LegoHitSlot
+    {
+        public RectTransform Rect;
+        public Image Img;
+        public float Life;
+        public float MaxLife;
+        public Vector2 Velocity;
+        public float SpinSpeed;
+        public float BaseScale;
+        public Color BaseColor;
+        public bool Alive;
+    }
+
+    private const int LegoPoolSize = 64;
+    private readonly LegoHitSlot[] _legoBits = new LegoHitSlot[LegoPoolSize];
+    private Sprite _legoBrickSprite;
+    private Sprite _legoStudSprite;
+    private bool _hasLegoPool;
+
     // Scale-pop trackers for multiplier text punches (no DOTween dependency needed!)
     private sealed class PopTracker
     {
@@ -381,6 +401,44 @@ internal sealed class RockBandOverlayFx : MonoBehaviour
                 Img = img,
                 Alive = false,
             };
+        }
+
+        // 2b. Exploding miniature LEGO brick & stud particle pool (LEGO Rock Band only!)
+        if (string.Equals(theme.GameKey, "Lego", StringComparison.OrdinalIgnoreCase))
+        {
+            _legoBrickSprite = HudSkinManager.TryLoadSprite("Lego", "lego_brick_particle.png", Vector4.zero);
+            _legoStudSprite = HudSkinManager.TryLoadSprite("Lego", "lego_stud_particle.png", Vector4.zero);
+            if (_legoBrickSprite != null || _legoStudSprite != null)
+            {
+                var legoContainer = CreateUiChild("LegoExplosionPool", transform);
+                var legoContRect = legoContainer.GetComponent<RectTransform>();
+                legoContRect.anchorMin = Vector2.zero;
+                legoContRect.anchorMax = Vector2.one;
+                legoContRect.offsetMin = Vector2.zero;
+                legoContRect.offsetMax = Vector2.zero;
+
+                for (int i = 0; i < LegoPoolSize; i++)
+                {
+                    var lg = CreateUiChild($"LegoBit_{i}", legoContainer.transform);
+                    var lr = lg.GetComponent<RectTransform>();
+                    lr.anchorMin = Vector2.zero;
+                    lr.anchorMax = Vector2.zero;
+                    lr.sizeDelta = new Vector2(30f, 30f);
+                    var li = lg.AddComponent<Image>();
+                    li.sprite = (i % 2 == 0 ? _legoBrickSprite : _legoStudSprite) ?? _legoBrickSprite ?? _legoStudSprite;
+                    li.preserveAspect = true;
+                    li.raycastTarget = false;
+                    lg.SetActive(false);
+
+                    _legoBits[i] = new LegoHitSlot
+                    {
+                        Rect = lr,
+                        Img = li,
+                        Alive = false,
+                    };
+                }
+                _hasLegoPool = true;
+            }
         }
 
         // 3. Animated OVERDRIVE! / BEATLEMANIA! Callout Banner (upper-center above highway fade)
@@ -517,8 +575,61 @@ internal sealed class RockBandOverlayFx : MonoBehaviour
                 s.Img.gameObject.SetActive(false);
         }
 
+        if (_hasLegoPool)
+        {
+            for (int i = 0; i < LegoPoolSize; i++)
+            {
+                var lb = _legoBits[i];
+                if (lb == null)
+                    continue;
+                lb.Alive = false;
+                if (lb.Img != null && lb.Img.gameObject.activeSelf)
+                    lb.Img.gameObject.SetActive(false);
+            }
+        }
+
         if (permanent && _canvas != null)
             _canvas.enabled = false;
+    }
+
+    public void BurstLegoHit(float normLaneX, Color fretColor)
+    {
+        if (!_hasLegoPool || _songEnded)
+            return;
+
+        // Exact strikeline coordinate in 1920x1080 reference space
+        float originX = 960f + Mathf.Clamp(normLaneX, -1.1f, 1.1f) * 246f;
+        float originY = 154f;
+
+        int spawned = 0;
+        for (int i = 0; i < LegoPoolSize && spawned < 6; i++)
+        {
+            var lb = _legoBits[i];
+            if (lb == null || lb.Alive)
+                continue;
+
+            lb.Alive = true;
+            lb.MaxLife = 0.42f + (float)_rng.NextDouble() * 0.24f;
+            lb.Life = lb.MaxLife;
+            lb.BaseScale = 0.68f + (float)_rng.NextDouble() * 0.56f;
+
+            // Mix fret color with bright LEGO gold studs during Overdrive!
+            bool goldBit = _overdriveActive && (spawned == 0 || spawned == 3);
+            lb.BaseColor = goldBit
+                ? new Color(1f, 0.86f, 0.18f, 1f)
+                : new Color(Mathf.Clamp01(fretColor.r * 1.15f), Mathf.Clamp01(fretColor.g * 1.15f), Mathf.Clamp01(fretColor.b * 1.15f), 1f);
+
+            float vx = ((float)_rng.NextDouble() * 2f - 1f) * 320f;
+            float vy = 260f + (float)_rng.NextDouble() * 340f;
+            lb.Velocity = new Vector2(vx, vy);
+            lb.SpinSpeed = ((float)_rng.NextDouble() < 0.5 ? -1f : 1f) * (240f + (float)_rng.NextDouble() * 380f);
+            lb.Rect.anchoredPosition = new Vector2(originX + ((float)_rng.NextDouble() - 0.5f) * 44f, originY + ((float)_rng.NextDouble() - 0.5f) * 18f);
+            lb.Rect.localRotation = Quaternion.Euler(0f, 0f, (float)_rng.NextDouble() * 360f);
+            lb.Rect.localScale = new Vector3(lb.BaseScale, lb.BaseScale, 1f);
+            lb.Img.color = lb.BaseColor;
+            lb.Img.gameObject.SetActive(true);
+            spawned++;
+        }
     }
 
     public void SetOverdriveActive(bool active)
@@ -629,7 +740,39 @@ internal sealed class RockBandOverlayFx : MonoBehaviour
         UpdateOverdriveBanner(dt);
         UpdateStarCelebration(dt);
         UpdateSparkles(dt);
+        UpdateLegoBits(dt);
         UpdatePopTrackers(dt);
+    }
+
+    private void UpdateLegoBits(float dt)
+    {
+        if (!_hasLegoPool)
+            return;
+
+        for (int i = 0; i < LegoPoolSize; i++)
+        {
+            var lb = _legoBits[i];
+            if (lb == null || !lb.Alive)
+                continue;
+
+            lb.Life -= dt;
+            if (lb.Life <= 0f)
+            {
+                lb.Alive = false;
+                lb.Img.gameObject.SetActive(false);
+                continue;
+            }
+
+            float p = 1f - (lb.Life / lb.MaxLife);
+            lb.Velocity.y -= 1520f * dt; // Snappy arcade LEGO brick gravity arc!
+            lb.Rect.anchoredPosition += lb.Velocity * dt;
+            lb.Rect.Rotate(0f, 0f, lb.SpinSpeed * dt);
+
+            float fade = p < 0.65f ? 1f : Mathf.Clamp01(1f - (p - 0.65f) / 0.35f);
+            float sc = lb.BaseScale * (1.05f - 0.40f * p);
+            lb.Rect.localScale = new Vector3(sc, sc, 1f);
+            lb.Img.color = new Color(lb.BaseColor.r, lb.BaseColor.g, lb.BaseColor.b, fade);
+        }
     }
 
     private void UpdateAura(float dt)

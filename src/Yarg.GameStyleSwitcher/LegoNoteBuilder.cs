@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Reflection;
+using System.Runtime.CompilerServices;
 using HarmonyLib;
 using UnityEngine;
 using YARG.Gameplay.Visuals;
@@ -9,22 +10,36 @@ using YARG.Themes;
 namespace Yarg.GameStyleSwitcher;
 
 /// <summary>
-/// Transforms YARG's rectangular notes into authentic procedural 3D LEGO bricks
-/// (glossy 1x2 brick with 2 raised cylindrical studs, 1x6 studded Open bar,
+/// Transforms YARG's rectangular notes into authentic procedural 3D satin-ABS LEGO bricks
+/// (1x2 brick with 2 raised cylindrical studs, white-studded HOPOs, 1x6 studded Open bar,
 /// and round 2x2 studded Cymbal dish) whenever playing LEGO Rock Band!
-/// Shares the note's live NoteGroup material so colors, Overdrive glow, and
-/// highway fade work natively with zero extra shaders.
+/// Uses a clean satin-plastic URP Lit material (zero chrome streaks!) synced live with
+/// NoteGroup.SetColorWithEmission so all colors and Overdrive phrases match natively.
 /// </summary>
 internal static class LegoNoteBuilder
 {
-    private static readonly FieldInfo ThemeNoteField = AccessTools.Field(typeof(NoteGroup), "_themeNote");
-    private static readonly FieldInfo ColoredCacheField = AccessTools.Field(typeof(NoteGroup), "_coloredMaterialCache");
-    private static readonly FieldInfo AllColoredCacheField = AccessTools.Field(typeof(NoteGroup), "_allColoredCache");
-    private static readonly FieldInfo MetalCacheField = AccessTools.Field(typeof(NoteGroup), "_coloredMetalMaterialCache");
+    private sealed class BrickBinding
+    {
+        public Material BodyMat;
+        public Material HopoStudMat;
+        public bool IsHopo;
+    }
 
-    private static FieldInfo _matCacheField;
+    private static readonly FieldInfo ThemeNoteField = AccessTools.Field(typeof(NoteGroup), "_themeNote");
+    private static readonly ConditionalWeakTable<NoteGroup, BrickBinding> Bindings = new();
+
     private static readonly Dictionary<string, Mesh> BodyMeshCache = new();
     private static readonly Dictionary<string, Mesh> StudsMeshCache = new();
+    private static Shader _satinShader;
+
+    private static readonly int BaseColorId = Shader.PropertyToID("_BaseColor");
+    private static readonly int ColorId = Shader.PropertyToID("_Color");
+    private static readonly int EmissionColorId = Shader.PropertyToID("_EmissionColor");
+    private static readonly int MetallicId = Shader.PropertyToID("_Metallic");
+    private static readonly int SmoothnessId = Shader.PropertyToID("_Smoothness");
+    private static readonly int EnvReflectionsId = Shader.PropertyToID("_EnvironmentReflections");
+    private static readonly int BaseMapId = Shader.PropertyToID("_BaseMap");
+    private static readonly int MainTexId = Shader.PropertyToID("_MainTex");
 
     public static void ApplyToNoteGroup(NoteGroup noteGroup)
     {
@@ -38,7 +53,6 @@ internal static class LegoNoteBuilder
                 return;
 
             var noteType = themeNote.NoteType;
-            // Skip kick bar (full-lane kick looks best crisp as-is) and 6-fret/keys specialty notes
             if (noteType == ThemeNoteType.Kick
                 || noteType == ThemeNoteType.DedicatedLaneKick
                 || noteType == ThemeNoteType.White
@@ -49,7 +63,6 @@ internal static class LegoNoteBuilder
                 return;
             }
 
-            // Don't double-build on pooled notes
             if (themeNote.transform.Find("GSS_LegoBrick") != null)
                 return;
 
@@ -57,7 +70,7 @@ internal static class LegoNoteBuilder
             if (renderers == null || renderers.Length == 0)
                 return;
 
-            // Compute exact upright note bounds in themeNote's local space (+X width, +Y up, +Z forward)
+            // Measure exact upright note bounds in themeNote local space (+X across lane, +Y up, +Z forward)
             bool hasBounds = false;
             Vector3 minPt = Vector3.zero;
             Vector3 maxPt = Vector3.zero;
@@ -105,14 +118,9 @@ internal static class LegoNoteBuilder
             if (boundsSize.y < 0.03f)
                 boundsSize.y = 0.09f;
 
-            // Grab the live colored material managed by NoteGroup.SetColorWithEmission
-            Material bodyMat = ExtractFirstMaterial(ColoredCacheField?.GetValue(noteGroup))
-                ?? ExtractFirstMaterial(AllColoredCacheField?.GetValue(noteGroup))
-                ?? renderers[0].sharedMaterial;
+            var bodyMat = CreateSatinLegoMaterial(new Color(0.90f, 0.90f, 0.92f, 1f), 0.24f);
             if (bodyMat == null)
                 return;
-
-            Material metalMat = ExtractFirstMaterial(MetalCacheField?.GetValue(noteGroup));
 
             bool isHopo = noteType == ThemeNoteType.HOPO || noteType == ThemeNoteType.OpenHOPO;
             bool isOpen = noteType == ThemeNoteType.Open || noteType == ThemeNoteType.OpenHOPO;
@@ -121,7 +129,10 @@ internal static class LegoNoteBuilder
                 || noteType == ThemeNoteType.CymbalGhost;
 
             int studCount = isOpen ? 6 : (isCymbal ? 1 : 2);
-            bool splitHopoStuds = isHopo && !isCymbal && metalMat != null;
+            bool splitHopoStuds = isHopo && !isCymbal;
+            Material hopoStudMat = splitHopoStuds
+                ? CreateSatinLegoMaterial(new Color(0.96f, 0.97f, 0.99f, 1f), 0.36f)
+                : null;
 
             string key = $"{noteType}_{Mathf.RoundToInt(boundsSize.x * 100)}_{Mathf.RoundToInt(boundsSize.y * 100)}_{Mathf.RoundToInt(boundsSize.z * 100)}_{splitHopoStuds}";
             if (!BodyMeshCache.TryGetValue(key, out var bodyMesh) || bodyMesh == null)
@@ -132,14 +143,13 @@ internal static class LegoNoteBuilder
                     StudsMeshCache[key] = studsMesh;
             }
 
-            // Hide original rounded-cap gem renderers so ONLY the crisp 3D LEGO brick shows
+            // Hide original rounded chrome gem renderers so ONLY the clean satin 3D LEGO brick renders
             for (int i = 0; i < renderers.Length; i++)
             {
                 if (renderers[i] != null)
                     renderers[i].enabled = false;
             }
 
-            // Create 3D LEGO Brick body (+ studs if not split)
             var brickGo = new GameObject("GSS_LegoBrick");
             brickGo.transform.SetParent(themeNote.transform, false);
             brickGo.transform.localPosition = Vector3.zero;
@@ -154,8 +164,7 @@ internal static class LegoNoteBuilder
             brickMr.shadowCastingMode = renderers[0].shadowCastingMode;
             brickMr.receiveShadows = renderers[0].receiveShadows;
 
-            // Optional crisp white/silver LEGO studs on HOPO bricks for unmistakable readability!
-            if (splitHopoStuds && StudsMeshCache.TryGetValue(key, out var hopoStudMesh) && hopoStudMesh != null)
+            if (splitHopoStuds && hopoStudMat != null && StudsMeshCache.TryGetValue(key, out var hopoStudMesh) && hopoStudMesh != null)
             {
                 var studGo = new GameObject("GSS_LegoHopoStuds");
                 studGo.transform.SetParent(themeNote.transform, false);
@@ -167,10 +176,18 @@ internal static class LegoNoteBuilder
                 var studMf = studGo.AddComponent<MeshFilter>();
                 studMf.sharedMesh = hopoStudMesh;
                 var studMr = studGo.AddComponent<MeshRenderer>();
-                studMr.sharedMaterial = metalMat;
+                studMr.sharedMaterial = hopoStudMat;
                 studMr.shadowCastingMode = renderers[0].shadowCastingMode;
                 studMr.receiveShadows = renderers[0].receiveShadows;
             }
+
+            Bindings.Remove(noteGroup);
+            Bindings.Add(noteGroup, new BrickBinding
+            {
+                BodyMat = bodyMat,
+                HopoStudMat = hopoStudMat,
+                IsHopo = isHopo,
+            });
         }
         catch (Exception ex)
         {
@@ -178,17 +195,72 @@ internal static class LegoNoteBuilder
         }
     }
 
-    private static Material ExtractFirstMaterial(object cacheObj)
+    public static void SyncBrickColor(NoteGroup noteGroup, Color color)
     {
-        if (cacheObj is not Array arr || arr.Length == 0)
+        if (noteGroup == null || !Bindings.TryGetValue(noteGroup, out var binding) || binding.BodyMat == null)
+            return;
+
+        // Clean vibrant satin LEGO plastic color (slight saturation & brightness lift, zero harsh chrome!)
+        Color c = new(
+            Mathf.Clamp01(color.r),
+            Mathf.Clamp01(color.g),
+            Mathf.Clamp01(color.b),
+            1f);
+
+        // Detect bright white/silver Overdrive notes -> soft warm luminous plastic glow
+        bool isBrightWhite = c.r > 0.80f && c.g > 0.80f && c.b > 0.80f;
+        float emScale = isBrightWhite ? 0.42f : 0.24f;
+
+        ApplyColorToMaterial(binding.BodyMat, c, emScale);
+
+        if (binding.HopoStudMat != null)
+        {
+            Color studCol = Color.Lerp(Color.white, c, 0.14f);
+            ApplyColorToMaterial(binding.HopoStudMat, studCol, 0.36f);
+        }
+    }
+
+    private static Material CreateSatinLegoMaterial(Color initialColor, float emissionScale)
+    {
+        if (_satinShader == null)
+        {
+            _satinShader = Shader.Find("Universal Render Pipeline/Lit")
+                ?? Shader.Find("Universal Render Pipeline/Simple Lit")
+                ?? Shader.Find("Standard");
+        }
+        if (_satinShader == null)
             return null;
 
-        object first = arr.GetValue(0);
-        if (first == null)
-            return null;
+        var mat = new Material(_satinShader)
+        {
+            name = "GSS_LegoSatinPlastic",
+            hideFlags = HideFlags.HideAndDontSave,
+        };
 
-        _matCacheField ??= AccessTools.Field(first.GetType(), "MaterialCache");
-        return _matCacheField?.GetValue(first) as Material;
+        if (mat.HasProperty(BaseMapId)) mat.SetTexture(BaseMapId, Texture2D.whiteTexture);
+        if (mat.HasProperty(MainTexId)) mat.SetTexture(MainTexId, Texture2D.whiteTexture);
+        if (mat.HasProperty(MetallicId)) mat.SetFloat(MetallicId, 0.0f);
+        if (mat.HasProperty(SmoothnessId)) mat.SetFloat(SmoothnessId, 0.32f); // Clean satin ABS plastic, NOT chrome!
+        if (mat.HasProperty(EnvReflectionsId)) mat.SetFloat(EnvReflectionsId, 0.0f);
+        mat.DisableKeyword("_ENVIRONMENTREFLECTIONS_OFF");
+        mat.EnableKeyword("_ENVIRONMENTREFLECTIONS_OFF");
+
+        ApplyColorToMaterial(mat, initialColor, emissionScale);
+        return mat;
+    }
+
+    private static void ApplyColorToMaterial(Material mat, Color col, float emissionScale)
+    {
+        if (mat == null)
+            return;
+
+        if (mat.HasProperty(BaseColorId)) mat.SetColor(BaseColorId, col);
+        if (mat.HasProperty(ColorId)) mat.SetColor(ColorId, col);
+        if (mat.HasProperty(EmissionColorId))
+        {
+            mat.EnableKeyword("_EMISSION");
+            mat.SetColor(EmissionColorId, col * emissionScale);
+        }
     }
 
     private static void BuildMeshes(
@@ -211,38 +283,36 @@ internal static class LegoNoteBuilder
         var studUvs = splitStudsToSeparateMesh ? new List<Vector2>() : bodyUvs;
         var studTris = splitStudsToSeparateMesh ? new List<int>() : bodyTris;
 
-        float scaleX = isHopo && studCount == 2 ? 0.86f : 0.98f;
-        float scaleZ = isHopo && studCount == 2 ? 0.88f : 0.96f;
+        // Sleek, authentic LEGO Rock Band 1x2 plate-brick proportions (matches real LRB gameplay!)
+        float scaleX = isHopo && studCount == 2 ? 0.85f : 0.96f;
+        float scaleZ = isHopo && studCount == 2 ? 0.84f : 0.92f;
         float bw = size.x * scaleX;
         float bd = size.z * scaleZ;
         float minY = center.y - size.y * 0.5f;
-        float bodyH = Mathf.Max(size.y * (isHopo ? 0.66f : 0.78f), 0.055f);
-        float studH = Mathf.Max(size.y * (isHopo ? 0.44f : 0.46f), 0.042f);
+        float bodyH = Mathf.Max(size.y * (isHopo ? 0.56f : 0.68f), 0.048f);
+        float studH = Mathf.Max(size.y * (isHopo ? 0.34f : 0.36f), 0.034f);
         float bodyTopY = minY + bodyH;
 
         if (isRoundDish)
         {
-            // Round LEGO 2x2 dish for Pro Drum cymbals
             float dishR = Mathf.Min(bw, bd) * 0.50f;
             AddCylinder(bodyVerts, bodyNorms, bodyUvs, bodyTris, center.x, minY, center.z, dishR, bodyH, 20, dishR * 0.10f);
             float studR = dishR * 0.42f;
-            AddCylinder(studVerts, studNorms, studUvs, studTris, center.x, bodyTopY - 0.004f, center.z, studR, studH, 16, studR * 0.14f);
+            AddCylinder(studVerts, studNorms, studUvs, studTris, center.x, bodyTopY - 0.003f, center.z, studR, studH, 16, studR * 0.14f);
         }
         else
         {
-            // Crisp beveled rectangular LEGO brick body (glossy ABS plastic silhouette!)
-            AddBeveledBox(bodyVerts, bodyNorms, bodyUvs, bodyTris, center.x, minY, center.z, bw, bodyH, bd, Mathf.Min(bw, bd) * 0.06f);
+            AddBeveledBox(bodyVerts, bodyNorms, bodyUvs, bodyTris, center.x, minY, center.z, bw, bodyH, bd, Mathf.Min(bw, bd) * 0.065f);
 
-            // Prominent raised cylindrical LEGO studs on top!
             float studR = studCount == 2
-                ? Mathf.Min(bw * 0.175f, bd * 0.31f)
+                ? Mathf.Min(bw * 0.192f, bd * 0.32f)
                 : Mathf.Min((bw / studCount) * 0.33f, bd * 0.30f);
 
             for (int i = 0; i < studCount; i++)
             {
                 float frac = studCount == 1 ? 0f : ((i + 0.5f) / studCount - 0.5f);
-                float sx = center.x + frac * bw * (studCount == 2 ? 0.94f : 0.92f);
-                AddCylinder(studVerts, studNorms, studUvs, studTris, sx, bodyTopY - 0.004f, center.z, studR, studH, 16, studR * 0.14f);
+                float sx = center.x + frac * bw * (studCount == 2 ? 0.92f : 0.90f);
+                AddCylinder(studVerts, studNorms, studUvs, studTris, sx, bodyTopY - 0.003f, center.z, studR, studH, 16, studR * 0.14f);
             }
         }
 
@@ -290,39 +360,32 @@ internal static class LegoNoteBuilder
         float yMid = minY + h - bev;
         float yTop = minY + h;
 
-        // Bottom ring corners
         Vector3 b0 = new(cx - hx, y0, cz - hz);
         Vector3 b1 = new(cx + hx, y0, cz - hz);
         Vector3 b2 = new(cx + hx, y0, cz + hz);
         Vector3 b3 = new(cx - hx, y0, cz + hz);
 
-        // Upper-side ring corners
         Vector3 m0 = new(cx - hx, yMid, cz - hz);
         Vector3 m1 = new(cx + hx, yMid, cz - hz);
         Vector3 m2 = new(cx + hx, yMid, cz + hz);
         Vector3 m3 = new(cx - hx, yMid, cz + hz);
 
-        // Beveled top inset corners
         Vector3 t0 = new(cx - ihx, yTop, cz - ihz);
         Vector3 t1 = new(cx + ihx, yTop, cz - ihz);
         Vector3 t2 = new(cx + ihx, yTop, cz + ihz);
         Vector3 t3 = new(cx - ihx, yTop, cz + ihz);
 
-        // 4 crisp vertical brick walls
-        AddQuad(verts, norms, uvs, tris, b0, m0, m1, b1, Vector3.back);    // Front (-Z facing player!)
-        AddQuad(verts, norms, uvs, tris, b2, m2, m3, b3, Vector3.forward); // Back (+Z)
-        AddQuad(verts, norms, uvs, tris, b3, m3, m0, b0, Vector3.left);    // Left (-X)
-        AddQuad(verts, norms, uvs, tris, b1, m1, m2, b2, Vector3.right);   // Right (+X)
+        AddQuad(verts, norms, uvs, tris, b0, m0, m1, b1, Vector3.back);
+        AddQuad(verts, norms, uvs, tris, b2, m2, m3, b3, Vector3.forward);
+        AddQuad(verts, norms, uvs, tris, b3, m3, m0, b0, Vector3.left);
+        AddQuad(verts, norms, uvs, tris, b1, m1, m2, b2, Vector3.right);
 
-        // 4 angled top bevel chamfers (catch bright glossy plastic highlights!)
         AddQuad(verts, norms, uvs, tris, m0, t0, t1, m1, new Vector3(0f, 0.707f, -0.707f));
         AddQuad(verts, norms, uvs, tris, m2, t2, t3, m3, new Vector3(0f, 0.707f, 0.707f));
         AddQuad(verts, norms, uvs, tris, m3, t3, t0, m0, new Vector3(-0.707f, 0.707f, 0f));
         AddQuad(verts, norms, uvs, tris, m1, t1, t2, m2, new Vector3(0.707f, 0.707f, 0f));
 
-        // Flat glossy brick top
         AddQuad(verts, norms, uvs, tris, t0, t3, t2, t1, Vector3.up);
-        // Bottom cap
         AddQuad(verts, norms, uvs, tris, b0, b1, b2, b3, Vector3.down);
     }
 
@@ -336,7 +399,6 @@ internal static class LegoNoteBuilder
         float yMid = minY + height - bev;
         float yTop = minY + height;
 
-        // Smooth cylindrical side wall
         int sideStart = verts.Count;
         for (int i = 0; i <= segs; i++)
         {
@@ -364,7 +426,6 @@ internal static class LegoNoteBuilder
             tris.Add(a); tris.Add(d); tris.Add(c);
         }
 
-        // Crisp 45-degree specular rim bevel around top of LEGO stud!
         int bevStart = verts.Count;
         for (int i = 0; i <= segs; i++)
         {
@@ -372,7 +433,7 @@ internal static class LegoNoteBuilder
             float ang = t * Mathf.PI * 2f;
             float ca = Mathf.Cos(ang);
             float sa = Mathf.Sin(ang);
-            Vector3 n = new Vector3(ca * 0.707f, 0.707f, sa * 0.707f);
+            Vector3 n = new(ca * 0.707f, 0.707f, sa * 0.707f);
 
             verts.Add(new Vector3(cx + ca * radius, yMid, cz + sa * radius));
             norms.Add(n);
@@ -392,7 +453,6 @@ internal static class LegoNoteBuilder
             tris.Add(a); tris.Add(d); tris.Add(c);
         }
 
-        // Flat glossy circular stud top cap
         int centerIdx = verts.Count;
         verts.Add(new Vector3(cx, yTop, cz));
         norms.Add(Vector3.up);
@@ -409,7 +469,6 @@ internal static class LegoNoteBuilder
         }
         for (int i = 0; i < segs; i++)
         {
-            // Counter-clockwise viewed from +Y -> facing +Y up!
             tris.Add(centerIdx);
             tris.Add(centerIdx + 1 + i + 1);
             tris.Add(centerIdx + 1 + i);
