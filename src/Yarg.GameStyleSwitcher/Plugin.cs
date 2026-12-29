@@ -30,7 +30,7 @@ public sealed class Plugin : BaseUnityPlugin
 {
     public const string PluginGuid = "community.yarg.gamestyleswitcher";
     public const string PluginName = "YARG Game Style Switcher";
-    public const string PluginVersion = "1.3.1";
+    public const string PluginVersion = "1.4.0";
 
     internal static ManualLogSource Log { get; private set; }
     internal static Plugin Instance { get; private set; }
@@ -48,6 +48,8 @@ public sealed class Plugin : BaseUnityPlugin
     internal ConfigEntry<bool> EnableCustomHighwayTextures { get; private set; }
     internal ConfigEntry<HighwayPickMode> MultiHighwayMode { get; private set; }
     internal ConfigEntry<bool> EnableCustomHudSkins { get; private set; }
+    internal ConfigEntry<bool> EnableRockBandEraFx { get; private set; }
+    internal ConfigEntry<bool> EnableOverdriveScreenAura { get; private set; }
     internal ConfigEntry<SongInfoVideoMode> HideSongInfoOnVideo { get; private set; }
     internal ConfigEntry<bool> LogStyleChanges { get; private set; }
 
@@ -128,7 +130,19 @@ public sealed class Plugin : BaseUnityPlugin
             "3. Custom HUD Skins",
             "Enable Per-Game HUD Skins",
             true,
-            "Swap Stars, Score Box, Solo Box, and Rock Meter frames from HUD/<Game>/ next to this plugin DLL.");
+            "Swap Stars, Score Box, Solo Box, and Rock Meter frames/lenses from HUD/<Game>/ next to this plugin DLL.");
+
+        EnableRockBandEraFx = Config.Bind(
+            "3. Custom HUD Skins",
+            "Authentic Rock Band Era FX & Animations",
+            true,
+            "On Rock Band games: blazing gold Overdrive 3D rails, authentic era Overdrive energy bar colors, progressive RB3/RB4 multiplier ring colors + punch animations, circular Crowd Meter instrument medallions, 'OVERDRIVE!' / 'BEATLEMANIA!' callouts, and Gold Stars bursts.");
+
+        EnableOverdriveScreenAura = Config.Bind(
+            "3. Custom HUD Skins",
+            "Overdrive Golden Screen Aura & Sparkles",
+            true,
+            "During Rock Band Overdrive / Beatlemania, show a subtle warm golden perimeter glow and rising golden sparkles along the Crowd Meter and highway flanks.");
 
         HideSongInfoOnVideo = Config.Bind(
             "4. Video Background HUD",
@@ -145,7 +159,7 @@ public sealed class Plugin : BaseUnityPlugin
         _harmony = new Harmony(PluginGuid);
         _harmony.PatchAll(typeof(Patches));
 
-        Log.LogInfo($"{PluginName} v{PluginVersion} loaded (Scope={Scope.Value}, Visuals={SwitchVisuals.Value}, Transp={AuthenticHighwayTransparency.Value}, StraightCam={UseAuthenticStraightCameras.Value}, Engine={SwitchEngineTiming.Value}, CyanSPNotes={CyanNotesDuringStarPower.Value}, CustomHW={EnableCustomHighwayTextures.Value}).");
+        Log.LogInfo($"{PluginName} v{PluginVersion} loaded (Scope={Scope.Value}, Visuals={SwitchVisuals.Value}, Transp={AuthenticHighwayTransparency.Value}, StraightCam={UseAuthenticStraightCameras.Value}, RbEraFx={EnableRockBandEraFx.Value}, Engine={SwitchEngineTiming.Value}, CyanSPNotes={CyanNotesDuringStarPower.Value}, CustomHW={EnableCustomHighwayTextures.Value}).");
     }
 
     private void OnDestroy()
