@@ -4,9 +4,12 @@
   "BackgroundImageName": null,
   "Source": "gha",
   "Version": 1,
+  "Name": "Guitar Hero: Aerosmith",
+  "Id": "ce8a7319-b71c-54bf-b929-e7c77b8dd622",
+  "Type": "Career",
   "Tiers": [
     {
-      "Name": "1. Nipmuc High School (1970) \u2014 Getting the Band Together",
+      "Name": "1. Nipmuc High School (1970) — Getting the Band Together",
       "Id": "ed64a4d7-4920-576a-a38a-2a294f977bb2",
       "Description": "2 opening acts + 2 Aerosmith classics leading to the Encore!",
       "Songs": [
@@ -62,7 +65,7 @@
     {
       "Name": "1E. Encore: Draw the Line",
       "Id": "ba5f430e-5920-5c7d-bcee-63a27163b744",
-      "Description": "Venue 1 Encore \u2014 Aerosmith - Draw the Line",
+      "Description": "Venue 1 Encore — Aerosmith - Draw the Line",
       "Songs": [
         {
           "Id": "0d0d6cbe-8692-5f77-8c12-9e3468010fab",
@@ -87,7 +90,7 @@
       "IsBonus": false
     },
     {
-      "Name": "2. Max's Kansas City (1973) \u2014 First Taste of Success",
+      "Name": "2. Max's Kansas City (1973) — First Taste of Success",
       "Id": "66ec0e26-7a81-5754-bb9e-3d96877f0e36",
       "Description": "2 opening acts + 2 Aerosmith classics leading to the Encore!",
       "Songs": [
@@ -143,7 +146,7 @@
     {
       "Name": "2E. Encore: Sweet Emotion",
       "Id": "fa3be63c-0aa0-5e97-b78a-f287132f4f2c",
-      "Description": "Venue 2 Encore \u2014 Aerosmith - Sweet Emotion",
+      "Description": "Venue 2 Encore — Aerosmith - Sweet Emotion",
       "Songs": [
         {
           "Id": "98a4351e-b76b-57c0-8746-98d8d87c7594",
@@ -168,7 +171,7 @@
       "IsBonus": false
     },
     {
-      "Name": "3. The Orpheum (1975) \u2014 The Triumphant Return",
+      "Name": "3. The Orpheum (1975) — The Triumphant Return",
       "Id": "3a0e7ed8-2046-5732-b4c0-d569b23bcb87",
       "Description": "2 opening acts + 2 Aerosmith classics leading to the Encore!",
       "Songs": [
@@ -224,7 +227,7 @@
     {
       "Name": "3E. Encore: Love in an Elevator",
       "Id": "94ba666a-e959-5864-8c7d-69f080f32e6f",
-      "Description": "Venue 3 Encore \u2014 Aerosmith - Love in an Elevator",
+      "Description": "Venue 3 Encore — Aerosmith - Love in an Elevator",
       "Songs": [
         {
           "Id": "54a11779-2721-5e81-b306-1f2feb4cb184",
@@ -249,7 +252,7 @@
       "IsBonus": false
     },
     {
-      "Name": "4. Moscow (1998) \u2014 International Superstars",
+      "Name": "4. Moscow (1998) — International Superstars",
       "Id": "52a46a2e-6fbf-5a6c-8ec8-cc4aceb50d01",
       "Description": "2 opening acts + 2 Aerosmith classics leading to the Encore!",
       "Songs": [
@@ -305,7 +308,7 @@
     {
       "Name": "4E. Encore: Walk This Way (Run-D.M.C.)",
       "Id": "b69d7e7f-80ee-51e8-9a46-4778527fa2b5",
-      "Description": "Venue 4 Encore \u2014 Run-D.M.C. - Walk This Way (Run-D.M.C.)",
+      "Description": "Venue 4 Encore — Run-D.M.C. - Walk This Way (Run-D.M.C.)",
       "Songs": [
         {
           "Id": "1ed56176-cf21-5840-9f33-83e1e8292e33",
@@ -330,7 +333,7 @@
       "IsBonus": false
     },
     {
-      "Name": "5. Half Time Show (2001) \u2014 The Great American Band",
+      "Name": "5. Half Time Show (2001) — The Great American Band",
       "Id": "03001b54-3bc6-5b3a-96d9-1710a3e9b06c",
       "Description": "2 opening acts + 2 Aerosmith classics leading to the Encore!",
       "Songs": [
@@ -386,7 +389,7 @@
     {
       "Name": "5E. Encore: Dream On",
       "Id": "9450776b-bfd5-5f0d-8187-9c62131bac69",
-      "Description": "Venue 5 Encore \u2014 Aerosmith - Dream On",
+      "Description": "Venue 5 Encore — Aerosmith - Dream On",
       "Songs": [
         {
           "Id": "19044c3c-ca4a-5536-b2b6-813ca23d0fb0",
@@ -411,7 +414,7 @@
       "IsBonus": false
     },
     {
-      "Name": "6. Rock and Roll Hall of Fame \u2014 Rock N' Roll Legends",
+      "Name": "6. Rock and Roll Hall of Fame — Rock N' Roll Legends",
       "Id": "1eb18832-3cfe-50d6-b6c9-0aebb8ea5df7",
       "Description": "2 opening acts + 2 Aerosmith classics leading to the Encore!",
       "Songs": [
@@ -494,7 +497,7 @@
     {
       "Name": "6E. Encore: Mama Kin",
       "Id": "5dd12747-e9a9-5ceb-822c-bfa480b7ec93",
-      "Description": "Venue 6 Encore \u2014 Aerosmith - Mama Kin",
+      "Description": "Venue 6 Encore — Aerosmith - Mama Kin",
       "Songs": [
         {
           "Id": "650d5134-5f51-5714-8f15-d34531f62956",
@@ -635,8 +638,5 @@
       "CompletionMode": "SingleSong",
       "IsBonus": true
     }
-  ],
-  "Name": "Guitar Hero: Aerosmith",
-  "Id": "ce8a7319-b71c-54bf-b929-e7c77b8dd622",
-  "Type": "Career"
+  ]
 }

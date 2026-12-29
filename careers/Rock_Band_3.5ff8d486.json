@@ -4,6 +4,9 @@
   "BackgroundImageName": null,
   "Source": "rb3",
   "Version": 1,
+  "Name": "Rock Band 3",
+  "Id": "5ff8d486-638e-5a14-b4b1-3e7ec01e31db",
+  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Warmup",
@@ -116,7 +119,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Man\u00e1 - Oye Mi Amor"
+          "Description": "Maná - Oye Mi Amor"
         }
       ],
       "CustomUnlockText": null,
@@ -878,8 +881,5 @@
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ],
-  "Name": "Rock Band 3",
-  "Id": "5ff8d486-638e-5a14-b4b1-3e7ec01e31db",
-  "Type": "Career"
+  ]
 }

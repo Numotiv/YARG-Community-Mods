@@ -30,7 +30,7 @@ public sealed class Plugin : BaseUnityPlugin
 {
     public const string PluginGuid = "community.yarg.gamestyleswitcher";
     public const string PluginName = "YARG Game Style Switcher";
-    public const string PluginVersion = "1.2.2";
+    public const string PluginVersion = "1.2.3";
 
     internal static ManualLogSource Log { get; private set; }
     internal static Plugin Instance { get; private set; }

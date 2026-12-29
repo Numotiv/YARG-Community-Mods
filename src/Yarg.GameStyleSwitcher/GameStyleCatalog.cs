@@ -363,16 +363,25 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
             // On Bass (or Rock Band Groove), give GrooveMode Rock Band's classic electric-blue 5x/6x Bass Groove glow!
             bool isBass = instStem == "bass";
             bool isRb = gameFolderKey is "RB1" or "RB2" or "RB3" or "RB4" or "Beatles" or "Lego" or "GreenDay";
+            // Layer 4 = SideImage (_Layer_4_Texture):
+            //   On Rock Band: subtle etched side filigree during normal play, cool blue in Bass Groove/4x,
+            //     and blazing Gold when Overdrive activates!
+            //   On Guitar Hero: nearly invisible during normal play so character highways stay clean,
+            //     then erupts in Electric Cyan lightning along both edges when Star Power activates!
             clone.BackgroundBaseColor1 = Hex("08080CFF");
             clone.BackgroundBaseColor2 = Hex("FFFFFFFF");
             clone.BackgroundBaseColor3 = Hex("FFFFFF00");
-            clone.BackgroundPatternColor = chosenSide != null ? Hex("FFFFFFFF") : Hex("FFFFFF00");
+            clone.BackgroundPatternColor = chosenSide != null
+                ? (isRb ? Hex("68686878") : Hex("30587018"))
+                : Hex("FFFFFF00");
             clone.BackgroundGrooveBaseColor1 = (isBass || isRb) ? Hex("001E5CFF") : Hex("08080CFF");
             clone.BackgroundGrooveBaseColor2 = isBass
                 ? Hex("6BB4FFFF")
                 : (isRb ? Hex("B8D6FFFF") : Hex("FFFFFFFF"));
             clone.BackgroundGrooveBaseColor3 = Hex("FFFFFF00");
-            clone.BackgroundGroovePatternColor = chosenSide != null ? Hex("FFFFFFFF") : Hex("FFFFFF00");
+            clone.BackgroundGroovePatternColor = chosenSide != null
+                ? (isBass ? Hex("60B0FFBB") : (isRb ? Hex("80A8D890") : Hex("38688824")))
+                : Hex("FFFFFF00");
             clone.BaseWaviness = 0f;
             clone.SideWaviness = 0f;
 
