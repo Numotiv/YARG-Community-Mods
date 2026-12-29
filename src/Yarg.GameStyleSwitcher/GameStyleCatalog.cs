@@ -4,6 +4,7 @@ using System.Drawing;
 using System.IO;
 using System.Linq;
 using YARG.Career;
+using YARG.Core;
 using YARG.Core.Game;
 using YARG.Core.Song;
 using YARG.Settings.Customization;
@@ -42,6 +43,13 @@ internal static class GameStyleCatalog
 {
     private static readonly Guid CustomRb4HighwayId = new("4b400001-7262-4000-8000-000000000001");
     private static readonly Guid CustomRb4EngineId = new("4b400002-7262-4000-8000-000000000002");
+    private static readonly Random Rng = new();
+
+    private static readonly string[] HighwaySubfolders =
+    {
+        "GH1", "GH2", "GH80s", "GH3", "GHA", "GHWT", "GHM", "GHSH", "GH5", "BH", "GHVH", "GHWoR",
+        "RB1", "RB2", "RB3", "RB4", "Beatles", "Lego", "GreenDay"
+    };
 
     private static readonly Dictionary<Guid, GameStyleId> CareerGuidMap = new()
     {
@@ -81,13 +89,53 @@ internal static class GameStyleCatalog
     private static Dictionary<GameStyleId, StyleBundle> _bundles;
     private static ColorProfile _ghHybridColorProfile;
 
+    public static void EnsureHighwayFoldersExist(string rootDir)
+    {
+        try
+        {
+            Directory.CreateDirectory(rootDir);
+            foreach (string sub in HighwaySubfolders)
+                Directory.CreateDirectory(Path.Combine(rootDir, sub));
+
+            string readme = Path.Combine(rootDir, "README.txt");
+            if (!File.Exists(readme))
+            {
+                File.WriteAllText(readme,
+@"YARG Game Style Switcher — Custom Per-Game & Per-Instrument Highway Textures
+============================================================================
+
+Drop any scrolling highway .png or .jpg files into the matching game folder!
+
+1. PER-INSTRUMENT HIGHWAYS (ideal for Rock Band 1/2/3/4):
+   Name files by instrument inside any game folder (e.g. Highways/RB1/):
+     - guitar.png   (5-fret / 6-fret / Pro Guitar)
+     - bass.png     (Bass / Pro Bass)
+     - drums.png    (4-lane / 5-lane / Pro Drums)
+     - keys.png     (Keys / Pro Keys)
+     - default.png  (fallback for any instrument)
+
+2. MULTI-CHARACTER HIGHWAYS (ideal for Guitar Hero 1/2/3/WT/GHM/GH5):
+   Drop as many character highway PNGs as you want into a game folder
+   (e.g. Highways/GH3/axel_steel.png, johnny_napalm.png, slash.png).
+   The mod automatically picks one at random each song (or FirstOnly via F1)!
+
+3. OPTIONAL SIDE RAIL TEXTURES:
+   Add side.png (or <highway_name>_side.png) to also customize the track edges.
+");
+            }
+        }
+        catch
+        {
+            // Non-fatal if plugin directory is read-only
+        }
+    }
+
     public static bool IsRockBandFamily(GameStyleId id) =>
         id is GameStyleId.RB1 or GameStyleId.RB2 or GameStyleId.BeatlesRB
             or GameStyleId.LegoRB or GameStyleId.GreenDayRB or GameStyleId.RB3 or GameStyleId.RB4;
 
     public static GameStyleId DetectStyle(SongEntry song, CareerContext career, bool careerOnly)
     {
-        // 1. Career context always takes priority when active
         if (career != null && career.CareerId != Guid.Empty)
         {
             if (CareerGuidMap.TryGetValue(career.CareerId, out var mapped))
@@ -108,13 +156,11 @@ internal static class GameStyleCatalog
         if (song == null)
             return GameStyleId.None;
 
-        // 2. Match by song Source icon/code (fast & reliable)
         string src = song.Source.Original ?? string.Empty;
         var bySource = MatchSourceCode(src);
         if (bySource != GameStyleId.None)
             return bySource;
 
-        // 3. Fallback: match by parent game folder path (e.g. <Songs>\Guitar Hero III - Legends of Rock\...)
         string loc = song.ActualLocation ?? song.Location ?? string.Empty;
         if (!string.IsNullOrEmpty(loc))
         {
@@ -124,6 +170,209 @@ internal static class GameStyleCatalog
         }
 
         return GameStyleId.None;
+    }
+
+    public static string DetectSpecificGameFolderKey(SongEntry song, CareerContext career, GameStyleId fallbackStyle)
+    {
+        string text = string.Empty;
+        if (career != null && career.CareerId != Guid.Empty)
+        {
+            var preset = CustomContentManager.Careers?.GetPresetById(career.CareerId);
+            if (preset != null && !string.IsNullOrEmpty(preset.Name))
+                text = preset.Name;
+        }
+
+        if (string.IsNullOrEmpty(text) && song != null)
+        {
+            string src = (song.Source.Original ?? string.Empty).Trim().ToLowerInvariant();
+            string bySrc = src switch
+            {
+                "gh1" => "GH1",
+                "gh2" or "gh2dlc" => "GH2",
+                "gh80s" => "GH80s",
+                "gh3" or "gh3dlc" => "GH3",
+                "gha" => "GHA",
+                "ghwt" or "ghwtdlc" => "GHWT",
+                "ghm" or "ghmdlc" => "GHM",
+                "ghsh" => "GHSH",
+                "gh5" or "gh5dlc" => "GH5",
+                "bh" => "BH",
+                "ghvh" => "GHVH",
+                "ghwor" or "ghwordlc" or "gh6" or "gh6dlc" => "GHWoR",
+                "rb1" or "rb1dlc" or "acdc" or "rbacdc" => "RB1",
+                "rb2" or "rb2dlc" => "RB2",
+                "rb3" or "rb3dlc" or "rbb" or "rbblitz" => "RB3",
+                "rb4" or "rb4dlc" or "rb4_rivals" or "rbrivals" or "rbvr" => "RB4",
+                "tbrb" or "tbrbdlc" or "beatles" => "Beatles",
+                "lrb" or "lrbdlc" => "Lego",
+                "gdrb" or "gdrbdlc" => "GreenDay",
+                _ => null,
+            };
+            if (bySrc != null)
+                return bySrc;
+
+            text = song.ActualLocation ?? song.Location ?? string.Empty;
+        }
+
+        string t = text.ToLowerInvariant();
+        if (t.Contains("guitar hero iii") || t.Contains("legends of rock")) return "GH3";
+        if (t.Contains("aerosmith")) return "GHA";
+        if (t.Contains("world tour")) return "GHWT";
+        if (t.Contains("metallica")) return "GHM";
+        if (t.Contains("smash hits")) return "GHSH";
+        if (t.Contains("guitar hero 5")) return "GH5";
+        if (t.Contains("band hero")) return "BH";
+        if (t.Contains("van halen")) return "GHVH";
+        if (t.Contains("warriors of rock")) return "GHWoR";
+        if (t.Contains("rocks the 80s")) return "GH80s";
+        if (t.Contains("guitar hero ii")) return "GH2";
+        if (t.Contains("guitar hero")) return "GH1";
+        if (t.Contains("beatles")) return "Beatles";
+        if (t.Contains("lego rock band")) return "Lego";
+        if (t.Contains("green day")) return "GreenDay";
+        if (t.Contains("rock band 4") || t.Contains("rivals")) return "RB4";
+        if (t.Contains("rock band 3") || t.Contains("blitz")) return "RB3";
+        if (t.Contains("rock band 2")) return "RB2";
+        if (t.Contains("rock band 1") || t.Contains("acdc")) return "RB1";
+
+        return fallbackStyle switch
+        {
+            GameStyleId.GH1_2_80s => "GH2",
+            GameStyleId.GH3_Aerosmith => "GH3",
+            GameStyleId.GH_Modern => "GHWT",
+            GameStyleId.RB1 => "RB1",
+            GameStyleId.RB2 => "RB2",
+            GameStyleId.BeatlesRB => "Beatles",
+            GameStyleId.LegoRB => "Lego",
+            GameStyleId.GreenDayRB => "GreenDay",
+            GameStyleId.RB3 => "RB3",
+            GameStyleId.RB4 => "RB4",
+            _ => null,
+        };
+    }
+
+    public static HighwayPreset TryBuildTexturedHighway(
+        HighwayPreset basePreset,
+        string gameFolderKey,
+        Instrument instrument,
+        HighwayPickMode pickMode,
+        out string chosenTextureLabel)
+    {
+        chosenTextureLabel = null;
+        if (string.IsNullOrEmpty(gameFolderKey) || string.IsNullOrEmpty(Plugin.HighwaysRootDir))
+            return basePreset;
+
+        string dir = Path.Combine(Plugin.HighwaysRootDir, gameFolderKey);
+        if (!Directory.Exists(dir))
+            return basePreset;
+
+        try
+        {
+            string instStem = instrument switch
+            {
+                Instrument.FiveFretBass or Instrument.SixFretBass or Instrument.ProBass_17Fret or Instrument.ProBass_22Fret => "bass",
+                Instrument.FourLaneDrums or Instrument.FiveLaneDrums or Instrument.ProDrums or Instrument.EliteDrums => "drums",
+                Instrument.Keys or Instrument.ProKeys => "keys",
+                _ => "guitar",
+            };
+
+            string[] exts = { ".png", ".jpg", ".jpeg" };
+            string chosenBg = null;
+
+            // 1. Instrument-specific texture first (ideal for Rock Band's per-instrument track patterns!)
+            foreach (string ext in exts)
+            {
+                string p = Path.Combine(dir, instStem + ext);
+                if (File.Exists(p))
+                {
+                    chosenBg = p;
+                    break;
+                }
+            }
+
+            // 2. Otherwise pick from all available highway textures in this game folder (ideal for GH character highways!)
+            if (chosenBg == null)
+            {
+                var candidates = Directory.GetFiles(dir)
+                    .Where(f =>
+                    {
+                        string ext = Path.GetExtension(f).ToLowerInvariant();
+                        if (ext != ".png" && ext != ".jpg" && ext != ".jpeg")
+                            return false;
+                        string stem = Path.GetFileNameWithoutExtension(f).ToLowerInvariant();
+                        return stem != "side" && !stem.EndsWith("_side")
+                            && stem != "guitar" && stem != "bass" && stem != "drums" && stem != "keys";
+                    })
+                    .OrderBy(f => f, StringComparer.OrdinalIgnoreCase)
+                    .ToList();
+
+                if (candidates.Count > 0)
+                {
+                    chosenBg = pickMode == HighwayPickMode.RandomPerSong
+                        ? candidates[Rng.Next(candidates.Count)]
+                        : candidates[0];
+                }
+                else
+                {
+                    // Fallback to default.png if present
+                    foreach (string ext in exts)
+                    {
+                        string p = Path.Combine(dir, "default" + ext);
+                        if (File.Exists(p))
+                        {
+                            chosenBg = p;
+                            break;
+                        }
+                    }
+                }
+            }
+
+            if (chosenBg == null)
+                return basePreset;
+
+            // Check optional side rail texture (<name>_side.png or side.png)
+            string chosenSide = null;
+            string bgStem = Path.GetFileNameWithoutExtension(chosenBg);
+            foreach (string sideName in new[] { bgStem + "_side", "side" })
+            {
+                foreach (string ext in exts)
+                {
+                    string p = Path.Combine(dir, sideName + ext);
+                    if (File.Exists(p))
+                    {
+                        chosenSide = p;
+                        break;
+                    }
+                }
+                if (chosenSide != null)
+                    break;
+            }
+
+            var clone = (HighwayPreset)basePreset.CopyWithNewName($"{basePreset.Name} ({bgStem})");
+            clone.BackgroundImage = new FileInfo(chosenBg);
+            if (chosenSide != null)
+                clone.SideImage = new FileInfo(chosenSide);
+
+            // Keep colors neutral/bright so custom highway artwork renders cleanly without dark/red tinting
+            clone.BackgroundBaseColor1 = Hex("FFFFFFFF");
+            clone.BackgroundBaseColor2 = Hex("FFFFFF00");
+            clone.BackgroundBaseColor3 = Hex("FFFFFF00");
+            clone.BackgroundPatternColor = Hex("FFFFFF40");
+            clone.BackgroundGrooveBaseColor1 = Hex("FFFFFFFF");
+            clone.BackgroundGrooveBaseColor2 = Hex("FFFFFF00");
+            clone.BackgroundGrooveBaseColor3 = Hex("FFFFFF00");
+            clone.BackgroundGroovePatternColor = Hex("FFFFFF60");
+            clone.BaseWaviness = 0f;
+            clone.SideWaviness = 0f;
+
+            chosenTextureLabel = $"{gameFolderKey}/{Path.GetFileName(chosenBg)}";
+            return clone;
+        }
+        catch (Exception ex)
+        {
+            Plugin.Log?.LogWarning($"Could not load custom highway texture for {gameFolderKey}: {ex.Message}");
+            return basePreset;
+        }
     }
 
     public static bool IsRockBandSong(SongEntry song, CareerContext career)
@@ -163,7 +412,6 @@ internal static class GameStyleCatalog
         if (t.Contains("stage tour"))
             return GameStyleId.None;
 
-        // Guitar Hero (check most specific names before generic "guitar hero")
         if (t.Contains("guitar hero iii") || t.Contains("legends of rock") || t.Contains("aerosmith"))
             return GameStyleId.GH3_Aerosmith;
         if (t.Contains("world tour") || t.Contains("metallica") || t.Contains("smash hits")
@@ -174,7 +422,6 @@ internal static class GameStyleCatalog
             || t.Contains("\\guitar hero\\") || t.Contains("/guitar hero/") || t == "guitar hero")
             return GameStyleId.GH1_2_80s;
 
-        // Rock Band
         if (t.Contains("beatles"))
             return GameStyleId.BeatlesRB;
         if (t.Contains("lego rock band"))
@@ -201,8 +448,7 @@ internal static class GameStyleCatalog
 
     public static ThemePreset ResolveTheme(string themeName)
     {
-        var all = ThemePreset.Defaults;
-        var found = all.FirstOrDefault(t => string.Equals(t.Name, themeName, StringComparison.OrdinalIgnoreCase));
+        var found = ThemePreset.Defaults.FirstOrDefault(t => string.Equals(t.Name, themeName, StringComparison.OrdinalIgnoreCase));
         if (found != null)
             return found;
 
@@ -273,7 +519,6 @@ internal static class GameStyleCatalog
 
     private static Color Hex(string rgba)
     {
-        // Accepts RRGGBB or RRGGBBAA
         int r = Convert.ToInt32(rgba.Substring(0, 2), 16);
         int g = Convert.ToInt32(rgba.Substring(2, 2), 16);
         int b = Convert.ToInt32(rgba.Substring(4, 2), 16);
@@ -285,8 +530,7 @@ internal static class GameStyleCatalog
         string name,
         string starPower,
         string base1, string base2, string base3, string pattern,
-        string groove1, string groove2, string groove3, string groovePattern,
-        float baseWaviness, float sideWaviness)
+        string groove1, string groove2, string groove3, string groovePattern)
     {
         var hp = (HighwayPreset)HighwayPreset.Default.CopyWithNewName(name);
         hp.StarPowerColor = Hex(starPower);
@@ -299,8 +543,9 @@ internal static class GameStyleCatalog
         hp.BackgroundGrooveBaseColor3 = Hex(groove3);
         hp.BackgroundGroovePatternColor = Hex(groovePattern);
         hp.NoteHeight = 1.0f;
-        hp.BaseWaviness = baseWaviness;
-        hp.SideWaviness = sideWaviness;
+        // Keep BaseWaviness & SideWaviness at 0 so the highway stays crisp & readable at 4x (no swirling!)
+        hp.BaseWaviness = 0.0f;
+        hp.SideWaviness = 0.0f;
         return hp;
     }
 
@@ -357,66 +602,56 @@ internal static class GameStyleCatalog
         var engRb3 = MakeEngine("Rock Band 3 (±55ms, Lanes)", false, true, true, 0.08, 0.05, 0.11, 0.11);
         var engRb4Fallback = MakeEngine("Rock Band 4 (±60ms, Lanes)", false, true, true, 0.08, 0.05, 0.12, 0.12);
 
-        // Era-authentic fretboard highways
+        // Clean, readable, zero-swirl era fretboards (subtle Groove highlights instead of jarring swirls)
         var hwGh2 = MakeHighway(
             "Classic GH (PS2)", "00D8FFFF",
-            "14131AFF", "2E2A3842", "FFFFFF00", "403A4FFF",
-            "261A12FF", "5C381C48", "FFFFFF00", "8A542AFF",
-            0.12f, 0.10f);
+            "131218FF", "26233036", "FFFFFF00", "383345FF",
+            "181620FF", "322C403C", "FFFFFF00", "4C4461FF");
 
         var hwGh3 = MakeHighway(
-            "GH3 Legends of Rock", "1CE8FFFF",
-            "160F1DFF", "36214744", "FFFFFF00", "52336BFF",
-            "330E1AFF", "751C304A", "FFFFFF00", "B52B49FF",
-            0.25f, 0.20f);
+            "GH3 Legends of Rock", "14E8FFFF",
+            "120F18FF", "271E3638", "FFFFFF00", "3E2F57FF",
+            "171321FF", "35284A40", "FFFFFF00", "574378FF");
 
         var hwGhMod = MakeHighway(
             "GH Modern (WT–WoR)", "24C2FFFF",
-            "111722FF", "26354D44", "FFFFFF00", "3B5378FF",
-            "122945FF", "275C964A", "FFFFFF00", "3B82D6FF",
-            0.18f, 0.14f);
+            "10151FFF", "22304538", "FFFFFF00", "354B6BFF",
+            "121E30FF", "27446940", "FFFFFF00", "3D69A3FF");
 
         var hwRb1 = MakeHighway(
             "Rock Band 1", "FFD54AFF",
             "0E1015FF", "252A3638", "FFFFFF00", "384052FF",
-            "172233FF", "2E486B46", "FFFFFF00", "4B72A6FF",
-            0.0f, 0.0f);
+            "172233FF", "2E486B46", "FFFFFF00", "4B72A6FF");
 
         var hwRb2 = MakeHighway(
             "Rock Band 2", "FFCC33FF",
             "0D1017FF", "2830423A", "FFFFFF00", "3D4963FF",
-            "0C2042FF", "1D4EA648", "FFFFFF00", "3672E0FF",
-            0.0f, 0.0f);
+            "0C2042FF", "1D4EA648", "FFFFFF00", "3672E0FF");
 
         var hwBeatles = MakeHighway(
             "The Beatles: Rock Band", "FFE9A8FF",
             "1B140EFF", "3D2E1E44", "FFFFFF00", "5E472EFF",
-            "33230CFF", "6E4B184A", "FFFFFF00", "A67428FF",
-            0.0f, 0.0f);
+            "261B0EFF", "543B1644", "FFFFFF00", "855E22FF");
 
         var hwLego = MakeHighway(
             "LEGO Rock Band", "FFD83DFF",
             "11182EFF", "26386B44", "FFFFFF00", "3C56A3FF",
-            "18346BFF", "2B61C74A", "FFFFFF00", "4585FFFF",
-            0.0f, 0.0f);
+            "18346BFF", "2B61C74A", "FFFFFF00", "4585FFFF");
 
         var hwGreenDay = MakeHighway(
             "Green Day: Rock Band", "B8FF8AFF",
             "0C160FFF", "1E382644", "FFFFFF00", "2E593BFF",
-            "0E331AFF", "1F70384A", "FFFFFF00", "32B35AFF",
-            0.0f, 0.0f);
+            "0E2B16FF", "1D5C3046", "FFFFFF00", "2D994DFF");
 
         var hwRb3 = MakeHighway(
             "Rock Band 3", "FFCC33FF",
             "0C0F18FF", "262F453C", "FFFFFF00", "3B486BFF",
-            "0A214AFF", "1D52BA4A", "FFFFFF00", "387CFF",
-            0.0f, 0.0f);
+            "0A214AFF", "1D52BA4A", "FFFFFF00", "387CFFFF");
 
         var hwRb4Fallback = MakeHighway(
             "Rock Band 4", "FFCC33FF",
             "0C0E14FF", "2A324438", "FFFFFF00", "3A4458FF",
-            "001B44FF", "1A5CD648", "FFFFFF00", "3B82F6FF",
-            0.0f, 0.0f);
+            "001B44FF", "1A5CD648", "FFFFFF00", "3B82F6FF");
 
         _bundles = new Dictionary<GameStyleId, StyleBundle>
         {

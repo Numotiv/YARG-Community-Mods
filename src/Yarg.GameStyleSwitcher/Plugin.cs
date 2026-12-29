@@ -2,6 +2,7 @@ using BepInEx;
 using BepInEx.Configuration;
 using BepInEx.Logging;
 using HarmonyLib;
+using System.IO;
 
 namespace Yarg.GameStyleSwitcher;
 
@@ -18,21 +19,31 @@ public enum SongInfoVideoMode
     Never,
 }
 
+public enum HighwayPickMode
+{
+    RandomPerSong,
+    FirstOnly,
+}
+
 [BepInPlugin(PluginGuid, PluginName, PluginVersion)]
 public sealed class Plugin : BaseUnityPlugin
 {
     public const string PluginGuid = "community.yarg.gamestyleswitcher";
     public const string PluginName = "YARG Game Style Switcher";
-    public const string PluginVersion = "1.0.0";
+    public const string PluginVersion = "1.2.0";
 
     internal static ManualLogSource Log { get; private set; }
     internal static Plugin Instance { get; private set; }
+    internal static string HighwaysRootDir { get; private set; }
 
     internal ConfigEntry<bool> EnableStyleSwitching { get; private set; }
     internal ConfigEntry<SwitchScope> Scope { get; private set; }
     internal ConfigEntry<bool> SwitchVisuals { get; private set; }
     internal ConfigEntry<bool> SwitchEngineTiming { get; private set; }
     internal ConfigEntry<bool> KeepBlueMultiplierCircle { get; private set; }
+    internal ConfigEntry<bool> CyanNotesDuringStarPower { get; private set; }
+    internal ConfigEntry<bool> EnableCustomHighwayTextures { get; private set; }
+    internal ConfigEntry<HighwayPickMode> MultiHighwayMode { get; private set; }
     internal ConfigEntry<SongInfoVideoMode> HideSongInfoOnVideo { get; private set; }
     internal ConfigEntry<bool> LogStyleChanges { get; private set; }
 
@@ -42,6 +53,10 @@ public sealed class Plugin : BaseUnityPlugin
     {
         Instance = this;
         Log = Logger;
+
+        string dllDir = Path.GetDirectoryName(Info.Location) ?? Paths.PluginPath;
+        HighwaysRootDir = Path.Combine(dllDir, "Highways");
+        GameStyleCatalog.EnsureHighwayFoldersExist(HighwaysRootDir);
 
         EnableStyleSwitching = Config.Bind(
             "1. Style Switching",
@@ -59,7 +74,7 @@ public sealed class Plugin : BaseUnityPlugin
             "1. Style Switching",
             "Switch Visuals (Theme, Camera, Highway, Colors)",
             true,
-            "Swap round vs rectangular gems, era-matched camera angle, fretboard colors/waviness, and Star Power / Overdrive colors.");
+            "Swap round vs rectangular gems, era-matched camera angle, fretboard colors, and Star Power / Overdrive colors.");
 
         SwitchEngineTiming = Config.Bind(
             "1. Style Switching",
@@ -71,24 +86,42 @@ public sealed class Plugin : BaseUnityPlugin
             "1. Style Switching",
             "Keep Classic Blue Multiplier Circle",
             true,
-            "YARG normally tints the 1x/2x/3x/4x multiplier circle red whenever a custom timing engine is active. Keep this ON to preserve the normal blue multiplier circle when era timing is switched.");
+            "YARG normally tints the 1x/2x/3x/4x multiplier circle red whenever a custom timing engine is active. Keep this ON to preserve the normal blue multiplier circle.");
+
+        CyanNotesDuringStarPower = Config.Bind(
+            "1. Style Switching",
+            "Guitar Hero Cyan Notes During Star Power",
+            true,
+            "On Guitar Hero games, tint all notes and sustain tails electric cyan blue while Star Power is actively draining (authentic GH behavior).");
+
+        EnableCustomHighwayTextures = Config.Bind(
+            "2. Custom Highway Textures",
+            "Enable Custom Highway Textures",
+            true,
+            "Load per-game / per-instrument / character highway PNG/JPG textures from the Highways/<Game>/ folder next to this plugin DLL.");
+
+        MultiHighwayMode = Config.Bind(
+            "2. Custom Highway Textures",
+            "Multiple Highway Selection Mode",
+            HighwayPickMode.RandomPerSong,
+            "When a game folder (e.g. Highways/GH3/) contains multiple character highways, RandomPerSong picks one at random each song; FirstOnly always uses the first alphabetically.");
 
         HideSongInfoOnVideo = Config.Bind(
-            "2. Video Background HUD",
+            "3. Video Background HUD",
             "Auto-Hide Song Intro Banner on Videos",
             SongInfoVideoMode.RockBandVideosOnly,
             "RockBandVideosOnly = hide YARG's top-left song intro banner on Rock Band per-song videos (which bake their own intro text), while keeping it on GH videos and non-video songs. AllSongVideos = hide on every per-song video. Never = always show YARG's banner.");
 
         LogStyleChanges = Config.Bind(
-            "3. Diagnostics",
+            "4. Diagnostics",
             "Log Active Style Changes",
             true,
-            "Write a summary line to BepInEx/LogOutput.log whenever a song style or HUD override is applied.");
+            "Write a summary line to BepInEx/LogOutput.log whenever a song style, custom highway texture, or HUD override is applied.");
 
         _harmony = new Harmony(PluginGuid);
         _harmony.PatchAll(typeof(Patches));
 
-        Log.LogInfo($"{PluginName} v{PluginVersion} loaded (Scope={Scope.Value}, Visuals={SwitchVisuals.Value}, Engine={SwitchEngineTiming.Value}, HideSongInfo={HideSongInfoOnVideo.Value}).");
+        Log.LogInfo($"{PluginName} v{PluginVersion} loaded (Scope={Scope.Value}, Visuals={SwitchVisuals.Value}, Engine={SwitchEngineTiming.Value}, CyanSPNotes={CyanNotesDuringStarPower.Value}, CustomHW={EnableCustomHighwayTextures.Value}).");
     }
 
     private void OnDestroy()

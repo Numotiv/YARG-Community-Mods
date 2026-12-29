@@ -3,10 +3,13 @@ using System.Reflection;
 using HarmonyLib;
 using UnityEngine;
 using YARG;
+using YARG.Core;
+using YARG.Core.Chart;
 using YARG.Core.Game;
 using YARG.Core.Song;
 using YARG.Gameplay;
 using YARG.Gameplay.HUD;
+using YARG.Gameplay.Player;
 using YARG.Gameplay.Visuals;
 using YARG.Player;
 using YARG.Themes;
@@ -25,8 +28,23 @@ internal static class Patches
     private static readonly FieldInfo BgSourceField = AccessTools.Field(typeof(BackgroundManager), "_source");
     private static readonly FieldInfo SongInfoCanvasGroupField = AccessTools.Field(typeof(SongInfoText), "_canvasGroup");
 
+    // Reflection handles for authentic Guitar Hero active Star Power cyan note tinting
+    private static readonly PropertyInfo GuitarPlayerProp = AccessTools.Property(typeof(FiveFretGuitarNoteElement), "Player");
+    private static readonly PropertyInfo GuitarNoteRefProp = AccessTools.Property(typeof(FiveFretGuitarNoteElement), "NoteRef");
+    private static readonly PropertyInfo GuitarSustainStateProp = AccessTools.Property(typeof(FiveFretGuitarNoteElement), "SustainState");
+    private static readonly FieldInfo GuitarNoteGroupField = AccessTools.Field(typeof(FiveFretGuitarNoteElement), "NoteGroup");
+    private static readonly FieldInfo GuitarSustainLineField = AccessTools.Field(typeof(FiveFretGuitarNoteElement), "_sustainLine");
+
+    private static readonly PropertyInfo DrumPlayerProp = AccessTools.Property(typeof(FourLaneDrumsNoteElement), "Player");
+    private static readonly PropertyInfo DrumNoteRefProp = AccessTools.Property(typeof(FourLaneDrumsNoteElement), "NoteRef");
+    private static readonly FieldInfo DrumNoteGroupField = AccessTools.Field(typeof(FourLaneDrumsNoteElement), "NoteGroup");
+
+    private static readonly UnityEngine.Color GhActiveSpCyan = new(0.08f, 0.91f, 1.0f, 1.0f);
+    private static readonly UnityEngine.Color GhActiveSpMetal = new(0.60f, 0.96f, 1.0f, 1.0f);
+
     private static bool _inCreatePlayers;
     private static StyleBundle _activeGameplayBundle;
+    private static string _activeSpecificGameKey;
 
     [HarmonyPrefix]
     [HarmonyPatch(typeof(GameManager), "CreatePlayers")]
@@ -34,6 +52,7 @@ internal static class Patches
     {
         _inCreatePlayers = false;
         _activeGameplayBundle = null;
+        _activeSpecificGameKey = null;
 
         var plugin = Plugin.Instance;
         if (plugin == null || !plugin.EnableStyleSwitching.Value)
@@ -55,13 +74,14 @@ internal static class Patches
         }
 
         _activeGameplayBundle = GameStyleCatalog.GetBundle(styleId);
+        _activeSpecificGameKey = GameStyleCatalog.DetectSpecificGameFolderKey(song, career, styleId);
         if (_activeGameplayBundle != null)
         {
             _inCreatePlayers = true;
             if (plugin.LogStyleChanges.Value)
             {
                 Plugin.Log.LogInfo(
-                    $"[Style] Applying '{_activeGameplayBundle.DisplayName}' for '{song?.Name}' " +
+                    $"[Style] Applying '{_activeGameplayBundle.DisplayName}' (GameKey={_activeSpecificGameKey}) for '{song?.Name}' " +
                     $"(Visuals={plugin.SwitchVisuals.Value}: Theme={_activeGameplayBundle.ThemeName}, Cam={_activeGameplayBundle.CameraName}, HW={_activeGameplayBundle.Highway.Name}; " +
                     $"Engine={plugin.SwitchEngineTiming.Value}: {_activeGameplayBundle.Engine.Name}).");
             }
@@ -97,6 +117,20 @@ internal static class Patches
                 var highway = _activeGameplayBundle.Id == GameStyleId.RB4
                     ? GameStyleCatalog.ResolveRb4HighwayFallback(_activeGameplayBundle.Highway)
                     : _activeGameplayBundle.Highway;
+
+                if (plugin.EnableCustomHighwayTextures.Value && !string.IsNullOrEmpty(_activeSpecificGameKey))
+                {
+                    var inst = __instance.Profile?.CurrentInstrument ?? Instrument.FiveFretGuitar;
+                    highway = GameStyleCatalog.TryBuildTexturedHighway(
+                        highway,
+                        _activeSpecificGameKey,
+                        inst,
+                        plugin.MultiHighwayMode.Value,
+                        out string texLabel);
+
+                    if (texLabel != null && plugin.LogStyleChanges.Value)
+                        Plugin.Log.LogInfo($"[Highway] Loaded custom texture '{texLabel}' for instrument {inst}.");
+                }
 
                 SetThemePreset?.Invoke(__instance, new object[] { theme });
                 SetCameraPreset?.Invoke(__instance, new object[] { camera });
@@ -135,6 +169,81 @@ internal static class Patches
         }
     }
 
+    // Authentic Guitar Hero Star Power: tint ALL active notes + sustain tails electric cyan blue while SP is active!
+    [HarmonyPostfix]
+    [HarmonyPatch(typeof(FiveFretGuitarNoteElement), "UpdateColor")]
+    private static void FiveFretGuitarNoteElement_UpdateColor_Postfix(FiveFretGuitarNoteElement __instance)
+    {
+        if (__instance == null
+            || _activeGameplayBundle == null
+            || !_activeGameplayBundle.UseGuitarHeroColors
+            || Plugin.Instance?.CyanNotesDuringStarPower.Value != true)
+        {
+            return;
+        }
+
+        try
+        {
+            var player = GuitarPlayerProp?.GetValue(__instance) as FiveFretGuitarPlayer;
+            if (player == null || player.Engine == null || !player.Engine.EngineStats.IsStarPowerActive)
+                return;
+
+            var note = GuitarNoteRefProp?.GetValue(__instance) as GuitarNote;
+            if (note == null || note.WasMissed)
+                return;
+
+            if (GuitarNoteGroupField?.GetValue(__instance) is NoteGroup ng && ng != null)
+            {
+                ng.SetColorWithEmission(GhActiveSpCyan, GhActiveSpCyan);
+                ng.SetMetalColor(GhActiveSpMetal);
+            }
+
+            if (note.IsSustain && GuitarSustainLineField?.GetValue(__instance) is SustainLine sl && sl != null)
+            {
+                var state = (SustainState)(GuitarSustainStateProp?.GetValue(__instance) ?? SustainState.Waiting);
+                sl.SetState(state, GhActiveSpCyan);
+            }
+        }
+        catch
+        {
+            // Keep per-frame rendering safe
+        }
+    }
+
+    [HarmonyPostfix]
+    [HarmonyPatch(typeof(FourLaneDrumsNoteElement), "UpdateColor")]
+    private static void FourLaneDrumsNoteElement_UpdateColor_Postfix(FourLaneDrumsNoteElement __instance)
+    {
+        if (__instance == null
+            || _activeGameplayBundle == null
+            || !_activeGameplayBundle.UseGuitarHeroColors
+            || Plugin.Instance?.CyanNotesDuringStarPower.Value != true)
+        {
+            return;
+        }
+
+        try
+        {
+            var player = DrumPlayerProp?.GetValue(__instance) as DrumsPlayer;
+            if (player == null || player.Engine == null || !player.Engine.EngineStats.IsStarPowerActive)
+                return;
+
+            var note = DrumNoteRefProp?.GetValue(__instance) as DrumNote;
+            if (note == null || note.WasMissed)
+                return;
+
+            if (DrumNoteGroupField?.GetValue(__instance) is NoteGroup ng && ng != null)
+            {
+                ng.SetColorWithEmission(GhActiveSpCyan, GhActiveSpCyan);
+                ng.SetMetalColor(GhActiveSpMetal);
+            }
+        }
+        catch
+        {
+            // Keep per-frame rendering safe
+        }
+    }
+
     [HarmonyPostfix]
     [HarmonyPatch(typeof(GameManager), "OnDestroy")]
     private static void GameManager_OnDestroy_Postfix(GameManager __instance)
@@ -143,9 +252,9 @@ internal static class Patches
             return;
 
         _activeGameplayBundle = null;
+        _activeSpecificGameKey = null;
         _inCreatePlayers = false;
 
-        // Cleanly restore every player's saved profile presets when leaving gameplay
         try
         {
             var players = __instance?.YargPlayers;
@@ -164,7 +273,7 @@ internal static class Patches
         }
     }
 
-    // Part A1: Hide YARG's SongInfoText intro banner when a per-song video plays (zero flicker)
+    // Auto-hide YARG's SongInfoText intro banner when a per-song video plays (zero flicker)
     [HarmonyPrefix]
     [HarmonyPatch(typeof(SongInfoText), "Start")]
     private static bool SongInfoText_Start_Prefix(SongInfoText __instance)
@@ -191,7 +300,6 @@ internal static class Patches
         return false;
     }
 
-    // Backup hook in case a per-song video is inside an .sng container or resolved dynamically
     [HarmonyPostfix]
     [HarmonyPatch(typeof(BackgroundManager), "LoadVideoBackground")]
     private static void BackgroundManager_LoadVideoBackground_Postfix(BackgroundManager __instance)

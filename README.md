@@ -15,9 +15,9 @@ Clean, plug-and-play community mods and progression-based Career Mode setlists f
 ## 1-Click Install (Windows — Easiest Method)
 
 1. Download whichever `.zip` you want from **[Releases](https://github.com/Numotiv/YARG-Community-Mods/releases/latest)**:
-   - `YARG-Complete-Community-Pack-v1.1.0.zip` *(all 3 together — pick what you want in the installer)*
+   - `YARG-Complete-Community-Pack-v1.2.0.zip` *(all 3 together — pick what you want in the installer)*
    - `YARG-Pro-Cymbal-Toggles-v1.0.0.zip` *(just the 1/2/3-cymbal Pro Drums & anti-static mod)*
-   - `YARG-Game-Style-Switcher-v1.0.0.zip` *(just the era style/timing switcher & video HUD fix)*
+   - `YARG-Game-Style-Switcher-v1.2.0.zip` *(just the era style/timing switcher, Cyan SP notes, custom highway loader & video HUD fix)*
    - `YARG-Classic-Careers-Pack-v1.1.0.zip` *(just the 32 authentic Career Mode setlists)*
 2. **Close YARG** if it is currently running.
 3. Extract the `.zip` anywhere (Desktop, Downloads, etc.) and double-click **`Install.bat`**.
@@ -61,11 +61,17 @@ Automatically hot-swaps YARG Nightly's **look and timing feel** to match whichev
 | **Rock Band 4 / Rivals / VR** | `Rectangular` | `The Band 4` | Clean Slate RB4 + Gold/White OD | `±60 ms` + **Lanes enabled** |
 
 - **Classic Blue Multiplier Circle Fix:** YARG normally tints the `1x / 2x / 3x / 4x` streak circle red whenever a custom timing engine is active. **`Keep Classic Blue Multiplier Circle`** (ON by default in `F1`) keeps the normal blue multiplier circle while keeping the authentic era timing engine active.
+- **Authentic Guitar Hero Cyan Star Power Notes:** When Star Power is actively draining on any Guitar Hero game, **every note and sustain tail on the highway turns electric cyan blue** (works on Guitar/Bass and Drums!), snapping right back to normal colors when Star Power ends.
+- **Drop-In Per-Game / Per-Instrument / Multi-Character Highway Textures:** Automatically creates `Highways/<Game>/` folders next to the plugin DLL (`GH1`, `GH2`, `GH80s`, `GH3`, `GHA`, `GHWT`, `GHM`, `GHSH`, `GH5`, `BH`, `GHVH`, `GHWoR`, `RB1`, `RB2`, `RB3`, `RB4`, `Beatles`, `Lego`, `GreenDay`):
+  - **Rock Band per-instrument highways:** Drop `guitar.png`, `bass.png`, `drums.png`, or `keys.png` inside e.g. `Highways/RB1/` to give each instrument its own authentic track pattern!
+  - **Guitar Hero character highways:** Drop multiple `.png`/`.jpg` character highways into e.g. `Highways/GH3/` (`axel_steel.png`, `johnny_napalm.png`, `slash.png`, etc.) and the mod picks one automatically per song (`RandomPerSong` or `FirstOnly` in `F1`)!
+  - **Optional side rails:** Add `side.png` or `<name>_side.png` to customize track trim edges too.
 - **Pro Drums Safe:** On Guitar Hero games, 4-Lane / Pro Drums keeps standard Rock Band pad/cymbal & Orange kick colors while turning Star Power cyan.
 - **Smart Video Intro Banner Fix:** Pre-recorded Rock Band venue videos bake their own top-left song title card into the video, overlapping YARG's `SongInfoText` banner. This mod **automatically hides YARG's top-left intro text on Rock Band per-song videos** while keeping it visible on Guitar Hero videos (which have clean stage footage without baked-in text) and non-video songs.
 - **Live `F1` Settings:**
   - `Switch Scope`: **Always** (Career + Quickplay) or **CareerOnly**
-  - Independently toggle **Switch Visuals**, **Switch Timing Engine**, and **Keep Classic Blue Multiplier Circle**
+  - Independently toggle **Switch Visuals**, **Switch Timing Engine**, **Keep Classic Blue Multiplier Circle**, **Guitar Hero Cyan Notes During Star Power**, and **Enable Custom Highway Textures**
+  - `Multiple Highway Selection Mode`: **RandomPerSong** / **FirstOnly**
   - `Auto-Hide Song Intro Banner on Videos`: **RockBandVideosOnly** (default) / **AllSongVideos** / **Never**
 
 ---
