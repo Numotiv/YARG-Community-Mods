@@ -15,6 +15,7 @@ using YARG.Gameplay;
 using YARG.Gameplay.HUD;
 using YARG.Gameplay.Player;
 using YARG.Gameplay.Visuals;
+using YARG.Menu.Persistent;
 using YARG.Player;
 using YARG.Themes;
 using YARG.Venue;
@@ -35,6 +36,8 @@ internal static class Patches
 
     private static readonly FieldInfo BgSourceField = AccessTools.Field(typeof(BackgroundManager), "_source");
     private static readonly FieldInfo SongInfoCanvasGroupField = AccessTools.Field(typeof(SongInfoText), "_canvasGroup");
+    private static readonly FieldInfo DevWatermarkTextField = AccessTools.Field(typeof(DevWatermark), "_watermarkText");
+    private static DevWatermark _cachedDevWatermark;
 
     // HUD skinning reflection handles (Tier 1: Stars, ScoreBox, SoloBox, FailMeter)
     private static readonly FieldInfo StarProgressField = AccessTools.Field(typeof(StarDisplay), "_starProgress");
@@ -85,6 +88,7 @@ internal static class Patches
     private static readonly Dictionary<int, int> LastComboDisplayMult = new();
     private static readonly Dictionary<int, bool> LastStarpowerBarActive = new();
     private static readonly List<Image> ActiveFailMedallionRings = new();
+    private static readonly List<Image> ActiveFailMedallionGlows = new();
     private static bool _anyStarpowerActiveCache;
     private static int _lastStarCount = -1;
     private static bool _lastGoldAchieved;
@@ -119,6 +123,7 @@ internal static class Patches
         LastComboDisplayMult.Clear();
         LastStarpowerBarActive.Clear();
         ActiveFailMedallionRings.Clear();
+        ActiveFailMedallionGlows.Clear();
         _anyStarpowerActiveCache = false;
         _lastStarCount = -1;
         _lastGoldAchieved = false;
@@ -367,6 +372,7 @@ internal static class Patches
         LastComboDisplayMult.Clear();
         LastStarpowerBarActive.Clear();
         ActiveFailMedallionRings.Clear();
+        ActiveFailMedallionGlows.Clear();
         _anyStarpowerActiveCache = false;
         _lastStarCount = -1;
         _lastGoldAchieved = false;
@@ -388,6 +394,39 @@ internal static class Patches
         catch (Exception ex)
         {
             Plugin.Log.LogWarning($"Non-fatal error restoring player presets after gameplay: {ex.Message}");
+        }
+    }
+
+    // Hide YARG Nightly's top-left "NIGHTLY" build tag watermark (live-toggleable via F1)
+    [HarmonyPostfix]
+    [HarmonyPatch(typeof(DevWatermark), "Start")]
+    private static void DevWatermark_Start_Postfix(DevWatermark __instance)
+    {
+        _cachedDevWatermark = __instance;
+        ApplyNightlyWatermarkVisibility();
+    }
+
+    internal static void ApplyNightlyWatermarkVisibility()
+    {
+        try
+        {
+            var wm = _cachedDevWatermark != null
+                ? _cachedDevWatermark
+                : UnityEngine.Object.FindFirstObjectByType<DevWatermark>(FindObjectsInactive.Include);
+            if (wm == null)
+                return;
+
+            _cachedDevWatermark = wm;
+            bool hide = Plugin.Instance?.HideNightlyWatermark?.Value ?? false;
+            if (DevWatermarkTextField?.GetValue(wm) is TextMeshProUGUI tmp && tmp != null)
+            {
+                tmp.enabled = !hide;
+                tmp.gameObject.SetActive(!hide);
+            }
+        }
+        catch (Exception ex)
+        {
+            Plugin.Log?.LogWarning($"Failed to toggle DevWatermark visibility: {ex.Message}");
         }
     }
 
@@ -567,6 +606,24 @@ internal static class Patches
         if (string.IsNullOrEmpty(key))
             return;
 
+        // Apply era-authentic Rock Band score typography (RB1/RB2 geometric Chakra Petch, LEGO bold Poppins, RB3 Rajdhani, RB4 Exo/Chakra)
+        try
+        {
+            if (ResolveActiveRbTheme() != null && ScoreTextField?.GetValue(__instance) is TextMeshProUGUI rbScoreTmp && rbScoreTmp != null)
+            {
+                var rbFont = HudSkinManager.TryLoadFont(key, "rb_score.ttf");
+                if (rbFont != null)
+                {
+                    rbScoreTmp.font = rbFont;
+                    rbScoreTmp.characterSpacing = string.Equals(key, "RB1", StringComparison.OrdinalIgnoreCase) ? 2.5f : 1.0f;
+                }
+            }
+        }
+        catch (Exception ex)
+        {
+            Plugin.Log?.LogWarning($"RB ScoreBox font styling error ({key}): {ex.Message}");
+        }
+
         try
         {
             var border = new Vector4(16f, 12f, 16f, 12f);
@@ -736,7 +793,9 @@ internal static class Patches
                     spGlow.color = new Color(acc.r, acc.g, acc.b, spGlow.color.a > 0.05f ? spGlow.color.a : 0.9f);
 
                 ActiveFailMedallionRings.Clear();
+                ActiveFailMedallionGlows.Clear();
                 var ringSprite = RockBandOverlayFx.GetMedallionSprite(key);
+                var glowSprite = HudSkinManager.TryLoadSprite(key, "inst_badge_glow.png", Vector4.zero);
                 var playersList = FailPlayersListField?.GetValue(__instance) as List<EngineManager.EngineContainer>;
                 if (FailPlayerSlidersField?.GetValue(__instance) is Slider[] pSliders && pSliders != null)
                 {
@@ -746,51 +805,85 @@ internal static class Patches
                         if (ps == null || ps.handleRect == null)
                             continue;
 
-                        // Locate the original instrument icon Image BEFORE inserting GSS_MedallionRing behind it!
-                        Image iconImg = null;
-                        var imgs = ps.handleRect.GetComponentsInChildren<Image>(true);
-                        for (int j = 0; j < imgs.Length; j++)
+                        // In YARG's FailMeter, the handle icon Image sits directly on ps.handleRect itself!
+                        // Unity uGUI ALWAYS renders children ON TOP of their parent's Image, so we hide the
+                        // parent handle Image and build 3 clean sibling layers underneath handleRect:
+                        //   0: GSS_MedallionGlow (Overdrive / SP halo burst behind medallion)
+                        //   1: GSS_MedallionRing (black/era circular medallion bezel)
+                        //   2: GSS_InstrumentIcon (crisp white Fender / Gibson / Drums / Mic / Keys ON TOP!)
+                        Color origColor = Color.white;
+                        Sprite origSprite = null;
+                        var origImgs = ps.handleRect.GetComponentsInChildren<Image>(true);
+                        for (int j = 0; j < origImgs.Length; j++)
                         {
-                            if (imgs[j] != null && imgs[j].gameObject.name != "GSS_MedallionRing")
-                            {
-                                iconImg = imgs[j];
-                                break;
-                            }
+                            var im = origImgs[j];
+                            if (im == null || im.gameObject.name.StartsWith("GSS_", StringComparison.Ordinal))
+                                continue;
+                            origColor = im.color;
+                            origSprite = im.sprite;
+                            im.enabled = false;
                         }
 
-                        // Swap in era-authentic instrument silhouette (Strat vs Les Paul, drums, bass, mic, keys)!
-                        if (iconImg != null && playersList != null && i < playersList.Count && playersList[i] != null)
+                        if (glowSprite != null && ps.handleRect.Find("GSS_MedallionGlow") == null)
                         {
-                            var inst = playersList[i].Instrument;
-                            string iconFile = MapInstrumentToIconFile(inst);
-                            var customIcon = HudSkinManager.TryLoadSprite(key, iconFile, Vector4.zero);
-                            if (customIcon != null)
-                            {
-                                iconImg.sprite = customIcon;
-                                iconImg.preserveAspect = true;
-                                // Keep our pre-inked black-on-white (RB1/2/3/Beatles/GD) or bright-on-dark (RB4/LEGO/GH) contrast crisp!
-                                if (inst != Instrument.Harmony || IsLightMedallionGame(key))
-                                    iconImg.color = Color.white;
-                                iconImg.rectTransform.localScale = new Vector3(0.84f, 0.84f, 1f);
-                            }
+                            var glowGo = new GameObject("GSS_MedallionGlow", typeof(RectTransform), typeof(Image));
+                            glowGo.transform.SetParent(ps.handleRect, false);
+                            var gr = glowGo.GetComponent<RectTransform>();
+                            gr.anchorMin = new Vector2(0.5f, 0.5f);
+                            gr.anchorMax = new Vector2(0.5f, 0.5f);
+                            gr.anchoredPosition = Vector2.zero;
+                            gr.sizeDelta = new Vector2(84f, 84f);
+                            var gImg = glowGo.GetComponent<Image>();
+                            gImg.sprite = glowSprite;
+                            gImg.raycastTarget = false;
+                            gImg.color = new Color(1f, 1f, 1f, 0f);
+                            ActiveFailMedallionGlows.Add(gImg);
                         }
 
-                        if (ringSprite == null || ps.handleRect.Find("GSS_MedallionRing") != null)
-                            continue;
+                        if (ringSprite != null && ps.handleRect.Find("GSS_MedallionRing") == null)
+                        {
+                            var ringGo = new GameObject("GSS_MedallionRing", typeof(RectTransform), typeof(Image));
+                            ringGo.transform.SetParent(ps.handleRect, false);
+                            var rr = ringGo.GetComponent<RectTransform>();
+                            rr.anchorMin = new Vector2(0.5f, 0.5f);
+                            rr.anchorMax = new Vector2(0.5f, 0.5f);
+                            rr.anchoredPosition = Vector2.zero;
+                            rr.sizeDelta = new Vector2(52f, 52f);
+                            var rImg = ringGo.GetComponent<Image>();
+                            rImg.sprite = ringSprite;
+                            rImg.raycastTarget = false;
+                            rImg.color = Color.white;
+                            ActiveFailMedallionRings.Add(rImg);
+                        }
 
-                        var ringGo = new GameObject("GSS_MedallionRing", typeof(RectTransform), typeof(Image));
-                        ringGo.transform.SetParent(ps.handleRect, false);
-                        ringGo.transform.SetAsFirstSibling(); // Behind the crisp instrument icon
-                        var rr = ringGo.GetComponent<RectTransform>();
-                        rr.anchorMin = new Vector2(0.5f, 0.5f);
-                        rr.anchorMax = new Vector2(0.5f, 0.5f);
-                        rr.anchoredPosition = Vector2.zero;
-                        rr.sizeDelta = new Vector2(48f, 48f);
-                        var rImg = ringGo.GetComponent<Image>();
-                        rImg.sprite = ringSprite;
-                        rImg.raycastTarget = false;
-                        rImg.color = Color.white;
-                        ActiveFailMedallionRings.Add(rImg);
+                        if (ps.handleRect.Find("GSS_InstrumentIcon") == null)
+                        {
+                            Sprite chosenIcon = origSprite;
+                            bool keepHarmonyTint = false;
+                            if (playersList != null && i < playersList.Count && playersList[i] != null)
+                            {
+                                var inst = playersList[i].Instrument;
+                                string iconFile = MapInstrumentToIconFile(inst);
+                                var customIcon = HudSkinManager.TryLoadSprite(key, iconFile, Vector4.zero);
+                                if (customIcon != null)
+                                    chosenIcon = customIcon;
+                                keepHarmonyTint = inst == Instrument.Harmony;
+                            }
+
+                            var iconGo = new GameObject("GSS_InstrumentIcon", typeof(RectTransform), typeof(Image));
+                            iconGo.transform.SetParent(ps.handleRect, false);
+                            iconGo.transform.SetAsLastSibling(); // ALWAYS on top of medallion disc!
+                            var ir = iconGo.GetComponent<RectTransform>();
+                            ir.anchorMin = new Vector2(0.5f, 0.5f);
+                            ir.anchorMax = new Vector2(0.5f, 0.5f);
+                            ir.anchoredPosition = Vector2.zero;
+                            ir.sizeDelta = new Vector2(34f, 34f);
+                            var iImg = iconGo.GetComponent<Image>();
+                            iImg.sprite = chosenIcon;
+                            iImg.preserveAspect = true;
+                            iImg.raycastTarget = false;
+                            iImg.color = keepHarmonyTint ? origColor : Color.white;
+                        }
                     }
                 }
             }
@@ -1113,11 +1206,45 @@ internal static class Patches
                 img.color = target;
                 img.rectTransform.localScale = new Vector3(scale, scale, 1f);
             }
+
+            for (int i = ActiveFailMedallionGlows.Count - 1; i >= 0; i--)
+            {
+                var gImg = ActiveFailMedallionGlows[i];
+                if (gImg == null)
+                {
+                    ActiveFailMedallionGlows.RemoveAt(i);
+                    continue;
+                }
+                float gAlpha = sp ? (0.72f + 0.24f * pulse) : 0f;
+                gImg.color = new Color(1f, 1f, 1f, gAlpha);
+                if (sp)
+                {
+                    float gScale = 1.0f + 0.10f * pulse;
+                    gImg.rectTransform.localScale = new Vector3(gScale, gScale, 1f);
+                    gImg.rectTransform.Rotate(0f, 0f, -Time.unscaledDeltaTime * 38f);
+                }
+            }
         }
         catch
         {
             // Keep per-frame rendering safe
         }
+    }
+
+    // 7. Authentic 3D LEGO 1x2 Brick Notes (plus 1x6 Open bars & round Cymbal dishes) on LEGO Rock Band!
+    [HarmonyPostfix]
+    [HarmonyPatch(typeof(NoteGroup), nameof(NoteGroup.Initialize))]
+    private static void NoteGroup_Initialize_Postfix(NoteGroup __instance)
+    {
+        if (__instance == null
+            || !string.Equals(_activeSpecificGameKey, "Lego", StringComparison.OrdinalIgnoreCase)
+            || Plugin.Instance?.EnableStyleSwitching.Value != true
+            || Plugin.Instance?.EnableLegoBrickNotes.Value != true)
+        {
+            return;
+        }
+
+        LegoNoteBuilder.ApplyToNoteGroup(__instance);
     }
 
     // 6. Star Gain Sparkles & "GOLD STARS!" Celebratory Burst

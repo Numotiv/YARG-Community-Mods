@@ -30,7 +30,7 @@ public sealed class Plugin : BaseUnityPlugin
 {
     public const string PluginGuid = "community.yarg.gamestyleswitcher";
     public const string PluginName = "YARG Game Style Switcher";
-    public const string PluginVersion = "1.6.1";
+    public const string PluginVersion = "1.7.0";
 
     internal static ManualLogSource Log { get; private set; }
     internal static Plugin Instance { get; private set; }
@@ -54,7 +54,9 @@ public sealed class Plugin : BaseUnityPlugin
     internal ConfigEntry<bool> EnableGuitarHeroEraFx { get; private set; }
     internal ConfigEntry<bool> RepositionHudForGuitarHero { get; private set; }
     internal ConfigEntry<bool> EnableOverdriveScreenAura { get; private set; }
+    internal ConfigEntry<bool> EnableLegoBrickNotes { get; private set; }
     internal ConfigEntry<SongInfoVideoMode> HideSongInfoOnVideo { get; private set; }
+    internal ConfigEntry<bool> HideNightlyWatermark { get; private set; }
     internal ConfigEntry<bool> LogStyleChanges { get; private set; }
 
     private Harmony _harmony;
@@ -172,11 +174,24 @@ public sealed class Plugin : BaseUnityPlugin
             true,
             "During Rock Band Overdrive / Beatlemania, show a subtle warm golden perimeter glow and rising golden sparkles along the Crowd Meter and highway flanks.");
 
+        EnableLegoBrickNotes = Config.Bind(
+            "3. Custom HUD Skins",
+            "3D LEGO Brick Notes (LEGO Rock Band)",
+            true,
+            "Transform rectangular notes into authentic procedural 3D 1x2 LEGO bricks with raised cylindrical studs (plus 1x6 studded Open bars and round studded Cymbal dishes) whenever playing LEGO Rock Band!");
+
         HideSongInfoOnVideo = Config.Bind(
             "4. Video Background HUD",
             "Auto-Hide Song Intro Banner on Videos",
             SongInfoVideoMode.RockBandVideosOnly,
             "RockBandVideosOnly = hide YARG's top-left song intro banner on Rock Band per-song videos (which bake their own intro text), while keeping it on GH videos and non-video songs. AllSongVideos = hide on every per-song video. Never = always show YARG's banner.");
+
+        HideNightlyWatermark = Config.Bind(
+            "4. Video Background HUD",
+            "Hide Nightly Build Watermark",
+            true,
+            "Hide the 'NIGHTLY' build tag watermark in the top-left corner of YARG Nightly (live-toggleable in F1).");
+        HideNightlyWatermark.SettingChanged += (_, _) => Patches.ApplyNightlyWatermarkVisibility();
 
         LogStyleChanges = Config.Bind(
             "4. Diagnostics",

@@ -15,9 +15,9 @@ Clean, plug-and-play community mods and progression-based Career Mode setlists f
 ## 1-Click Install (Windows — Easiest Method)
 
 1. Download whichever `.zip` you want from **[Releases](https://github.com/Numotiv/YARG-Community-Mods/releases/latest)**:
-   - `YARG-Complete-Community-Pack-v1.6.1.zip` *(all 3 together — pick what you want in the installer)*
+   - `YARG-Complete-Community-Pack-v1.7.0.zip` *(all 3 together — pick what you want in the installer)*
    - `YARG-Pro-Cymbal-Toggles-v1.0.0.zip` *(just the 1/2/3-cymbal Pro Drums & anti-static mod)*
-   - `YARG-Game-Style-Switcher-v1.6.1.zip` *(just the era style/timing/Rock Meter/Band Streak switcher — CareerOnly by default, full Rock Band Overdrive/Beatlemania FX AND Guitar Hero native era-skinned/repositioned HUD, per-game instrument medallions & icons, sharp GH stars, & rail-calibrated crackling lightning!)*
+   - `YARG-Game-Style-Switcher-v1.7.0.zip` *(just the era style/timing/Rock Meter/Band Streak switcher — CareerOnly by default, full Rock Band Overdrive/Beatlemania FX, 3D LEGO brick notes on LEGO Rock Band, Guitar Hero native era-skinned/repositioned HUD & crackling lightning, authentic instrument medallions, and Nightly watermark toggle!)*
    - `YARG-Classic-Careers-Pack-v1.2.0.zip` *(just the 33 authentic Career Mode setlists)*
 2. **Close YARG** if it is currently running.
 3. Extract the `.zip` anywhere (Desktop, Downloads, etc.) and double-click **`Install.bat`**.
@@ -71,7 +71,9 @@ Automatically hot-swaps YARG Nightly's **look and timing feel** to match whichev
   - **Authentic Overdrive / Beatlemania Callouts & Sunbursts:** Rewrites `STAR POWER READY!` → `OVERDRIVE READY!` (or `BEATLEMANIA READY!` on The Beatles: Rock Band), and triggers an animated spinning golden sunburst `OVERDRIVE!` / `BEATLEMANIA!` callout banner + `GOLD STARS!` celebration burst!
   - **Overdrive Golden Screen Aura & Rising Sparkles:** Subtle warm golden perimeter flash/breathing aura + rising golden sparkles along the Crowd Meter and highway flanks while Overdrive is draining (toggleable in `F1`).
   - **Progressive Multiplier Colors & Punch Animations:** Classic RB1/2 blue → gold OD, and authentic RB3/RB4 progressive ramp (`2x` amber → `3x` emerald → `4x` sapphire → `5x/6x` Bass Groove cyan → `OD` gold) with a snappy scale-pop on multiplier jumps!
-  - **Crowd Meter Glossy Glass Lens & Instrument Medallions:** Wraps every sliding instrument icon in an authentic circular Rock Band medallion ring that pulses gold during Overdrive!
+  - **Crowd Meter Glossy Glass Lens, Instrument Medallions & Overdrive Halo:** Wraps every sliding instrument icon in an authentic era-matched circular medallion (black disc + white ring + crisp white Fender/Gibson/Drums/Mic/Keys silhouettes!) with a pulsing golden sunburst halo during Overdrive!
+  - **Procedural 3D LEGO Brick Notes (`3D LEGO Brick Notes`):** On **LEGO Rock Band**, dynamically replaces rectangular notes with procedural 3D glossy 1x2 LEGO bricks topped with two raised cylindrical LEGO studs (plus white-studded HOPOs, 1x6 studded Open bars, and round studded Cymbal dishes) inheriting YARG's live note colors & Overdrive glow!
+  - **Hide Nightly Build Watermark (`Hide Nightly Build Watermark`):** Cleanly hides YARG Nightly's top-left `NIGHTLY` build tag (live-toggleable in `F1`).
 - **Authentic Per-Game Highway Translucency (`Authentic Per-Game Highway Transparency`):** Calibrated directly against real gameplay footage — Rock Band 1/2/LEGO/Green Day/Beatles render as authentic smoked glass (~72–76% opacity) letting stage venues & videos shine through behind crisp notes and rails, while RB3 (~82%), RB4 (~89%), and GH eras (~79–96%) each match their real transparency (toggleable in `F1`).
 - **Authentic Straight-Rail Rock Band Cameras (`Authentic Straight-Rail Rock Band Cameras`):** Replaces YARG's curved downward-bending `The Band 1–4` presets (`CurveFactor = 0.5`) with flat, straight-rail cameras (`CurveFactor = 0`) calibrated to real RB1–RB4 gameplay angles (toggleable in `F1`).
 - **Classic Blue Multiplier Circle Fix:** YARG normally tints the `1x / 2x / 3x / 4x` streak circle red whenever a custom timing engine is active. **`Keep Classic Blue Multiplier Circle`** (ON by default in `F1`) keeps the normal blue multiplier circle while keeping the authentic era timing engine active.
