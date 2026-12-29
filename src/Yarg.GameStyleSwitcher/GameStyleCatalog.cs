@@ -33,6 +33,7 @@ internal sealed class StyleBundle
     public string DisplayName { get; set; }
     public string ThemeName { get; set; }
     public string CameraName { get; set; }
+    public CameraPreset AuthenticCamera { get; set; }
     public bool UseGuitarHeroColors { get; set; }
     public HighwayPreset Highway { get; set; }
     public EnginePreset Engine { get; set; }
@@ -256,6 +257,7 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
         string gameFolderKey,
         Instrument instrument,
         HighwayPickMode pickMode,
+        bool authenticTransparency,
         out string chosenTextureLabel)
     {
         chosenTextureLabel = null;
@@ -355,33 +357,72 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
             clone.BackgroundImage = new FileInfo(chosenBg);
             clone.SideImage = chosenSide != null ? new FileInfo(chosenSide) : null;
 
-            // In YARG's TrackMaterial shader:
-            //   Layer 1 = solid dark backing color
-            //   Layer 2 = BackgroundImage (_Layer_2_Texture) -> MUST be FFFFFFFF (100% opacity!) to be visible!
+            // In YARG's Track.shadergraph:
+            //   SurfaceDescription.Alpha = smoothstep(0, 1, _Layer_1_Color.a) -> controls real highway translucency over stage/video!
+            //   Layer 1 = dark smoked-glass backing color + overall highway translucency alpha
+            //   Layer 2 = BackgroundImage (_Layer_2_Texture) -> FFFFFFFF (or subtle tint) so texture & lane dividers render crisply
             //   Layer 3 = unused overlay -> 0% alpha
-            //   Layer 4 = SideImage (_Layer_4_Texture) -> 0% alpha unless a dedicated YARG side pattern is present
-            // On Bass (or Rock Band Groove), give GrooveMode Rock Band's classic electric-blue 5x/6x Bass Groove glow!
+            //   Layer 4 = SideImage (_Layer_4_Texture) -> normal-play side pattern tint; overridden at full brightness by _Starpower_Color during OD/SP!
             bool isBass = instStem == "bass";
             bool isRb = gameFolderKey is "RB1" or "RB2" or "RB3" or "RB4" or "Beatles" or "Lego" or "GreenDay";
-            // Layer 4 = SideImage (_Layer_4_Texture):
-            //   On Rock Band: subtle etched side filigree during normal play, cool blue in Bass Groove/4x,
-            //     and blazing Gold when Overdrive activates!
-            //   On Guitar Hero: nearly invisible during normal play so character highways stay clean,
-            //     then erupts in Electric Cyan lightning along both edges when Star Power activates!
-            clone.BackgroundBaseColor1 = Hex("08080CFF");
-            clone.BackgroundBaseColor2 = Hex("FFFFFFFF");
+
+            string alphaHex = GetAuthenticAlphaHex(gameFolderKey, authenticTransparency);
+            string base1Rgb = gameFolderKey switch
+            {
+                "Beatles" => "0E1812",
+                "RB3" => "080C18",
+                "RB4" => "090B11",
+                "GreenDay" => "060A08",
+                _ => "06070B",
+            };
+            string groove1Rgb = (isBass || isRb) ? "001E5C" : base1Rgb;
+
+            // Normal-play Layer 2 tint: keep bright crisp lane lines, subtle cool sheen on RB3, warm sage on Beatles
+            string base2Rgba = gameFolderKey switch
+            {
+                "RB3" => "DCE6FFFF",
+                "Beatles" => "ECF5E8FF",
+                _ => "FFFFFFFF",
+            };
+
+            // Authentic normal-play Layer 4 (side pattern) visibility:
+            //   RB1 / RB2 / LEGO / Green Day: clean smoked glass during normal play (ornate gold filigree erupts ONLY in Overdrive!)
+            //   RB3: subtle royal-blue ornate filigree during normal play -> blazing gold in Overdrive
+            //   Beatles: soft sage botanical leaves during normal play -> warm golden-cream in Overdrive
+            //   RB4: clean dark charcoal with faint sheen -> crisp gold in Overdrive
+            //   Guitar Hero: clean character/dark highway -> electric cyan lightning edges during Star Power
+            string normalPat = chosenSide == null
+                ? "FFFFFF00"
+                : gameFolderKey switch
+                {
+                    "RB3" => "244CB858",
+                    "Beatles" => "9AC4A058",
+                    "RB4" => "38466028",
+                    "RB1" or "RB2" or "Lego" or "GreenDay" => "20202008",
+                    _ => "30587008",
+                };
+
+            string groovePat = chosenSide == null
+                ? "FFFFFF00"
+                : gameFolderKey switch
+                {
+                    "RB3" => isBass ? "60B4FFAA" : "3A6AE078",
+                    "Beatles" => "B8D8AE70",
+                    "RB4" => isBass ? "60B0FFA8" : "4878C048",
+                    "RB1" or "RB2" or "Lego" or "GreenDay" => isBass ? "58A8FF90" : "28487818",
+                    _ => "38688814",
+                };
+
+            clone.BackgroundBaseColor1 = Hex(base1Rgb + alphaHex);
+            clone.BackgroundBaseColor2 = Hex(base2Rgba);
             clone.BackgroundBaseColor3 = Hex("FFFFFF00");
-            clone.BackgroundPatternColor = chosenSide != null
-                ? (isRb ? Hex("68686878") : Hex("30587018"))
-                : Hex("FFFFFF00");
-            clone.BackgroundGrooveBaseColor1 = (isBass || isRb) ? Hex("001E5CFF") : Hex("08080CFF");
+            clone.BackgroundPatternColor = Hex(normalPat);
+            clone.BackgroundGrooveBaseColor1 = Hex(groove1Rgb + alphaHex);
             clone.BackgroundGrooveBaseColor2 = isBass
                 ? Hex("6BB4FFFF")
-                : (isRb ? Hex("B8D6FFFF") : Hex("FFFFFFFF"));
+                : (isRb ? Hex("C4DCFFFF") : Hex(base2Rgba));
             clone.BackgroundGrooveBaseColor3 = Hex("FFFFFF00");
-            clone.BackgroundGroovePatternColor = chosenSide != null
-                ? (isBass ? Hex("60B0FFBB") : (isRb ? Hex("80A8D890") : Hex("38688824")))
-                : Hex("FFFFFF00");
+            clone.BackgroundGroovePatternColor = Hex(groovePat);
             clone.BaseWaviness = 0f;
             clone.SideWaviness = 0f;
 
@@ -482,6 +523,14 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
         return ThemePreset.Default;
     }
 
+    public static CameraPreset ResolveCamera(StyleBundle bundle, bool useAuthenticStraightCameras)
+    {
+        if (useAuthenticStraightCameras && bundle?.AuthenticCamera != null)
+            return bundle.AuthenticCamera;
+
+        return ResolveCamera(bundle?.CameraName);
+    }
+
     public static CameraPreset ResolveCamera(string cameraName)
     {
         var found = CameraPreset.Defaults.FirstOrDefault(c => string.Equals(c.Name, cameraName, StringComparison.OrdinalIgnoreCase));
@@ -535,6 +584,55 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
     {
         var custom = CustomContentManager.EnginePresets?.GetPresetById(CustomRb4EngineId);
         return custom ?? fallback;
+    }
+
+    public static HighwayPreset ApplyHighwayTransparency(HighwayPreset basePreset, string gameFolderKey, bool authenticTransparency)
+    {
+        if (!authenticTransparency || basePreset == null || string.IsNullOrEmpty(gameFolderKey))
+            return basePreset;
+
+        string alphaHex = GetAuthenticAlphaHex(gameFolderKey, true);
+        int a = Convert.ToInt32(alphaHex, 16);
+        var clone = (HighwayPreset)basePreset.CopyWithNewName(basePreset.Name);
+        clone.DefaultPreset = basePreset.DefaultPreset;
+        clone.BackgroundBaseColor1 = Color.FromArgb(a, basePreset.BackgroundBaseColor1.R, basePreset.BackgroundBaseColor1.G, basePreset.BackgroundBaseColor1.B);
+        clone.BackgroundGrooveBaseColor1 = Color.FromArgb(a, basePreset.BackgroundGrooveBaseColor1.R, basePreset.BackgroundGrooveBaseColor1.G, basePreset.BackgroundGrooveBaseColor1.B);
+        return clone;
+    }
+
+    private static string GetAuthenticAlphaHex(string gameFolderKey, bool authenticTransparency)
+    {
+        if (!authenticTransparency)
+            return "FF";
+
+        // Track.shadergraph computes SurfaceDescription.Alpha = smoothstep(0, 1, _Layer_1_Color.a).
+        // Calibrated directly against real gameplay screenshots & Harmonix's original alpha=192 textures:
+        return gameFolderKey switch
+        {
+            "RB1" or "RB2" or "Lego" => "A6",                      // ~72% opaque smoked glass
+            "Beatles" => "AA",                                     // ~74% opaque warm sage glass
+            "GreenDay" => "AE",                                    // ~76% opaque glossy near-black glass
+            "RB3" => "BA",                                         // ~82% opaque deep smoky navy glass
+            "RB4" => "CA",                                         // ~89% opaque sleek dark modern glass
+            "GH1" or "GH2" or "GH80s" => "E0",                     // ~96% opaque classic illustrated fretboard
+            "GH3" or "GHA" => "C8",                                // ~88% opaque moody dark fretboard
+            "GHWT" or "GHM" or "GHSH" => "BA",                     // ~82% opaque translucent dark fretboard
+            "GH5" or "BH" or "GHVH" or "GHWoR" => "B4",            // ~79% opaque sleek dark translucent glass
+            _ => "FF",
+        };
+    }
+
+    private static CameraPreset MakeCamera(string name, float fov, float posY, float posZ, float rot, float fade, float curve)
+    {
+        return new CameraPreset(name, true)
+        {
+            FieldOfView = fov,
+            PositionY = posY,
+            PositionZ = posZ,
+            Rotation = rot,
+            FadeLength = fade,
+            CurveFactor = curve,
+        };
     }
 
     private static Color Hex(string rgba)
@@ -673,6 +771,12 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
             "0C0E14FF", "2A324438", "FFFFFF00", "3A4458FF",
             "001B44FF", "1A5CD648", "FFFFFF00", "3B82F6FF");
 
+        // Straight-rail Rock Band cameras calibrated against authentic gameplay screenshots (CurveFactor = 0)
+        var camRb1 = MakeCamera("Authentic RB1", 53.0f, 2.36f, 1.32f, 22.0f, 1.35f, 0f);
+        var camRb2Era = MakeCamera("Authentic RB2 Era", 51.5f, 2.48f, 1.15f, 22.5f, 1.30f, 0f);
+        var camRb3 = MakeCamera("Authentic RB3", 57.0f, 2.26f, 1.52f, 22.0f, 1.25f, 0f);
+        var camRb4 = MakeCamera("Authentic RB4", 61.5f, 2.52f, 1.22f, 19.5f, 1.25f, 0f);
+
         _bundles = new Dictionary<GameStyleId, StyleBundle>
         {
             [GameStyleId.GH1_2_80s] = new StyleBundle
@@ -714,6 +818,7 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
                 DisplayName = "Rock Band 1",
                 ThemeName = "Rectangular",
                 CameraName = "The Band 1",
+                AuthenticCamera = camRb1,
                 UseGuitarHeroColors = false,
                 Highway = hwRb1,
                 Engine = engRb1,
@@ -725,6 +830,7 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
                 DisplayName = "Rock Band 2",
                 ThemeName = "Rectangular",
                 CameraName = "The Band 2",
+                AuthenticCamera = camRb2Era,
                 UseGuitarHeroColors = false,
                 Highway = hwRb2,
                 Engine = engRb2,
@@ -736,6 +842,7 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
                 DisplayName = "The Beatles: Rock Band",
                 ThemeName = "Rectangular",
                 CameraName = "The Band 2",
+                AuthenticCamera = camRb2Era,
                 UseGuitarHeroColors = false,
                 Highway = hwBeatles,
                 Engine = engRb2,
@@ -747,6 +854,7 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
                 DisplayName = "LEGO Rock Band",
                 ThemeName = "Rectangular",
                 CameraName = "The Band 2",
+                AuthenticCamera = camRb2Era,
                 UseGuitarHeroColors = false,
                 Highway = hwLego,
                 Engine = engRb2,
@@ -758,6 +866,7 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
                 DisplayName = "Green Day: Rock Band",
                 ThemeName = "Rectangular",
                 CameraName = "The Band 2",
+                AuthenticCamera = camRb2Era,
                 UseGuitarHeroColors = false,
                 Highway = hwGreenDay,
                 Engine = engRb2,
@@ -769,6 +878,7 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
                 DisplayName = "Rock Band 3",
                 ThemeName = "Rectangular",
                 CameraName = "The Band 3",
+                AuthenticCamera = camRb3,
                 UseGuitarHeroColors = false,
                 Highway = hwRb3,
                 Engine = engRb3,
@@ -780,6 +890,7 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
                 DisplayName = "Rock Band 4",
                 ThemeName = "Rectangular",
                 CameraName = "The Band 4",
+                AuthenticCamera = camRb4,
                 UseGuitarHeroColors = false,
                 Highway = hwRb4Fallback,
                 Engine = engRb4Fallback,

@@ -130,12 +130,13 @@ internal static class Patches
             if (plugin.SwitchVisuals.Value)
             {
                 var theme = GameStyleCatalog.ResolveTheme(_activeGameplayBundle.ThemeName);
-                var camera = GameStyleCatalog.ResolveCamera(_activeGameplayBundle.CameraName);
+                var camera = GameStyleCatalog.ResolveCamera(_activeGameplayBundle, plugin.UseAuthenticStraightCameras.Value);
                 var colors = GameStyleCatalog.ResolveColorProfile(_activeGameplayBundle.UseGuitarHeroColors);
                 var highway = _activeGameplayBundle.Id == GameStyleId.RB4
                     ? GameStyleCatalog.ResolveRb4HighwayFallback(_activeGameplayBundle.Highway)
                     : _activeGameplayBundle.Highway;
 
+                bool loadedCustomTexture = false;
                 if (plugin.EnableCustomHighwayTextures.Value && !string.IsNullOrEmpty(_activeSpecificGameKey))
                 {
                     var inst = __instance.Profile?.CurrentInstrument ?? Instrument.FiveFretGuitar;
@@ -144,10 +145,23 @@ internal static class Patches
                         _activeSpecificGameKey,
                         inst,
                         plugin.MultiHighwayMode.Value,
+                        plugin.AuthenticHighwayTransparency.Value,
                         out string texLabel);
 
-                    if (texLabel != null && plugin.LogStyleChanges.Value)
-                        Plugin.Log.LogInfo($"[Highway] Loaded custom texture '{texLabel}' for instrument {inst}.");
+                    if (texLabel != null)
+                    {
+                        loadedCustomTexture = true;
+                        if (plugin.LogStyleChanges.Value)
+                            Plugin.Log.LogInfo($"[Highway] Loaded custom texture '{texLabel}' for instrument {inst} (AuthenticTransparency={plugin.AuthenticHighwayTransparency.Value}, Cam={camera.Name}).");
+                    }
+                }
+
+                if (!loadedCustomTexture && !string.IsNullOrEmpty(_activeSpecificGameKey))
+                {
+                    highway = GameStyleCatalog.ApplyHighwayTransparency(
+                        highway,
+                        _activeSpecificGameKey,
+                        plugin.AuthenticHighwayTransparency.Value);
                 }
 
                 SetThemePreset?.Invoke(__instance, new object[] { theme });

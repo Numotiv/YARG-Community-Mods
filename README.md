@@ -15,9 +15,9 @@ Clean, plug-and-play community mods and progression-based Career Mode setlists f
 ## 1-Click Install (Windows — Easiest Method)
 
 1. Download whichever `.zip` you want from **[Releases](https://github.com/Numotiv/YARG-Community-Mods/releases/latest)**:
-   - `YARG-Complete-Community-Pack-v1.3.0.zip` *(all 3 together — pick what you want in the installer)*
+   - `YARG-Complete-Community-Pack-v1.3.1.zip` *(all 3 together — pick what you want in the installer)*
    - `YARG-Pro-Cymbal-Toggles-v1.0.0.zip` *(just the 1/2/3-cymbal Pro Drums & anti-static mod)*
-   - `YARG-Game-Style-Switcher-v1.3.0.zip` *(just the era style/timing switcher, Cyan SP notes, Bass Groove glow, custom highway + 2D HUD skin loader & video HUD fix)*
+   - `YARG-Game-Style-Switcher-v1.3.1.zip` *(just the era style/timing switcher, authentic smoked-glass highway translucency, straight-rail RB cameras, Cyan SP notes, Bass Groove glow, custom highway + 2D HUD skin loader & video HUD fix)*
    - `YARG-Classic-Careers-Pack-v1.2.0.zip` *(just the 33 authentic Career Mode setlists)*
 2. **Close YARG** if it is currently running.
 3. Extract the `.zip` anywhere (Desktop, Downloads, etc.) and double-click **`Install.bat`**.
@@ -55,11 +55,13 @@ Automatically hot-swaps YARG Nightly's **look and timing feel** to match whichev
 | **GH1 / GH2 / GH80s / On Tour** | `Circular (Beta)` | `Hero 2` | Dark PS2 GH + Cyan SP | Strict `±70 ms` (no infinite FE) |
 | **GH3 / GH: Aerosmith** | `Circular (Beta)` | `Hero 3` | Obsidian/Crimson GH3 + Cyan SP | Classic loose `±90 ms` + Infinite FE |
 | **GHWT / GHM / GHSH / GH5 / Band Hero / GHVH / WoR** | `Circular (Beta)` | `Hero Traveling the World` | Steel-Blue GH + Cyan SP | `±80 ms` Guitar / `±75 ms` Drums + Infinite FE |
-| **Rock Band 1 / AC/DC** | `Rectangular` | `The Band 1` | Matte Charcoal RB1 + Gold/White OD | Tight `±50 ms` (no lanes) |
-| **Rock Band 2 / Beatles / LEGO / Green Day** | `Rectangular` | `The Band 2` | Custom game-themed fretboards | `±55 ms` (no lanes) |
-| **Rock Band 3 / Blitz** | `Rectangular` | `The Band 3` | Deep Navy RB3 + Gold/White OD | `±55 ms` + **Lanes enabled** |
-| **Rock Band 4 / Rivals / VR** | `Rectangular` | `The Band 4` | Clean Slate RB4 + Gold/White OD | `±60 ms` + **Lanes enabled** |
+| **Rock Band 1 / AC/DC** | `Rectangular` | Straight-rail `RB1` (`Curve=0`) | ~72% translucent dark smoked glass + Gold OD scrollwork | Tight `±50 ms` (no lanes) |
+| **Rock Band 2 / Beatles / LEGO / Green Day** | `Rectangular` | Straight-rail `RB2 Era` (`Curve=0`) | ~72–76% translucent game-themed smoked glass + Gold OD | `±55 ms` (no lanes) |
+| **Rock Band 3 / Blitz** | `Rectangular` | Straight-rail `RB3` (`Curve=0`) | ~82% smoky navy glass w/ blue filigree + Gold OD | `±55 ms` + **Lanes enabled** |
+| **Rock Band 4 / Rivals / VR** | `Rectangular` | Straight-rail `RB4` (`Curve=0`) | ~89% sleek dark modern glass + Gold OD | `±60 ms` + **Lanes enabled** |
 
+- **Authentic Per-Game Highway Translucency (`Authentic Per-Game Highway Transparency`):** Calibrated directly against real gameplay footage — Rock Band 1/2/LEGO/Green Day/Beatles render as authentic smoked glass (~72–76% opacity) letting stage venues & videos shine through behind crisp notes and rails, while RB3 (~82%), RB4 (~89%), and GH eras (~79–96%) each match their real transparency (toggleable in `F1`).
+- **Authentic Straight-Rail Rock Band Cameras (`Authentic Straight-Rail Rock Band Cameras`):** Replaces YARG's curved downward-bending `The Band 1–4` presets (`CurveFactor = 0.5`) with flat, straight-rail cameras (`CurveFactor = 0`) calibrated to real RB1–RB4 gameplay angles (toggleable in `F1`).
 - **Classic Blue Multiplier Circle Fix:** YARG normally tints the `1x / 2x / 3x / 4x` streak circle red whenever a custom timing engine is active. **`Keep Classic Blue Multiplier Circle`** (ON by default in `F1`) keeps the normal blue multiplier circle while keeping the authentic era timing engine active.
 - **Authentic Guitar Hero Cyan Star Power Notes:** When Star Power is actively draining on any Guitar Hero game, **every note and sustain tail on the highway turns electric cyan blue** (works on Guitar/Bass and Drums!), snapping right back to normal colors when Star Power ends.
 - **Drop-In Per-Game / Per-Instrument / Multi-Character Highway Textures:** Automatically creates `Highways/<Game>/` folders next to the plugin DLL (`GH1`, `GH2`, `GH80s`, `GH3`, `GHA`, `GHWT`, `GHM`, `GHSH`, `GH5`, `BH`, `GHVH`, `GHWoR`, `RB1`, `RB2`, `RB3`, `RB4`, `Beatles`, `Lego`, `GreenDay`):

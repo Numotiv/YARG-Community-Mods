@@ -30,7 +30,7 @@ public sealed class Plugin : BaseUnityPlugin
 {
     public const string PluginGuid = "community.yarg.gamestyleswitcher";
     public const string PluginName = "YARG Game Style Switcher";
-    public const string PluginVersion = "1.3.0";
+    public const string PluginVersion = "1.3.1";
 
     internal static ManualLogSource Log { get; private set; }
     internal static Plugin Instance { get; private set; }
@@ -40,6 +40,8 @@ public sealed class Plugin : BaseUnityPlugin
     internal ConfigEntry<bool> EnableStyleSwitching { get; private set; }
     internal ConfigEntry<SwitchScope> Scope { get; private set; }
     internal ConfigEntry<bool> SwitchVisuals { get; private set; }
+    internal ConfigEntry<bool> AuthenticHighwayTransparency { get; private set; }
+    internal ConfigEntry<bool> UseAuthenticStraightCameras { get; private set; }
     internal ConfigEntry<bool> SwitchEngineTiming { get; private set; }
     internal ConfigEntry<bool> KeepBlueMultiplierCircle { get; private set; }
     internal ConfigEntry<bool> CyanNotesDuringStarPower { get; private set; }
@@ -79,6 +81,18 @@ public sealed class Plugin : BaseUnityPlugin
             "Switch Visuals (Theme, Camera, Highway, Colors)",
             true,
             "Swap round vs rectangular gems, era-matched camera angle, fretboard colors, and Star Power / Overdrive colors.");
+
+        AuthenticHighwayTransparency = Config.Bind(
+            "1. Style Switching",
+            "Authentic Per-Game Highway Transparency",
+            true,
+            "Match each game's real highway opacity over the stage/video (e.g. ~72% smoked glass for RB1/RB2/LEGO/Green Day/Beatles, ~82% for RB3, ~89% for RB4, ~79-96% for Guitar Hero). Turn OFF for 100% solid opaque highways.");
+
+        UseAuthenticStraightCameras = Config.Bind(
+            "1. Style Switching",
+            "Authentic Straight-Rail Rock Band Cameras",
+            true,
+            "Use straight-rail (CurveFactor = 0) camera angles calibrated to real RB1/RB2/RB3/RB4 gameplay screenshots instead of YARG's curved 'The Band' presets.");
 
         SwitchEngineTiming = Config.Bind(
             "1. Style Switching",
@@ -131,7 +145,7 @@ public sealed class Plugin : BaseUnityPlugin
         _harmony = new Harmony(PluginGuid);
         _harmony.PatchAll(typeof(Patches));
 
-        Log.LogInfo($"{PluginName} v{PluginVersion} loaded (Scope={Scope.Value}, Visuals={SwitchVisuals.Value}, Engine={SwitchEngineTiming.Value}, CyanSPNotes={CyanNotesDuringStarPower.Value}, CustomHW={EnableCustomHighwayTextures.Value}).");
+        Log.LogInfo($"{PluginName} v{PluginVersion} loaded (Scope={Scope.Value}, Visuals={SwitchVisuals.Value}, Transp={AuthenticHighwayTransparency.Value}, StraightCam={UseAuthenticStraightCameras.Value}, Engine={SwitchEngineTiming.Value}, CyanSPNotes={CyanNotesDuringStarPower.Value}, CustomHW={EnableCustomHighwayTextures.Value}).");
     }
 
     private void OnDestroy()
