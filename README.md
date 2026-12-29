@@ -15,9 +15,9 @@ Clean, plug-and-play community mods and progression-based Career Mode setlists f
 ## 1-Click Install (Windows — Easiest Method)
 
 1. Download whichever `.zip` you want from **[Releases](https://github.com/Numotiv/YARG-Community-Mods/releases/latest)**:
-   - `YARG-Complete-Community-Pack-v1.4.2.zip` *(all 3 together — pick what you want in the installer)*
+   - `YARG-Complete-Community-Pack-v1.5.0.zip` *(all 3 together — pick what you want in the installer)*
    - `YARG-Pro-Cymbal-Toggles-v1.0.0.zip` *(just the 1/2/3-cymbal Pro Drums & anti-static mod)*
-   - `YARG-Game-Style-Switcher-v1.4.2.zip` *(just the era style/timing/Rock Meter/Band Streak switcher, authentic smoked-glass highway translucency, straight-rail RB cameras, full Rock Band Overdrive/Beatlemania FX & reactive 3D rails, Cyan SP notes, Bass Groove glow, custom highway + 2D HUD skin loader & video HUD fix)*
+   - `YARG-Game-Style-Switcher-v1.5.0.zip` *(just the era style/timing/Rock Meter/Band Streak switcher — CareerOnly by default, full Rock Band Overdrive/Beatlemania FX AND Guitar Hero animated speedometer Rock Meter, Star Power bulbs, Score Amp, & crackling lightning rails!)*
    - `YARG-Classic-Careers-Pack-v1.2.0.zip` *(just the 33 authentic Career Mode setlists)*
 2. **Close YARG** if it is currently running.
 3. Extract the `.zip` anywhere (Desktop, Downloads, etc.) and double-click **`Install.bat`**.
@@ -60,6 +60,10 @@ Automatically hot-swaps YARG Nightly's **look and timing feel** to match whichev
 | **Rock Band 3 / Blitz** | `Rectangular` | Straight-rail `RB3` (`Curve=0`) | ~82% smoky navy glass w/ blue filigree + Gold OD | `±55 ms` + **Lanes enabled** |
 | **Rock Band 4 / Rivals / VR** | `Rectangular` | Straight-rail `RB4` (`Curve=0`) | ~89% sleek dark modern glass + Gold OD | `±60 ms` + **Lanes enabled** |
 
+- **Authentic Guitar Hero Era HUD & Live Crackling Lightning FX (`Authentic Guitar Hero Era HUD & Lightning FX`):**
+  - **Curved Speedometer Rock Meter + 6 Glowing Star Power Bulbs:** Replaces YARG's vertical FailMeter on GH single-player with a real curved Red/Yellow/Green speedometer with live swinging needle physics (including red-zone tremble!) and 6 curved vacuum-tube Star Power bulbs that fill 1-by-1, pulse cyan when ready, and blaze white-cyan during Star Power!
+  - **Flanking Guitar Hero Score Amp & Multiplier Medallion:** Authentic lower-left amp with 5 live golden stars, era-colored LED score digits (neon green-gold on GH3!), 10-pip vertical streak light column, giant glowing multiplier orb (amber `2x` → lime `3x` → iconic GH3 magenta-purple `4x` → blazing electric cyan `8x`!), and note streak counter.
+  - **Live Crackling Moving Lightning Rails & `"STAR POWER!"` Callout:** Real animated 28fps jagged electric-cyan lightning bolts crackling up both angled sides of the highway during Star Power + blazing HDR cyan 3D rails + popping electric sparks + `"STAR POWER!"` radial burst callout!
 - **Authentic Per-Game Rock Meter Difficulty & Band Streak Mode (`Switch Rock Meter Difficulty` & `Switch Band Streak Mode`):**
   - Automatically matches each game's real Rock/Crowd Meter feel (unforgiving RB1 & GH1/2/3, balanced RB2/RB3/GHWT/GH5, family-friendly LEGO RB & Band Hero, accessible RB4) without modifying your saved profile.
   - Automatically configures Band Note Streak per game (`Off` for all Rock Band games, `Strict` for GH1–GHVH where any miss resets the shared streak, `Lenient` for GH5 / Band Hero / Warriors of Rock).
@@ -81,7 +85,7 @@ Automatically hot-swaps YARG Nightly's **look and timing feel** to match whichev
 - **Pro Drums Safe:** On Guitar Hero games, 4-Lane / Pro Drums keeps standard Rock Band pad/cymbal & Orange kick colors while turning Star Power cyan.
 - **Smart Video Intro Banner Fix:** Pre-recorded Rock Band venue videos bake their own top-left song title card into the video, overlapping YARG's `SongInfoText` banner. This mod **automatically hides YARG's top-left intro text on Rock Band per-song videos** while keeping it visible on Guitar Hero videos (which have clean stage footage without baked-in text) and non-video songs.
 - **Live `F1` Settings:**
-  - `Switch Scope`: **Always** (Career + Quickplay) or **CareerOnly**
+  - `Switch Scope`: **CareerOnly** (default — keeps Quickplay pure vanilla YARG!) or **Always** (Career + Quickplay)
   - Independently toggle **Switch Visuals**, **Switch Timing Engine**, **Keep Classic Blue Multiplier Circle**, **Guitar Hero Cyan Notes During Star Power**, and **Enable Custom Highway Textures**
   - `Multiple Highway Selection Mode`: **RandomPerSong** / **FirstOnly**
   - `Auto-Hide Song Intro Banner on Videos`: **RockBandVideosOnly** (default) / **AllSongVideos** / **Never**

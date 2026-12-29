@@ -30,7 +30,7 @@ public sealed class Plugin : BaseUnityPlugin
 {
     public const string PluginGuid = "community.yarg.gamestyleswitcher";
     public const string PluginName = "YARG Game Style Switcher";
-    public const string PluginVersion = "1.4.2";
+    public const string PluginVersion = "1.5.0";
 
     internal static ManualLogSource Log { get; private set; }
     internal static Plugin Instance { get; private set; }
@@ -51,6 +51,8 @@ public sealed class Plugin : BaseUnityPlugin
     internal ConfigEntry<HighwayPickMode> MultiHighwayMode { get; private set; }
     internal ConfigEntry<bool> EnableCustomHudSkins { get; private set; }
     internal ConfigEntry<bool> EnableRockBandEraFx { get; private set; }
+    internal ConfigEntry<bool> EnableGuitarHeroEraFx { get; private set; }
+    internal ConfigEntry<bool> HideDefaultHudOnGuitarHero { get; private set; }
     internal ConfigEntry<bool> EnableOverdriveScreenAura { get; private set; }
     internal ConfigEntry<SongInfoVideoMode> HideSongInfoOnVideo { get; private set; }
     internal ConfigEntry<bool> LogStyleChanges { get; private set; }
@@ -77,8 +79,8 @@ public sealed class Plugin : BaseUnityPlugin
         Scope = Config.Bind(
             "1. Style Switching",
             "Switch Scope",
-            SwitchScope.Always,
-            "Always = switch in both Career Mode and Quickplay (detected by Career, song source, or folder). CareerOnly = switch only while playing a Career Mode campaign.");
+            SwitchScope.CareerOnly,
+            "CareerOnly (default) = switch only in Career Mode so Quickplay stays pure default YARG. Always = switch in both Career Mode and Quickplay.");
 
         SwitchVisuals = Config.Bind(
             "1. Style Switching",
@@ -152,6 +154,18 @@ public sealed class Plugin : BaseUnityPlugin
             true,
             "On Rock Band games: blazing gold Overdrive 3D rails, authentic era Overdrive energy bar colors, progressive RB3/RB4 multiplier ring colors + punch animations, circular Crowd Meter instrument medallions, 'OVERDRIVE!' / 'BEATLEMANIA!' callouts, and Gold Stars bursts.");
 
+        EnableGuitarHeroEraFx = Config.Bind(
+            "3. Custom HUD Skins",
+            "Authentic Guitar Hero Era HUD & Lightning FX",
+            true,
+            "On Guitar Hero games: curved speedometer Rock Meter with swinging needle & 6 glowing Star Power bulbs, flanking GH Score Amp with 10-pip streak column & glowing multiplier orb, blazing electric-cyan 3D rails, live crackling moving lightning bolts along the highway, and 'STAR POWER!' callout.");
+
+        HideDefaultHudOnGuitarHero = Config.Bind(
+            "3. Custom HUD Skins",
+            "Hide Default YARG ScoreBox & FailMeter on Guitar Hero",
+            true,
+            "When Authentic Guitar Hero Era HUD is active (single-player), hide YARG's default vertical FailMeter and top-right ScoreBox so the GH Speedometer & Score Amp own the screen cleanly.");
+
         EnableOverdriveScreenAura = Config.Bind(
             "3. Custom HUD Skins",
             "Overdrive Golden Screen Aura & Sparkles",
@@ -173,7 +187,7 @@ public sealed class Plugin : BaseUnityPlugin
         _harmony = new Harmony(PluginGuid);
         _harmony.PatchAll(typeof(Patches));
 
-        Log.LogInfo($"{PluginName} v{PluginVersion} loaded (Scope={Scope.Value}, Visuals={SwitchVisuals.Value}, Transp={AuthenticHighwayTransparency.Value}, StraightCam={UseAuthenticStraightCameras.Value}, RbEraFx={EnableRockBandEraFx.Value}, Engine={SwitchEngineTiming.Value}, RockMeter={SwitchRockMeterDifficulty.Value}, BandStreak={SwitchBandStreakMode.Value}, CyanSPNotes={CyanNotesDuringStarPower.Value}, CustomHW={EnableCustomHighwayTextures.Value}).");
+        Log.LogInfo($"{PluginName} v{PluginVersion} loaded (Scope={Scope.Value}, Visuals={SwitchVisuals.Value}, Transp={AuthenticHighwayTransparency.Value}, StraightCam={UseAuthenticStraightCameras.Value}, RbEraFx={EnableRockBandEraFx.Value}, GhEraFx={EnableGuitarHeroEraFx.Value}, Engine={SwitchEngineTiming.Value}, RockMeter={SwitchRockMeterDifficulty.Value}, BandStreak={SwitchBandStreakMode.Value}, CyanSPNotes={CyanNotesDuringStarPower.Value}, CustomHW={EnableCustomHighwayTextures.Value}).");
     }
 
     private void OnDestroy()

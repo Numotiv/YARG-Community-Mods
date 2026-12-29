@@ -55,6 +55,7 @@ internal static class Patches
     private static readonly FieldInfo FailSpGlowField = AccessTools.Field(typeof(FailMeter), "_meterSpGlow");
     private static readonly FieldInfo FailPlayerSlidersField = AccessTools.Field(typeof(FailMeter), "_playerSliders");
     private static readonly FieldInfo FailSpActiveField = AccessTools.Field(typeof(FailMeter), "_sp");
+    private static readonly FieldInfo FailMeterContainerField = AccessTools.Field(typeof(FailMeter), "_meterContainer");
 
     // Authentic Rock Band live FX reflection handles (3D rails, Overdrive bar, ComboMeter, TextNotifications, StarScoreDisplay)
     private static readonly FieldInfo TrackTrimMaterialsField = AccessTools.Field(typeof(TrackMaterial), "_trimMaterials");
@@ -101,6 +102,7 @@ internal static class Patches
     private static bool _inCreatePlayers;
     private static StyleBundle _activeGameplayBundle;
     private static string _activeSpecificGameKey;
+    private static GameManager _activeGameManager;
 
     [HarmonyPrefix]
     [HarmonyPatch(typeof(GameManager), "CreatePlayers")]
@@ -109,6 +111,7 @@ internal static class Patches
         _inCreatePlayers = false;
         _activeGameplayBundle = null;
         _activeSpecificGameKey = null;
+        _activeGameManager = __instance;
         LastComboDisplayMult.Clear();
         LastStarpowerBarActive.Clear();
         ActiveFailMedallionRings.Clear();
@@ -116,6 +119,7 @@ internal static class Patches
         _lastStarCount = -1;
         _lastGoldAchieved = false;
         RockBandOverlayFx.DestroyActive();
+        GuitarHeroOverlayFx.DestroyActive();
 
         var plugin = Plugin.Instance;
         if (plugin == null || !plugin.EnableStyleSwitching.Value)
@@ -147,6 +151,11 @@ internal static class Patches
                 var bandCombo = GameStyleCatalog.ResolveBandComboType(_activeSpecificGameKey, styleId);
                 GameManagerBandComboTypeField.SetValue(__instance, bandCombo);
             }
+
+            // Spawn Guitar Hero overlay HUD + crackling lightning controller if applicable
+            var ghTheme = ResolveActiveGhTheme();
+            if (ghTheme != null)
+                GuitarHeroOverlayFx.EnsureForCurrentSong(ghTheme, __instance);
 
             if (plugin.LogStyleChanges.Value)
             {
@@ -349,6 +358,7 @@ internal static class Patches
 
         _activeGameplayBundle = null;
         _activeSpecificGameKey = null;
+        _activeGameManager = null;
         _inCreatePlayers = false;
         LastComboDisplayMult.Clear();
         LastStarpowerBarActive.Clear();
@@ -357,6 +367,7 @@ internal static class Patches
         _lastStarCount = -1;
         _lastGoldAchieved = false;
         RockBandOverlayFx.DestroyActive();
+        GuitarHeroOverlayFx.DestroyActive();
 
         try
         {
@@ -506,22 +517,39 @@ internal static class Patches
         if (__instance == null)
             return;
 
-        // Apply per-game Band Streak visibility independently of custom 2D HUD skins
+        // Apply per-game Band Streak visibility & GH ScoreBox hiding independently of custom 2D HUD skins
         try
         {
-            if (_activeGameplayBundle != null
-                && Plugin.Instance?.EnableStyleSwitching.Value == true
-                && Plugin.Instance.SwitchBandStreakMode.Value
-                && ScoreBandComboObjectField?.GetValue(__instance) is GameObject bandComboObj
-                && bandComboObj != null)
+            if (_activeGameplayBundle != null && Plugin.Instance?.EnableStyleSwitching.Value == true)
             {
-                var bandCombo = GameStyleCatalog.ResolveBandComboType(_activeSpecificGameKey, _activeGameplayBundle.Id);
-                bandComboObj.SetActive(bandCombo != BandComboType.Off);
+                if (Plugin.Instance.SwitchBandStreakMode.Value
+                    && ScoreBandComboObjectField?.GetValue(__instance) is GameObject bandComboObj
+                    && bandComboObj != null)
+                {
+                    var bandCombo = GameStyleCatalog.ResolveBandComboType(_activeSpecificGameKey, _activeGameplayBundle.Id);
+                    bandComboObj.SetActive(bandCombo != BandComboType.Off);
+                }
+
+                // On Guitar Hero single-player, visually hide YARG's default top-right ScoreBox via CanvasGroup
+                // (keeps StarScoreDisplay audio & logic running cleanly while our GH Score Amp owns the screen!)
+                var ghTheme = ResolveActiveGhTheme();
+                if (ghTheme != null)
+                {
+                    GuitarHeroOverlayFx.EnsureForCurrentSong(ghTheme, _activeGameManager);
+                    if (Plugin.Instance.HideDefaultHudOnGuitarHero.Value && IsSinglePlayerGameplay())
+                    {
+                        var cg = __instance.gameObject.GetComponent<CanvasGroup>()
+                            ?? __instance.gameObject.AddComponent<CanvasGroup>();
+                        cg.alpha = 0f;
+                        cg.blocksRaycasts = false;
+                        cg.interactable = false;
+                    }
+                }
             }
         }
         catch (Exception ex)
         {
-            Plugin.Log?.LogWarning($"BandCombo visibility toggle error: {ex.Message}");
+            Plugin.Log?.LogWarning($"ScoreBox era layout error: {ex.Message}");
         }
 
         string key = ResolveCurrentHudGameKey();
@@ -595,6 +623,30 @@ internal static class Patches
     {
         if (__instance == null)
             return;
+
+        // On Guitar Hero single-player, visually hide YARG's vertical FailMeter via CanvasGroup
+        // so the authentic GH Curved Speedometer Rock Meter + 6 Star Power Bulbs take its place cleanly!
+        try
+        {
+            var ghTheme = ResolveActiveGhTheme();
+            if (ghTheme != null)
+            {
+                GuitarHeroOverlayFx.EnsureForCurrentSong(ghTheme, _activeGameManager);
+                if (Plugin.Instance?.HideDefaultHudOnGuitarHero.Value == true && IsSinglePlayerGameplay())
+                {
+                    var targetGo = (FailMeterContainerField?.GetValue(__instance) as GameObject) ?? __instance.gameObject;
+                    var cg = targetGo.GetComponent<CanvasGroup>() ?? targetGo.AddComponent<CanvasGroup>();
+                    cg.alpha = 0f;
+                    cg.blocksRaycasts = false;
+                    cg.interactable = false;
+                    return;
+                }
+            }
+        }
+        catch (Exception ex)
+        {
+            Plugin.Log?.LogWarning($"GH FailMeter hide error: {ex.Message}");
+        }
 
         string key = ResolveCurrentHudGameKey();
         if (string.IsNullOrEmpty(key))
@@ -676,6 +728,15 @@ internal static class Patches
         }
     }
 
+    private static bool IsSinglePlayerGameplay()
+    {
+        if (_activeGameManager == null)
+            return true;
+        if (_activeGameManager.YargPlayers != null)
+            return _activeGameManager.YargPlayers.Count <= 1;
+        return _activeGameManager.Players == null || _activeGameManager.Players.Count <= 1;
+    }
+
     private static RbEraTheme ResolveActiveRbTheme()
     {
         var plugin = Plugin.Instance;
@@ -686,13 +747,27 @@ internal static class Patches
         return RbEraCatalog.Get(_activeSpecificGameKey);
     }
 
-    // 1. Reactive 3D Metallic Highway Side Rails (brushed metal -> Groove blue -> pulsing HDR Overdrive Gold!)
+    private static GhEraTheme ResolveActiveGhTheme()
+    {
+        var plugin = Plugin.Instance;
+        if (plugin == null || !plugin.EnableStyleSwitching.Value || !plugin.EnableGuitarHeroEraFx.Value)
+            return null;
+        if (_activeGameplayBundle == null || _activeGameplayBundle.IsRockBandFamily)
+            return null;
+        return GhEraCatalog.Get(_activeSpecificGameKey);
+    }
+
+    // 1. Reactive 3D Metallic Highway Side Rails (RB Gold Overdrive / Groove Blue & GH Electric Cyan Star Power!)
     [HarmonyPostfix]
     [HarmonyPatch(typeof(TrackMaterial), "Update")]
     private static void TrackMaterial_Update_Postfix(TrackMaterial __instance)
     {
+        if (__instance == null)
+            return;
+
         var rbTheme = ResolveActiveRbTheme();
-        if (rbTheme == null || __instance == null)
+        var ghTheme = rbTheme == null ? ResolveActiveGhTheme() : null;
+        if (rbTheme == null && ghTheme == null)
             return;
 
         try
@@ -704,20 +779,30 @@ internal static class Patches
             float sp = Mathf.Clamp01(__instance.StarpowerState);
             float fail = Mathf.Clamp01(__instance.FailState);
 
-            Color baseCol = Color.Lerp(rbTheme.RailNormal, rbTheme.RailGroove, Mathf.Clamp01(groove));
-            baseCol = Color.Lerp(baseCol, rbTheme.RailOverdrive, sp);
+            Color railNorm = rbTheme != null ? rbTheme.RailNormal : ghTheme.RailNormal;
+            Color railGroove = rbTheme != null ? rbTheme.RailGroove : ghTheme.RailNormal;
+            Color railSp = rbTheme != null ? rbTheme.RailOverdrive : ghTheme.RailStarPower;
+            float emBoost = rbTheme != null ? rbTheme.RailEmissionBoost : ghTheme.RailEmissionBoost;
+
+            Color baseCol = rbTheme != null
+                ? Color.Lerp(railNorm, railGroove, Mathf.Clamp01(groove))
+                : railNorm;
+            baseCol = Color.Lerp(baseCol, railSp, sp);
             if (fail > 0.01f)
             {
                 float failPulse = 0.5f + 0.5f * Mathf.Sin(Time.time * 10f);
                 baseCol = Color.Lerp(baseCol, new Color(1f, 0.16f, 0.14f, 1f), fail * (0.45f + 0.45f * failPulse));
             }
 
-            float odPulse = 0.84f + 0.16f * Mathf.Sin(Time.time * 7.5f);
+            float spPulse = rbTheme != null
+                ? (0.84f + 0.16f * Mathf.Sin(Time.time * 7.5f))
+                : (0.78f + 0.22f * Mathf.Sin(Time.time * 15f)); // Faster electric crackle pulse on GH!
+
             Color emissive = Color.black;
             if (sp > 0.01f)
-                emissive = rbTheme.RailOverdrive * (sp * rbTheme.RailEmissionBoost * odPulse);
-            else if (groove > 0.05f)
-                emissive = rbTheme.RailGroove * (groove * 0.45f);
+                emissive = railSp * (sp * emBoost * spPulse);
+            else if (rbTheme != null && groove > 0.05f)
+                emissive = railGroove * (groove * 0.45f);
 
             for (int i = 0; i < trims.Count; i++)
             {
@@ -732,7 +817,7 @@ internal static class Patches
 
                 if (mat.HasProperty(EmissionColorPropId))
                 {
-                    if (sp > 0.01f || groove > 0.05f)
+                    if (sp > 0.01f || (rbTheme != null && groove > 0.05f))
                     {
                         mat.EnableKeyword("_EMISSION");
                         mat.DisableKeyword("_EMISSION_DISABLED");
@@ -753,13 +838,17 @@ internal static class Patches
         }
     }
 
-    // 2. Authentic Era Overdrive Energy Bar Colors + Live Overdrive Deploy/End Detection
+    // 2. Authentic Era Overdrive / Star Power Bar Colors + Live Activation & Bulb/Lightning Telemetry
     [HarmonyPostfix]
     [HarmonyPatch(typeof(StarpowerBar), nameof(StarpowerBar.SetStarpower))]
     private static void StarpowerBar_SetStarpower_Postfix(StarpowerBar __instance, double starpowerAmount, bool starpowerActive, bool codaStarted)
     {
+        if (__instance == null)
+            return;
+
         var rbTheme = ResolveActiveRbTheme();
-        if (rbTheme == null || __instance == null)
+        var ghTheme = rbTheme == null ? ResolveActiveGhTheme() : null;
+        if (rbTheme == null && ghTheme == null)
             return;
 
         try
@@ -768,17 +857,27 @@ internal static class Patches
             bool wasTracked = LastStarpowerBarActive.TryGetValue(id, out bool prevActive);
             if (!wasTracked)
             {
-                // Apply era-authentic Overdrive bar colors once on first update
                 if (StarpowerBarRendererField?.GetValue(__instance) is MeshRenderer mr && mr != null && mr.material != null)
                 {
                     var mat = mr.material;
-                    if (mat.HasProperty(MainColorPropId)) mat.SetColor(MainColorPropId, rbTheme.BarMain);
-                    if (mat.HasProperty(FlowColorPropId)) mat.SetColor(FlowColorPropId, rbTheme.BarFlow);
-                    if (mat.HasProperty(PulseColorPropId)) mat.SetColor(PulseColorPropId, rbTheme.BarPulse);
+                    Color bMain = rbTheme != null ? rbTheme.BarMain : ghTheme.BarMain;
+                    Color bFlow = rbTheme != null ? rbTheme.BarFlow : ghTheme.BarFlow;
+                    Color bPulse = rbTheme != null ? rbTheme.BarPulse : ghTheme.BarPulse;
+                    if (mat.HasProperty(MainColorPropId)) mat.SetColor(MainColorPropId, bMain);
+                    if (mat.HasProperty(FlowColorPropId)) mat.SetColor(FlowColorPropId, bFlow);
+                    if (mat.HasProperty(PulseColorPropId)) mat.SetColor(PulseColorPropId, bPulse);
                 }
             }
 
             bool effActive = starpowerActive && !codaStarted;
+            float effAmount = codaStarted ? 0f : (float)starpowerAmount;
+
+            if (ghTheme != null)
+            {
+                var ghFx = GuitarHeroOverlayFx.EnsureForCurrentSong(ghTheme, _activeGameManager);
+                ghFx?.UpdateStarPower(effAmount, effActive);
+            }
+
             if (!wasTracked || prevActive != effActive)
             {
                 LastStarpowerBarActive[id] = effActive;
@@ -796,8 +895,11 @@ internal static class Patches
                 if (anyActive != _anyStarpowerActiveCache)
                 {
                     _anyStarpowerActiveCache = anyActive;
-                    var fx = RockBandOverlayFx.EnsureForCurrentSong(rbTheme);
-                    fx?.SetOverdriveActive(anyActive);
+                    if (rbTheme != null)
+                    {
+                        var fx = RockBandOverlayFx.EnsureForCurrentSong(rbTheme);
+                        fx?.SetOverdriveActive(anyActive);
+                    }
                 }
             }
         }
@@ -807,18 +909,39 @@ internal static class Patches
         }
     }
 
-    // 3. Authentic Progressive RB Multiplier Ring Colors + Punch Scale Animation on Multiplier Jumps
+    // 3. Authentic Multiplier Ring Colors (RB Progressive / GH3 Magenta->Cyan) + Punch Scale Animation
     [HarmonyPostfix]
     [HarmonyPatch(typeof(ComboMeter), nameof(ComboMeter.SetCombo))]
     private static void ComboMeter_SetCombo_Postfix(ComboMeter __instance, int multiplier, int displayMultiplier, int maxMultiplier, int combo, bool codaStarted)
     {
+        if (__instance == null || codaStarted)
+            return;
+
         var rbTheme = ResolveActiveRbTheme();
-        if (rbTheme == null || __instance == null || codaStarted)
+        var ghTheme = rbTheme == null ? ResolveActiveGhTheme() : null;
+        if (rbTheme == null && ghTheme == null)
             return;
 
         try
         {
-            var col = RbEraCatalog.GetMultiplierColor(rbTheme, multiplier, displayMultiplier, maxMultiplier);
+            Color col;
+            if (rbTheme != null)
+            {
+                col = RbEraCatalog.GetMultiplierColor(rbTheme, multiplier, displayMultiplier, maxMultiplier);
+            }
+            else
+            {
+                col = displayMultiplier > multiplier
+                    ? ghTheme.SpCyan
+                    : multiplier switch
+                    {
+                        <= 1 => new Color(0.32f, 0.36f, 0.44f, 1f),
+                        2 => ghTheme.Mult2Color,
+                        3 => ghTheme.Mult3Color,
+                        _ => ghTheme.Mult4Color,
+                    };
+            }
+
             if (ComboMeshField?.GetValue(__instance) is MeshRenderer cm && cm != null && cm.material != null)
             {
                 if (cm.material.HasProperty(MultiplierColorPropId))
@@ -827,7 +950,7 @@ internal static class Patches
 
             int id = __instance.GetInstanceID();
             LastComboDisplayMult.TryGetValue(id, out int prevDisplay);
-            if (displayMultiplier > prevDisplay && displayMultiplier >= 2)
+            if (displayMultiplier > prevDisplay && displayMultiplier >= 2 && rbTheme != null)
             {
                 if (ComboMultiplierTextField?.GetValue(__instance) is TextMeshPro tmp && tmp != null)
                 {
@@ -843,13 +966,17 @@ internal static class Patches
         }
     }
 
-    // 4. Rewrite "STAR POWER READY!" -> "OVERDRIVE READY!" / "BEATLEMANIA READY!" on Rock Band games
+    // 4. Rewrite "STAR POWER READY!" -> "OVERDRIVE READY!" / "BEATLEMANIA READY!" on RB, or tint Cyan on GH
     [HarmonyPrefix]
     [HarmonyPatch(typeof(TextNotifications), "ShowNextNotification")]
     private static void TextNotifications_ShowNextNotification_Prefix(TextNotifications __instance, ref string notificationText)
     {
+        if (string.IsNullOrEmpty(notificationText))
+            return;
+
         var rbTheme = ResolveActiveRbTheme();
-        if (rbTheme == null || string.IsNullOrEmpty(notificationText))
+        var ghTheme = rbTheme == null ? ResolveActiveGhTheme() : null;
+        if (rbTheme == null && ghTheme == null)
             return;
 
         try
@@ -859,9 +986,17 @@ internal static class Patches
 
             if (notificationText.IndexOf("STAR POWER", StringComparison.OrdinalIgnoreCase) >= 0)
             {
-                notificationText = rbTheme.OverdriveReadyText;
-                if (TextNotifBgField?.GetValue(__instance) is Image bg && bg != null)
-                    bg.color = rbTheme.AccentGold;
+                if (rbTheme != null)
+                {
+                    notificationText = rbTheme.OverdriveReadyText;
+                    if (TextNotifBgField?.GetValue(__instance) is Image bg && bg != null)
+                        bg.color = rbTheme.AccentGold;
+                }
+                else if (ghTheme != null)
+                {
+                    if (TextNotifBgField?.GetValue(__instance) is Image bg && bg != null)
+                        bg.color = ghTheme.SpCyan;
+                }
             }
         }
         catch
