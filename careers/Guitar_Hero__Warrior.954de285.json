@@ -4,11 +4,14 @@
   "BackgroundImageName": null,
   "Source": "ghwor",
   "Version": 1,
+  "Name": "Guitar Hero: Warriors of Rock",
+  "Id": "954de285-2fde-55a7-a23f-deafa06838b1",
+  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Johnny Napalm",
       "Id": "6fa31dc5-c0b4-5430-8b2d-ead7c0f9d770",
-      "Description": "Venue 1 \u2014 Johnny Napalm (beat set to unlock Encore!)",
+      "Description": "Venue 1 — Johnny Napalm (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "d5409aa0-d2ce-5ef8-9ebf-46ee82d6a880",
@@ -116,7 +119,7 @@
     {
       "Name": "2. Echo Tesla",
       "Id": "a6bb5532-d1a3-5f6d-ba87-659e83be55c9",
-      "Description": "Venue 2 \u2014 Echo Tesla (beat set to unlock Encore!)",
+      "Description": "Venue 2 — Echo Tesla (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "4386e374-c1d0-52ca-976f-14745330e903",
@@ -242,7 +245,7 @@
     {
       "Name": "3. Judy Nails",
       "Id": "edcf72f4-b16a-5431-95e7-720013639587",
-      "Description": "Venue 3 \u2014 Judy Nails (beat set to unlock Encore!)",
+      "Description": "Venue 3 — Judy Nails (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "bf8b68f2-47e4-59c4-a396-3829496d50c1",
@@ -368,7 +371,7 @@
     {
       "Name": "4. Austin Tejas",
       "Id": "6143edc3-1c4c-56d9-b5f5-f7f7ddff37a1",
-      "Description": "Venue 4 \u2014 Austin Tejas (beat set to unlock Encore!)",
+      "Description": "Venue 4 — Austin Tejas (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "ddebaa85-dede-5246-8678-79a25cb1ac0e",
@@ -494,7 +497,7 @@
     {
       "Name": "5. Legendary Guitar Stage",
       "Id": "4ec53eac-77e6-5922-a5c5-a4d212430ff2",
-      "Description": "Venue 5 \u2014 Legendary Guitar Stage",
+      "Description": "Venue 5 — Legendary Guitar Stage",
       "Songs": [
         {
           "Id": "3b393436-512f-5a70-b6d0-0a1bd5e4bf06",
@@ -575,7 +578,7 @@
     {
       "Name": "6. Pandora",
       "Id": "200c591c-4af4-5260-a9dd-356f518f3075",
-      "Description": "Venue 6 \u2014 Pandora (beat set to unlock Encore!)",
+      "Description": "Venue 6 — Pandora (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "5827afce-a9a8-50de-864e-80c5db8be191",
@@ -692,7 +695,7 @@
     {
       "Name": "7. Lars Umlaut",
       "Id": "a7feb556-1595-5fb2-8ceb-517d87a85a00",
-      "Description": "Venue 7 \u2014 Lars Umlaut (beat set to unlock Encore!)",
+      "Description": "Venue 7 — Lars Umlaut (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "00491ccb-85da-5258-a9c5-65cec32b1c9f",
@@ -818,7 +821,7 @@
     {
       "Name": "8. Casey Lynch",
       "Id": "d14f9687-b133-514d-862c-30a0c154246f",
-      "Description": "Venue 8 \u2014 Casey Lynch (beat set to unlock Encore!)",
+      "Description": "Venue 8 — Casey Lynch (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "bf15d364-dc11-5d01-b28c-e0db5290cf12",
@@ -935,7 +938,7 @@
     {
       "Name": "9. Axel Steel",
       "Id": "4b9e1e8a-5e23-59a6-8fb1-2965f493d29d",
-      "Description": "Venue 9 \u2014 Axel Steel (beat set to unlock Encore!)",
+      "Description": "Venue 9 — Axel Steel (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "962ac2b1-7b52-563f-8088-d5389de09e3a",
@@ -953,7 +956,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Queensr\u00ffche - Jet City Woman"
+          "Description": "Queensrÿche - Jet City Woman"
         },
         {
           "Id": "46983b88-2776-5945-916e-b923ad4f4376",
@@ -1052,7 +1055,7 @@
     {
       "Name": "10. Battle With The Beast",
       "Id": "2367a635-5b77-5231-aa58-a95f4f49562e",
-      "Description": "Venue 10 \u2014 Battle With The Beast",
+      "Description": "Venue 10 — Battle With The Beast",
       "Songs": [
         {
           "Id": "81c0f0b4-d4cd-578f-be21-90df626b6776",
@@ -1097,7 +1100,7 @@
     {
       "Name": "11. Demi-God of Rock",
       "Id": "d8438d27-f261-57e2-88d7-359a83165363",
-      "Description": "Venue 11 \u2014 Demi-God of Rock",
+      "Description": "Venue 11 — Demi-God of Rock",
       "Songs": [
         {
           "Id": "e575a015-88ea-5ea3-8315-7a6fb4556d07",
@@ -1211,8 +1214,5 @@
       "CompletionMode": "SingleSong",
       "IsBonus": true
     }
-  ],
-  "Name": "Guitar Hero: Warriors of Rock",
-  "Id": "954de285-2fde-55a7-a23f-deafa06838b1",
-  "Type": "Career"
+  ]
 }

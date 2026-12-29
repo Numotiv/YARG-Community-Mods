@@ -15,10 +15,10 @@ Clean, plug-and-play community mods and progression-based Career Mode setlists f
 ## 1-Click Install (Windows — Easiest Method)
 
 1. Download whichever `.zip` you want from **[Releases](https://github.com/Numotiv/YARG-Community-Mods/releases/latest)**:
-   - `YARG-Complete-Community-Pack-v1.2.2.zip` *(all 3 together — pick what you want in the installer)*
+   - `YARG-Complete-Community-Pack-v1.3.0.zip` *(all 3 together — pick what you want in the installer)*
    - `YARG-Pro-Cymbal-Toggles-v1.0.0.zip` *(just the 1/2/3-cymbal Pro Drums & anti-static mod)*
-   - `YARG-Game-Style-Switcher-v1.2.2.zip` *(just the era style/timing switcher, Cyan SP notes, Bass Groove blue glow, custom highway loader & video HUD fix)*
-   - `YARG-Classic-Careers-Pack-v1.2.0.zip` *(just the 33 authentic Career Mode setlists, now including GH: Warriors of Rock Quest Mode!)*
+   - `YARG-Game-Style-Switcher-v1.3.0.zip` *(just the era style/timing switcher, Cyan SP notes, Bass Groove glow, custom highway + 2D HUD skin loader & video HUD fix)*
+   - `YARG-Classic-Careers-Pack-v1.2.0.zip` *(just the 33 authentic Career Mode setlists)*
 2. **Close YARG** if it is currently running.
 3. Extract the `.zip` anywhere (Desktop, Downloads, etc.) and double-click **`Install.bat`**.
 4. Pick your YARG installation (auto-detected from YARC Launcher, or paste a custom path) and choose what to install!
@@ -66,6 +66,7 @@ Automatically hot-swaps YARG Nightly's **look and timing feel** to match whichev
   - **Rock Band per-instrument highways:** Drop `guitar.png`, `bass.png`, `drums.png`, or `keys.png` inside e.g. `Highways/RB1/` to give each instrument its own authentic track pattern!
   - **Guitar Hero character highways:** Drop multiple `.png`/`.jpg` character highways into e.g. `Highways/GH3/` (`axel_steel.png`, `johnny_napalm.png`, `slash.png`, etc.) and the mod picks one automatically per song (`RandomPerSong` or `FirstOnly` in `F1`)!
   - **Optional side rails:** Add `side.png` or `<name>_side.png` to customize track trim edges too.
+- **Drop-In Per-Game 2D HUD Skins (`HUD/<Game>/`):** Automatically creates `HUD/<Game>/` folders next to the plugin DLL (`RB1`, `RB2`, `RB3`, `RB4`, `Beatles`, `Lego`, `GreenDay`, `GH1`–`GHWoR`). Drop in `star_empty.png`, `star_progress.png`, `star_filled.png`, `star_gold.png`, `score_bg.png`, `score_overlay.png`, `solo_normal.png`, `solo_perfect.png`, `solo_messy.png`, or `fail_frame.png` to hot-swap Stars, Score Box, Solo Box, and Rock Meter frames per game (toggleable in `F1`)!
 - **Pro Drums Safe:** On Guitar Hero games, 4-Lane / Pro Drums keeps standard Rock Band pad/cymbal & Orange kick colors while turning Star Power cyan.
 - **Smart Video Intro Banner Fix:** Pre-recorded Rock Band venue videos bake their own top-left song title card into the video, overlapping YARG's `SongInfoText` banner. This mod **automatically hides YARG's top-left intro text on Rock Band per-song videos** while keeping it visible on Guitar Hero videos (which have clean stage footage without baked-in text) and non-video songs.
 - **Live `F1` Settings:**

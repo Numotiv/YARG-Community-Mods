@@ -22,6 +22,7 @@
     <Reference Include="$(YargDir)\BepInEx\core\0Harmony.dll" Private="false" />
     <Reference Include="$(YargDir)\YARG_Data\Managed\UnityEngine.dll" Private="false" />
     <Reference Include="$(YargDir)\YARG_Data\Managed\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="$(YargDir)\YARG_Data\Managed\UnityEngine.ImageConversionModule.dll" Private="false" />
     <Reference Include="$(YargDir)\YARG_Data\Managed\UnityEngine.UI.dll" Private="false" />
     <Reference Include="$(YargDir)\YARG_Data\Managed\UnityEngine.UIModule.dll" Private="false" />
     <Reference Include="$(YargDir)\YARG_Data\Managed\Unity.TextMeshPro.dll" Private="false" />

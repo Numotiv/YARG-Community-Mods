@@ -2,6 +2,7 @@ using System;
 using System.Reflection;
 using HarmonyLib;
 using UnityEngine;
+using UnityEngine.UI;
 using YARG;
 using YARG.Core;
 using YARG.Core.Chart;
@@ -27,6 +28,23 @@ internal static class Patches
 
     private static readonly FieldInfo BgSourceField = AccessTools.Field(typeof(BackgroundManager), "_source");
     private static readonly FieldInfo SongInfoCanvasGroupField = AccessTools.Field(typeof(SongInfoText), "_canvasGroup");
+
+    // HUD skinning reflection handles (Tier 1: Stars, ScoreBox, SoloBox, FailMeter)
+    private static readonly FieldInfo StarProgressField = AccessTools.Field(typeof(StarDisplay), "_starProgress");
+    private static readonly FieldInfo StarCompletedField = AccessTools.Field(typeof(StarDisplay), "_completedStar");
+    private static readonly FieldInfo StarCompletedGoldField = AccessTools.Field(typeof(StarDisplay), "_completedGold");
+    private static readonly FieldInfo StarGoldProgressField = AccessTools.Field(typeof(StarDisplay), "_goldProgress");
+    private static readonly FieldInfo StarWhiteField = AccessTools.Field(typeof(StarDisplay), "_white");
+
+    private static readonly FieldInfo ScoreBgField = AccessTools.Field(typeof(ScoreBox), "_backgroundImage");
+    private static readonly FieldInfo ScoreOverlayField = AccessTools.Field(typeof(ScoreBox), "_overlayImage");
+
+    private static readonly FieldInfo SoloNormalField = AccessTools.Field(typeof(SoloBox), "_soloSpriteNormal");
+    private static readonly FieldInfo SoloPerfectField = AccessTools.Field(typeof(SoloBox), "_soloSpritePerfect");
+    private static readonly FieldInfo SoloMessyField = AccessTools.Field(typeof(SoloBox), "_soloSpriteMessy");
+
+    private static readonly FieldInfo FailBandSliderField = AccessTools.Field(typeof(FailMeter), "_bandSlider");
+    private static readonly FieldInfo FailFillImageField = AccessTools.Field(typeof(FailMeter), "_fillImage");
 
     // Reflection handles for authentic Guitar Hero active Star Power cyan note tinting
     private static readonly PropertyInfo GuitarPlayerProp = AccessTools.Property(typeof(FiveFretGuitarNoteElement), "Player");
@@ -337,6 +355,162 @@ internal static class Patches
         catch (Exception ex)
         {
             Plugin.Log.LogWarning($"Error in LoadVideoBackground HUD hide hook: {ex.Message}");
+        }
+    }
+
+    private static string ResolveCurrentHudGameKey()
+    {
+        var plugin = Plugin.Instance;
+        if (plugin == null || !plugin.EnableStyleSwitching.Value || !plugin.EnableCustomHudSkins.Value)
+            return null;
+
+        if (!string.IsNullOrEmpty(_activeSpecificGameKey))
+            return _activeSpecificGameKey;
+
+        var song = GlobalVariables.State.CurrentSong;
+        var career = GlobalVariables.State.CurrentCareer;
+        bool careerOnly = plugin.Scope.Value == SwitchScope.CareerOnly;
+        var styleId = GameStyleCatalog.DetectStyle(song, career, careerOnly);
+        if (styleId == GameStyleId.None)
+            return null;
+
+        return GameStyleCatalog.DetectSpecificGameFolderKey(song, career, styleId);
+    }
+
+    [HarmonyPostfix]
+    [HarmonyPatch(typeof(StarDisplay), "Awake")]
+    private static void StarDisplay_Awake_Postfix(StarDisplay __instance)
+    {
+        if (__instance == null)
+            return;
+
+        string key = ResolveCurrentHudGameKey();
+        if (string.IsNullOrEmpty(key))
+            return;
+
+        try
+        {
+            var empty = HudSkinManager.TryLoadSprite(key, "star_empty.png", Vector4.zero);
+            var prog = HudSkinManager.TryLoadSprite(key, "star_progress.png", Vector4.zero);
+            var filled = HudSkinManager.TryLoadSprite(key, "star_filled.png", Vector4.zero);
+            var gold = HudSkinManager.TryLoadSprite(key, "star_gold.png", Vector4.zero);
+
+            if (empty != null && __instance.TryGetComponent<Image>(out var rootImg))
+                rootImg.sprite = empty;
+            if (prog != null && StarProgressField?.GetValue(__instance) is Image pImg && pImg != null)
+                pImg.sprite = prog;
+            if (filled != null && StarCompletedField?.GetValue(__instance) is Image cImg && cImg != null)
+                cImg.sprite = filled;
+            if (filled != null && StarWhiteField?.GetValue(__instance) is Image wImg && wImg != null)
+                wImg.sprite = filled;
+            if (gold != null && StarCompletedGoldField?.GetValue(__instance) is Image cgImg && cgImg != null)
+                cgImg.sprite = gold;
+            if (gold != null && StarGoldProgressField?.GetValue(__instance) is Image gpImg && gpImg != null)
+                gpImg.sprite = gold;
+        }
+        catch (Exception ex)
+        {
+            Plugin.Log?.LogWarning($"StarDisplay skinning error ({key}): {ex.Message}");
+        }
+    }
+
+    [HarmonyPostfix]
+    [HarmonyPatch(typeof(ScoreBox), "Start")]
+    private static void ScoreBox_Start_Postfix(ScoreBox __instance)
+    {
+        if (__instance == null)
+            return;
+
+        string key = ResolveCurrentHudGameKey();
+        if (string.IsNullOrEmpty(key))
+            return;
+
+        try
+        {
+            var border = new Vector4(16f, 12f, 16f, 12f);
+            var bg = HudSkinManager.TryLoadSprite(key, "score_bg.png", border);
+            var ov = HudSkinManager.TryLoadSprite(key, "score_overlay.png", border);
+
+            if (bg != null && ScoreBgField?.GetValue(__instance) is Image bgImg && bgImg != null)
+            {
+                bgImg.sprite = bg;
+                bgImg.type = Image.Type.Sliced;
+            }
+            if (ov != null && ScoreOverlayField?.GetValue(__instance) is Image ovImg && ovImg != null)
+            {
+                ovImg.sprite = ov;
+                ovImg.type = Image.Type.Sliced;
+            }
+            if ((bg != null || ov != null) && Plugin.Instance?.LogStyleChanges.Value == true)
+                Plugin.Log.LogInfo($"[HUD] Applied '{key}' ScoreBox/Star/Solo/RockMeter HUD skin.");
+        }
+        catch (Exception ex)
+        {
+            Plugin.Log?.LogWarning($"ScoreBox skinning error ({key}): {ex.Message}");
+        }
+    }
+
+    [HarmonyPrefix]
+    [HarmonyPatch(typeof(SoloBox), nameof(SoloBox.StartSolo))]
+    private static void SoloBox_StartSolo_Prefix(SoloBox __instance)
+    {
+        if (__instance == null)
+            return;
+
+        string key = ResolveCurrentHudGameKey();
+        if (string.IsNullOrEmpty(key))
+            return;
+
+        try
+        {
+            var border = new Vector4(24f, 24f, 24f, 24f);
+            var sNorm = HudSkinManager.TryLoadSprite(key, "solo_normal.png", border);
+            var sPerf = HudSkinManager.TryLoadSprite(key, "solo_perfect.png", border);
+            var sMess = HudSkinManager.TryLoadSprite(key, "solo_messy.png", border);
+
+            if (sNorm != null) SoloNormalField?.SetValue(__instance, sNorm);
+            if (sPerf != null) SoloPerfectField?.SetValue(__instance, sPerf);
+            if (sMess != null) SoloMessyField?.SetValue(__instance, sMess);
+        }
+        catch (Exception ex)
+        {
+            Plugin.Log?.LogWarning($"SoloBox skinning error ({key}): {ex.Message}");
+        }
+    }
+
+    [HarmonyPostfix]
+    [HarmonyPatch(typeof(FailMeter), nameof(FailMeter.Initialize))]
+    private static void FailMeter_Initialize_Postfix(FailMeter __instance)
+    {
+        if (__instance == null)
+            return;
+
+        string key = ResolveCurrentHudGameKey();
+        if (string.IsNullOrEmpty(key))
+            return;
+
+        try
+        {
+            var frame = HudSkinManager.TryLoadSprite(key, "fail_frame.png", new Vector4(10f, 24f, 10f, 24f));
+            if (frame == null)
+                return;
+
+            var slider = FailBandSliderField?.GetValue(__instance) as Slider;
+            var fillImg = FailFillImageField?.GetValue(__instance) as Image;
+            if (slider != null)
+            {
+                var bgTr = slider.transform.Find("Background");
+                var bgImg = bgTr != null ? bgTr.GetComponent<Image>() : slider.GetComponent<Image>();
+                if (bgImg != null && bgImg != fillImg)
+                {
+                    bgImg.sprite = frame;
+                    bgImg.type = Image.Type.Sliced;
+                }
+            }
+        }
+        catch (Exception ex)
+        {
+            Plugin.Log?.LogWarning($"FailMeter skinning error ({key}): {ex.Message}");
         }
     }
 

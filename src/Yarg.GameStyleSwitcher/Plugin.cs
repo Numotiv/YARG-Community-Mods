@@ -30,11 +30,12 @@ public sealed class Plugin : BaseUnityPlugin
 {
     public const string PluginGuid = "community.yarg.gamestyleswitcher";
     public const string PluginName = "YARG Game Style Switcher";
-    public const string PluginVersion = "1.2.3";
+    public const string PluginVersion = "1.3.0";
 
     internal static ManualLogSource Log { get; private set; }
     internal static Plugin Instance { get; private set; }
     internal static string HighwaysRootDir { get; private set; }
+    internal static string HudRootDir { get; private set; }
 
     internal ConfigEntry<bool> EnableStyleSwitching { get; private set; }
     internal ConfigEntry<SwitchScope> Scope { get; private set; }
@@ -44,6 +45,7 @@ public sealed class Plugin : BaseUnityPlugin
     internal ConfigEntry<bool> CyanNotesDuringStarPower { get; private set; }
     internal ConfigEntry<bool> EnableCustomHighwayTextures { get; private set; }
     internal ConfigEntry<HighwayPickMode> MultiHighwayMode { get; private set; }
+    internal ConfigEntry<bool> EnableCustomHudSkins { get; private set; }
     internal ConfigEntry<SongInfoVideoMode> HideSongInfoOnVideo { get; private set; }
     internal ConfigEntry<bool> LogStyleChanges { get; private set; }
 
@@ -56,7 +58,9 @@ public sealed class Plugin : BaseUnityPlugin
 
         string dllDir = Path.GetDirectoryName(Info.Location) ?? Paths.PluginPath;
         HighwaysRootDir = Path.Combine(dllDir, "Highways");
+        HudRootDir = Path.Combine(dllDir, "HUD");
         GameStyleCatalog.EnsureHighwayFoldersExist(HighwaysRootDir);
+        HudSkinManager.EnsureHudFoldersExist(HudRootDir);
 
         EnableStyleSwitching = Config.Bind(
             "1. Style Switching",
@@ -106,8 +110,14 @@ public sealed class Plugin : BaseUnityPlugin
             HighwayPickMode.RandomPerSong,
             "When a game folder (e.g. Highways/GH3/) contains multiple character highways, RandomPerSong picks one at random each song; FirstOnly always uses the first alphabetically.");
 
+        EnableCustomHudSkins = Config.Bind(
+            "3. Custom HUD Skins",
+            "Enable Per-Game HUD Skins",
+            true,
+            "Swap Stars, Score Box, Solo Box, and Rock Meter frames from HUD/<Game>/ next to this plugin DLL.");
+
         HideSongInfoOnVideo = Config.Bind(
-            "3. Video Background HUD",
+            "4. Video Background HUD",
             "Auto-Hide Song Intro Banner on Videos",
             SongInfoVideoMode.RockBandVideosOnly,
             "RockBandVideosOnly = hide YARG's top-left song intro banner on Rock Band per-song videos (which bake their own intro text), while keeping it on GH videos and non-video songs. AllSongVideos = hide on every per-song video. Never = always show YARG's banner.");
