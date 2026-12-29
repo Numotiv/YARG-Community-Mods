@@ -2,10 +2,8 @@ using System;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
-using UnityEngine.Rendering;
 using UnityEngine.UI;
 using YARG.Gameplay;
-using YARG.Gameplay.Visuals;
 
 namespace Yarg.GameStyleSwitcher;
 
@@ -26,6 +24,11 @@ internal sealed class GhEraTheme
     public Color BarMain { get; set; }
     public Color BarFlow { get; set; }
     public Color BarPulse { get; set; }
+    // Exact calibrated 1920x1080 single-player highway rail endpoints (symmetric +/- X)
+    public float RailBottomX { get; set; }
+    public float RailBottomY { get; set; }
+    public float RailTopX { get; set; }
+    public float RailTopY { get; set; }
 }
 
 internal static class GhEraCatalog
@@ -63,6 +66,11 @@ internal static class GhEraCatalog
         BarMain = Hex(0x10, 0xD0, 0xFF),
         BarFlow = Hex(0x88, 0xF8, 0xFF),
         BarPulse = new Color(1.4f, 4.2f, 5.0f, 1f),
+        // Hero 2 camera (flatter angle)
+        RailBottomX = 392f,
+        RailBottomY = -540f,
+        RailTopX = 148f,
+        RailTopY = -48f,
     };
 
     private static GhEraTheme MakeGh3(string key) => new()
@@ -70,7 +78,7 @@ internal static class GhEraCatalog
         GameKey = key,
         AmpBody = Hex(0x13, 0x10, 0x1B, 0xEE),
         AmpBezel = Hex(0xB8, 0xBC, 0xCC),
-        ScoreDigits = Hex(0xC6, 0xFF, 0x4E), // Iconic GH3 neon green-gold LED digits!
+        ScoreDigits = Hex(0xC6, 0xFF, 0x4E), // Iconic GH3 neon green-gold 7-segment LED digits!
         StreakPip = Hex(0xFF, 0x5A, 0xEE),   // Iconic GH3 hot pink-white streak lamps!
         Mult2Color = Hex(0xFF, 0xA2, 0x1C),
         Mult3Color = Hex(0x48, 0xF0, 0x40),
@@ -82,6 +90,11 @@ internal static class GhEraCatalog
         BarMain = Hex(0x0E, 0xD6, 0xFF),
         BarFlow = Hex(0x90, 0xFA, 0xFF),
         BarPulse = new Color(1.4f, 4.4f, 5.2f, 1f),
+        // Pixel-measured directly from live YARG Nightly Hero 3 camera gameplay (slope 0.459)!
+        RailBottomX = 383f,
+        RailBottomY = -540f,
+        RailTopX = 146f,
+        RailTopY = -25f,
     };
 
     private static GhEraTheme MakeBand(string key) => new()
@@ -95,12 +108,17 @@ internal static class GhEraCatalog
         Mult3Color = Hex(0x50, 0xE6, 0x44),
         Mult4Color = Hex(0xFF, 0xB8, 0x24),
         SpCyan = Hex(0x1E, 0xE4, 0xFF),
-        RailNormal = Hex(0xCC, 0xAC, 0x62), // Warm brushed gold-bronze rails (GHWT/GHM)
+        RailNormal = Hex(0xCC, 0xAC, 0x62),
         RailStarPower = Hex(0x18, 0xEC, 0xFF),
         RailEmissionBoost = 2.25f,
         BarMain = Hex(0x14, 0xD4, 0xFF),
         BarFlow = Hex(0x88, 0xF6, 0xFF),
         BarPulse = new Color(1.4f, 4.2f, 5.0f, 1f),
+        // Hero Traveling the World camera
+        RailBottomX = 380f,
+        RailBottomY = -540f,
+        RailTopX = 145f,
+        RailTopY = -12f,
     };
 
     private static GhEraTheme MakeModern(string key) => new()
@@ -120,6 +138,10 @@ internal static class GhEraCatalog
         BarMain = Hex(0x18, 0xDC, 0xFF),
         BarFlow = Hex(0x98, 0xFC, 0xFF),
         BarPulse = new Color(1.5f, 4.4f, 5.2f, 1f),
+        RailBottomX = 380f,
+        RailBottomY = -540f,
+        RailTopX = 145f,
+        RailTopY = -12f,
     };
 
     public static GhEraTheme Get(string gameKey)
@@ -134,212 +156,204 @@ internal static class GhEraCatalog
 }
 
 /// <summary>
-/// True 3D LineRenderer lightning engine attached directly to YARG's 3D highway mesh!
-/// Follows the EXACT 3D perspective angle, camera FOV, intro raise animation, kick bounce,
-/// and top-of-highway horizon fade on EVERY Guitar Hero camera & aspect ratio.
+/// High-energy crackling electric-cyan Guitar Hero Star Power rail lightning!
+/// Locked to the exact measured rail slope of YARG's GH cameras: renders a thick blazing
+/// outer cyan electric aura + twin jagged white-hot crackling bolts + dynamic outward forks,
+/// fading smoothly at the exact top of the highway (zero overhang into the sky!).
 /// </summary>
-internal sealed class GhRailLightning3D : MonoBehaviour
+internal sealed class GhLightningGraphic : MaskableGraphic
 {
-    private const int Segments = 18;
+    private const int SegmentsPerBolt = 15;
+    private const int ForkCount = 6;
 
-    private sealed class Bolt3D
+    private readonly Vector2[][] _auraBands = { new Vector2[SegmentsPerBolt + 1], new Vector2[SegmentsPerBolt + 1] };
+    private readonly Vector2[][] _boltPoints =
     {
-        public LineRenderer Line;
-        public Vector3[] Points;
-        public bool IsLeft;
-        public bool IsGlow;
-        public float JitterScale;
-        public float BaseWidth;
-        public float EdgeOffset;
-    }
+        new Vector2[SegmentsPerBolt + 1],
+        new Vector2[SegmentsPerBolt + 1],
+        new Vector2[SegmentsPerBolt + 1],
+        new Vector2[SegmentsPerBolt + 1],
+    };
+    private readonly Vector2[][] _forks = new Vector2[ForkCount][];
+    private readonly bool[] _forkActive = new bool[ForkCount];
 
-    private readonly List<Bolt3D> _bolts = new();
     private readonly System.Random _rng = new();
-    private Material _glowMat;
-    private Material _coreMat;
-    private float _leftX = -1.03f;
-    private float _rightX = 1.03f;
-    private float _railY = 0.03f;
-    private float _zMin = -2.6f;
-    private float _zMax = 5.2f;
     private float _regenTimer;
-    private float _currentIntensity;
+    private float _intensity;
     private Color _cyanColor = new(0.08f, 0.92f, 1f, 1f);
-    private bool _initialized;
+    private GhEraTheme _theme;
 
-    public void Setup(MeshRenderer trackMesh, Color cyanColor)
+    public void SetTheme(GhEraTheme theme)
     {
-        if (_initialized || trackMesh == null)
-            return;
-        _initialized = true;
+        _theme = theme;
+        for (int i = 0; i < ForkCount; i++)
+            _forks[i] ??= new Vector2[4];
+    }
+
+    public void SetState(float intensity, Color cyanColor)
+    {
+        bool wasVisible = _intensity > 0.01f;
+        _intensity = Mathf.Clamp01(intensity);
         _cyanColor = cyanColor;
 
-        // Read the EXACT local-space bounding box of YARG's 3D highway mesh so bolts hug the real outer rails!
-        var mf = trackMesh.GetComponent<MeshFilter>();
-        if (mf != null && mf.sharedMesh != null)
+        if (_intensity > 0.01f)
         {
-            var b = mf.sharedMesh.bounds;
-            _leftX = b.min.x;
-            _rightX = b.max.x;
-            _railY = b.max.y + 0.025f;
-            // Clamp Z cleanly from slightly below strikeline to right before the top horizon fade!
-            _zMin = b.min.z;
-            _zMax = b.max.z;
+            _regenTimer -= Time.unscaledDeltaTime;
+            if (!wasVisible || _regenTimer <= 0f)
+            {
+                _regenTimer = 0.036f; // ~28fps crisp electric crackle!
+                RegenerateBolts();
+                SetVerticesDirty();
+            }
         }
-
-        var shader = Shader.Find("Sprites/Default")
-            ?? Shader.Find("Universal Render Pipeline/Particles/Unlit")
-            ?? Shader.Find("Universal Render Pipeline/Unlit");
-
-        _glowMat = new Material(shader) { hideFlags = HideFlags.HideAndDontSave };
-        _coreMat = new Material(shader) { hideFlags = HideFlags.HideAndDontSave };
-
-        int layer = trackMesh.gameObject.layer;
-
-        // Left rail: thick cyan outer aura + blazing white-hot jagged core + secondary arcing fork
-        AddBolt(trackMesh.transform, layer, true,  true,  0.10f, 0.34f, -0.04f);
-        AddBolt(trackMesh.transform, layer, true,  false, 0.09f, 0.085f, -0.03f);
-        AddBolt(trackMesh.transform, layer, true,  false, 0.14f, 0.048f, -0.08f);
-
-        // Right rail: thick cyan outer aura + blazing white-hot jagged core + secondary arcing fork
-        AddBolt(trackMesh.transform, layer, false, true,  0.10f, 0.34f,  0.04f);
-        AddBolt(trackMesh.transform, layer, false, false, 0.09f, 0.085f,  0.03f);
-        AddBolt(trackMesh.transform, layer, false, false, 0.14f, 0.048f,  0.08f);
-    }
-
-    private void AddBolt(Transform parent, int layer, bool isLeft, bool isGlow, float jitter, float width, float edgeOffset)
-    {
-        var go = new GameObject($"GSS_GhBolt3D_{(isLeft ? "L" : "R")}_{(isGlow ? "Glow" : "Core")}");
-        go.layer = layer;
-        go.transform.SetParent(parent, false);
-        go.transform.localPosition = Vector3.zero;
-        go.transform.localRotation = Quaternion.identity;
-        go.transform.localScale = Vector3.one;
-
-        var lr = go.AddComponent<LineRenderer>();
-        lr.useWorldSpace = false;
-        lr.positionCount = Segments + 1;
-        lr.sharedMaterial = isGlow ? _glowMat : _coreMat;
-        lr.shadowCastingMode = ShadowCastingMode.Off;
-        lr.receiveShadows = false;
-        lr.numCapVertices = 2;
-        lr.numCornerVertices = 2;
-        lr.alignment = LineAlignment.View;
-        lr.startWidth = width;
-        lr.endWidth = width * 0.48f;
-        lr.enabled = false;
-
-        _bolts.Add(new Bolt3D
+        else if (wasVisible)
         {
-            Line = lr,
-            Points = new Vector3[Segments + 1],
-            IsLeft = isLeft,
-            IsGlow = isGlow,
-            JitterScale = jitter,
-            BaseWidth = width,
-            EdgeOffset = edgeOffset,
-        });
-    }
-
-    public void UpdateIntensity(float starpowerState, Color cyanColor)
-    {
-        if (!_initialized)
-            return;
-
-        _cyanColor = cyanColor;
-        _currentIntensity = Mathf.Clamp01(starpowerState);
-
-        bool active = _currentIntensity > 0.02f;
-        for (int i = 0; i < _bolts.Count; i++)
-        {
-            if (_bolts[i].Line != null)
-                _bolts[i].Line.enabled = active;
-        }
-
-        if (!active)
-            return;
-
-        _regenTimer -= Time.unscaledDeltaTime;
-        if (_regenTimer <= 0f)
-        {
-            _regenTimer = 0.036f; // ~28fps crisp electric crackle!
-            RebuildBolts();
+            SetVerticesDirty();
         }
     }
 
-    private void RebuildBolts()
+    private void RegenerateBolts()
     {
-        // Smooth fade to zero alpha at top end of highway (t > 0.72) so bolts never clip harshly!
-        var glowGrad = new Gradient();
-        glowGrad.SetKeys(
-            new[]
-            {
-                new GradientColorKey(_cyanColor, 0f),
-                new GradientColorKey(Color.Lerp(_cyanColor, Color.white, 0.25f), 0.55f),
-                new GradientColorKey(_cyanColor, 1f),
-            },
-            new[]
-            {
-                new GradientAlphaKey(0.62f * _currentIntensity, 0f),
-                new GradientAlphaKey(0.58f * _currentIntensity, 0.68f),
-                new GradientAlphaKey(0f, 1f),
-            });
+        float bx = _theme?.RailBottomX ?? 383f;
+        float by = _theme?.RailBottomY ?? -540f;
+        float tx = _theme?.RailTopX ?? 146f;
+        float ty = _theme?.RailTopY ?? -25f;
 
-        var coreGrad = new Gradient();
-        coreGrad.SetKeys(
-            new[]
-            {
-                new GradientColorKey(new Color(0.92f, 0.99f, 1f), 0f),
-                new GradientColorKey(Color.white, 0.5f),
-                new GradientColorKey(_cyanColor, 1f),
-            },
-            new[]
-            {
-                new GradientAlphaKey(0.96f * _currentIntensity, 0f),
-                new GradientAlphaKey(0.92f * _currentIntensity, 0.70f),
-                new GradientAlphaKey(0f, 1f),
-            });
+        Vector2 leftBot = new(-bx, by);
+        Vector2 leftTop = new(-tx, ty);
+        Vector2 rightBot = new(bx, by);
+        Vector2 rightTop = new(tx, ty);
 
-        // Subtle crackle length & width pulse
-        float zSpan = _zMax - _zMin;
-        // Stop cleanly inside the visible highway (92% of mesh length so YARG's top fade blends it smoothly)
-        float zEnd = _zMin + zSpan * 0.92f;
+        // Soft undulating electric aura bands hugging just outside each outer rail (GH3 style!)
+        GenerateBolt(_auraBands[0], leftBot + new Vector2(-10f, 0f), leftTop + new Vector2(-4f, 0f), 9f, 0.65f);
+        GenerateBolt(_auraBands[1], rightBot + new Vector2(10f, 0f), rightTop + new Vector2(4f, 0f), 9f, 0.65f);
 
-        for (int b = 0; b < _bolts.Count; b++)
+        // Primary & secondary jagged electric bolts crackling right along both rails!
+        GenerateBolt(_boltPoints[0], leftBot + new Vector2(-4f, 0f), leftTop + new Vector2(-2f, 0f), 20f, 1.0f);
+        GenerateBolt(_boltPoints[1], leftBot + new Vector2(-14f, 0f), leftTop + new Vector2(-6f, 0f), 14f, 0.9f);
+        GenerateBolt(_boltPoints[2], rightBot + new Vector2(4f, 0f), rightTop + new Vector2(2f, 0f), 20f, 1.0f);
+        GenerateBolt(_boltPoints[3], rightBot + new Vector2(14f, 0f), rightTop + new Vector2(6f, 0f), 14f, 0.9f);
+
+        // Dynamic electric fork offshoots snapping outward off the rails
+        for (int f = 0; f < ForkCount; f++)
         {
-            var bolt = _bolts[b];
-            if (bolt.Line == null)
+            _forks[f] ??= new Vector2[4];
+            _forkActive[f] = _rng.NextDouble() < 0.72;
+            if (!_forkActive[f])
                 continue;
 
-            float baseX = (bolt.IsLeft ? _leftX : _rightX) + bolt.EdgeOffset;
-            for (int i = 0; i <= Segments; i++)
-            {
-                float t = i / (float)Segments;
-                float z = Mathf.Lerp(_zMin, zEnd, t);
-                float env = Mathf.Sin(t * Mathf.PI) * (1.0f - 0.35f * t);
-                float jx = ((float)_rng.NextDouble() * 2f - 1f) * bolt.JitterScale * env;
-                float jy = ((float)_rng.NextDouble() * 0.85f) * bolt.JitterScale * 0.65f * env;
-                bolt.Points[i] = new Vector3(baseX + jx, _railY + jy, z);
-            }
-
-            bolt.Line.SetPositions(bolt.Points);
-            bolt.Line.colorGradient = bolt.IsGlow ? glowGrad : coreGrad;
-            float wPulse = 0.88f + 0.24f * (float)_rng.NextDouble();
-            bolt.Line.startWidth = bolt.BaseWidth * wPulse;
-            bolt.Line.endWidth = bolt.BaseWidth * 0.45f * wPulse;
+            bool left = f < ForkCount / 2;
+            var parent = _boltPoints[left ? 0 : 2];
+            int idx = _rng.Next(2, SegmentsPerBolt - 3);
+            Vector2 p0 = parent[idx];
+            float outSign = left ? -1f : 1f;
+            float len = 28f + (float)_rng.NextDouble() * 44f;
+            float yUp = 16f + (float)_rng.NextDouble() * 34f;
+            Vector2 p3 = p0 + new Vector2(outSign * len, yUp);
+            _forks[f][0] = p0;
+            _forks[f][1] = Vector2.Lerp(p0, p3, 0.36f) + new Vector2(outSign * 6f, ((float)_rng.NextDouble() - 0.5f) * 18f);
+            _forks[f][2] = Vector2.Lerp(p0, p3, 0.72f) + new Vector2(outSign * 4f, ((float)_rng.NextDouble() - 0.5f) * 16f);
+            _forks[f][3] = p3;
         }
     }
 
-    private void OnDestroy()
+    private void GenerateBolt(Vector2[] pts, Vector2 start, Vector2 end, float jitter, float envScale)
     {
-        if (_glowMat != null) Destroy(_glowMat);
-        if (_coreMat != null) Destroy(_coreMat);
+        Vector2 dir = (end - start).normalized;
+        Vector2 perp = new(-dir.y, dir.x);
+
+        pts[0] = start;
+        pts[SegmentsPerBolt] = end;
+
+        for (int i = 1; i < SegmentsPerBolt; i++)
+        {
+            float t = i / (float)SegmentsPerBolt;
+            Vector2 basePt = Vector2.Lerp(start, end, t);
+            // Keep tight against rail at bottom & fade jitter cleanly toward top
+            float env = Mathf.Sin(t * Mathf.PI) * (1.15f - 0.60f * t) * envScale;
+            float offset = ((float)_rng.NextDouble() * 2f - 1f) * jitter * env;
+            pts[i] = basePt + perp * offset;
+        }
+    }
+
+    protected override void OnPopulateMesh(VertexHelper vh)
+    {
+        vh.Clear();
+        if (_intensity <= 0.01f)
+            return;
+
+        // Layer 1: Wide blazing cyan electric rail aura (matches GH3's glowing cyan outer border!)
+        Color outerAura = new(_cyanColor.r, _cyanColor.g, _cyanColor.b, 0.28f * _intensity);
+        Color midAura = new(Mathf.Lerp(_cyanColor.r, 1f, 0.25f), Mathf.Lerp(_cyanColor.g, 1f, 0.25f), 1f, 0.42f * _intensity);
+        for (int a = 0; a < _auraBands.Length; a++)
+        {
+            EmitPolyline(vh, _auraBands[a], 44f, outerAura, 0.58f);
+            EmitPolyline(vh, _auraBands[a], 22f, midAura, 0.64f);
+        }
+
+        // Layer 2: Twin crackling jagged bolts (cyan halo + razor-sharp white-hot core)
+        Color glowCol = new(_cyanColor.r, _cyanColor.g, _cyanColor.b, 0.56f * _intensity);
+        Color coreCol = new(0.95f, 0.99f, 1f, 0.98f * _intensity);
+        for (int b = 0; b < _boltPoints.Length; b++)
+        {
+            bool primary = (b == 0 || b == 2);
+            EmitPolyline(vh, _boltPoints[b], primary ? 13f : 8f, glowCol, 0.66f);
+            EmitPolyline(vh, _boltPoints[b], primary ? 4.0f : 2.2f, coreCol, 0.68f);
+        }
+
+        // Layer 3: Dynamic outward electric forks
+        Color forkGlow = new(_cyanColor.r, _cyanColor.g, _cyanColor.b, 0.45f * _intensity);
+        Color forkCore = new(0.92f, 0.99f, 1f, 0.88f * _intensity);
+        for (int f = 0; f < ForkCount; f++)
+        {
+            if (!_forkActive[f] || _forks[f] == null)
+                continue;
+            EmitPolyline(vh, _forks[f], 7.5f, forkGlow, 0.35f);
+            EmitPolyline(vh, _forks[f], 2.2f, forkCore, 0.35f);
+        }
+    }
+
+    private static void EmitPolyline(VertexHelper vh, Vector2[] pts, float baseWidth, Color baseColor, float fadeStartT)
+    {
+        for (int i = 0; i < pts.Length - 1; i++)
+        {
+            float t0 = i / (float)(pts.Length - 1);
+            float t1 = (i + 1) / (float)(pts.Length - 1);
+
+            float a0 = t0 > fadeStartT ? Mathf.Clamp01(1f - (t0 - fadeStartT) / (1f - fadeStartT)) : 1f;
+            float a1 = t1 > fadeStartT ? Mathf.Clamp01(1f - (t1 - fadeStartT) / (1f - fadeStartT)) : 1f;
+
+            float w0 = baseWidth * (1.0f - 0.52f * t0);
+            float w1 = baseWidth * (1.0f - 0.52f * t1);
+
+            Vector2 p0 = pts[i];
+            Vector2 p1 = pts[i + 1];
+            Vector2 seg = p1 - p0;
+            float len = seg.magnitude;
+            if (len < 0.001f)
+                continue;
+
+            Vector2 n = new(-seg.y / len, seg.x / len);
+
+            Color32 c0 = new Color(baseColor.r, baseColor.g, baseColor.b, baseColor.a * a0);
+            Color32 c1 = new Color(baseColor.r, baseColor.g, baseColor.b, baseColor.a * a1);
+
+            int idx = vh.currentVertCount;
+            vh.AddVert(p0 - n * (w0 * 0.5f), c0, Vector2.zero);
+            vh.AddVert(p0 + n * (w0 * 0.5f), c0, Vector2.up);
+            vh.AddVert(p1 + n * (w1 * 0.5f), c1, Vector2.one);
+            vh.AddVert(p1 - n * (w1 * 0.5f), c1, Vector2.right);
+
+            vh.AddTriangle(idx, idx + 1, idx + 2);
+            vh.AddTriangle(idx, idx + 2, idx + 3);
+        }
     }
 }
 
 internal sealed class GuitarHeroOverlayFx : MonoBehaviour
 {
     public static GuitarHeroOverlayFx Active { get; private set; }
+    public bool IsStarPowerActive => _spActive;
 
     private static Sprite _fallbackGaugeSprite;
     private static Sprite _fallbackNeedleSprite;
@@ -355,10 +369,16 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
     private GameManager _gameManager;
     private Canvas _canvas;
 
-    // Screen-edge electric-cyan Star Power aura
+    // Screen-edge electric-cyan Star Power aura + exact rail-hugging crackling lightning
     private Image _auraImage;
+    private GhLightningGraphic _lightning;
     private float _spIntensity;
     private float _deployFlash;
+
+    // Authentic GH3 runtime fonts (loaded from HUD/GH3/*.ttf if present)
+    private TMP_FontAsset _ledFont;
+    private TMP_FontAsset _rockFont;
+    private TMP_FontAsset _counterFont;
 
     // Animated "STAR POWER!" callout banner
     private RectTransform _calloutRoot;
@@ -378,7 +398,7 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
     private bool _usingCustomGaugeArt;
     private bool _usingCustomAmpArt;
 
-    // Left flank: GH Score Amp + 5 Stars + 5 Streak Lamps + Giant Multiplier Orb + Streak Readout
+    // Left flank: GH Score Amp + 5 Stars + 10 Streak Lamps + Giant Multiplier Orb + Streak Readout
     private RectTransform _ampRoot;
     private TextMeshProUGUI _scoreText;
     private TextMeshProUGUI _streakText;
@@ -483,7 +503,7 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
         if (_calloutText == null)
             return;
 
-        ApplyValidFont(_calloutText);
+        ApplyFontOrFallback(_calloutText, _rockFont);
         _calloutText.text = "STAR POWER!";
         _calloutDuration = 1.25f;
         _calloutTimer = _calloutDuration;
@@ -503,15 +523,30 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
         return fallback;
     }
 
+    private TMP_FontAsset LoadGhFont(string fileName)
+    {
+        var f = HudSkinManager.TryLoadFont(_theme.GameKey, fileName);
+        if (f != null)
+            return f;
+        if (!string.Equals(_theme.GameKey, "GH3", StringComparison.OrdinalIgnoreCase))
+            return HudSkinManager.TryLoadFont("GH3", fileName);
+        return null;
+    }
+
     private void Initialize(GhEraTheme theme, GameManager gm)
     {
         _theme = theme;
         _gameManager = gm;
         EnsureFallbackSprites();
 
+        // Load authentic GH3 7-segment LED, Heavy Metal/Rock, and Mechanical Counter fonts!
+        _ledFont = LoadGhFont("gh_led.ttf");
+        _rockFont = LoadGhFont("gh_rock.ttf");
+        _counterFont = LoadGhFont("gh_counter.ttf");
+
         _canvas = gameObject.AddComponent<Canvas>();
         _canvas.renderMode = RenderMode.ScreenSpaceOverlay;
-        _canvas.sortingOrder = 45;
+        _canvas.sortingOrder = 1; // Below Pause Menu & ConfigurationManager!
 
         var scaler = gameObject.AddComponent<CanvasScaler>();
         scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
@@ -526,7 +561,18 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
         _auraImage.raycastTarget = false;
         _auraImage.color = new Color(theme.SpCyan.r, theme.SpCyan.g, theme.SpCyan.b, 0f);
 
-        // 2. Electric-cyan spark pool (3D rail lightning itself is rendered directly inside the 3D highway camera!)
+        // 2. Exact rail-calibrated crackling electric-cyan lightning + outer cyan energy aura!
+        var lightGo = CreateUiChild("CracklingLightning", transform);
+        var lightRect = lightGo.GetComponent<RectTransform>();
+        lightRect.anchorMin = new Vector2(0.5f, 0.5f);
+        lightRect.anchorMax = new Vector2(0.5f, 0.5f);
+        lightRect.anchoredPosition = Vector2.zero;
+        lightRect.sizeDelta = new Vector2(1920f, 1080f);
+        _lightning = lightGo.AddComponent<GhLightningGraphic>();
+        _lightning.SetTheme(theme);
+        _lightning.raycastTarget = false;
+
+        // 3. Electric-cyan spark pool
         var spCont = CreateUiChild("ElectricSparks", transform);
         StretchFull(spCont.GetComponent<RectTransform>());
         for (int i = 0; i < SparkPoolSize; i++)
@@ -543,13 +589,13 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
             _sparks[i] = new SparkSlot { Rect = sr, Img = si };
         }
 
-        // 3. Right-flank Curved Speedometer Rock Meter + 5 Vacuum-Tube Star Power Bulbs
+        // 4. Right-flank Curved Speedometer Rock Meter + 5 Vacuum-Tube Star Power Bulbs
         BuildSpeedometerRockMeter();
 
-        // 4. Left-flank Guitar Hero Score Amp + 5 Stars + 10 Streak Pips + Giant Multiplier Orb
+        // 5. Left-flank Guitar Hero Score Amp + 5 Stars + 10 Streak Pips + Giant Multiplier Orb
         BuildScoreAmp();
 
-        // 5. Upper-center Animated "STAR POWER!" Banner
+        // 6. Upper-center Animated "STAR POWER!" Banner
         BuildStarPowerCallout();
     }
 
@@ -562,7 +608,6 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
 
         var root = CreateUiChild("GhSpeedometerRockMeter", transform);
         _rockMeterRoot = root.GetComponent<RectTransform>();
-        // Positioned snugly on the lower-right flank of the GH3 highway (matching authentic GH3 16:9 placement)
         _rockMeterRoot.anchorMin = new Vector2(0.775f, 0.245f);
         _rockMeterRoot.anchorMax = new Vector2(0.775f, 0.245f);
         _rockMeterRoot.anchoredPosition = Vector2.zero;
@@ -592,7 +637,7 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
             _spBulbs[i] = bi;
         }
 
-        // Main speedometer gauge dial (rendered in front of the tube bases so tubes seat cleanly behind the bezel!)
+        // Main speedometer gauge dial
         var gGo = CreateUiChild("GaugeDial", root.transform);
         var gr = gGo.GetComponent<RectTransform>();
         gr.anchorMin = new Vector2(0.5f, 0.43f);
@@ -603,7 +648,6 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
         _gaugeImg.sprite = gaugeSprite;
         _gaugeImg.raycastTarget = false;
 
-        // Only add fallback TMP "ROCK" label if procedural gauge is used (custom studio art already has 3D embossed ROCK!)
         if (!_usingCustomGaugeArt)
         {
             var rlGo = CreateUiChild("RockLabel", gGo.transform);
@@ -613,9 +657,9 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
             rlr.anchoredPosition = Vector2.zero;
             rlr.sizeDelta = new Vector2(140f, 44f);
             var rlTmp = rlGo.AddComponent<TextMeshProUGUI>();
-            ApplyValidFont(rlTmp);
+            ApplyFontOrFallback(rlTmp, _rockFont);
             rlTmp.text = "ROCK";
-            rlTmp.fontSize = 30f;
+            rlTmp.fontSize = 32f;
             rlTmp.fontStyle = FontStyles.Bold | FontStyles.UpperCase;
             rlTmp.alignment = TextAlignmentOptions.Center;
             rlTmp.textWrappingMode = TextWrappingModes.NoWrap;
@@ -625,7 +669,6 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
             rlTmp.raycastTarget = false;
         }
 
-        // Subtle cyan Star Power halo behind needle hub
         var glowGo = CreateUiChild("SpHubGlow", gGo.transform);
         var glr = glowGo.GetComponent<RectTransform>();
         glr.anchorMin = new Vector2(0.5f, 0.24f);
@@ -656,7 +699,6 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
 
         var root = CreateUiChild("GhScoreAmp", transform);
         _ampRoot = root.GetComponent<RectTransform>();
-        // Snugly flanking the lower-left of the GH3 highway!
         _ampRoot.anchorMin = new Vector2(0.225f, 0.255f);
         _ampRoot.anchorMax = new Vector2(0.225f, 0.255f);
         _ampRoot.anchoredPosition = Vector2.zero;
@@ -705,25 +747,26 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
             _streakPips[i] = pi;
         }
 
-        // Top LED Score readout (seated dead-center inside the glossy black LED window!)
+        // Top 7-Segment LED Score readout (authentic GH3 green-gold digital amp digits, NO commas!)
         var scGo = CreateUiChild("ScoreLed", bodyGo.transform);
         var scr = scGo.GetComponent<RectTransform>();
         scr.anchorMin = new Vector2(0.5f, _usingCustomAmpArt ? 0.735f : 0.81f);
         scr.anchorMax = new Vector2(0.5f, _usingCustomAmpArt ? 0.735f : 0.81f);
-        scr.sizeDelta = _usingCustomAmpArt ? new Vector2(148f, 34f) : new Vector2(174f, 40f);
+        scr.sizeDelta = _usingCustomAmpArt ? new Vector2(150f, 34f) : new Vector2(174f, 40f);
         _scoreText = scGo.AddComponent<TextMeshProUGUI>();
-        ApplyValidFont(_scoreText);
+        ApplyFontOrFallback(_scoreText, _ledFont);
         _scoreText.text = "0";
-        _scoreText.fontSize = 27f;
-        _scoreText.fontStyle = FontStyles.Bold;
+        _scoreText.fontSize = _ledFont != null ? 24f : 27f;
+        _scoreText.fontStyle = _ledFont != null ? FontStyles.Normal : FontStyles.Bold;
+        _scoreText.characterSpacing = _ledFont != null ? 2.5f : 0f;
         _scoreText.alignment = TextAlignmentOptions.Right;
         _scoreText.textWrappingMode = TextWrappingModes.NoWrap;
         _scoreText.color = _theme.ScoreDigits;
-        _scoreText.outlineWidth = 0.18f;
-        _scoreText.outlineColor = new Color32(4, 8, 4, 240);
+        _scoreText.outlineWidth = 0.12f;
+        _scoreText.outlineColor = new Color32(4, 16, 4, 220);
         _scoreText.raycastTarget = false;
 
-        // Center-bottom Giant Glowing Multiplier Orb (seated dead-center inside the bolted chrome bezel!)
+        // Center-bottom Giant Glowing Multiplier Orb (heavy rock display font!)
         var orbGo = CreateUiChild("MultOrb", bodyGo.transform);
         var or = orbGo.GetComponent<RectTransform>();
         or.anchorMin = new Vector2(0.5f, _usingCustomAmpArt ? 0.370f : 0.37f);
@@ -737,9 +780,9 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
         var mtGo = CreateUiChild("MultText", orbGo.transform);
         StretchFull(mtGo.GetComponent<RectTransform>());
         _multText = mtGo.AddComponent<TextMeshProUGUI>();
-        ApplyValidFont(_multText);
-        _multText.text = "1x";
-        _multText.fontSize = 40f;
+        ApplyFontOrFallback(_multText, _rockFont);
+        _multText.text = "x1";
+        _multText.fontSize = _rockFont != null ? 48f : 40f;
         _multText.fontStyle = FontStyles.Bold;
         _multText.alignment = TextAlignmentOptions.Center;
         _multText.textWrappingMode = TextWrappingModes.NoWrap;
@@ -748,7 +791,7 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
         _multText.outlineColor = new Color32(10, 6, 16, 245);
         _multText.raycastTarget = false;
 
-        // Bottom-right mechanical Note Streak counter (seated dead-center inside the riveted counter slot!)
+        // Bottom-right mechanical Note Streak counter (bold condensed mechanical font!)
         var stBgGo = CreateUiChild("StreakPlate", _usingCustomAmpArt ? bodyGo.transform : root.transform);
         var stBgRect = stBgGo.GetComponent<RectTransform>();
         stBgRect.anchorMin = _usingCustomAmpArt ? new Vector2(0.768f, 0.215f) : new Vector2(0.5f, 0.08f);
@@ -765,14 +808,14 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
         var stGo = CreateUiChild("StreakText", stBgGo.transform);
         StretchFull(stGo.GetComponent<RectTransform>());
         _streakText = stGo.AddComponent<TextMeshProUGUI>();
-        ApplyValidFont(_streakText);
+        ApplyFontOrFallback(_streakText, _counterFont);
         _streakText.text = "0";
-        _streakText.fontSize = _usingCustomAmpArt ? 19f : 23f;
-        _streakText.fontStyle = FontStyles.Bold;
+        _streakText.fontSize = _usingCustomAmpArt ? 20f : 23f;
+        _streakText.characterSpacing = 1.5f;
         _streakText.alignment = TextAlignmentOptions.Center;
         _streakText.textWrappingMode = TextWrappingModes.NoWrap;
-        _streakText.color = new Color(0.95f, 0.97f, 1f, 1f);
-        _streakText.outlineWidth = 0.20f;
+        _streakText.color = new Color(0.96f, 0.98f, 1f, 1f);
+        _streakText.outlineWidth = 0.16f;
         _streakText.outlineColor = new Color32(6, 6, 12, 245);
         _streakText.raycastTarget = false;
     }
@@ -784,7 +827,7 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
         _calloutRoot.anchorMin = new Vector2(0.5f, 0.78f);
         _calloutRoot.anchorMax = new Vector2(0.5f, 0.78f);
         _calloutRoot.anchoredPosition = Vector2.zero;
-        _calloutRoot.sizeDelta = new Vector2(720f, 170f);
+        _calloutRoot.sizeDelta = new Vector2(740f, 175f);
         _calloutGroup = callGo.AddComponent<CanvasGroup>();
         _calloutGroup.alpha = 0f;
         _calloutGroup.blocksRaycasts = false;
@@ -803,9 +846,9 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
         var txtGo = CreateUiChild("SpCalloutText", callGo.transform);
         StretchFull(txtGo.GetComponent<RectTransform>());
         _calloutText = txtGo.AddComponent<TextMeshProUGUI>();
-        ApplyValidFont(_calloutText);
+        ApplyFontOrFallback(_calloutText, _rockFont);
         _calloutText.text = "STAR POWER!";
-        _calloutText.fontSize = 64f;
+        _calloutText.fontSize = _rockFont != null ? 74f : 64f;
         _calloutText.fontStyle = FontStyles.Bold | FontStyles.UpperCase;
         _calloutText.alignment = TextAlignmentOptions.Center;
         _calloutText.textWrappingMode = TextWrappingModes.NoWrap;
@@ -818,12 +861,19 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
 
     private void Update()
     {
+        if (_gameManager == null)
+            _gameManager = FindFirstObjectByType<GameManager>();
+
+        // Cleanly hide entire custom GH overlay whenever paused so it NEVER covers Pause Menu options!
+        bool paused = _gameManager != null && _gameManager.Paused;
+        if (_canvas != null && _canvas.enabled == paused)
+            _canvas.enabled = !paused;
+        if (paused)
+            return;
+
         float dt = Time.unscaledDeltaTime;
         if (dt <= 0f || dt > 0.25f)
             dt = 0.016f;
-
-        if (_gameManager == null)
-            _gameManager = FindFirstObjectByType<GameManager>();
 
         UpdateLiveTelemetry(dt);
         UpdateStarPowerEffects(dt);
@@ -881,14 +931,14 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
             }
             else if (fill > 0.05f)
             {
-                Color c = Color.Lerp(new Color(0.28f, 0.42f, 0.48f, 0.92f), _theme.SpCyan, fill);
+                Color c = Color.Lerp(new Color(0.32f, 0.44f, 0.50f, 0.94f), _theme.SpCyan, fill);
                 if (spReady)
                     c = Color.Lerp(c, Color.white, 0.32f * readyPulse);
                 bi.color = c;
             }
             else
             {
-                bi.color = new Color(0.32f, 0.36f, 0.40f, 0.85f);
+                bi.color = new Color(0.34f, 0.38f, 0.42f, 0.88f);
             }
         }
 
@@ -898,12 +948,12 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
             _rockLabelGlow.color = new Color(_theme.SpCyan.r, _theme.SpCyan.g, _theme.SpCyan.b, ga);
         }
 
-        // 3. Score, 5 Stars, Combo, 10 Streak Pips & Multiplier Orb
+        // 3. Score (authentic comma-free 7-segment LED digits when gh_led.ttf is loaded!), 5 Stars, Combo, 10 Pips & Multiplier Orb
         int score = _gameManager.BandScore;
         if (score != _lastDisplayedScore && _scoreText != null)
         {
             _lastDisplayedScore = score;
-            _scoreText.text = score.ToString("N0");
+            _scoreText.text = _ledFont != null ? score.ToString() : score.ToString("N0");
         }
 
         float stars = _gameManager.BandStars;
@@ -931,7 +981,6 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
         {
             var st = _gameManager.Players[0].BaseStats;
             combo = st.Combo;
-            // IMPORTANT: YARG's BaseStats.ScoreMultiplier ALREADY includes the 2x Star Power bonus (e.g. 8x)!
             displayMult = Math.Max(1, st.ScoreMultiplier);
             if (st.IsStarPowerActive)
                 anySp = true;
@@ -942,7 +991,7 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
         if (combo != _lastDisplayedStreak && _streakText != null)
         {
             _lastDisplayedStreak = combo;
-            _streakText.text = combo.ToString("N0");
+            _streakText.text = combo.ToString();
         }
 
         if (displayMult != _lastDisplayedMult && _multText != null)
@@ -950,7 +999,8 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
             if (displayMult > _lastDisplayedMult && displayMult >= 2)
                 _multPunchTimer = 0.22f;
             _lastDisplayedMult = displayMult;
-            _multText.text = $"{displayMult}x";
+            // Authentic GH3 format: "x4" / "x8"
+            _multText.text = $"x{displayMult}";
         }
 
         // Multiplier Orb color + punch animation
@@ -1002,10 +1052,17 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
         if (_deployFlash > 0f)
             _deployFlash = Mathf.Max(0f, _deployFlash - dt * 2.8f);
 
+        // Live rail-locked crackling electric-cyan lightning along BOTH outer rails!
+        if (_lightning != null)
+        {
+            bool singleTrack = _gameManager == null || _gameManager.Players == null || _gameManager.Players.Count <= 1;
+            _lightning.SetState(singleTrack ? _spIntensity : 0f, _theme.SpCyan);
+        }
+
         if (_auraImage != null)
         {
             float a = auraEnabled
-                ? Mathf.Clamp01(_spIntensity * (0.18f + 0.06f * Mathf.Sin(Time.unscaledTime * 8.5f)) + _deployFlash * 0.32f)
+                ? Mathf.Clamp01(_spIntensity * (0.16f + 0.06f * Mathf.Sin(Time.unscaledTime * 8.5f)) + _deployFlash * 0.30f)
                 : 0f;
             _auraImage.color = new Color(_theme.SpCyan.r, _theme.SpCyan.g, _theme.SpCyan.b, a);
         }
@@ -1039,7 +1096,7 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
     {
         if (_spActive)
         {
-            _sparkAccum += dt * 15f;
+            _sparkAccum += dt * 16f;
             while (_sparkAccum >= 1f)
             {
                 _sparkAccum -= 1f;
@@ -1078,9 +1135,13 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
     {
         bool left = _rng.NextDouble() < 0.5;
         float t = (float)_rng.NextDouble() * 0.85f;
-        // Measured directly off GH3 16:9 highway rails: bottom (585,0)->top (812,535) and right (1335,0)->(1108,535)
-        float x = left ? Mathf.Lerp(585f, 812f, t) : Mathf.Lerp(1335f, 1108f, t);
-        float y = Mathf.Lerp(30f, 520f, t);
+        float bx = _theme?.RailBottomX ?? 383f;
+        float tx = _theme?.RailTopX ?? 146f;
+        float by = (_theme?.RailBottomY ?? -540f) + 540f;
+        float ty = (_theme?.RailTopY ?? -25f) + 540f;
+
+        float x = left ? Mathf.Lerp(960f - bx, 960f - tx, t) : Mathf.Lerp(960f + bx, 960f + tx, t);
+        float y = Mathf.Lerp(by + 20f, ty - 15f, t);
 
         for (int i = 0; i < SparkPoolSize; i++)
         {
@@ -1089,7 +1150,7 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
                 continue;
 
             s.Alive = true;
-            s.MaxLife = 0.32f + (float)_rng.NextDouble() * 0.38f;
+            s.MaxLife = 0.30f + (float)_rng.NextDouble() * 0.36f;
             s.Life = s.MaxLife;
             s.BaseScale = 0.65f + (float)_rng.NextDouble() * 0.72f;
             float outX = (left ? -1f : 1f) * (45f + (float)_rng.NextDouble() * 110f);
@@ -1100,10 +1161,16 @@ internal sealed class GuitarHeroOverlayFx : MonoBehaviour
         }
     }
 
-    private static void ApplyValidFont(TextMeshProUGUI tmp)
+    private static void ApplyFontOrFallback(TextMeshProUGUI tmp, TMP_FontAsset preferred)
     {
         if (tmp == null)
             return;
+
+        if (preferred != null)
+        {
+            tmp.font = preferred;
+            return;
+        }
 
         if (!RockBandOverlayFx.IsValidAlphaFont(RockBandOverlayFx.CachedGameFont))
             RockBandOverlayFx.CachedGameFont = null;

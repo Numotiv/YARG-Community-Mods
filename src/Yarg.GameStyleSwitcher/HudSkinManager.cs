@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using TMPro;
 using UnityEngine;
 
 namespace Yarg.GameStyleSwitcher;
@@ -8,6 +9,7 @@ namespace Yarg.GameStyleSwitcher;
 internal static class HudSkinManager
 {
     private static readonly Dictionary<string, Sprite> SpriteCache = new(StringComparer.OrdinalIgnoreCase);
+    private static readonly Dictionary<string, TMP_FontAsset> FontCache = new(StringComparer.OrdinalIgnoreCase);
 
     private static readonly string[] HudSubfolders =
     {
@@ -99,5 +101,37 @@ Supported filenames (all optional — omitted files keep YARG's default):
             Plugin.Log?.LogWarning($"Failed to load HUD sprite '{fullPath}': {ex.Message}");
             return null;
         }
+    }
+
+    public static TMP_FontAsset TryLoadFont(string gameFolderKey, string fileName)
+    {
+        if (string.IsNullOrEmpty(gameFolderKey) || string.IsNullOrEmpty(Plugin.HudRootDir))
+            return null;
+
+        string fullPath = Path.Combine(Plugin.HudRootDir, gameFolderKey, fileName);
+        if (!File.Exists(fullPath))
+            return null;
+
+        if (FontCache.TryGetValue(fullPath, out var cached) && cached != null)
+            return cached;
+
+        try
+        {
+            var osFont = new Font(fullPath);
+            osFont.hideFlags = HideFlags.HideAndDontSave;
+            var tmpFont = TMP_FontAsset.CreateFontAsset(osFont);
+            if (tmpFont != null)
+            {
+                tmpFont.name = $"GSS_Font_{gameFolderKey}_{Path.GetFileNameWithoutExtension(fileName)}";
+                tmpFont.hideFlags = HideFlags.HideAndDontSave;
+                FontCache[fullPath] = tmpFont;
+                return tmpFont;
+            }
+        }
+        catch (Exception ex)
+        {
+            Plugin.Log?.LogWarning($"Failed to load HUD font '{fullPath}': {ex.Message}");
+        }
+        return null;
     }
 }

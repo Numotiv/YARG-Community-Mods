@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using YARG.Gameplay;
 
 namespace Yarg.GameStyleSwitcher;
 
@@ -214,6 +215,7 @@ internal sealed class RockBandOverlayFx : MonoBehaviour
     private static Sprite _fallbackMedallion;
 
     private RbEraTheme _theme;
+    private GameManager _gameManager;
     private Canvas _canvas;
     private Image _auraImage;
 
@@ -326,7 +328,7 @@ internal sealed class RockBandOverlayFx : MonoBehaviour
 
         _canvas = gameObject.AddComponent<Canvas>();
         _canvas.renderMode = RenderMode.ScreenSpaceOverlay;
-        _canvas.sortingOrder = 45; // Above gameplay HUD & video, below Pause / ConfigurationManager
+        _canvas.sortingOrder = 1; // Below Pause Menu & ConfigurationManager!
 
         var scaler = gameObject.AddComponent<CanvasScaler>();
         scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
@@ -558,6 +560,15 @@ internal sealed class RockBandOverlayFx : MonoBehaviour
 
     private void Update()
     {
+        if (_gameManager == null)
+            _gameManager = FindFirstObjectByType<GameManager>();
+
+        bool paused = _gameManager != null && _gameManager.Paused;
+        if (_canvas != null && _canvas.enabled == paused)
+            _canvas.enabled = !paused;
+        if (paused)
+            return;
+
         float dt = Time.unscaledDeltaTime;
         if (dt <= 0f || dt > 0.25f)
             dt = 0.016f;

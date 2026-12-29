@@ -615,10 +615,9 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
             "GreenDay" => "AE",                                    // ~76% opaque glossy near-black glass
             "RB3" => "BA",                                         // ~82% opaque deep smoky navy glass
             "RB4" => "CA",                                         // ~89% opaque sleek dark modern glass
-            "GH1" or "GH2" or "GH80s" => "E0",                     // ~96% opaque classic illustrated fretboard
-            "GH3" or "GHA" => "C8",                                // ~88% opaque moody dark fretboard
-            "GHWT" or "GHM" or "GHSH" => "BA",                     // ~82% opaque translucent dark fretboard
-            "GH5" or "BH" or "GHVH" or "GHWoR" => "B4",            // ~79% opaque sleek dark translucent glass
+            "GH1" or "GH2" or "GH80s" or "GH3" or "GHA" => "FF",   // 100% solid opaque classic GH fretboard
+            "GHWT" or "GHM" or "GHSH" or "GHVH" => "E4",           // ~97% opaque dark band-era fretboard
+            "GH5" or "BH" or "GHWoR" => "D4",                      // ~93% opaque sleek modern GH fretboard
             _ => "FF",
         };
     }

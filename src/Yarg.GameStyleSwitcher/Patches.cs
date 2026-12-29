@@ -773,23 +773,10 @@ internal static class Patches
 
         try
         {
-            float sp = Mathf.Clamp01(__instance.StarpowerState);
-
-            // On Guitar Hero games, drive true 3D LineRenderer crackling lightning directly on the 3D highway rails!
-            if (ghTheme != null)
-            {
-                var bolt3d = __instance.GetComponent<GhRailLightning3D>();
-                if (bolt3d == null && TrackMeshField?.GetValue(__instance) is MeshRenderer tm && tm != null)
-                {
-                    bolt3d = __instance.gameObject.AddComponent<GhRailLightning3D>();
-                    bolt3d.Setup(tm, ghTheme.SpCyan);
-                }
-                bolt3d?.UpdateIntensity(sp, ghTheme.SpCyan);
-            }
-
             if (TrackTrimMaterialsField?.GetValue(__instance) is not List<Material> trims || trims.Count == 0)
                 return;
 
+            float sp = Mathf.Clamp01(__instance.StarpowerState);
             float groove = TrackGrooveStateField != null ? (float)TrackGrooveStateField.GetValue(__instance) : 0f;
             float fail = Mathf.Clamp01(__instance.FailState);
 
@@ -945,7 +932,8 @@ internal static class Patches
             }
             else
             {
-                col = displayMultiplier > multiplier
+                bool ghSp = displayMultiplier > multiplier || (GuitarHeroOverlayFx.Active?.IsStarPowerActive == true);
+                col = ghSp
                     ? ghTheme.SpCyan
                     : multiplier switch
                     {
