@@ -15,9 +15,9 @@ Clean, plug-and-play community mods and progression-based Career Mode setlists f
 ## 1-Click Install (Windows — Easiest Method)
 
 1. Download whichever `.zip` you want from **[Releases](https://github.com/Numotiv/YARG-Community-Mods/releases/latest)**:
-   - `YARG-Complete-Community-Pack-v1.4.0.zip` *(all 3 together — pick what you want in the installer)*
+   - `YARG-Complete-Community-Pack-v1.4.1.zip` *(all 3 together — pick what you want in the installer)*
    - `YARG-Pro-Cymbal-Toggles-v1.0.0.zip` *(just the 1/2/3-cymbal Pro Drums & anti-static mod)*
-   - `YARG-Game-Style-Switcher-v1.4.0.zip` *(just the era style/timing switcher, authentic smoked-glass highway translucency, straight-rail RB cameras, full Rock Band Overdrive/Beatlemania FX & reactive 3D rails, Cyan SP notes, Bass Groove glow, custom highway + 2D HUD skin loader & video HUD fix)*
+   - `YARG-Game-Style-Switcher-v1.4.1.zip` *(just the era style/timing switcher, authentic smoked-glass highway translucency, straight-rail RB cameras, full Rock Band Overdrive/Beatlemania FX & reactive 3D rails, Cyan SP notes, Bass Groove glow, custom highway + 2D HUD skin loader & video HUD fix)*
    - `YARG-Classic-Careers-Pack-v1.2.0.zip` *(just the 33 authentic Career Mode setlists)*
 2. **Close YARG** if it is currently running.
 3. Extract the `.zip` anywhere (Desktop, Downloads, etc.) and double-click **`Install.bat`**.

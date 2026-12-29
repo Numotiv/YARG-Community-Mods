@@ -502,9 +502,9 @@ internal static class Patches
                 ovImg.sprite = ov;
                 ovImg.type = Image.Type.Sliced;
             }
-            if (ScoreTextField?.GetValue(__instance) is TextMeshProUGUI scoreTmp && scoreTmp != null && scoreTmp.font != null)
+            if (ScoreTextField?.GetValue(__instance) is TextMeshProUGUI scoreTmp && scoreTmp != null)
             {
-                RockBandOverlayFx.CachedGameFont = scoreTmp.font;
+                RockBandOverlayFx.TryRegisterFont(scoreTmp.font);
             }
             if ((bg != null || ov != null) && Plugin.Instance?.LogStyleChanges.Value == true)
                 Plugin.Log.LogInfo($"[HUD] Applied '{key}' ScoreBox/Star/Solo/RockMeter HUD skin.");
@@ -812,8 +812,8 @@ internal static class Patches
 
         try
         {
-            if (TextNotifTextField?.GetValue(__instance) is TextMeshProUGUI tmp && tmp != null && tmp.font != null)
-                RockBandOverlayFx.CachedGameFont = tmp.font;
+            if (TextNotifTextField?.GetValue(__instance) is TextMeshProUGUI tmp && tmp != null)
+                RockBandOverlayFx.TryRegisterFont(tmp.font);
 
             if (notificationText.IndexOf("STAR POWER", StringComparison.OrdinalIgnoreCase) >= 0)
             {

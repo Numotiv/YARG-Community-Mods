@@ -405,7 +405,7 @@ internal sealed class RockBandOverlayFx : MonoBehaviour
         _calloutRadial = radGo.AddComponent<Image>();
         _calloutRadial.sprite = radialSprite;
         _calloutRadial.raycastTarget = false;
-        _calloutRadial.color = new Color(theme.AccentGold.r, theme.AccentGold.g, theme.AccentGold.b, 0.78f);
+        _calloutRadial.color = new Color(theme.AccentGold.r, theme.AccentGold.g, theme.AccentGold.b, 0.58f);
 
         // Authentic Harmonix horizontal filigree ribbon behind text (if present)
         if (ribbonSprite != null)
@@ -418,7 +418,7 @@ internal sealed class RockBandOverlayFx : MonoBehaviour
             _calloutRibbon = ribGo.AddComponent<Image>();
             _calloutRibbon.sprite = ribbonSprite;
             _calloutRibbon.raycastTarget = false;
-            _calloutRibbon.color = new Color(theme.AccentGold.r, theme.AccentGold.g, theme.AccentGold.b, 0.85f);
+            _calloutRibbon.color = new Color(theme.AccentGold.r, theme.AccentGold.g, theme.AccentGold.b, 0.55f);
         }
 
         // Bold glowing callout title
@@ -431,14 +431,14 @@ internal sealed class RockBandOverlayFx : MonoBehaviour
         _calloutText = txtGo.AddComponent<TextMeshProUGUI>();
         ApplyBestFont(_calloutText);
         _calloutText.text = theme.OverdriveCallout;
-        _calloutText.fontSize = 68f;
+        _calloutText.fontSize = 64f;
         _calloutText.fontStyle = FontStyles.Bold | FontStyles.UpperCase;
         _calloutText.alignment = TextAlignmentOptions.Center;
         _calloutText.textWrappingMode = TextWrappingModes.NoWrap;
-        _calloutText.characterSpacing = 6f;
-        _calloutText.color = Color.Lerp(Color.white, theme.AccentGold, 0.35f);
-        _calloutText.outlineWidth = 0.24f;
-        _calloutText.outlineColor = new Color32(18, 12, 0, 235);
+        _calloutText.characterSpacing = 5f;
+        _calloutText.color = Color.Lerp(Color.white, theme.AccentGold, 0.25f);
+        _calloutText.outlineWidth = 0.28f;
+        _calloutText.outlineColor = new Color32(14, 10, 0, 245);
         _calloutText.raycastTarget = false;
 
         // 4. Top-Right Star / Gold Stars celebration callout
@@ -789,23 +789,66 @@ internal sealed class RockBandOverlayFx : MonoBehaviour
         }
     }
 
+    public static bool IsValidAlphaFont(TMP_FontAsset font)
+    {
+        if (font == null)
+            return false;
+
+        try
+        {
+            // Reject digits-only scoreboard fonts and icon-only fonts!
+            return font.HasCharacter('O', true, true)
+                && font.HasCharacter('V', true, true)
+                && font.HasCharacter('E', true, true)
+                && font.HasCharacter('R', true, true)
+                && font.HasCharacter('D', true, true)
+                && font.HasCharacter('B', true, true)
+                && font.HasCharacter('A', true, true);
+        }
+        catch
+        {
+            return false;
+        }
+    }
+
+    public static void TryRegisterFont(TMP_FontAsset font)
+    {
+        if (CachedGameFont == null && IsValidAlphaFont(font))
+            CachedGameFont = font;
+    }
+
     private static void ApplyBestFont(TextMeshProUGUI tmp)
     {
         if (tmp == null)
             return;
 
-        if (CachedGameFont != null)
+        if (!IsValidAlphaFont(CachedGameFont))
+            CachedGameFont = null;
+
+        if (CachedGameFont == null)
         {
-            tmp.font = CachedGameFont;
-            return;
+            // 1. Prefer TMP_Settings.defaultFontAsset if it has full alphabet
+            if (IsValidAlphaFont(TMP_Settings.defaultFontAsset))
+            {
+                CachedGameFont = TMP_Settings.defaultFontAsset;
+            }
+            else
+            {
+                // 2. Scan live scene TMP texts for a valid alphabetic font (skipping digits-only ScoreBox font)
+                var all = FindObjectsByType<TextMeshProUGUI>(FindObjectsSortMode.None);
+                for (int i = 0; i < all.Length; i++)
+                {
+                    if (all[i] != null && all[i] != tmp && IsValidAlphaFont(all[i].font))
+                    {
+                        CachedGameFont = all[i].font;
+                        break;
+                    }
+                }
+            }
         }
 
-        var existing = FindFirstObjectByType<TextMeshProUGUI>();
-        if (existing != null && existing.font != null)
-        {
-            CachedGameFont = existing.font;
+        if (CachedGameFont != null)
             tmp.font = CachedGameFont;
-        }
     }
 
     private static GameObject CreateUiChild(string name, Transform parent)
