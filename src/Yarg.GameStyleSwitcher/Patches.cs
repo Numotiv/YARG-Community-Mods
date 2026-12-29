@@ -57,7 +57,8 @@ internal static class Patches
     private static readonly FieldInfo FailSpActiveField = AccessTools.Field(typeof(FailMeter), "_sp");
     private static readonly FieldInfo FailMeterContainerField = AccessTools.Field(typeof(FailMeter), "_meterContainer");
 
-    // Authentic Rock Band live FX reflection handles (3D rails, Overdrive bar, ComboMeter, TextNotifications, StarScoreDisplay)
+    // Authentic Rock Band & Guitar Hero live FX reflection handles (3D rails, 3D lightning, Overdrive bar, ComboMeter, TextNotifications, StarScoreDisplay)
+    private static readonly FieldInfo TrackMeshField = AccessTools.Field(typeof(TrackMaterial), "_trackMesh");
     private static readonly FieldInfo TrackTrimMaterialsField = AccessTools.Field(typeof(TrackMaterial), "_trimMaterials");
     private static readonly FieldInfo TrackGrooveStateField = AccessTools.Field(typeof(TrackMaterial), "_grooveState");
     private static readonly FieldInfo StarpowerBarRendererField = AccessTools.Field(typeof(StarpowerBar), "_starpowerBar");
@@ -772,11 +773,24 @@ internal static class Patches
 
         try
         {
+            float sp = Mathf.Clamp01(__instance.StarpowerState);
+
+            // On Guitar Hero games, drive true 3D LineRenderer crackling lightning directly on the 3D highway rails!
+            if (ghTheme != null)
+            {
+                var bolt3d = __instance.GetComponent<GhRailLightning3D>();
+                if (bolt3d == null && TrackMeshField?.GetValue(__instance) is MeshRenderer tm && tm != null)
+                {
+                    bolt3d = __instance.gameObject.AddComponent<GhRailLightning3D>();
+                    bolt3d.Setup(tm, ghTheme.SpCyan);
+                }
+                bolt3d?.UpdateIntensity(sp, ghTheme.SpCyan);
+            }
+
             if (TrackTrimMaterialsField?.GetValue(__instance) is not List<Material> trims || trims.Count == 0)
                 return;
 
             float groove = TrackGrooveStateField != null ? (float)TrackGrooveStateField.GetValue(__instance) : 0f;
-            float sp = Mathf.Clamp01(__instance.StarpowerState);
             float fail = Mathf.Clamp01(__instance.FailState);
 
             Color railNorm = rbTheme != null ? rbTheme.RailNormal : ghTheme.RailNormal;
