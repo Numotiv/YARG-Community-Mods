@@ -5,6 +5,7 @@ using System.IO;
 using System.Linq;
 using YARG.Career;
 using YARG.Core;
+using YARG.Core.Engine;
 using YARG.Core.Game;
 using YARG.Core.Song;
 using YARG.Settings.Customization;
@@ -619,6 +620,78 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
             "GHWT" or "GHM" or "GHSH" => "BA",                     // ~82% opaque translucent dark fretboard
             "GH5" or "BH" or "GHVH" or "GHWoR" => "B4",            // ~79% opaque sleek dark translucent glass
             _ => "FF",
+        };
+    }
+
+    public static RockMeterPreset ResolveRockMeterPreset(string gameFolderKey, GameStyleId fallbackStyle)
+    {
+        EnsureInitialized();
+        string key = !string.IsNullOrEmpty(gameFolderKey)
+            ? gameFolderKey
+            : fallbackStyle switch
+            {
+                GameStyleId.GH1_2_80s => "GH2",
+                GameStyleId.GH3_Aerosmith => "GH3",
+                GameStyleId.GH_Modern => "GHWT",
+                GameStyleId.RB1 => "RB1",
+                GameStyleId.RB2 => "RB2",
+                GameStyleId.BeatlesRB => "Beatles",
+                GameStyleId.LegoRB => "Lego",
+                GameStyleId.GreenDayRB => "GreenDay",
+                GameStyleId.RB3 => "RB3",
+                GameStyleId.RB4 => "RB4",
+                _ => null,
+            };
+
+        return key switch
+        {
+            "RB1" => MakeRockMeter("Authentic RB1 (Strict)", 0.55f, 1.35f, 0.45f, 0.70f, 3.8f, 1.25f, 0.80f),
+            "RB2" or "Beatles" or "GreenDay" => MakeRockMeter("Authentic RB2 Era (Normal)", 0.66f, 1.00f, 0.333f, 1.00f, 4.5f, 1.00f, 1.00f),
+            "Lego" => MakeRockMeter("Authentic LEGO RB (Casual)", 0.85f, 0.55f, 0.15f, 1.85f, 5.0f, 0.45f, 1.85f),
+            "RB3" => MakeRockMeter("Authentic RB3 (Normal+)", 0.72f, 0.90f, 0.30f, 1.15f, 5.0f, 0.90f, 1.15f),
+            "RB4" => MakeRockMeter("Authentic RB4 (Accessible)", 0.80f, 0.80f, 0.25f, 1.30f, 5.0f, 0.80f, 1.30f),
+            "GH1" or "GH2" or "GH80s" => MakeRockMeter("Authentic Classic GH (Hard)", 0.50f, 1.45f, 0.50f, 0.60f, 3.5f, 1.35f, 0.65f),
+            "GH3" or "GHA" => MakeRockMeter("Authentic GH3 (Tough)", 0.50f, 1.30f, 0.45f, 0.75f, 4.8f, 1.25f, 0.75f),
+            "GHWT" or "GHM" or "GHSH" or "GHVH" => MakeRockMeter("Authentic GH Band (Normal)", 0.55f, 1.10f, 0.35f, 0.95f, 4.5f, 1.05f, 0.95f),
+            "GH5" or "GHWoR" => MakeRockMeter("Authentic Modern GH (Normal+)", 0.62f, 0.95f, 0.30f, 1.10f, 5.0f, 0.90f, 1.10f),
+            "BH" => MakeRockMeter("Authentic Band Hero (Easy)", 0.82f, 0.65f, 0.18f, 1.65f, 5.0f, 0.55f, 1.65f),
+            _ => RockMeterPreset.Normal,
+        };
+    }
+
+    public static BandComboType ResolveBandComboType(string gameFolderKey, GameStyleId fallbackStyle)
+    {
+        if (IsRockBandFamily(fallbackStyle))
+            return BandComboType.Off;
+
+        return gameFolderKey switch
+        {
+            "RB1" or "RB2" or "RB3" or "RB4" or "Beatles" or "Lego" or "GreenDay" => BandComboType.Off,
+            "GH5" or "BH" or "GHWoR" => BandComboType.Lenient,
+            "GH1" or "GH2" or "GH80s" or "GH3" or "GHA" or "GHWT" or "GHM" or "GHSH" or "GHVH" => BandComboType.Strict,
+            _ => fallbackStyle == GameStyleId.None ? BandComboType.Off : BandComboType.Strict,
+        };
+    }
+
+    private static RockMeterPreset MakeRockMeter(
+        string name,
+        float startingHappiness,
+        float missDamage,
+        float overhitDamage,
+        float hitRecovery,
+        float starPowerEffect,
+        float vocalsMissDamage,
+        float vocalsHitRecovery)
+    {
+        return new RockMeterPreset(name, true)
+        {
+            StartingHappiness = startingHappiness,
+            MissDamageMultiplier = missDamage,
+            OverhitDamageMultiplier = overhitDamage,
+            HitRecoveryMultiplier = hitRecovery,
+            StarPowerEffectMultiplier = starPowerEffect,
+            VocalsMissDamageMultiplier = vocalsMissDamage,
+            VocalsHitRecoveryMultiplier = vocalsHitRecovery,
         };
     }
 

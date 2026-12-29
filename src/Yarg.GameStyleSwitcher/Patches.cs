@@ -8,6 +8,7 @@ using UnityEngine.UI;
 using YARG;
 using YARG.Core;
 using YARG.Core.Chart;
+using YARG.Core.Engine;
 using YARG.Core.Game;
 using YARG.Core.Song;
 using YARG.Gameplay;
@@ -27,6 +28,10 @@ internal static class Patches
     private static readonly MethodInfo SetHighwayPreset = AccessTools.PropertySetter(typeof(YargPlayer), nameof(YargPlayer.HighwayPreset));
     private static readonly MethodInfo SetColorProfile = AccessTools.PropertySetter(typeof(YargPlayer), nameof(YargPlayer.ColorProfile));
     private static readonly MethodInfo SetEnginePreset = AccessTools.PropertySetter(typeof(YargPlayer), nameof(YargPlayer.EnginePreset));
+    private static readonly MethodInfo SetRockMeterPreset = AccessTools.PropertySetter(typeof(YargPlayer), nameof(YargPlayer.RockMeterPreset));
+
+    private static readonly FieldInfo GameManagerBandComboTypeField = AccessTools.Field(typeof(GameManager), "_bandComboType");
+    private static readonly FieldInfo ScoreBandComboObjectField = AccessTools.Field(typeof(ScoreBox), "_bandComboObject");
 
     private static readonly FieldInfo BgSourceField = AccessTools.Field(typeof(BackgroundManager), "_source");
     private static readonly FieldInfo SongInfoCanvasGroupField = AccessTools.Field(typeof(SongInfoText), "_canvasGroup");
@@ -136,12 +141,25 @@ internal static class Patches
         if (_activeGameplayBundle != null)
         {
             _inCreatePlayers = true;
+
+            if (plugin.SwitchBandStreakMode.Value && GameManagerBandComboTypeField != null)
+            {
+                var bandCombo = GameStyleCatalog.ResolveBandComboType(_activeSpecificGameKey, styleId);
+                GameManagerBandComboTypeField.SetValue(__instance, bandCombo);
+            }
+
             if (plugin.LogStyleChanges.Value)
             {
+                var bandStr = plugin.SwitchBandStreakMode.Value
+                    ? GameStyleCatalog.ResolveBandComboType(_activeSpecificGameKey, styleId).ToString()
+                    : "unchanged";
+                var rmStr = plugin.SwitchRockMeterDifficulty.Value
+                    ? GameStyleCatalog.ResolveRockMeterPreset(_activeSpecificGameKey, styleId).Name
+                    : "unchanged";
                 Plugin.Log.LogInfo(
                     $"[Style] Applying '{_activeGameplayBundle.DisplayName}' (GameKey={_activeSpecificGameKey}) for '{song?.Name}' " +
                     $"(Visuals={plugin.SwitchVisuals.Value}: Theme={_activeGameplayBundle.ThemeName}, Cam={_activeGameplayBundle.CameraName}, HW={_activeGameplayBundle.Highway.Name}; " +
-                    $"Engine={plugin.SwitchEngineTiming.Value}: {_activeGameplayBundle.Engine.Name}).");
+                    $"Engine={plugin.SwitchEngineTiming.Value}: {_activeGameplayBundle.Engine.Name}; RockMeter={rmStr}; BandStreak={bandStr}).");
             }
         }
     }
@@ -217,6 +235,12 @@ internal static class Patches
                     : _activeGameplayBundle.Engine;
 
                 SetEnginePreset?.Invoke(__instance, new object[] { engine });
+            }
+
+            if (plugin.SwitchRockMeterDifficulty.Value)
+            {
+                var rockMeter = GameStyleCatalog.ResolveRockMeterPreset(_activeSpecificGameKey, _activeGameplayBundle.Id);
+                SetRockMeterPreset?.Invoke(__instance, new object[] { rockMeter });
             }
         }
         catch (Exception ex)
@@ -481,6 +505,24 @@ internal static class Patches
     {
         if (__instance == null)
             return;
+
+        // Apply per-game Band Streak visibility independently of custom 2D HUD skins
+        try
+        {
+            if (_activeGameplayBundle != null
+                && Plugin.Instance?.EnableStyleSwitching.Value == true
+                && Plugin.Instance.SwitchBandStreakMode.Value
+                && ScoreBandComboObjectField?.GetValue(__instance) is GameObject bandComboObj
+                && bandComboObj != null)
+            {
+                var bandCombo = GameStyleCatalog.ResolveBandComboType(_activeSpecificGameKey, _activeGameplayBundle.Id);
+                bandComboObj.SetActive(bandCombo != BandComboType.Off);
+            }
+        }
+        catch (Exception ex)
+        {
+            Plugin.Log?.LogWarning($"BandCombo visibility toggle error: {ex.Message}");
+        }
 
         string key = ResolveCurrentHudGameKey();
         if (string.IsNullOrEmpty(key))

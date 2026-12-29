@@ -30,7 +30,7 @@ public sealed class Plugin : BaseUnityPlugin
 {
     public const string PluginGuid = "community.yarg.gamestyleswitcher";
     public const string PluginName = "YARG Game Style Switcher";
-    public const string PluginVersion = "1.4.1";
+    public const string PluginVersion = "1.4.2";
 
     internal static ManualLogSource Log { get; private set; }
     internal static Plugin Instance { get; private set; }
@@ -43,6 +43,8 @@ public sealed class Plugin : BaseUnityPlugin
     internal ConfigEntry<bool> AuthenticHighwayTransparency { get; private set; }
     internal ConfigEntry<bool> UseAuthenticStraightCameras { get; private set; }
     internal ConfigEntry<bool> SwitchEngineTiming { get; private set; }
+    internal ConfigEntry<bool> SwitchRockMeterDifficulty { get; private set; }
+    internal ConfigEntry<bool> SwitchBandStreakMode { get; private set; }
     internal ConfigEntry<bool> KeepBlueMultiplierCircle { get; private set; }
     internal ConfigEntry<bool> CyanNotesDuringStarPower { get; private set; }
     internal ConfigEntry<bool> EnableCustomHighwayTextures { get; private set; }
@@ -102,6 +104,18 @@ public sealed class Plugin : BaseUnityPlugin
             true,
             "Swap hit windows, HOPO front-end behavior, and lane rules to match each game (e.g. loose infinite-frontend GH3 vs tight GH2 vs RB1/RB2/RB3/RB4).");
 
+        SwitchRockMeterDifficulty = Config.Bind(
+            "1. Style Switching",
+            "Switch Rock Meter Difficulty (Authentic Per Game)",
+            true,
+            "Match each game's real Rock/Crowd Meter feel (unforgiving RB1 & GH1/2/3, balanced RB2/3/GHWT/GH5, forgiving LEGO RB & Band Hero, accessible RB4). Cleanly restored on exit.");
+
+        SwitchBandStreakMode = Config.Bind(
+            "1. Style Switching",
+            "Switch Band Streak Mode (Off / Strict / Lenient)",
+            true,
+            "Authentic per-game Band Note Streak behavior: Off for all Rock Band games, Strict for GH1-GHVH (any miss resets shared streak), Lenient for GH5 / Band Hero / Warriors of Rock.");
+
         KeepBlueMultiplierCircle = Config.Bind(
             "1. Style Switching",
             "Keep Classic Blue Multiplier Circle",
@@ -159,7 +173,7 @@ public sealed class Plugin : BaseUnityPlugin
         _harmony = new Harmony(PluginGuid);
         _harmony.PatchAll(typeof(Patches));
 
-        Log.LogInfo($"{PluginName} v{PluginVersion} loaded (Scope={Scope.Value}, Visuals={SwitchVisuals.Value}, Transp={AuthenticHighwayTransparency.Value}, StraightCam={UseAuthenticStraightCameras.Value}, RbEraFx={EnableRockBandEraFx.Value}, Engine={SwitchEngineTiming.Value}, CyanSPNotes={CyanNotesDuringStarPower.Value}, CustomHW={EnableCustomHighwayTextures.Value}).");
+        Log.LogInfo($"{PluginName} v{PluginVersion} loaded (Scope={Scope.Value}, Visuals={SwitchVisuals.Value}, Transp={AuthenticHighwayTransparency.Value}, StraightCam={UseAuthenticStraightCameras.Value}, RbEraFx={EnableRockBandEraFx.Value}, Engine={SwitchEngineTiming.Value}, RockMeter={SwitchRockMeterDifficulty.Value}, BandStreak={SwitchBandStreakMode.Value}, CyanSPNotes={CyanNotesDuringStarPower.Value}, CustomHW={EnableCustomHighwayTextures.Value}).");
     }
 
     private void OnDestroy()
