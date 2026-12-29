@@ -8,7 +8,7 @@
     {
       "Name": "1. Nilbog High School \u2014 Opening Licks",
       "Id": "76c4b9e4-fbcb-5f52-a3af-a8e90c0cf395",
-      "Description": "High school battle of the bands \u2014 Beat 4 of 5 to trigger the Encore!",
+      "Description": "High school battle of the bands \u2014 Clear all 5 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "4238c3b1-c5cb-5806-b482-c20762c81b38",
@@ -91,14 +91,14 @@
       "VenueSize": "Starter",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 4,
+      "UnlockCriteria": 5,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "2. The Rat Cellar \u2014 Amp-Warmers",
       "Id": "1be431aa-5a6b-5e0b-b17c-8bf6603cac5b",
-      "Description": "Underground rock club \u2014 Beat 4 of 5 to trigger the Encore!",
+      "Description": "Underground rock club \u2014 Clear all 5 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "b9b18828-ff55-50fa-a4a0-351f4a4f7504",
@@ -154,7 +154,7 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 5,
+      "UnlockCriteria": 6,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -181,14 +181,14 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 9,
+      "UnlockCriteria": 11,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "3. Blackout Bar \u2014 String-Snappers",
       "Id": "3f3e6818-5477-5020-bcf8-1a7873758803",
-      "Description": "Packed dive bar gig \u2014 Beat 4 of 5 to trigger the Encore!",
+      "Description": "Packed dive bar gig \u2014 Clear all 5 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "308305dc-fd25-5835-aa5d-19bc697fb80a",
@@ -244,7 +244,7 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 10,
+      "UnlockCriteria": 12,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -271,14 +271,14 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 14,
+      "UnlockCriteria": 17,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "4. RedOctane Club \u2014 Thrash and Burn",
       "Id": "afcd6e47-14be-5ea9-a651-cc77c4b018fb",
-      "Description": "Mid-size rock club \u2014 Beat 4 of 5 to trigger the Encore!",
+      "Description": "Mid-size rock club \u2014 Clear all 5 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "3566d71f-d873-572c-a1b6-76c4b9a61730",
@@ -334,7 +334,7 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 15,
+      "UnlockCriteria": 18,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -361,14 +361,14 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 19,
+      "UnlockCriteria": 23,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "5. Rock City Theater \u2014 Return of the Shred",
       "Id": "790aa384-a731-5086-ad72-cfc753d28da4",
-      "Description": "Classic theater headliner \u2014 Beat 4 of 5 to trigger the Encore!",
+      "Description": "Classic theater headliner \u2014 Clear all 5 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "571c43fe-59aa-5233-8789-b13ed140494c",
@@ -424,7 +424,7 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 20,
+      "UnlockCriteria": 24,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -451,14 +451,14 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 24,
+      "UnlockCriteria": 29,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "6. Vans Warped Tour \u2014 Relentless Riffs",
       "Id": "d5206c8a-9358-500b-a9f6-d6fe19b9e2e6",
-      "Description": "Outdoor festival stage \u2014 Beat 4 of 5 to trigger the Encore!",
+      "Description": "Outdoor festival stage \u2014 Clear all 5 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "2f26fd83-6744-5bd5-9356-53bf39b91df7",
@@ -514,7 +514,7 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 25,
+      "UnlockCriteria": 30,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -541,14 +541,14 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 29,
+      "UnlockCriteria": 35,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "7. Harmonix Arena \u2014 Furious Fretwork",
       "Id": "a4c7cb27-5918-5cf0-b56a-584e33bdb9f3",
-      "Description": "Sold-out arena metal gauntlet \u2014 Beat 4 of 5 to trigger the Encore!",
+      "Description": "Sold-out arena metal gauntlet \u2014 Clear all 5 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "14113ac1-04e1-503a-89ad-c3c00d904415",
@@ -604,7 +604,7 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 30,
+      "UnlockCriteria": 36,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -631,14 +631,14 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 34,
+      "UnlockCriteria": 41,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "8. Stonehenge \u2014 Face-Melters",
       "Id": "71618640-9b33-5041-8fa8-84b1b7bd81e9",
-      "Description": "The legendary final showdown \u2014 Beat 4 of 5 to trigger the Encore!",
+      "Description": "The legendary final showdown \u2014 Clear all 5 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "b1396de9-ba2a-5a7b-aa79-b9823ecc3acd",
@@ -694,7 +694,7 @@
       "VenueSize": "Epic",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 35,
+      "UnlockCriteria": 42,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -721,7 +721,7 @@
       "VenueSize": "Epic",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 39,
+      "UnlockCriteria": 47,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },

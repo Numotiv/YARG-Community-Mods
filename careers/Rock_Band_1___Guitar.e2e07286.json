@@ -82,7 +82,7 @@
       "VenueSize": "Starter",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 3,
+      "UnlockCriteria": 4,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -136,7 +136,7 @@
       "VenueSize": "Starter",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 4,
+      "UnlockCriteria": 5,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -163,7 +163,7 @@
       "VenueSize": "Starter",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 7,
+      "UnlockCriteria": 9,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -217,7 +217,7 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 8,
+      "UnlockCriteria": 10,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -244,7 +244,7 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 11,
+      "UnlockCriteria": 14,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -298,7 +298,7 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 12,
+      "UnlockCriteria": 15,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -325,7 +325,7 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 15,
+      "UnlockCriteria": 19,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -379,7 +379,7 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 16,
+      "UnlockCriteria": 20,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -406,7 +406,7 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 19,
+      "UnlockCriteria": 24,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -460,7 +460,7 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 20,
+      "UnlockCriteria": 25,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -487,7 +487,7 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 23,
+      "UnlockCriteria": 29,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -541,7 +541,7 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 24,
+      "UnlockCriteria": 30,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -568,7 +568,7 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 27,
+      "UnlockCriteria": 34,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -622,7 +622,7 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 28,
+      "UnlockCriteria": 35,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -649,7 +649,7 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 31,
+      "UnlockCriteria": 39,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -703,7 +703,7 @@
       "VenueSize": "Epic",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 32,
+      "UnlockCriteria": 40,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -730,7 +730,7 @@
       "VenueSize": "Epic",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 35,
+      "UnlockCriteria": 44,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -865,7 +865,7 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 9,
+      "UnlockCriteria": 10,
       "CompletionMode": "SingleSong",
       "IsBonus": true
     }

@@ -8,7 +8,7 @@
     {
       "Name": "1. Opening Licks (The Basement)",
       "Id": "a6d719ed-6c63-516a-8283-2c652afe7850",
-      "Description": "The Basement \u2014 Beat 3 of 4 to trigger the Encore!",
+      "Description": "The Basement \u2014 Clear all 4 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "dd18790a-760c-5990-af92-c86549d5b661",
@@ -82,14 +82,14 @@
       "VenueSize": "Starter",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 3,
+      "UnlockCriteria": 4,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "2. Amp Warmers (The Rat Cellar)",
       "Id": "b605d1f4-8f2c-511a-bd67-b0a492f25c6b",
-      "Description": "The Rat Cellar \u2014 Beat 3 of 4 to trigger the Encore!",
+      "Description": "The Rat Cellar \u2014 Clear all 4 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "591c5832-e75e-51a2-b232-944ae6aa9b70",
@@ -136,7 +136,7 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 4,
+      "UnlockCriteria": 5,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -163,14 +163,14 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 7,
+      "UnlockCriteria": 9,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "3. String Snappers (Blackout Bar)",
       "Id": "1b781185-033b-55d5-baa2-3f439ca426b7",
-      "Description": "Blackout Bar \u2014 Beat 3 of 4 to trigger the Encore!",
+      "Description": "Blackout Bar \u2014 Clear all 4 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "9bf72aba-460a-563d-bf57-1fda0def4244",
@@ -217,7 +217,7 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 8,
+      "UnlockCriteria": 10,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -244,14 +244,14 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 11,
+      "UnlockCriteria": 14,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "4. Return of the Shred (RedOctane Club)",
       "Id": "f4d9bffd-e898-520b-9c41-7db1611ca37d",
-      "Description": "RedOctane Club \u2014 Beat 3 of 4 to trigger the Encore!",
+      "Description": "RedOctane Club \u2014 Clear all 4 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "0e642d63-e5cb-5c9e-a6f5-08f4e27182d7",
@@ -298,7 +298,7 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 12,
+      "UnlockCriteria": 15,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -325,14 +325,14 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 15,
+      "UnlockCriteria": 19,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "5. Relentless Riffs (Rock City Theater)",
       "Id": "a833d8ec-7b03-57a1-83d1-166555b9ac6e",
-      "Description": "Rock City Theater \u2014 Beat 3 of 4 to trigger the Encore!",
+      "Description": "Rock City Theater \u2014 Clear all 4 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "9aa3b8bd-f302-516b-a4e4-92ba2dea2f57",
@@ -379,7 +379,7 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 16,
+      "UnlockCriteria": 20,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -406,14 +406,14 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 19,
+      "UnlockCriteria": 24,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "6. Furious Fretwork (Stonehenge)",
       "Id": "cc5be6c4-8c63-5eeb-bbf3-093ec2281417",
-      "Description": "Stonehenge \u2014 Beat 3 of 4 to trigger the Encore!",
+      "Description": "Stonehenge \u2014 Clear all 4 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "efb350b3-2e90-5399-be0f-507492f43f8e",
@@ -460,7 +460,7 @@
       "VenueSize": "Epic",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 20,
+      "UnlockCriteria": 25,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -487,7 +487,7 @@
       "VenueSize": "Epic",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 23,
+      "UnlockCriteria": 29,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }

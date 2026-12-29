@@ -8,7 +8,7 @@
     {
       "Name": "1. Backyard Bash \u2014 Starting Out Small",
       "Id": "f6ba8135-56b2-5c80-85d4-3a54656c99f2",
-      "Description": "Beat 3 of 4 to trigger the KISS Encore!",
+      "Description": "Clear all 4 songs to trigger the KISS Encore!",
       "Songs": [
         {
           "Id": "7cf093a3-3668-50ea-8adc-240916fa17aa",
@@ -82,7 +82,7 @@
       "VenueSize": "Starter",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 3,
+      "UnlockCriteria": 4,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -136,7 +136,7 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 4,
+      "UnlockCriteria": 5,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -172,14 +172,14 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 7,
+      "UnlockCriteria": 9,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "3. Video Shoot \u2014 Making the Video",
       "Id": "3e5c8963-3341-5868-b1be-6c20251d9356",
-      "Description": "Beat 3 of 4 to trigger Paint It Black!",
+      "Description": "Clear all 4 songs to trigger Paint It Black!",
       "Songs": [
         {
           "Id": "afdbd72d-ef98-517c-92d9-5d18024fd8c9",
@@ -226,7 +226,7 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 9,
+      "UnlockCriteria": 11,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -253,7 +253,7 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 12,
+      "UnlockCriteria": 15,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -307,7 +307,7 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 13,
+      "UnlockCriteria": 16,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -334,7 +334,7 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 16,
+      "UnlockCriteria": 20,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -388,7 +388,7 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 17,
+      "UnlockCriteria": 21,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -424,7 +424,7 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 20,
+      "UnlockCriteria": 25,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -478,7 +478,7 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 22,
+      "UnlockCriteria": 27,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -505,7 +505,7 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 25,
+      "UnlockCriteria": 31,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -559,7 +559,7 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 26,
+      "UnlockCriteria": 32,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -586,7 +586,7 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 29,
+      "UnlockCriteria": 36,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -640,7 +640,7 @@
       "VenueSize": "Epic",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 30,
+      "UnlockCriteria": 37,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -667,7 +667,7 @@
       "VenueSize": "Epic",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 33,
+      "UnlockCriteria": 41,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -694,7 +694,7 @@
       "VenueSize": "Epic",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 34,
+      "UnlockCriteria": 42,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
