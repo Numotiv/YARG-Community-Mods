@@ -1,27 +1,15 @@
 {
   "Title": "Guitar Hero: Smash Hits",
-  "Description": "50 greatest-hits tracks across the 8 Wonders of the World.",
+  "Description": "Authentic Guitar Hero: Smash Hits Band Career across the 8 Wonders of the World with Encores.",
   "BackgroundImageName": null,
   "Source": "ghsh",
   "Version": 1,
-  "Name": "Guitar Hero: Smash Hits",
-  "Id": "6d3bd9f5-e294-5fdd-8dec-96a0891dcd4b",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Amazon Rain Forest",
       "Id": "a227f183-95db-51b0-9de6-47fb2f74d7af",
-      "Description": "Set 1 of 8",
+      "Description": "Venue 1 \u2014 Amazon Rain Forest (beat set to unlock Encore!)",
       "Songs": [
-        {
-          "Id": "fae2e418-d668-583d-9f26-5fe254db6a3d",
-          "SongId": null,
-          "SongHash": "4C895F121D902A38E6E79BD810016F25D7E13A4E",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "François Jalbert - Beenox Logo"
-        },
         {
           "Id": "8f944ae0-d58b-5e27-b88b-2ef750ac4e70",
           "SongId": null,
@@ -41,22 +29,22 @@
           "Description": "Nirvana - Heart-Shaped Box"
         },
         {
-          "Id": "028b636c-edf9-5a0d-a31e-73dbc890960b",
+          "Id": "0c6c6475-b368-5094-b6ee-fda296acad4a",
           "SongId": null,
-          "SongHash": "568D8E9074655A43F05B81D84BDE6D46365EFDF4",
+          "SongHash": "8C1243B8B4A2691C56B77DE6E6304A74F172DAC5",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Queen - Killer Queen"
+          "Description": "Pat Benetar - Hit Me With Your Best Shot"
         },
         {
-          "Id": "cfdc9d10-1887-5095-bceb-188e3e502843",
+          "Id": "77c7f147-c888-534a-9761-24712b75f2e8",
           "SongId": null,
-          "SongHash": "E426C683731C5C4E78E4210353C3300EFCB30C08",
+          "SongHash": "11D811A20849F0381F5C538C31360724CAA8F7F9",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Boston - More Than a Feeling"
+          "Description": "Kiss - Rock and Roll All Nite"
         },
         {
           "Id": "54db1886-b347-5597-88f0-9537c541a1f6",
@@ -68,7 +56,34 @@
           "Description": "Franz Ferdinand - Take Me Out"
         },
         {
-          "Id": "14cb7af0-c0f1-5741-8a03-0ea25fa1469d",
+          "Id": "cfdc9d10-1887-5095-bceb-188e3e502843",
+          "SongId": null,
+          "SongHash": "E426C683731C5C4E78E4210353C3300EFCB30C08",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Boston - More Than a Feeling"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "1E. Amazon Rain Forest Encore",
+      "Id": "769baa7c-dcaf-54c8-927a-d4a2b5c6e5f8",
+      "Description": "Encore: Stellar",
+      "Songs": [
+        {
+          "Id": "51c29cf5-caea-5c3e-b96d-5dfa96331651",
           "SongId": null,
           "SongHash": "0949BB2D663BF6276CE469BABEE24F1D9741B410",
           "ShortName": null,
@@ -85,32 +100,59 @@
       "VenueSize": "Starter",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 0,
+      "UnlockCriteria": 4,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "2. Grand Canyon",
       "Id": "08eb89ce-74c6-5965-9b7a-4e9c09a670f3",
-      "Description": "Set 2 of 8",
+      "Description": "Venue 2 \u2014 Grand Canyon (beat set to unlock Encore!)",
       "Songs": [
         {
-          "Id": "cb6da8a7-f821-53e6-8d91-3c1d51a3094f",
+          "Id": "612cabb1-2d3d-51fa-bd82-d57b37f99225",
           "SongId": null,
-          "SongHash": "8C1243B8B4A2691C56B77DE6E6304A74F172DAC5",
+          "SongHash": "879ACA606DEC73520F9759FB8962ADA7BFEB371E",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Pat Benetar - Hit Me With Your Best Shot"
+          "Description": "Twisted Sister - I Wanna Rock"
         },
         {
-          "Id": "32345058-48d7-5633-822d-46fa955cba89",
+          "Id": "66ae6af0-6f88-5ac9-a7b4-1b73a743259b",
           "SongId": null,
-          "SongHash": "A8E63A1FEA19414AE6F901823011AF5730F6AB1C",
+          "SongHash": "3791D159307A9FCC433676C985162C295DAE1B98",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "The Police - Message in a Bottle"
+          "Description": "Wolfmother - Woman"
+        },
+        {
+          "Id": "d5d1326c-d40d-54f4-9c63-87be512c79be",
+          "SongId": null,
+          "SongHash": "F4CFA80D59CB3CE173DAE35DE0AE357094CF414B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Alice in Chains - Them Bones"
+        },
+        {
+          "Id": "dc4b6d09-0f00-5f65-8c4a-20b7cab4e8e9",
+          "SongId": null,
+          "SongHash": "C6104E547AAC79DFAC2E2C3BE2EDA97AADB6B64C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Blue Oyster Cult - Godzilla"
+        },
+        {
+          "Id": "fc18c27a-8443-585b-a9f7-abf10e932de5",
+          "SongId": null,
+          "SongHash": "068F03DBC9EF1D24EC9F3620A1EC81B062A0CFF2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Priestess - Lay Down"
         },
         {
           "Id": "37427dba-35fc-56be-856b-d78196999348",
@@ -120,42 +162,33 @@
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "The Donnas - Take It Off"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 5,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2E. Grand Canyon Encore",
+      "Id": "1f66a6b2-4a29-5e0c-8586-2af4ee799d61",
+      "Description": "Encore: Killing In The Name",
+      "Songs": [
         {
-          "Id": "25176999-0d28-5756-98ef-42a43f59096f",
+          "Id": "b08e9824-a69e-5396-bb59-3415c1920f1a",
           "SongId": null,
-          "SongHash": "C0B73CA7AA4BA0C3AB14B6E81FC6A124E76635BD",
+          "SongHash": "661BF84CDC7833D6CB5DC43236EA53B5FC389923",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Deep Purple - Smoke on the Water"
-        },
-        {
-          "Id": "3ded4ec9-398b-5621-8f66-488f80845005",
-          "SongId": null,
-          "SongHash": "B5A6F0CCDC4363449737EA2A7814F48F2B658E1F",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Helmet - Unsung"
-        },
-        {
-          "Id": "cb742c64-8c45-5538-ae08-8e80deda1466",
-          "SongId": null,
-          "SongHash": "11D811A20849F0381F5C538C31360724CAA8F7F9",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Kiss - Rock and Roll All Nite"
-        },
-        {
-          "Id": "801a2f57-cf24-5296-b8bf-a0864564d768",
-          "SongId": null,
-          "SongHash": "E01BFFB6171FB727877B15C730169414C2165875",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Motley Crue - Shout at the Devil"
+          "Description": "Rage Against the Machine - Killing in the Name"
         }
       ],
       "CustomUnlockText": null,
@@ -166,15 +199,42 @@
       "VenueSize": "Starter",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 5,
+      "UnlockCriteria": 9,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "3. Polar Ice Cap",
       "Id": "cbbe2ee6-7e90-58b2-a777-15706cbf0ba1",
-      "Description": "Set 3 of 8",
+      "Description": "Venue 3 \u2014 Polar Ice Cap (beat set to unlock Encore!)",
       "Songs": [
+        {
+          "Id": "8c316ffe-38e7-5ad3-b196-f5f5a01651c2",
+          "SongId": null,
+          "SongHash": "9ED63CD0C017F2FC50BAB5361188EA1B86DF76F3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Ratt - Round and Round"
+        },
+        {
+          "Id": "3d430998-896d-50d6-bba5-424d8d57c395",
+          "SongId": null,
+          "SongHash": "FBA31E8F677E6847A1ED1612C34A9D9E18CABFD0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Warrant - Cherry Pie"
+        },
+        {
+          "Id": "68bb9e13-58c2-501a-beb6-84fe42b0caf1",
+          "SongId": null,
+          "SongHash": "E01BFFB6171FB727877B15C730169414C2165875",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Motley Crue - Shout at the Devil"
+        },
         {
           "Id": "373ae572-2a36-5ad3-b96e-ad6a9d96cd74",
           "SongId": null,
@@ -185,49 +245,22 @@
           "Description": "The Exies - Hey You"
         },
         {
-          "Id": "b1642c08-57b7-508e-9cb7-eb68b1cc42e3",
+          "Id": "b3a42c08-bb50-58f6-8ece-9e6eb551ada1",
           "SongId": null,
-          "SongHash": "3791D159307A9FCC433676C985162C295DAE1B98",
+          "SongHash": "B5A6F0CCDC4363449737EA2A7814F48F2B658E1F",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Wolfmother - Woman"
+          "Description": "Helmet - Unsung"
         },
         {
-          "Id": "54b6066d-f968-5907-81cb-8d650249323a",
+          "Id": "425b9449-4f77-5540-8a36-c5d56c56fe42",
           "SongId": null,
-          "SongHash": "F4CFA80D59CB3CE173DAE35DE0AE357094CF414B",
+          "SongHash": "F6AFF5E5F7DF3C87D536C3FE4845C12C3A0C58CA",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Alice in Chains - Them Bones"
-        },
-        {
-          "Id": "7db3fdc7-66db-5305-9762-fed4c573557d",
-          "SongId": null,
-          "SongHash": "C6104E547AAC79DFAC2E2C3BE2EDA97AADB6B64C",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Blue Oyster Cult - Godzilla"
-        },
-        {
-          "Id": "eff292b7-cca2-5300-a4fa-b470660efb77",
-          "SongId": null,
-          "SongHash": "068F03DBC9EF1D24EC9F3620A1EC81B062A0CFF2",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Priestess - Lay Down"
-        },
-        {
-          "Id": "7983053b-e35f-5b87-8e46-3162e2f4006f",
-          "SongId": null,
-          "SongHash": "E258D111EB2763D27FCFB05EED77E293EF202E0F",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Queens of the Stone Age - No One Knows"
+          "Description": "AFI - Miss Murder"
         }
       ],
       "CustomUnlockText": null,
@@ -243,27 +276,45 @@
       "IsBonus": false
     },
     {
-      "Name": "4. London Sewerage System",
-      "Id": "a208839e-77b0-58b0-963a-b41b6ae7b850",
-      "Description": "Set 4 of 8",
+      "Name": "3E. Polar Ice Cap Encore",
+      "Id": "ac2a62da-0598-5496-b5c6-80521d9fd53e",
+      "Description": "Encore: Nothin' but a Good Time",
       "Songs": [
         {
-          "Id": "c7a2ac37-1f26-5224-9585-5c87cd1a200f",
+          "Id": "7c387c31-ff4c-547a-a85c-1da8486d68fc",
           "SongId": null,
-          "SongHash": "40A054505367BC4AECDDE53B7E882C251AA61D35",
+          "SongHash": "EA0C6D409AD6955E345CAE3C93B6728C29552E1A",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Stone Temple Pilots - Trippin' on a Hole in a Paper Heart"
-        },
+          "Description": "Poison - Nothin' But a Good Time"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 14,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4. London Sewerage System",
+      "Id": "a208839e-77b0-58b0-963a-b41b6ae7b850",
+      "Description": "Venue 4 \u2014 London Sewerage System (beat set to unlock Encore!)",
+      "Songs": [
         {
-          "Id": "f2696521-7257-56f5-b289-ad2903072f5d",
+          "Id": "6653551d-dbcd-50ef-a8a0-e497e38840c1",
           "SongId": null,
-          "SongHash": "FBA31E8F677E6847A1ED1612C34A9D9E18CABFD0",
+          "SongHash": "56FF9BDD88E36BB5DC1A6CBD9DC8739431136EAF",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Warrant - Cherry Pie"
+          "Description": "Kansas - Carry On Wayward Son"
         },
         {
           "Id": "229572a8-a45b-5e26-8a55-b8a2443ceedf",
@@ -275,15 +326,6 @@
           "Description": "Aerosmith - Back in the Saddle"
         },
         {
-          "Id": "9615b913-d897-5309-9908-f9d41b1d541f",
-          "SongId": null,
-          "SongHash": "9FF11F4505647E203DD296B534D9179523432B29",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Danzig - Mother"
-        },
-        {
           "Id": "4a20e41f-d02e-571d-ada3-851d8c1003ba",
           "SongId": null,
           "SongHash": "BCDCE3BA4F64DFAAD2B4151FCE63DA18630FBBB8",
@@ -293,13 +335,31 @@
           "Description": "Foo Fighters - Monkey Wrench"
         },
         {
-          "Id": "27d337fd-2bb7-54f7-b9a0-84088a5b0604",
+          "Id": "9615b913-d897-5309-9908-f9d41b1d541f",
           "SongId": null,
-          "SongHash": "81ACDF411CB9D9ACDC52FB6BA95F53F584F46891",
+          "SongHash": "9FF11F4505647E203DD296B534D9179523432B29",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Judas Priest - Electric Eye"
+          "Description": "Danzig - Mother"
+        },
+        {
+          "Id": "d5b4884b-2cb4-5a4f-8d30-fb99fd882332",
+          "SongId": null,
+          "SongHash": "A8E63A1FEA19414AE6F901823011AF5730F6AB1C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Police - Message in a Bottle"
+        },
+        {
+          "Id": "67e647a8-10a8-5142-b316-a361b343a3e0",
+          "SongId": null,
+          "SongHash": "C0B73CA7AA4BA0C3AB14B6E81FC6A124E76635BD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Deep Purple - Smoke on the Water"
         }
       ],
       "CustomUnlockText": null,
@@ -310,197 +370,53 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 14,
+      "UnlockCriteria": 15,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4E. London Sewerage System Encore",
+      "Id": "59ec2d95-9216-56e8-bb4f-9dff688669cb",
+      "Description": "Encore: Killer Queen",
+      "Songs": [
+        {
+          "Id": "abd15e6e-a5f2-5c43-b098-d93a06c0e258",
+          "SongId": null,
+          "SongHash": "568D8E9074655A43F05B81D84BDE6D46365EFDF4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Queen - Killer Queen"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 19,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "5. The Sphinx",
       "Id": "1979efdc-46e0-5403-86c5-c673051cc97e",
-      "Description": "Set 5 of 8",
+      "Description": "Venue 5 \u2014 The Sphinx (beat set to unlock Encore!)",
       "Songs": [
         {
-          "Id": "c615aecd-d043-5178-bd81-0b00b6b30624",
+          "Id": "6445a8fe-0011-514a-8ca0-d477013fc190",
           "SongId": null,
-          "SongHash": "FF338BB1CBDD2A8CF928DBA3B9D60DE0F2276AF4",
+          "SongHash": "81ACDF411CB9D9ACDC52FB6BA95F53F584F46891",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "KISS - Rock and Roll All Nite ft Steve Ouimette"
+          "Description": "Judas Priest - Electric Eye"
         },
         {
-          "Id": "ef70db1f-ec9b-5739-a07a-f1d2e03bbb3f",
-          "SongId": null,
-          "SongHash": "D038A0D6BC7AF952079191997D2F6846A9E0C25D",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Lamb of God - Laid to Rest"
-        },
-        {
-          "Id": "2fdc7038-1eaf-54a3-a697-8a87830630a2",
-          "SongId": null,
-          "SongHash": "EA0C6D409AD6955E345CAE3C93B6728C29552E1A",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Poison - Nothin' But a Good Time"
-        },
-        {
-          "Id": "c4dfffeb-8c48-5f18-9660-d249d7f241fc",
-          "SongId": null,
-          "SongHash": "661BF84CDC7833D6CB5DC43236EA53B5FC389923",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Rage Against the Machine - Killing in the Name"
-        },
-        {
-          "Id": "83738176-9b6e-586d-87ad-cff53d7eefc4",
-          "SongId": null,
-          "SongHash": "9ED63CD0C017F2FC50BAB5361188EA1B86DF76F3",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Ratt - Round and Round"
-        },
-        {
-          "Id": "3819bbce-1ce1-55ea-bfd2-cdf542a4ed38",
-          "SongId": null,
-          "SongHash": "57F03FC993DB80DDF586333944AA7E8B0E078C4D",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "The Reverend Horton Heat - Psychobilly Freakout"
-        }
-      ],
-      "CustomUnlockText": null,
-      "BackgroundImage": null,
-      "CompletionBonusText": null,
-      "CompletionBonus": "None",
-      "MediaFilename": null,
-      "VenueSize": "Medium",
-      "VenueHint": null,
-      "UnlockType": "CompletionCount",
-      "UnlockCriteria": 18,
-      "CompletionMode": "SingleSong",
-      "IsBonus": false
-    },
-    {
-      "Name": "6. The Great Wall",
-      "Id": "bad0ccc9-710a-510e-a3c6-918dec40ad01",
-      "Description": "Set 6 of 8",
-      "Songs": [
-        {
-          "Id": "d99f940d-d331-52aa-aa14-f89636e6c2aa",
-          "SongId": null,
-          "SongHash": "879ACA606DEC73520F9759FB8962ADA7BFEB371E",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Twisted Sister - I Wanna Rock"
-        },
-        {
-          "Id": "0b89ffc2-e0e7-55e8-b34f-c0cdc8821623",
-          "SongId": null,
-          "SongHash": "636C8BEEAD0ED724D84C7D9B6E5358E7104A2032",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Heart - Barracuda"
-        },
-        {
-          "Id": "a3d0b6d6-87a2-593a-8d2b-39f787b96ba8",
-          "SongId": null,
-          "SongHash": "AF75F57909C50D83000FED835CA17EC58F7F7A3A",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "The Sword - Freya"
-        },
-        {
-          "Id": "06fad047-9845-5e9a-9d92-8d02c1a02bed",
-          "SongId": null,
-          "SongHash": "F6AFF5E5F7DF3C87D536C3FE4845C12C3A0C58CA",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "AFI - Miss Murder"
-        },
-        {
-          "Id": "f624ad58-ea3c-5709-95da-d0c12bf9a3d0",
-          "SongId": null,
-          "SongHash": "C7D6431DA77CFE1D0D9EEE0278C65947B4ACDD53",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Anthrax - Caught in a Mosh"
-        },
-        {
-          "Id": "bbc91b04-6ce1-5bc5-b29a-f12e01230419",
-          "SongId": null,
-          "SongHash": "A6DF0A6DE3CB86C6051A85A24870355E7C4AC96C",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Jane's Addiction - Stop!"
-        }
-      ],
-      "CustomUnlockText": null,
-      "BackgroundImage": null,
-      "CompletionBonusText": null,
-      "CompletionBonus": "None",
-      "MediaFilename": null,
-      "VenueSize": "Large",
-      "VenueHint": null,
-      "UnlockType": "CompletionCount",
-      "UnlockCriteria": 22,
-      "CompletionMode": "SingleSong",
-      "IsBonus": false
-    },
-    {
-      "Name": "7. Quebec City",
-      "Id": "f44cee06-58b5-5516-a01a-28e376f20c5e",
-      "Description": "Set 7 of 8",
-      "Songs": [
-        {
-          "Id": "3c4637fe-a68c-54c6-b8e3-a186fecc05d8",
-          "SongId": null,
-          "SongHash": "56FF9BDD88E36BB5DC1A6CBD9DC8739431136EAF",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Kansas - Carry On Wayward Son"
-        },
-        {
-          "Id": "702a1951-15e4-51a7-a26a-a296868ffc16",
-          "SongId": null,
-          "SongHash": "C75ED6CD363A74D82808871754DBB9B4CDEF09E5",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Ozzy Osbourne - Bark at the Moon"
-        },
-        {
-          "Id": "70ec454d-1555-577f-8c6a-fe7216008d9e",
-          "SongId": null,
-          "SongHash": "9C30E26698C2671A725C9CE4BD0362BB41EC6834",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Pantera - Cowboys From Hell"
-        },
-        {
-          "Id": "00a3694a-743e-5453-a0f3-aac1a3ebc39d",
-          "SongId": null,
-          "SongHash": "77E6E25255037389CB25CADA56EEC8E0879CE81A",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Rush - YYZ"
-        },
-        {
-          "Id": "b047aa31-8907-5f23-b46e-ddc8f1032c2b",
+          "Id": "0f0a2ab5-d231-554b-8768-28d388693457",
           "SongId": null,
           "SongHash": "DEB971F043C8D0175BB8CD32DAD8606C63924E47",
           "ShortName": null,
@@ -509,13 +425,139 @@
           "Description": "White Zombie - Thunder Kiss '65"
         },
         {
-          "Id": "0897f616-5ba9-5aa4-b116-49f6c909e459",
+          "Id": "84a65e75-6a8c-56d3-9f8f-066c4617551c",
+          "SongId": null,
+          "SongHash": "AF75F57909C50D83000FED835CA17EC58F7F7A3A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Sword - Freya"
+        },
+        {
+          "Id": "37cb513c-36b7-55a4-9044-f663dde37373",
+          "SongId": null,
+          "SongHash": "636C8BEEAD0ED724D84C7D9B6E5358E7104A2032",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Heart - Barracuda"
+        },
+        {
+          "Id": "38121170-be92-56a8-810a-2a8b05af0493",
+          "SongId": null,
+          "SongHash": "A6DF0A6DE3CB86C6051A85A24870355E7C4AC96C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Jane's Addiction - Stop!"
+        },
+        {
+          "Id": "d1f6c438-d3d9-526c-86e5-a697d711ad8d",
+          "SongId": null,
+          "SongHash": "E258D111EB2763D27FCFB05EED77E293EF202E0F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Queens of the Stone Age - No One Knows"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 20,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5E. The Sphinx Encore",
+      "Id": "921b2b5b-905c-5a93-ace2-a6d0c34423d6",
+      "Description": "Encore: Trippin' on a Hole in a Paper Heart",
+      "Songs": [
+        {
+          "Id": "b1208bca-2751-5fb0-9771-97e4be9ed49e",
+          "SongId": null,
+          "SongHash": "40A054505367BC4AECDDE53B7E882C251AA61D35",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Stone Temple Pilots - Trippin' on a Hole in a Paper Heart"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 24,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6. The Great Wall of China",
+      "Id": "90bdaca6-6b73-53ad-a66f-291f1e68829a",
+      "Description": "Venue 6 \u2014 The Great Wall of China (beat set to unlock Encore!)",
+      "Songs": [
+        {
+          "Id": "16b594d4-5a55-5b62-831e-cd8b251ba681",
+          "SongId": null,
+          "SongHash": "57F03FC993DB80DDF586333944AA7E8B0E078C4D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Reverend Horton Heat - Psychobilly Freakout"
+        },
+        {
+          "Id": "817bfafb-597d-5272-8bad-03c90b22e54e",
           "SongId": null,
           "SongHash": "F3377579278F5564ED36BE03780E8F2A8B3C9A51",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "Living Colour - Cult of Personality"
+        },
+        {
+          "Id": "25d6510d-b4c3-5047-aa63-14f489b11e54",
+          "SongId": null,
+          "SongHash": "9C30E26698C2671A725C9CE4BD0362BB41EC6834",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Pantera - Cowboys From Hell"
+        },
+        {
+          "Id": "ca5a1c85-6a25-5fea-a4cd-ae3ced0c7798",
+          "SongId": null,
+          "SongHash": "C75ED6CD363A74D82808871754DBB9B4CDEF09E5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Ozzy Osbourne - Bark at the Moon"
+        },
+        {
+          "Id": "b2cc91a5-2688-59ea-8eb0-aab425c9ce62",
+          "SongId": null,
+          "SongHash": "77E6E25255037389CB25CADA56EEC8E0879CE81A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rush - YYZ"
+        },
+        {
+          "Id": "485f4c59-815f-5ef4-bb81-47e32c53b8ff",
+          "SongId": null,
+          "SongHash": "D038A0D6BC7AF952079191997D2F6846A9E0C25D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Lamb of God - Laid to Rest"
         }
       ],
       "CustomUnlockText": null,
@@ -526,35 +568,44 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 26,
+      "UnlockCriteria": 25,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "8. Atlantis",
-      "Id": "330a1c91-c82b-5249-83b1-e13eeba91ed8",
-      "Description": "Set 8 of 8",
+      "Name": "6E. The Great Wall of China Encore",
+      "Id": "ebbdd5e6-937e-5461-b75a-122cfb53c915",
+      "Description": "Encore: Free Bird",
       "Songs": [
         {
-          "Id": "839ecbf4-d785-552f-920c-91f9edf7665d",
+          "Id": "5e188947-87a6-58a1-8930-c4e78e86ff10",
           "SongId": null,
           "SongHash": "5DAA4BC0FD04BD600FBE55EEF9ECE6ED8B5F6159",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "Lynyrd Skynyrd - Free Bird"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 29,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "7. The Lost City of Atlantis",
+      "Id": "1443167f-ddef-5503-ad57-39ec38cf8e11",
+      "Description": "Venue 7 \u2014 The Lost City of Atlantis",
+      "Songs": [
         {
-          "Id": "d460dfb1-f80b-52b9-bd4b-fab1d32027d9",
-          "SongId": null,
-          "SongHash": "F678BA8E51BCC4D43E4F24116D758F7CFEFE4796",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Avenged Sevenfold - Beast and the Harlot"
-        },
-        {
-          "Id": "059eade4-c99c-56be-9ecc-11455f793d04",
+          "Id": "45c51e7b-d1dd-5f84-ba7e-1b491e870630",
           "SongId": null,
           "SongHash": "83041D33430CDDA49C7F070E03EEFB9E82DCDFF7",
           "ShortName": null,
@@ -563,7 +614,7 @@
           "Description": "Iron Maiden - The Trooper"
         },
         {
-          "Id": "a7ab1776-7c6d-545a-a5db-9b0cd9c55c22",
+          "Id": "cc4993e4-fbd8-55b6-9fd9-2551d017aa67",
           "SongId": null,
           "SongHash": "4F00015F2C269E0B6269E9355523C99AAFF8594E",
           "ShortName": null,
@@ -572,7 +623,16 @@
           "Description": "Extreme - Play With Me"
         },
         {
-          "Id": "4c21506f-d6c2-55ac-bc0f-d212a61b17eb",
+          "Id": "8091c5f4-833a-5e63-b97a-1ec97a4a8dd7",
+          "SongId": null,
+          "SongHash": "C7D6431DA77CFE1D0D9EEE0278C65947B4ACDD53",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Anthrax - Caught in a Mosh"
+        },
+        {
+          "Id": "216c6413-6102-5ce5-bb93-699c923ccfd8",
           "SongId": null,
           "SongHash": "D8F8EC1D4020A1E41AEFD82714CA6F0C43610097",
           "ShortName": null,
@@ -581,7 +641,34 @@
           "Description": "Slayer - Raining Blood"
         },
         {
-          "Id": "3123e34b-e47f-5b93-9d04-c6aef1285e9a",
+          "Id": "7197864a-f592-5a66-a801-1d6aa247969a",
+          "SongId": null,
+          "SongHash": "F678BA8E51BCC4D43E4F24116D758F7CFEFE4796",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Avenged Sevenfold - Beast and the Harlot"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 30,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "8. Quebec City",
+      "Id": "fe64bc20-608e-524e-b125-ad4121ef99d1",
+      "Description": "Venue 8 \u2014 Quebec City",
+      "Songs": [
+        {
+          "Id": "37d0ce9f-610b-5e8b-ad4f-8b35b999301d",
           "SongId": null,
           "SongHash": "C730CC792BE6BFD9E594FCE4BC6A20E16E182073",
           "ShortName": null,
@@ -598,9 +685,48 @@
       "VenueSize": "Epic",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 30,
+      "UnlockCriteria": 34,
       "CompletionMode": "SingleSong",
       "IsBonus": false
+    },
+    {
+      "Name": "Hidden & Bonus Songs",
+      "Id": "c114f491-23da-57cd-9015-0e54aa020460",
+      "Description": "Extra & hidden bonus tracks (2 songs).",
+      "Songs": [
+        {
+          "Id": "ebe6c558-86e1-5f22-9907-c9d3e5683255",
+          "SongId": null,
+          "SongHash": "4C895F121D902A38E6E79BD810016F25D7E13A4E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Fran\u00e7ois Jalbert - Beenox Logo"
+        },
+        {
+          "Id": "2d0b6fc0-3331-5be9-906e-d49bc830a339",
+          "SongId": null,
+          "SongHash": "FF338BB1CBDD2A8CF928DBA3B9D60DE0F2276AF4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "KISS - Rock and Roll All Nite ft Steve Ouimette"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 5,
+      "CompletionMode": "SingleSong",
+      "IsBonus": true
     }
-  ]
+  ],
+  "Name": "Guitar Hero: Smash Hits",
+  "Id": "6d3bd9f5-e294-5fdd-8dec-96a0891dcd4b",
+  "Type": "Career"
 }

@@ -4,14 +4,11 @@
   "BackgroundImageName": null,
   "Source": "rb3",
   "Version": 1,
-  "Name": "Rock Band 3",
-  "Id": "5ff8d486-638e-5a14-b4b1-3e7ec01e31db",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Warmup",
       "Id": "7f1d2306-0062-5158-8da7-269caa09ff5c",
-      "Description": "Difficulty Tier 1 (12 songs)",
+      "Description": "Band Difficulty Tier 1 (12 songs)",
       "Songs": [
         {
           "Id": "8f9837ed-8839-5fbc-a3fe-85f5255ee89b",
@@ -119,7 +116,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Maná - Oye Mi Amor"
+          "Description": "Man\u00e1 - Oye Mi Amor"
         }
       ],
       "CustomUnlockText": null,
@@ -137,7 +134,7 @@
     {
       "Name": "2. Apprentice",
       "Id": "f9b81edc-4118-57da-8f33-79c96d9a6462",
-      "Description": "Difficulty Tier 2 (10 songs)",
+      "Description": "Band Difficulty Tier 2 (10 songs)",
       "Songs": [
         {
           "Id": "06aa264d-3f68-5591-8564-a4ae56770162",
@@ -238,14 +235,14 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 8,
+      "UnlockCriteria": 9,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "3. Solid",
       "Id": "93e5f223-3b27-5e63-87c3-45667f10dc19",
-      "Description": "Difficulty Tier 3 (13 songs)",
+      "Description": "Band Difficulty Tier 3 (13 songs)",
       "Songs": [
         {
           "Id": "2abfc19a-fc70-535d-8142-ad1e6042776d",
@@ -373,14 +370,14 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 15,
+      "UnlockCriteria": 17,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "4. Moderate",
       "Id": "08e523fc-4f59-54b8-9f8b-82a1dc792a40",
-      "Description": "Difficulty Tier 4 (12 songs)",
+      "Description": "Band Difficulty Tier 4 (12 songs)",
       "Songs": [
         {
           "Id": "7a997807-faa8-5c89-8c04-125eeb561d6e",
@@ -499,14 +496,14 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 24,
+      "UnlockCriteria": 27,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "5. Challenging",
       "Id": "f0d2eb61-a70b-50af-bd82-8c54e205b734",
-      "Description": "Difficulty Tier 5 (12 songs)",
+      "Description": "Band Difficulty Tier 5 (12 songs)",
       "Songs": [
         {
           "Id": "6d9a1e53-0490-5300-93ea-2b7b77aa0e39",
@@ -625,14 +622,14 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 32,
+      "UnlockCriteria": 36,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "6. Nightmare",
       "Id": "17d35aee-e3f4-515c-9a07-9e9661b28afa",
-      "Description": "Difficulty Tier 6 (12 songs)",
+      "Description": "Band Difficulty Tier 6 (12 songs)",
       "Songs": [
         {
           "Id": "690675cf-7b5b-5efc-819c-7dd0daf56f77",
@@ -751,14 +748,14 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 40,
+      "UnlockCriteria": 45,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "7. Impossible",
       "Id": "b66c5e35-0547-5f2c-83c3-3b8eb63e395e",
-      "Description": "Difficulty Tier 7 (12 songs)",
+      "Description": "Band Difficulty Tier 7 (12 songs)",
       "Songs": [
         {
           "Id": "5c4d91f5-9b88-56c4-b652-10f1322b588d",
@@ -877,9 +874,12 @@
       "VenueSize": "Epic",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 48,
+      "UnlockCriteria": 54,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ]
+  ],
+  "Name": "Rock Band 3",
+  "Id": "5ff8d486-638e-5a14-b4b1-3e7ec01e31db",
+  "Type": "Career"
 }

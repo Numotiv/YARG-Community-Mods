@@ -1,17 +1,14 @@
 {
   "Title": "Rock Band 1",
-  "Description": "Original Rock Band (2007) career progression from Warmup to Impossible, plus all 13 unlockable bonus songs.",
+  "Description": "Rock Band (2007) Band World Tour progression from Warmup to Impossible, plus Rio de Janeiro's 13 unlockable bonus songs.",
   "BackgroundImageName": null,
   "Source": "rb1",
   "Version": 1,
-  "Name": "Rock Band 1",
-  "Id": "1104b3ed-3a61-5595-8816-907aa7f7edc5",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Warmup",
       "Id": "be7ac07b-78af-57b4-a74d-52087cd36c0f",
-      "Description": "Difficulty Tier 1 (9 songs)",
+      "Description": "Band Difficulty Tier 1 (9 songs)",
       "Songs": [
         {
           "Id": "4213af76-e730-58c4-9a76-5bd3e9aa7251",
@@ -110,7 +107,7 @@
     {
       "Name": "2. Apprentice",
       "Id": "12f72bb4-ee88-507a-a658-e2fdc6665163",
-      "Description": "Difficulty Tier 2 (6 songs)",
+      "Description": "Band Difficulty Tier 2 (6 songs)",
       "Songs": [
         {
           "Id": "5a7e71cd-cef1-5228-992b-a10afb1a3587",
@@ -175,14 +172,14 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 6,
+      "UnlockCriteria": 7,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "3. Solid",
       "Id": "bd31aac5-f686-5ca0-96a9-a518d0de083e",
-      "Description": "Difficulty Tier 3 (3 songs)",
+      "Description": "Band Difficulty Tier 3 (3 songs)",
       "Songs": [
         {
           "Id": "3a7d7a95-836f-54b2-a547-feb03ea516a2",
@@ -220,14 +217,14 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 10,
+      "UnlockCriteria": 11,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "4. Moderate",
       "Id": "f82abebd-6e2e-5bcd-a29a-9e5bc837925f",
-      "Description": "Difficulty Tier 4 (4 songs)",
+      "Description": "Band Difficulty Tier 4 (4 songs)",
       "Songs": [
         {
           "Id": "90c10866-4002-5dc1-a0d8-f325551ba69e",
@@ -274,14 +271,14 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 12,
+      "UnlockCriteria": 13,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "5. Challenging",
       "Id": "70b615b4-26bb-5ffe-8847-bfc62f33c545",
-      "Description": "Difficulty Tier 5 (3 songs)",
+      "Description": "Band Difficulty Tier 5 (3 songs)",
       "Songs": [
         {
           "Id": "4568e121-c1f1-5380-b6df-e08ace1f87a4",
@@ -319,14 +316,14 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 15,
+      "UnlockCriteria": 16,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "6. Nightmare",
       "Id": "09411474-e299-5c61-9a50-8538e4851f80",
-      "Description": "Difficulty Tier 6 (6 songs)",
+      "Description": "Band Difficulty Tier 6 (6 songs)",
       "Songs": [
         {
           "Id": "73377f9b-6eb9-5c1e-b670-421c66b01494",
@@ -391,14 +388,14 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 17,
+      "UnlockCriteria": 18,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "7. Impossible",
       "Id": "8e27b957-b7c3-5b2e-84b9-81b4b3269885",
-      "Description": "Difficulty Tier 7 (14 songs)",
+      "Description": "Band Difficulty Tier 7 (14 songs)",
       "Songs": [
         {
           "Id": "73ed6132-e7c3-589e-b3f1-a47db90c6c2e",
@@ -452,7 +449,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Blue Öyster Cult - (Don't Fear) The Reaper"
+          "Description": "Blue \u00d6yster Cult - (Don't Fear) The Reaper"
         },
         {
           "Id": "a32cb732-a73a-5fbe-982b-673d30c30ab7",
@@ -535,17 +532,17 @@
       "VenueSize": "Epic",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 21,
+      "UnlockCriteria": 22,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "Bonus Songs",
-      "Id": "1deb05a3-16c2-55b2-b70c-b51cb6c83fa6",
+      "Name": "Bonus City: Rio de Janeiro",
+      "Id": "4ddacef0-09e6-5510-bcc7-705c35424d9e",
       "Description": "The 13 original Harmonix / indie unlockable Rock Band 1 bonus tracks.",
       "Songs": [
         {
-          "Id": "851a00ad-949f-5c16-bf13-14738c677fbf",
+          "Id": "3ef99249-4c52-58df-82bc-cf558561ee9a",
           "SongId": null,
           "SongHash": "A4181B0D4D7FC76C9388514F1ECFC1E1C160BF64",
           "ShortName": null,
@@ -554,7 +551,7 @@
           "Description": "VAGIANT - Seven"
         },
         {
-          "Id": "7c6d5f14-2062-5cf0-b098-4e30e3bf550d",
+          "Id": "b8274d62-98c6-59f4-b548-d629054452dc",
           "SongId": null,
           "SongHash": "2EC1F0636C9E0124D70F40DA29D460828D07B5CE",
           "ShortName": null,
@@ -563,7 +560,7 @@
           "Description": "Anarchy Club - Blood Doll"
         },
         {
-          "Id": "d09d8fa4-3192-546e-8b31-8ea58580d665",
+          "Id": "9bdc308f-6ba6-5bbe-8f2d-181f90f8519e",
           "SongId": null,
           "SongHash": "D526FC8B200BDFE0B8D8B2C69B9B086FEF27CA25",
           "ShortName": null,
@@ -572,7 +569,7 @@
           "Description": "Flyleaf - I'm So Sick"
         },
         {
-          "Id": "0e589ff1-bba1-5e18-98bf-4939b223e1e9",
+          "Id": "abea17e6-ee25-5871-9635-424a1ea59098",
           "SongId": null,
           "SongHash": "C914E2F89F7BB988139DF0EC7E5B1BE90B2A12D0",
           "ShortName": null,
@@ -581,7 +578,7 @@
           "Description": "The Konks - 29 Fingers"
         },
         {
-          "Id": "aa5c1ff2-156f-5bfd-a604-1d6a3ab0eafc",
+          "Id": "5a058e19-2dec-5892-ada9-5129242a10b4",
           "SongId": null,
           "SongHash": "A8D475F6147CCF05CF5864A6A05E4CCE2C6B0175",
           "ShortName": null,
@@ -590,7 +587,7 @@
           "Description": "The Mother Hips - Time We Had"
         },
         {
-          "Id": "5ed7f288-11fe-5e02-8852-e71bf9edbff3",
+          "Id": "60b9f0b8-ee08-5ff0-a370-13d9c126ba10",
           "SongId": null,
           "SongHash": "51B04BCC4205D663C13A63FFCBF2D9A0ED95B16D",
           "ShortName": null,
@@ -599,7 +596,7 @@
           "Description": "Crooked X - Nightmare (2x Bass Pedal Expert+)"
         },
         {
-          "Id": "557cca09-3134-58eb-9a5a-e18dcf1a4e3d",
+          "Id": "748994d3-1d7f-5960-a9fa-b602795c7c3c",
           "SongId": null,
           "SongHash": "F592E9888DA803191B7E2DF5D36253660EC7EF33",
           "ShortName": null,
@@ -608,7 +605,7 @@
           "Description": "The Acro-brats - Day Late, Dollar Short"
         },
         {
-          "Id": "a1246936-5174-59d6-ba28-dbf30cb87806",
+          "Id": "4f42c1be-e457-55ad-aaf1-703f2e181ae4",
           "SongId": null,
           "SongHash": "6DEEC1EA48ED78B94975810F46B0FA959707A18D",
           "ShortName": null,
@@ -617,7 +614,7 @@
           "Description": "Bang Camaro - Pleasure (Pleasure)"
         },
         {
-          "Id": "3b8a91a0-944e-52e0-bc35-fd3ea3469164",
+          "Id": "0ea6b513-a371-554f-98b3-18bbde1d900c",
           "SongId": null,
           "SongHash": "3E1B9D42F7B070C64E7A305295BD381A4BB49EDE",
           "ShortName": null,
@@ -626,7 +623,7 @@
           "Description": "Death of the Cool - Can't Let Go"
         },
         {
-          "Id": "29e87baf-7bc6-5a69-8fce-6e625f6ffb86",
+          "Id": "f8d4dbd5-ce9e-50ee-ba4d-49e3b8460092",
           "SongId": null,
           "SongHash": "73D78D86656163235C1FE4F255E2FE3430FBEC35",
           "ShortName": null,
@@ -635,7 +632,7 @@
           "Description": "Freezepop - Brainpower"
         },
         {
-          "Id": "0917b29e-f5d7-53ad-ac9d-63a975433288",
+          "Id": "5bf59c6d-08dd-5595-b133-3d311097db4b",
           "SongId": null,
           "SongHash": "820FBB2EDC178380E22A34CF220F25FD7ECE01F8",
           "ShortName": null,
@@ -644,7 +641,7 @@
           "Description": "Honest Bob and the Factory-to-Dealer Incentives - I Get By"
         },
         {
-          "Id": "0d086b0e-39cf-5997-874d-b822bf9ea107",
+          "Id": "cd8147e7-5ad2-5593-bf30-162c4f298d41",
           "SongId": null,
           "SongHash": "A16936E6F73134DBC707A48520FC9ACA4A575C50",
           "ShortName": null,
@@ -653,7 +650,7 @@
           "Description": "Timmy & the Lords of the Underworld - Timmy & the Lords of the Underworld"
         },
         {
-          "Id": "56c3edbc-a082-5c36-bb23-441df076a76a",
+          "Id": "c4b1c2dd-451a-5b18-bb9e-171d8efe10c0",
           "SongId": null,
           "SongHash": "EE6F9FDD16F02536EAB5E188BF23BB112E06CBBC",
           "ShortName": null,
@@ -670,9 +667,12 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 3,
+      "UnlockCriteria": 6,
       "CompletionMode": "SingleSong",
       "IsBonus": true
     }
-  ]
+  ],
+  "Name": "Rock Band 1",
+  "Id": "1104b3ed-3a61-5595-8816-907aa7f7edc5",
+  "Type": "Career"
 }

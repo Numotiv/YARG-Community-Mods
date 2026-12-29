@@ -1,83 +1,26 @@
 {
   "Title": "LEGO Rock Band",
-  "Description": "All 45 LEGO Rock Band tracks from Warmup up to The Final Countdown.",
+  "Description": "Authentic LEGO Rock Band Story Mode across all 7 career tiers and all 9 Rock Power Challenges (Wreck 'n' Roll, Ghostbusters, The Final Countdown & Space Rock Festival)!",
   "BackgroundImageName": null,
   "Source": "lrb",
   "Version": 1,
-  "Name": "LEGO Rock Band",
-  "Id": "c275c1c6-ea05-5a3e-b463-8d79da358bc8",
-  "Type": "Career",
   "Tiers": [
     {
-      "Name": "1. Warmup",
-      "Id": "e3f9f788-523d-5147-a652-353a72c0b630",
-      "Description": "Difficulty Tier 1 (10 songs)",
+      "Name": "1. Local Hero",
+      "Id": "32e003e6-74d4-59c3-8003-ac283a2fc7e8",
+      "Description": "The Garage & Block Party (5 songs)",
       "Songs": [
         {
-          "Id": "a12ab0fb-c400-5c80-a367-bab7641bb5c9",
+          "Id": "2e14ff87-eed2-5978-86a1-b2964ad81f26",
           "SongId": null,
-          "SongHash": "330E83EE723755CFF42378617B7AC08BBF5FFEBF",
+          "SongHash": "20DFFA008B73C153C64FEA8671861BFAD83E98E8",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Queen - We Will Rock You"
+          "Description": "Blur - Song 2"
         },
         {
-          "Id": "ae01175e-90c8-53bf-aec8-2ec5d492ef97",
-          "SongId": null,
-          "SongHash": "3567302FED95ED645782A03AA0E7FAAA79B78090",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Boys Like Girls - Thunder"
-        },
-        {
-          "Id": "67f1bdbd-293a-5452-a1ef-d42ec1f1f21b",
-          "SongId": null,
-          "SongHash": "052363F606A00B481928E5C2C4CB22E406ECEBAD",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Queen - We Are the Champions"
-        },
-        {
-          "Id": "9611b23b-97e9-5240-995d-6dd0fc48cdbb",
-          "SongId": null,
-          "SongHash": "32558E463F3D4031D7C62FAE61973C9EC637A771",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Tom Petty - Free Fallin'"
-        },
-        {
-          "Id": "b1d28c1d-9ec0-5abe-b438-aef55b874882",
-          "SongId": null,
-          "SongHash": "C18632D660B2241B696FB355D7EF7D69B8A4BB5D",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "T. Rex - Ride a White Swan"
-        },
-        {
-          "Id": "4189936e-3835-5861-a081-b284a366a1bd",
-          "SongId": null,
-          "SongHash": "44489641F432520CFA993C95798C503E2481D3D0",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "The All-American Rejects - Swing, Swing"
-        },
-        {
-          "Id": "e8c69b1d-d185-5349-a845-c5c9aff5e96e",
-          "SongId": null,
-          "SongHash": "FCAB96681918A104F13433A9BA3479207DF99D5F",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "The Coral - Dreaming of You"
-        },
-        {
-          "Id": "08b123a3-e66d-5506-a003-7cf19a188865",
+          "Id": "d3a02c71-9f3f-5496-b9d1-d0fa1dc192ef",
           "SongId": null,
           "SongHash": "377EF6A6A56FD6F5DFAC4F948125A3713AE55D89",
           "ShortName": null,
@@ -86,22 +29,31 @@
           "Description": "David Bowie - Let's Dance"
         },
         {
-          "Id": "b9cdf1b9-acb0-5d98-9131-25be52ac8d1b",
+          "Id": "e1661173-db6e-5f79-8b2f-6b49179065b3",
           "SongId": null,
-          "SongHash": "6DB0A592759B410C730FCDA410078551CF81D159",
+          "SongHash": "052363F606A00B481928E5C2C4CB22E406ECEBAD",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Bryan Adams - Summer of '69"
+          "Description": "Queen - We Are the Champions"
         },
         {
-          "Id": "89522bb3-6350-553a-b339-c34aa390c8c9",
+          "Id": "100a73b8-d406-572f-960c-a5856e387ad4",
           "SongId": null,
-          "SongHash": "20DFFA008B73C153C64FEA8671861BFAD83E98E8",
+          "SongHash": "330E83EE723755CFF42378617B7AC08BBF5FFEBF",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Blur - Song 2"
+          "Description": "Queen - We Will Rock You"
+        },
+        {
+          "Id": "ba31c3f6-d945-5534-8edc-4c751edb8c7b",
+          "SongId": null,
+          "SongHash": "C18632D660B2241B696FB355D7EF7D69B8A4BB5D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "T. Rex - Ride a White Swan"
         }
       ],
       "CustomUnlockText": null,
@@ -117,30 +69,75 @@
       "IsBonus": false
     },
     {
-      "Name": "2. Apprentice",
-      "Id": "d0cc3359-051a-5ec5-8e26-cea500a43898",
-      "Description": "Difficulty Tier 2 (17 songs)",
+      "Name": "RPC 1: Bill Ditt Construction Co. \u2014 Wreck 'n' Roll",
+      "Id": "86356eda-0e2f-5ede-8d61-f33056738120",
+      "Description": "Demolish the building with Tick Tick Boom!",
       "Songs": [
         {
-          "Id": "7a9a67a7-b94c-549f-9a49-8d2b6138d90a",
+          "Id": "48a5f6fa-d067-573c-a4cc-a7d0ff039d4b",
           "SongId": null,
-          "SongHash": "7AC94C628A6DB48256F7B029FA0795939955B9C6",
+          "SongHash": "22DC4F160BC3B09B24EC1A3A049CDED40E5284EC",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Bon Jovi - You Give Love a Bad Name"
-        },
+          "Description": "The Hives - Tick Tick Boom"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 4,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2. Making Headlines",
+      "Id": "5e35f024-96b0-5d47-a6d7-2bd2baf4a082",
+      "Description": "The Bowling Alley & Zoo (6 songs)",
+      "Songs": [
         {
-          "Id": "e11bc938-f5db-510d-9d95-5b7b0ea4f4b9",
+          "Id": "0ce08ca5-02c3-5701-b3e9-3d0ac05f8ef8",
           "SongId": null,
-          "SongHash": "A7BD6187554A12E2DF15C31B10BDEDD55AB4B58C",
+          "SongHash": "6DB0A592759B410C730FCDA410078551CF81D159",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Counting Crows - Accidentally in Love"
+          "Description": "Bryan Adams - Summer of '69"
         },
         {
-          "Id": "8ef6f877-965e-54a0-8c55-d703bae1f93f",
+          "Id": "22e6ab40-30e7-5d90-96c5-5caf8c84fde2",
+          "SongId": null,
+          "SongHash": "44489641F432520CFA993C95798C503E2481D3D0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The All-American Rejects - Swing, Swing"
+        },
+        {
+          "Id": "20befb78-1a08-51d7-ac7d-cfe1552c7e47",
+          "SongId": null,
+          "SongHash": "FCAB96681918A104F13433A9BA3479207DF99D5F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Coral - Dreaming of You"
+        },
+        {
+          "Id": "caa0a914-5f0f-559c-830b-34a7169807d6",
+          "SongId": null,
+          "SongHash": "32558E463F3D4031D7C62FAE61973C9EC637A771",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tom Petty - Free Fallin'"
+        },
+        {
+          "Id": "2b8ac828-e8a1-58b4-b7c7-d317247e5bd6",
           "SongId": null,
           "SongHash": "84E8D20AAB4BBB492F700B8C5353A6BBAD3E0AFB",
           "ShortName": null,
@@ -149,115 +146,79 @@
           "Description": "Elton John - Crocodile Rock"
         },
         {
-          "Id": "1b93f4b4-f1ea-58c7-a7a1-d4bf2d444f21",
+          "Id": "98ca7c05-63b7-5532-9661-6a0a25e63066",
           "SongId": null,
           "SongHash": "B741B06D2269DF7C17B243B44942E69F98BD0DC4",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "Good Charlotte - Girls & Boys"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 5,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "RPC 2: Brickton Manor \u2014 Shock Band",
+      "Id": "fbb17d03-7e67-5cf6-b463-b275ce0f5cfa",
+      "Description": "Bust the ghosts with Ghostbusters!",
+      "Songs": [
         {
-          "Id": "b4490a8e-a377-554f-9164-2dd973a97b19",
-          "SongId": null,
-          "SongHash": "00D7A554F46C1EED476859118CE05E6DA38611E5",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "We the Kings - Check Yes Juliet"
-        },
-        {
-          "Id": "70149128-8ceb-5db1-9399-3e7f16ebc000",
-          "SongId": null,
-          "SongHash": "80F528530D0B5C1421B9586F45C740C1E13AD8E6",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Iggy Pop - The Passenger"
-        },
-        {
-          "Id": "9954c9c8-1594-5a5c-91f6-08477b563933",
-          "SongId": null,
-          "SongHash": "068DBA7013622898C2717E886745F434A964E553",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Incubus - Dig"
-        },
-        {
-          "Id": "202fed07-f314-5316-bdd1-131299ff229a",
-          "SongId": null,
-          "SongHash": "180DFAC9ACCD1D9C5D122AAD232A19BBEA98E921",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Katrina and the Waves - Walking on Sunshine"
-        },
-        {
-          "Id": "9f2aa9a5-c8c6-5a05-9a0b-0e22ff2f70cd",
-          "SongId": null,
-          "SongHash": "DA6CCA4E5FDB865672CCA28C14BFADF159C9F9F2",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "KoRn - Word Up (2x Bass Pedal Expert+)"
-        },
-        {
-          "Id": "60784464-153d-5f55-bb3a-f5e17929ede1",
-          "SongId": null,
-          "SongHash": "688A2B379A3929CE4D50B08823DA56C4E1BC43A2",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "P!nk - So What"
-        },
-        {
-          "Id": "b9971acf-ad40-56bb-adbc-8f9f63a695fe",
-          "SongId": null,
-          "SongHash": "2BA6706851CDE824DEF6A81F938C058ED4A71328",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Steve Harley - Make Me Smile (Come Up and See Me)"
-        },
-        {
-          "Id": "c96e6cbc-5574-56d8-afdf-08e5dc627e19",
-          "SongId": null,
-          "SongHash": "7C6F3C5B1124FFF751E0F34A112BB8D6BD45E62F",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "The Primitives - Crash"
-        },
-        {
-          "Id": "5d08f4ec-bd8f-59c0-b06f-dfc1a3ec6867",
-          "SongId": null,
-          "SongHash": "767E6686F713B8EA172F7423798FE31A9341901B",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "The Zutons - Valerie"
-        },
-        {
-          "Id": "a9f75833-f492-5a78-ba52-25ebd0981041",
+          "Id": "a0303be7-b242-50fe-aa9a-f7069a9dcf53",
           "SongId": null,
           "SongHash": "28E93E6897B21E5511DD84C68A3DF8D6CB6E1217",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "Ray Parker Jr. - Ghostbusters"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 9,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3. Rising Star",
+      "Id": "cdac304f-9a89-594b-8c63-df4ed37a19fe",
+      "Description": "The Pirate Ship & Stud Farm (5 songs)",
+      "Songs": [
         {
-          "Id": "128126a6-cb94-5479-b647-147d9781a6cb",
+          "Id": "0bdcd6d6-6de6-5a69-9ba7-beb0dcca0deb",
           "SongId": null,
-          "SongHash": "7D4F9168F8C56A6BC5BC5A793A2A8D57534ED309",
+          "SongHash": "7AC94C628A6DB48256F7B029FA0795939955B9C6",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Kaiser Chiefs - Ruby"
+          "Description": "Bon Jovi - You Give Love a Bad Name"
         },
         {
-          "Id": "e47eae61-b370-58d5-8fc9-9b37d9d1f54d",
+          "Id": "0ad0084f-403f-5490-85fc-a9742fe86dd3",
+          "SongId": null,
+          "SongHash": "A7BD6187554A12E2DF15C31B10BDEDD55AB4B58C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Counting Crows - Accidentally in Love"
+        },
+        {
+          "Id": "1ba71313-830d-52d9-9e5a-ca997ee36194",
           "SongId": null,
           "SongHash": "9E2DE30A5B706064357FFAD78576016A781148B6",
           "ShortName": null,
@@ -266,13 +227,22 @@
           "Description": "Lostprophets - Rooftops (A Liberation Broadcast)"
         },
         {
-          "Id": "d855cb3c-6f27-5d60-ac85-e42cbfe8d5b5",
+          "Id": "f7bd58a4-23ab-58f0-8427-3dda859d6198",
           "SongId": null,
-          "SongHash": "0BEE3AADD2C613719E7A6BE3C27E6D3A9933F4AB",
+          "SongHash": "2BA6706851CDE824DEF6A81F938C058ED4A71328",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Supergrass - Grace"
+          "Description": "Steve Harley - Make Me Smile (Come Up and See Me)"
+        },
+        {
+          "Id": "cbd7c8dc-c9cb-50a4-a126-eaa78e56ce5a",
+          "SongId": null,
+          "SongHash": "00D7A554F46C1EED476859118CE05E6DA38611E5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "We the Kings - Check Yes Juliet"
         }
       ],
       "CustomUnlockText": null,
@@ -283,68 +253,23 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 7,
+      "UnlockCriteria": 10,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "3. Solid",
-      "Id": "d50069d5-1faf-56e5-9608-0760c4834851",
-      "Description": "Difficulty Tier 3 (6 songs)",
+      "Name": "RPC 3: The Jolly Rocker \u2014 Rocktopus",
+      "Id": "94b848c8-ffae-5f4e-8811-49ff92d6ba7f",
+      "Description": "Fend off the giant octopus with In Too Deep!",
       "Songs": [
         {
-          "Id": "1083080f-3ac8-5d29-8bd7-68cb666c5ef7",
+          "Id": "a1d9868a-f75c-5e50-a124-9f8ba6712cc2",
           "SongId": null,
-          "SongHash": "6341EAF7D95890B1FA2B959ABB60D698DE955472",
+          "SongHash": "930E1F5D1CBEE8140DFD8F69DF0A980907A072F5",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "The Jackson 5 - I Want You Back"
-        },
-        {
-          "Id": "8d237488-768b-5b15-a5bf-29d1ee5399ea",
-          "SongId": null,
-          "SongHash": "C9A906B417FA189D1ECA930C684E564D3F6BBBDA",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "The Kooks - Naïve"
-        },
-        {
-          "Id": "95073b8f-0d45-529b-a718-5d9dcc4d2b10",
-          "SongId": null,
-          "SongHash": "22DC4F160BC3B09B24EC1A3A049CDED40E5284EC",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "The Hives - Tick Tick Boom"
-        },
-        {
-          "Id": "71f4a8b9-e42b-5b01-8aaf-872a3c67e3f1",
-          "SongId": null,
-          "SongHash": "A1550AC40DBB4794242B0DF41971573D7DC9B283",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "The Automatic - Monster"
-        },
-        {
-          "Id": "b7997586-c861-5d1c-8ae4-62fcdfbbd41b",
-          "SongId": null,
-          "SongHash": "A0671EC40C4EE69FF3CC0D0DF78639301AAE3FB9",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Carl Douglas - Kung Fu Fighting"
-        },
-        {
-          "Id": "7103ff09-4cd3-5743-97d2-f1e3a4391404",
-          "SongId": null,
-          "SongHash": "3EF15C9D8EB9FFBECFD4CE9FA711DD2A0A1959EA",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Europe - The Final Countdown (2x Bass Pedal Expert+)"
+          "Description": "Sum 41 - In Too Deep"
         }
       ],
       "CustomUnlockText": null,
@@ -355,68 +280,23 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 19,
+      "UnlockCriteria": 14,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "4. Moderate",
-      "Id": "86f17aec-fa9c-5498-9ba5-4436a2e4d7b9",
-      "Description": "Difficulty Tier 4 (6 songs)",
+      "Name": "RPC 4: Stud Farm \u2014 Rock the Crop",
+      "Id": "650722cf-8bed-57cd-9fd1-cd0ec1c1b0aa",
+      "Description": "Summon the storm with Thunder!",
       "Songs": [
         {
-          "Id": "1daf1bf0-d0c3-5a4d-ade1-f3bdf2d85beb",
+          "Id": "6da953cd-6361-5777-85cf-014812457983",
           "SongId": null,
-          "SongHash": "B1C8B000425C961F54713BA4E1078FC6C1378682",
+          "SongHash": "3567302FED95ED645782A03AA0E7FAAA79B78090",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Rascal Flatts - Life Is a Highway"
-        },
-        {
-          "Id": "7780bb4a-8c22-54ce-afe0-2f28e7f4af14",
-          "SongId": null,
-          "SongHash": "8BD56CBF5D049922C649D6DFF6F94C962775A1ED",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Foo Fighters - Breakout"
-        },
-        {
-          "Id": "2e9665da-f3de-5d78-818e-c1726e5f658b",
-          "SongId": null,
-          "SongHash": "2286FCF3714FDEB39E48DC6DC9B24BFAB043C515",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "The Police - Every Little Thing She Does Is Magic"
-        },
-        {
-          "Id": "c67d8fcc-0bba-5528-a8aa-45060827e341",
-          "SongId": null,
-          "SongHash": "8F457C24CF99769D525FBD10DDFDE572D7525506",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Razorlight - Stumble and Fall"
-        },
-        {
-          "Id": "45dee3cf-fdc2-5c7c-b459-799f3aca89fe",
-          "SongId": null,
-          "SongHash": "CBB3555C1C7B9EA34A2B298C4DC806D3D9803B70",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Vampire Weekend - A-Punk"
-        },
-        {
-          "Id": "2443b52d-f648-5317-9505-b9b38fc2f4b0",
-          "SongId": null,
-          "SongHash": "637BF92C4545087046F2032E777289D17800530C",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Everlife - Real Wild Child"
+          "Description": "Boys Like Girls - Thunder"
         }
       ],
       "CustomUnlockText": null,
@@ -427,41 +307,140 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 23,
+      "UnlockCriteria": 15,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "5. Challenging",
-      "Id": "4c6e7d59-96a0-503e-a9a7-ba66d40a183c",
-      "Description": "Difficulty Tier 5 (3 songs)",
+      "Name": "4. Rock Star",
+      "Id": "f2cd41f9-6019-5329-a178-30cd89d40082",
+      "Description": "The Haunted Mansion & LEGO City (4 songs)",
       "Songs": [
         {
-          "Id": "1b6117c3-2517-57fc-9db7-ab016565080c",
+          "Id": "adb156a2-e3f3-5414-b6f5-94c5ddd2f6c5",
           "SongId": null,
-          "SongHash": "930E1F5D1CBEE8140DFD8F69DF0A980907A072F5",
+          "SongHash": "80F528530D0B5C1421B9586F45C740C1E13AD8E6",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Sum 41 - In Too Deep"
+          "Description": "Iggy Pop - The Passenger"
         },
         {
-          "Id": "430d8976-63df-5b9c-ae12-c06a93f5497a",
+          "Id": "e1571655-2ebd-5e07-8db0-936a69690aff",
           "SongId": null,
-          "SongHash": "DCFCBDAD0449645669E4771CF5ED7CD753850E0D",
+          "SongHash": "068DBA7013622898C2717E886745F434A964E553",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "KT Tunstall - Suddenly I See"
+          "Description": "Incubus - Dig"
         },
         {
-          "Id": "c2e63e57-466f-5355-a3e4-9a0ec6ee4348",
+          "Id": "44ce5a3f-ed81-5847-8cf1-c3b8d8eabe19",
           "SongId": null,
-          "SongHash": "3495A07231637B68C0E4A30B035EF733B7588F57",
+          "SongHash": "7D4F9168F8C56A6BC5BC5A793A2A8D57534ED309",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Blink-182 - Aliens Exist"
+          "Description": "Kaiser Chiefs - Ruby"
+        },
+        {
+          "Id": "460269d1-cf88-5225-b53a-5a7e58130a21",
+          "SongId": null,
+          "SongHash": "DA6CCA4E5FDB865672CCA28C14BFADF159C9F9F2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "KoRn - Word Up (2x Bass Pedal Expert+)"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 16,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "RPC 5: Bone Cave \u2014 Securi-T-Rex",
+      "Id": "7fa2cf5f-ff23-5ad0-bcec-bf4bbc0949c9",
+      "Description": "Escape the T-Rex with Monster!",
+      "Songs": [
+        {
+          "Id": "d0722079-3917-559a-b69a-3736daddd2a0",
+          "SongId": null,
+          "SongHash": "A1550AC40DBB4794242B0DF41971573D7DC9B283",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Automatic - Monster"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 19,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5. Super Star",
+      "Id": "b67380be-2398-587f-aebc-f4dfd429443e",
+      "Description": "The Volcanic Cavern & Abyss (5 songs)",
+      "Songs": [
+        {
+          "Id": "23ac2500-56db-5a45-b05d-def5486ff678",
+          "SongId": null,
+          "SongHash": "180DFAC9ACCD1D9C5D122AAD232A19BBEA98E921",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Katrina and the Waves - Walking on Sunshine"
+        },
+        {
+          "Id": "f1ecb5e8-043f-541a-9c88-7dc7c52318da",
+          "SongId": null,
+          "SongHash": "0BEE3AADD2C613719E7A6BE3C27E6D3A9933F4AB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Supergrass - Grace"
+        },
+        {
+          "Id": "2720e44a-9a94-5a9a-80c3-9ade519befc1",
+          "SongId": null,
+          "SongHash": "767E6686F713B8EA172F7423798FE31A9341901B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Zutons - Valerie"
+        },
+        {
+          "Id": "612ba09b-ee6b-5eb4-ab8c-d6106d778c4a",
+          "SongId": null,
+          "SongHash": "A0671EC40C4EE69FF3CC0D0DF78639301AAE3FB9",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Carl Douglas - Kung Fu Fighting"
+        },
+        {
+          "Id": "7d7c65fb-98e4-5df5-8d22-3a1d2b5eb2e4",
+          "SongId": null,
+          "SongHash": "6341EAF7D95890B1FA2B959ABB60D698DE955472",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Jackson 5 - I Want You Back"
         }
       ],
       "CustomUnlockText": null,
@@ -472,32 +451,113 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 27,
+      "UnlockCriteria": 20,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "6. Nightmare",
-      "Id": "7e70af08-91c9-5a37-b284-f59535edacd9",
-      "Description": "Difficulty Tier 6 (2 songs)",
+      "Name": "RPC 6: The Abyss \u2014 Rock the Boat",
+      "Id": "b1c04e08-a638-57c1-8586-83952967f6d7",
+      "Description": "Power through the deep with Breakout!",
       "Songs": [
         {
-          "Id": "e55a7a15-6505-58b1-a3a2-db96067b7f22",
+          "Id": "c2699fc6-1ecf-5ab6-941d-fa865c379243",
           "SongId": null,
-          "SongHash": "6BF9F0AD1E1FEBC85B0A676E2A68F03D97BD7EB8",
+          "SongHash": "8BD56CBF5D049922C649D6DFF6F94C962775A1ED",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Spinal Tap - Short & Sweet"
+          "Description": "Foo Fighters - Breakout"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 24,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6. Mega Star",
+      "Id": "4da467ab-8270-5f79-8d38-171b70ab4f28",
+      "Description": "Brickingham Castle & Wembrick Stadium (5 songs)",
+      "Songs": [
+        {
+          "Id": "52dddac2-78f6-542b-9b18-877c66fe0f3e",
+          "SongId": null,
+          "SongHash": "C9A906B417FA189D1ECA930C684E564D3F6BBBDA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Kooks - Na\u00efve"
         },
         {
-          "Id": "d41960aa-0c57-58f9-92bd-fe311d2ac38a",
+          "Id": "4919ced0-41a9-56e2-8cad-6322e6a2da98",
           "SongId": null,
-          "SongHash": "1B791E767184026E5851008AEF582F6E5C968499",
+          "SongHash": "B1C8B000425C961F54713BA4E1078FC6C1378682",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Spin Doctors - Two Princes"
+          "Description": "Rascal Flatts - Life Is a Highway"
+        },
+        {
+          "Id": "87310b3b-6bca-517e-9523-337758cf14ea",
+          "SongId": null,
+          "SongHash": "8F457C24CF99769D525FBD10DDFDE572D7525506",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Razorlight - Stumble and Fall"
+        },
+        {
+          "Id": "cc572c71-2120-57d2-af7f-5df9b64d403b",
+          "SongId": null,
+          "SongHash": "2286FCF3714FDEB39E48DC6DC9B24BFAB043C515",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Police - Every Little Thing She Does Is Magic"
+        },
+        {
+          "Id": "13ac3ba9-7952-5436-89f9-aef2335f9283",
+          "SongId": null,
+          "SongHash": "CBB3555C1C7B9EA34A2B298C4DC806D3D9803B70",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Vampire Weekend - A-Punk"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 25,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "RPC 7: Brickingham Castle \u2014 Kings of Rock 'n' Troll",
+      "Id": "692cce8e-403a-5e05-87e0-61155968025d",
+      "Description": "Defeat the castle trolls with So What!",
+      "Songs": [
+        {
+          "Id": "8b1ff648-e09f-544a-8d82-782af6fe00a4",
+          "SongId": null,
+          "SongHash": "688A2B379A3929CE4D50B08823DA56C4E1BC43A2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "P!nk - So What"
         }
       ],
       "CustomUnlockText": null,
@@ -513,12 +573,84 @@
       "IsBonus": false
     },
     {
-      "Name": "7. Impossible",
-      "Id": "7eedd039-5957-5a15-b2a3-274a09c38633",
-      "Description": "Difficulty Tier 7 (1 songs)",
+      "Name": "RPC 8: Wembrick Stadium \u2014 Rock-It Fuel",
+      "Id": "215f08ec-86ba-59ee-b810-034e0dc4c7fe",
+      "Description": "Blast off to space with The Final Countdown!",
       "Songs": [
         {
-          "Id": "5740edc2-f27b-5019-98d3-6ef4cdb7f060",
+          "Id": "9a28031b-6617-5b8d-b22b-812b45b38271",
+          "SongId": null,
+          "SongHash": "3EF15C9D8EB9FFBECFD4CE9FA711DD2A0A1959EA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Europe - The Final Countdown (2x Bass Pedal Expert+)"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 30,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "7. Out Of This World",
+      "Id": "99f800ab-a3a5-5526-aedd-8dae05118972",
+      "Description": "The UFO & Space Rock Festival (6 songs)",
+      "Songs": [
+        {
+          "Id": "3ce09b3b-3f3a-5a2b-9731-42f284011cf8",
+          "SongId": null,
+          "SongHash": "637BF92C4545087046F2032E777289D17800530C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Everlife - Real Wild Child"
+        },
+        {
+          "Id": "d65ff42d-a377-5a36-a40c-82d9f426b864",
+          "SongId": null,
+          "SongHash": "3495A07231637B68C0E4A30B035EF733B7588F57",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Blink-182 - Aliens Exist"
+        },
+        {
+          "Id": "274882ea-2765-5842-848a-34e2334aaaed",
+          "SongId": null,
+          "SongHash": "DCFCBDAD0449645669E4771CF5ED7CD753850E0D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "KT Tunstall - Suddenly I See"
+        },
+        {
+          "Id": "4673c14e-5f73-5b11-abd8-88aeaf1bce41",
+          "SongId": null,
+          "SongHash": "1B791E767184026E5851008AEF582F6E5C968499",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Spin Doctors - Two Princes"
+        },
+        {
+          "Id": "036d60c8-c55e-5c57-b589-4a95257f26ff",
+          "SongId": null,
+          "SongHash": "6BF9F0AD1E1FEBC85B0A676E2A68F03D97BD7EB8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Spinal Tap - Short & Sweet"
+        },
+        {
+          "Id": "f8af03f7-1b71-5fbc-bfae-1677d67ec752",
           "SongId": null,
           "SongHash": "685ACC979986E19255B1962584230776161AAF0B",
           "ShortName": null,
@@ -538,6 +670,36 @@
       "UnlockCriteria": 31,
       "CompletionMode": "SingleSong",
       "IsBonus": false
+    },
+    {
+      "Name": "RPC 9: Space Rock Festival \u2014 Stop the Rock",
+      "Id": "3f78e302-8614-5ca7-8c4a-1ad3d944dcf5",
+      "Description": "Save the galaxy with Crash!",
+      "Songs": [
+        {
+          "Id": "2f79e8bf-0bfd-523b-b661-64a32fc9fc03",
+          "SongId": null,
+          "SongHash": "7C6F3C5B1124FFF751E0F34A112BB8D6BD45E62F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Primitives - Crash"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 35,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
     }
-  ]
+  ],
+  "Name": "LEGO Rock Band",
+  "Id": "c275c1c6-ea05-5a3e-b463-8d79da358bc8",
+  "Type": "Career"
 }

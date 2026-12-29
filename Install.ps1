@@ -222,7 +222,7 @@ if ($NonInteractive) {
     Write-Host "Ready to install:" -ForegroundColor White
     if ($only -eq "cymbal")  { Write-Host "  - YARG Pro Cymbal Toggles & Anti-Static Filter (Stable & Nightly)" -ForegroundColor Green }
     if ($only -eq "style")   { Write-Host "  - YARG Game Style Switcher + Video Intro Fix (Nightly)" -ForegroundColor Green }
-    if ($only -eq "careers") { Write-Host "  - 21 Classic Guitar Hero & Rock Band Career Mode Campaigns (Nightly)" -ForegroundColor Green }
+    if ($only -eq "careers") { Write-Host "  - 32 Authentic Classic Guitar Hero & Rock Band Career Campaigns (Nightly)" -ForegroundColor Green }
     Write-Host ""
     $ans = Read-Host "Press ENTER to install, or type U to uninstall"
     if ($ans -match "^[Uu]$") {
@@ -237,7 +237,7 @@ if ($NonInteractive) {
     Write-Host "  [A] Install EVERYTHING included in this pack (Recommended)" -ForegroundColor Green
     if ($hasCymbal)  { Write-Host "  [1] YARG Pro Cymbal Toggles (Stable & Nightly)" }
     if ($hasStyle)   { Write-Host "  [2] YARG Game Style Switcher (Nightly)" }
-    if ($hasCareers) { Write-Host "  [3] 21 Classic Career Campaigns (Nightly)" }
+    if ($hasCareers) { Write-Host "  [3] 32 Authentic Classic Career Campaigns (Nightly)" }
     Write-Host "  [U] Uninstall previously installed components" -ForegroundColor DarkYellow
     Write-Host ""
     $sel = Read-Host "Enter choice (e.g. A, 1, or 1,2,3) [default: A]"

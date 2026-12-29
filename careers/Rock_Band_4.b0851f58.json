@@ -4,14 +4,11 @@
   "BackgroundImageName": null,
   "Source": "rb4",
   "Version": 1,
-  "Name": "Rock Band 4",
-  "Id": "b0851f58-d529-51b6-9863-0ea8ebe0209c",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Warmup",
       "Id": "b2c2e4fe-5358-5851-8925-a8b3d712ffe1",
-      "Description": "Difficulty Tier 1 (8 songs)",
+      "Description": "Band Difficulty Tier 1 (8 songs)",
       "Songs": [
         {
           "Id": "6a6f9613-594d-544e-83ea-57719b036edd",
@@ -101,7 +98,7 @@
     {
       "Name": "2. Apprentice",
       "Id": "7e5112cb-f9fa-5c40-9ce4-ae0558f7637c",
-      "Description": "Difficulty Tier 2 (10 songs)",
+      "Description": "Band Difficulty Tier 2 (10 songs)",
       "Songs": [
         {
           "Id": "b0ccbff5-ca9c-5cf2-ab4b-27230cf6dbc7",
@@ -209,7 +206,7 @@
     {
       "Name": "3. Solid",
       "Id": "7e7a6617-1f43-58b2-8441-e22524d27377",
-      "Description": "Difficulty Tier 3 (9 songs)",
+      "Description": "Band Difficulty Tier 3 (9 songs)",
       "Songs": [
         {
           "Id": "634e4fc8-cdd4-516e-87b7-4209902947df",
@@ -301,14 +298,14 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 13,
+      "UnlockCriteria": 14,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "4. Moderate",
       "Id": "b2bcb9cb-41ef-5829-b7ec-f9365679d3b9",
-      "Description": "Difficulty Tier 4 (9 songs)",
+      "Description": "Band Difficulty Tier 4 (9 songs)",
       "Songs": [
         {
           "Id": "e73048d6-8597-5d19-9f70-c01c8295adf0",
@@ -400,14 +397,14 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 19,
+      "UnlockCriteria": 21,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "5. Challenging",
       "Id": "6ac36518-13a4-5056-8a2b-433e6b9dabe7",
-      "Description": "Difficulty Tier 5 (9 songs)",
+      "Description": "Band Difficulty Tier 5 (9 songs)",
       "Songs": [
         {
           "Id": "b72c1458-9e1d-5004-927d-daaa04f48322",
@@ -499,14 +496,14 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 25,
+      "UnlockCriteria": 28,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "6. Nightmare",
       "Id": "a59ab465-509c-550a-9e10-25ea45b761d4",
-      "Description": "Difficulty Tier 6 (10 songs)",
+      "Description": "Band Difficulty Tier 6 (10 songs)",
       "Songs": [
         {
           "Id": "52888a7e-def3-5f79-98e7-f894c699c8ff",
@@ -607,14 +604,14 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 31,
+      "UnlockCriteria": 35,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "7. Impossible",
       "Id": "c2a5c41f-050c-50e1-a162-9959933debad",
-      "Description": "Difficulty Tier 7 (10 songs)",
+      "Description": "Band Difficulty Tier 7 (10 songs)",
       "Songs": [
         {
           "Id": "ba7c64cd-9672-502d-bff2-6c26b78c5267",
@@ -686,7 +683,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Dream Theater - Metropolis—Part I 'The Miracle and the Sleeper' (2x Bass Pedal Expert+)"
+          "Description": "Dream Theater - Metropolis\u2014Part I 'The Miracle and the Sleeper' (2x Bass Pedal Expert+)"
         },
         {
           "Id": "5e82de82-92bd-526e-89e1-330d9ae36c6d",
@@ -715,9 +712,12 @@
       "VenueSize": "Epic",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 38,
+      "UnlockCriteria": 43,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ]
+  ],
+  "Name": "Rock Band 4",
+  "Id": "b0851f58-d529-51b6-9863-0ea8ebe0209c",
+  "Type": "Career"
 }

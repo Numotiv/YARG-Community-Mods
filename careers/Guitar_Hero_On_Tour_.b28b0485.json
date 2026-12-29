@@ -4,14 +4,11 @@
   "BackgroundImageName": null,
   "Source": "ghotd",
   "Version": 1,
-  "Name": "Guitar Hero On Tour: Decades",
-  "Id": "b28b0485-de9b-5b6e-8941-134eb6876760",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Modern Era",
       "Id": "0fbc2b7c-3689-5c4f-b051-2b71438bf147",
-      "Description": "Set 1 of 5",
+      "Description": "Venue 1 of 5",
       "Songs": [
         {
           "Id": "025863c2-286b-5fa1-a0d6-b4c1fae5bb40",
@@ -101,7 +98,7 @@
     {
       "Name": "2. 2000s Era",
       "Id": "e986529b-e765-5804-aa70-469df0b87dda",
-      "Description": "Set 2 of 5",
+      "Description": "Venue 2 of 5",
       "Songs": [
         {
           "Id": "62fadced-5774-5be9-b33d-381031806314",
@@ -182,7 +179,7 @@
     {
       "Name": "3. 1990s Era",
       "Id": "6db7ed49-de39-5d4d-a92d-a42d3a2460f0",
-      "Description": "Set 3 of 5",
+      "Description": "Venue 3 of 5",
       "Songs": [
         {
           "Id": "88258570-04d4-5718-989d-f898a9ae21f1",
@@ -263,7 +260,7 @@
     {
       "Name": "4. 1980s Era",
       "Id": "d28a8704-a677-5f59-9d41-2185f3dcfcf4",
-      "Description": "Set 4 of 5",
+      "Description": "Venue 4 of 5",
       "Songs": [
         {
           "Id": "356c47c3-8c2d-5123-ad84-546fdf823f0a",
@@ -344,7 +341,7 @@
     {
       "Name": "5. 1970s Era",
       "Id": "5abd0816-4c1d-56ac-b544-07091268efba",
-      "Description": "Set 5 of 5",
+      "Description": "Venue 5 of 5",
       "Songs": [
         {
           "Id": "1d36ba90-04d7-52b7-84f3-7e7228f29d4c",
@@ -422,5 +419,8 @@
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ]
+  ],
+  "Name": "Guitar Hero On Tour: Decades",
+  "Id": "b28b0485-de9b-5b6e-8941-134eb6876760",
+  "Type": "Career"
 }

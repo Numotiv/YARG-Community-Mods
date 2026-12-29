@@ -1,20 +1,17 @@
 {
   "Title": "Guitar Hero Encore: Rocks the 80s",
-  "Description": "Complete 6-tier 1980s rock career from Opening Licks to Furious Fretwork.",
+  "Description": "Authentic 6-venue 1980s rock career with all 6 original Encores from 18 and Life to Play with Me.",
   "BackgroundImageName": null,
   "Source": "gh80s",
   "Version": 1,
-  "Name": "Guitar Hero Encore: Rocks the 80s",
-  "Id": "b9ca3e88-6260-5750-a191-87f57699c19e",
-  "Type": "Career",
   "Tiers": [
     {
-      "Name": "1. Opening Licks",
-      "Id": "d794fc3f-9d64-5781-b534-bb8e65df3f55",
-      "Description": "Set 1 of 6",
+      "Name": "1. Opening Licks (The Basement)",
+      "Id": "a6d719ed-6c63-516a-8283-2c652afe7850",
+      "Description": "The Basement \u2014 Beat 3 of 4 to trigger the Encore!",
       "Songs": [
         {
-          "Id": "cfab1177-98e2-51eb-adbe-0db1bf8619bf",
+          "Id": "dd18790a-760c-5990-af92-c86549d5b661",
           "SongId": null,
           "SongHash": "AD1B7E113C0B552F2C90E69A74A10C063C684A19",
           "ShortName": null,
@@ -23,7 +20,7 @@
           "Description": "Quiet Riot - (Bang Your Head) Metal Health"
         },
         {
-          "Id": "b4c6b711-76a4-521f-9a15-7999eeeb741d",
+          "Id": "a00b8ca4-2e77-53d6-a318-b20d234bdeed",
           "SongId": null,
           "SongHash": "AA25DBFF31E68E96FBFD8E959BE529E45020726B",
           "ShortName": null,
@@ -32,7 +29,7 @@
           "Description": "The Go-Go's - We Got the Beat"
         },
         {
-          "Id": "f9f475d8-0e48-5c2b-ac39-1af97507dc9e",
+          "Id": "952de5d5-01aa-5dac-acf2-92e960bcc61f",
           "SongId": null,
           "SongHash": "A7B4B4515D31AE115433D1870ECFE3FBEB4A0753",
           "ShortName": null,
@@ -41,16 +38,34 @@
           "Description": "A Flock of Seagulls - I Ran (So Far Away)"
         },
         {
-          "Id": "6849edbb-ec90-5cbd-b3d3-96539faa30c6",
+          "Id": "d197f10b-61e5-59e4-b504-29416b7ec1dd",
           "SongId": null,
           "SongHash": "CD2F39A2B2ACA7D7DAFC60F6D046828E25E24F6F",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "Accept - Balls to the Wall"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "1E. Encore: 18 And Life",
+      "Id": "f207fe67-eaf0-5671-9d71-01979814ba46",
+      "Description": "The Basement Encore \u2014 Skid Row (WaveGroup) - 18 And Life",
+      "Songs": [
         {
-          "Id": "55584ff6-be10-5c74-9ae2-ab0287d8f846",
+          "Id": "ef2b1767-806d-51f5-83ac-5d432b34f770",
           "SongId": null,
           "SongHash": "E7D71EBF451B7FF2E61F2C096E28B5674A3D19DC",
           "ShortName": null,
@@ -67,17 +82,17 @@
       "VenueSize": "Starter",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 0,
+      "UnlockCriteria": 3,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "2. Amp Warmers",
-      "Id": "44fa4612-b29b-54c6-93f7-cad73670202b",
-      "Description": "Set 2 of 6",
+      "Name": "2. Amp Warmers (The Rat Cellar)",
+      "Id": "b605d1f4-8f2c-511a-bd67-b0a492f25c6b",
+      "Description": "The Rat Cellar \u2014 Beat 3 of 4 to trigger the Encore!",
       "Songs": [
         {
-          "Id": "31d84f68-deb0-5b2c-bf68-d9b3e3469a59",
+          "Id": "591c5832-e75e-51a2-b232-944ae6aa9b70",
           "SongId": null,
           "SongHash": "4559DC64D21C80CB79E64D86D29701D4A0B80D15",
           "ShortName": null,
@@ -86,7 +101,7 @@
           "Description": "Scorpions - No One Like You"
         },
         {
-          "Id": "469a1246-af6a-5a2d-9c7c-a012355f39be",
+          "Id": "f3416677-2f26-5a86-b423-37cd3f1d9fd3",
           "SongId": null,
           "SongHash": "A092679A13298622D9ADE5A42462AED95F48554A",
           "ShortName": null,
@@ -95,7 +110,7 @@
           "Description": "Eddie Money - Shakin"
         },
         {
-          "Id": "a3e5461d-caf5-5f5d-90fa-69d49aa4c522",
+          "Id": "2ea74fd2-2d74-54d9-ad99-4a500588daad",
           "SongId": null,
           "SongHash": "589C32AD859C2136ACE417DDA6F8E4F48B8D843F",
           "ShortName": null,
@@ -104,16 +119,34 @@
           "Description": "Asia - Heat of the Moment"
         },
         {
-          "Id": "7ab73c4f-20f1-5a21-b2b0-a73bc808cb72",
+          "Id": "6a69b5bd-6091-5935-b2d4-5d36cf5a653d",
           "SongId": null,
           "SongHash": "D46C8260BF98EEBD26F48BD7F69428BC2A3CB276",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "White Lion - Radar Love"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 4,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2E. Encore: Because, It's Midnite",
+      "Id": "2bb5e68a-1f5c-5023-ac35-acadda4bb855",
+      "Description": "The Rat Cellar Encore \u2014 Limozeen - Because, It's Midnite",
+      "Songs": [
         {
-          "Id": "09cef9f7-75f1-5fff-a8f8-640e1ad6538a",
+          "Id": "3e56dccd-08a6-5cf3-966d-7f2c6713bce4",
           "SongId": null,
           "SongHash": "B8DCC6DAA4977429472D8FB3FBA588B80CA01BA7",
           "ShortName": null,
@@ -130,17 +163,17 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 4,
+      "UnlockCriteria": 7,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "3. String Snappers",
-      "Id": "82e2f489-a136-5118-b68b-ee28faabd689",
-      "Description": "Set 3 of 6",
+      "Name": "3. String Snappers (Blackout Bar)",
+      "Id": "1b781185-033b-55d5-baa2-3f439ca426b7",
+      "Description": "Blackout Bar \u2014 Beat 3 of 4 to trigger the Encore!",
       "Songs": [
         {
-          "Id": "b4f98fd5-836f-5874-88cb-cec0ae2e7fb8",
+          "Id": "9bf72aba-460a-563d-bf57-1fda0def4244",
           "SongId": null,
           "SongHash": "4F29809C6FC28DB26A7235E7D7DAA038134D48CD",
           "ShortName": null,
@@ -149,7 +182,7 @@
           "Description": "Dio - Holy Diver"
         },
         {
-          "Id": "15798671-938d-5701-90e8-a5582f21d229",
+          "Id": "f7006648-f2c1-504e-a49d-50a52ccc9d5a",
           "SongId": null,
           "SongHash": "FE8F1681E53F90EF212B1496EBEDD479D684B998",
           "ShortName": null,
@@ -158,7 +191,7 @@
           "Description": "The Vapors - Turning Japanese"
         },
         {
-          "Id": "439e4bee-81c5-5573-9b99-b643063077ae",
+          "Id": "c524a163-e123-5ae6-812f-6ba8acb1f5bd",
           "SongId": null,
           "SongHash": "C5659DCC8D3DD95CDD10BD8D18089084561E3A0B",
           "ShortName": null,
@@ -167,16 +200,34 @@
           "Description": ".38 Special - Hold on Loosely"
         },
         {
-          "Id": "78778ad2-4f28-51e6-88f1-c2675cc882bf",
+          "Id": "c3be91d4-adae-5f07-bd1f-89a559309997",
           "SongId": null,
           "SongHash": "97C64DA216CB77C9A9AA0722102D511CBC711C6A",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "Scandal - The Warrior"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 8,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3E. Encore: I Wanna Rock",
+      "Id": "99bd7323-fbc5-5820-aad2-cc6af3fce022",
+      "Description": "Blackout Bar Encore \u2014 Twisted Sister - I Wanna Rock",
+      "Songs": [
         {
-          "Id": "820e3f69-d40f-54c7-ab15-67284d087884",
+          "Id": "65600299-65ee-593c-9dff-42da0d016acd",
           "SongId": null,
           "SongHash": "198D14677214962D895B3D64F5BFD027FE97A643",
           "ShortName": null,
@@ -190,20 +241,20 @@
       "CompletionBonusText": null,
       "CompletionBonus": "None",
       "MediaFilename": null,
-      "VenueSize": "Medium",
+      "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 8,
+      "UnlockCriteria": 11,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "4. Return of the Shred",
-      "Id": "99452bba-2b43-5b3b-b061-0c86f77288f9",
-      "Description": "Set 4 of 6",
+      "Name": "4. Return of the Shred (RedOctane Club)",
+      "Id": "f4d9bffd-e898-520b-9c41-7db1611ca37d",
+      "Description": "RedOctane Club \u2014 Beat 3 of 4 to trigger the Encore!",
       "Songs": [
         {
-          "Id": "da0b5058-3294-58ca-bc2f-fd80396acb82",
+          "Id": "0e642d63-e5cb-5c9e-a6f5-08f4e27182d7",
           "SongId": null,
           "SongHash": "FE533757E38590004666F833F98B7EFA5E90E6A8",
           "ShortName": null,
@@ -212,7 +263,7 @@
           "Description": "The Romantics - What I Like About You"
         },
         {
-          "Id": "49bb9fa6-1780-57b5-abbe-f1c6f10f4535",
+          "Id": "8a913692-b66c-5b57-8191-c67c48a9ce5b",
           "SongId": null,
           "SongHash": "40BC8A8CDD741E4E01BD4731EA9615847D2DD611",
           "ShortName": null,
@@ -221,7 +272,7 @@
           "Description": "The Police - Synchronicity II"
         },
         {
-          "Id": "e3463b90-7879-5469-b855-fb6dd4047e23",
+          "Id": "132ab553-7296-543c-b33f-ad989da69e44",
           "SongId": null,
           "SongHash": "615FD9901F565BC343E951C6B52FF6A5474F97ED",
           "ShortName": null,
@@ -230,16 +281,34 @@
           "Description": "Krokus - Ballroom Blitz"
         },
         {
-          "Id": "09e0c055-a6e3-56ec-a58c-229a9214edb2",
+          "Id": "5ba664b7-28a4-5e3d-8726-2fe22d1c80a0",
           "SongId": null,
           "SongHash": "55B6ED98D6132293021CDD1C8BFA71710E79D080",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "Oingo Boingo - Only a Lad"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 12,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4E. Encore: Round And Round",
+      "Id": "7ef19eb4-5b08-5b72-a688-909224bc799c",
+      "Description": "RedOctane Club Encore \u2014 Ratt (WaveGroup) - Round And Round",
+      "Songs": [
         {
-          "Id": "483c6b5a-e30a-52ea-b930-80f73bf45a15",
+          "Id": "e4a7d7ab-828b-5480-80ba-43ecdf3b39a8",
           "SongId": null,
           "SongHash": "4ABA888C5EFBB10D94A30BA8532F30AF3AAA73FF",
           "ShortName": null,
@@ -256,17 +325,17 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 12,
+      "UnlockCriteria": 15,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "5. Relentless Riffs",
-      "Id": "7901e2b3-4bc5-5200-a609-9dc6afc67eaa",
-      "Description": "Set 5 of 6",
+      "Name": "5. Relentless Riffs (Rock City Theater)",
+      "Id": "a833d8ec-7b03-57a1-83d1-166555b9ac6e",
+      "Description": "Rock City Theater \u2014 Beat 3 of 4 to trigger the Encore!",
       "Songs": [
         {
-          "Id": "96c296a0-6707-5560-8823-99f40eaeb507",
+          "Id": "9aa3b8bd-f302-516b-a4e4-92ba2dea2f57",
           "SongId": null,
           "SongHash": "3B9697DDE93B0E0094901D3F223F04962D9216DB",
           "ShortName": null,
@@ -275,7 +344,7 @@
           "Description": "Poison - Ain't Nothin' But a Good Time"
         },
         {
-          "Id": "c5879829-70b6-56b2-9b44-5f40c2da6bd3",
+          "Id": "825bb16d-e188-57a2-859a-e5de18d6f4d4",
           "SongId": null,
           "SongHash": "C7FAAA7F5F8AE940E50299CAA3857BE1296392A1",
           "ShortName": null,
@@ -284,7 +353,7 @@
           "Description": "Billy Squier - Lonely Is the Night"
         },
         {
-          "Id": "bb8dafef-6a8f-54d5-b304-e153f6aae9a1",
+          "Id": "c701cfaf-8a91-56fd-9739-1b2f0d48d286",
           "SongId": null,
           "SongHash": "4572F82186A54F704536436DD967EEEE73A4B146",
           "ShortName": null,
@@ -293,16 +362,34 @@
           "Description": "Faster Pussycat - Bathroom Wall"
         },
         {
-          "Id": "41125aa2-7324-5549-8d0e-9d6699351db9",
+          "Id": "0cd97693-80a6-5961-b95a-75fff12dca23",
           "SongId": null,
           "SongHash": "7E52C64B7D2B9D3DD9A22D125048FF74D9A4ED63",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "X - Los Angeles"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 16,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5E. Encore: Wrathchild",
+      "Id": "5c3449aa-1a84-569a-96f5-7ab2a76a4386",
+      "Description": "Rock City Theater Encore \u2014 Iron Maiden (WaveGroup) - Wrathchild",
+      "Songs": [
         {
-          "Id": "f52a8226-7670-5d3a-bb34-a227b3bad0ce",
+          "Id": "060ee924-0b73-5c39-8d22-4c4994948005",
           "SongId": null,
           "SongHash": "A88DD12940D1924AFBC18CF4216C633F5464B2C8",
           "ShortName": null,
@@ -319,17 +406,17 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 16,
+      "UnlockCriteria": 19,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "6. Furious Fretwork",
-      "Id": "7e97b931-f6d0-5186-a2e3-2e7033094d3d",
-      "Description": "Set 6 of 6",
+      "Name": "6. Furious Fretwork (Stonehenge)",
+      "Id": "cc5be6c4-8c63-5eeb-bbf3-093ec2281417",
+      "Description": "Stonehenge \u2014 Beat 3 of 4 to trigger the Encore!",
       "Songs": [
         {
-          "Id": "772ed1aa-96eb-5e75-a23d-d16434709726",
+          "Id": "efb350b3-2e90-5399-be0f-507492f43f8e",
           "SongId": null,
           "SongHash": "AB6F7A0ACE789ECA2280D05D10C878E5B97E37A4",
           "ShortName": null,
@@ -338,7 +425,7 @@
           "Description": "Judas Priest - The Hellion & Electric Eye"
         },
         {
-          "Id": "c64eb4a9-6bb3-5cb7-96ff-1dc2844ce830",
+          "Id": "c609759b-852b-5b5f-b303-929b5bf82441",
           "SongId": null,
           "SongHash": "0F71F0001D515BFCFA3DECA8207CC0010E855F28",
           "ShortName": null,
@@ -347,7 +434,7 @@
           "Description": "Dead Kennedys - Police Truck"
         },
         {
-          "Id": "b136f0e8-db1b-5e04-8c58-bbd99d545be2",
+          "Id": "0efccae1-8c81-56e9-94ab-5dc949d18b47",
           "SongId": null,
           "SongHash": "A3F3B9D55039256B750C2082E4BA06311A752302",
           "ShortName": null,
@@ -356,16 +443,34 @@
           "Description": "Winger - Seventeen"
         },
         {
-          "Id": "8f75de46-2a73-5c90-b20d-059670679c8b",
+          "Id": "242a9783-47d7-569f-9af3-2f4d2d2fffd5",
           "SongId": null,
           "SongHash": "4A9D35EF1D611806517F456CC5D647DD60DE9E6C",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "Anthrax - Caught in a Mosh"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 20,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6E. Encore: Play With Me",
+      "Id": "f224dd5b-00d7-5f59-a3d7-07190b584496",
+      "Description": "Stonehenge Encore \u2014 Extreme (WaveGroup) - Play With Me",
+      "Songs": [
         {
-          "Id": "d6bd6589-3530-5719-b0b9-55e3845567f6",
+          "Id": "0385c183-219b-5bdf-9342-bc189a3566c3",
           "SongId": null,
           "SongHash": "418F2A74A839B670484F2BEF2F86C0762CC1B66E",
           "ShortName": null,
@@ -382,9 +487,12 @@
       "VenueSize": "Epic",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 20,
+      "UnlockCriteria": 23,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ]
+  ],
+  "Name": "Guitar Hero Encore: Rocks the 80s",
+  "Id": "b9ca3e88-6260-5750-a191-87f57699c19e",
+  "Type": "Career"
 }

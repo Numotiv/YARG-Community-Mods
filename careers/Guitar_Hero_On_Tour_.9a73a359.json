@@ -4,14 +4,11 @@
   "BackgroundImageName": null,
   "Source": "ghotmh",
   "Version": 1,
-  "Name": "Guitar Hero On Tour: Modern Hits",
-  "Id": "9a73a359-174f-588c-85ba-c0eb4e015558",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Downtown",
       "Id": "2ed9d5fc-4cd8-5d15-8f4a-1c149155a766",
-      "Description": "Set 1 of 5",
+      "Description": "Venue 1 of 5",
       "Songs": [
         {
           "Id": "5568b419-9634-5c8d-8d5a-86036d3e4c49",
@@ -110,7 +107,7 @@
     {
       "Name": "2. County Fair",
       "Id": "9072d5cb-2767-587b-8c22-e4010debb521",
-      "Description": "Set 2 of 5",
+      "Description": "Venue 2 of 5",
       "Songs": [
         {
           "Id": "fa06f23f-41f3-5bd8-94e0-8555e106fa29",
@@ -202,14 +199,14 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 6,
+      "UnlockCriteria": 7,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "3. Festival",
       "Id": "002c535e-d0aa-5746-902a-909158d61d48",
-      "Description": "Set 3 of 5",
+      "Description": "Venue 3 of 5",
       "Songs": [
         {
           "Id": "73bd3fb3-c994-5906-83ba-348f5d2b0e5b",
@@ -227,7 +224,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Maxïmo Park - Our Velocity"
+          "Description": "Max\u00efmo Park - Our Velocity"
         },
         {
           "Id": "26385bfd-ae80-5191-ba7f-65336313a198",
@@ -301,14 +298,14 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 12,
+      "UnlockCriteria": 14,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "4. Arena",
       "Id": "34730495-55c6-5909-83b2-55fe81d7afe8",
-      "Description": "Set 4 of 5",
+      "Description": "Venue 4 of 5",
       "Songs": [
         {
           "Id": "cdd52f4e-4f97-5546-b35c-d7918d09105d",
@@ -400,14 +397,14 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 18,
+      "UnlockCriteria": 21,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "5. World Stage",
       "Id": "ece982b2-1cf0-589e-a8c8-8e5086696950",
-      "Description": "Set 5 of 5",
+      "Description": "Venue 5 of 5",
       "Songs": [
         {
           "Id": "336b6ac1-514c-5c10-9b24-fd23c9dc0685",
@@ -490,9 +487,12 @@
       "VenueSize": "Epic",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 24,
+      "UnlockCriteria": 28,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ]
+  ],
+  "Name": "Guitar Hero On Tour: Modern Hits",
+  "Id": "9a73a359-174f-588c-85ba-c0eb4e015558",
+  "Type": "Career"
 }

@@ -1,20 +1,17 @@
 {
   "Title": "Guitar Hero III: Legends of Rock",
-  "Description": "Authentic GH3 career with Tom Morello, Slash, and Lou Boss Battles, Through the Fire and Flames credits encore, plus Co-op & Bonus vaults.",
+  "Description": "Authentic GH3 career across all 8 venues with all 5 Encores, Tom Morello/Slash/Lou Boss Battles, TTFAF credits encore, plus Co-op & Bonus vaults.",
   "BackgroundImageName": null,
   "Source": "gh3",
   "Version": 1,
-  "Name": "Guitar Hero III: Legends of Rock",
-  "Id": "94017f06-3823-5509-8ee4-732f63e98833",
-  "Type": "Career",
   "Tiers": [
     {
-      "Name": "1. Starting Out Small",
-      "Id": "686e9250-d2ec-5d72-be21-18724f681321",
-      "Description": "Backyard Bash — Complete the opening gig and KISS encore.",
+      "Name": "1. Backyard Bash \u2014 Starting Out Small",
+      "Id": "f6ba8135-56b2-5c80-85d4-3a54656c99f2",
+      "Description": "Beat 3 of 4 to trigger the KISS Encore!",
       "Songs": [
         {
-          "Id": "a40a23d3-1c69-5703-82ef-80b5978d16db",
+          "Id": "7cf093a3-3668-50ea-8adc-240916fa17aa",
           "SongId": null,
           "SongHash": "7B536502733608F1B198E134ACF1FB740A053E0F",
           "ShortName": null,
@@ -23,7 +20,7 @@
           "Description": "Foghat - Slow Ride"
         },
         {
-          "Id": "e9705588-3fea-5414-a6bc-c8588545ff9f",
+          "Id": "408a6971-d38a-5ae9-889c-871eb66bf452",
           "SongId": null,
           "SongHash": "D72D7157F8840B1A4389592502903EEE1EE82FBA",
           "ShortName": null,
@@ -32,7 +29,7 @@
           "Description": "Poison - Talk Dirty to Me"
         },
         {
-          "Id": "00f0c799-ff45-529a-a395-b0a67aede5cc",
+          "Id": "492bd329-2f47-5424-b99a-bb20e6944736",
           "SongId": null,
           "SongHash": "14C70B604B476040B3A7431D67976E3751114BA0",
           "ShortName": null,
@@ -41,16 +38,34 @@
           "Description": "Pat Benatar - Hit Me with Your Best Shot"
         },
         {
-          "Id": "1090c3e2-14aa-5bff-bdd5-3368127ad571",
+          "Id": "67b358ef-d7ae-5897-ad13-5fd9ee7e5bf0",
           "SongId": null,
           "SongHash": "708F0C5946C37824A8DF23505442063369387573",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "Social Distortion - Story of My Life"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "1E. Encore: Rock and Roll All Nite",
+      "Id": "a8f4bae7-ec86-5280-b053-0a8842af8af3",
+      "Description": "Backyard Bash Encore \u2014 KISS",
+      "Songs": [
         {
-          "Id": "13909559-4484-5c37-9502-b4e75f2a4c75",
+          "Id": "343e83db-a5b8-5e04-9411-63adbaf644fc",
           "SongId": null,
           "SongHash": "A316F6DC06D042A29548140C48FCAC9FC5270C35",
           "ShortName": null,
@@ -67,17 +82,17 @@
       "VenueSize": "Starter",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 0,
+      "UnlockCriteria": 3,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "2. Your First Real Gig",
-      "Id": "91bc7e3b-d0dc-512b-a98a-a27664c656a1",
-      "Description": "Mitch's Moose Lounge — Earn your shot at Tom Morello.",
+      "Name": "2. Mitch's Moose Lounge \u2014 Your First Real Gig",
+      "Id": "d1a123fb-9892-53b5-89a7-9c39603258c1",
+      "Description": "Earn your shot at Tom Morello!",
       "Songs": [
         {
-          "Id": "ee9386bb-6dbf-5caf-abdc-d90f574654e1",
+          "Id": "1e2f19c6-cc36-55e2-8516-26efa7b82f7f",
           "SongId": null,
           "SongHash": "8F0EC7DBA9F3437B69862B04CDF90DCBC5547687",
           "ShortName": null,
@@ -86,7 +101,7 @@
           "Description": "Mountain - Mississippi Queen"
         },
         {
-          "Id": "3f2d3215-b4e1-561e-bf29-c80e84268e9f",
+          "Id": "973720be-17e6-5717-aa98-2dbf41f7ea5c",
           "SongId": null,
           "SongHash": "299586FF8C72B538C21E50160FA1AB914DC702B9",
           "ShortName": null,
@@ -95,7 +110,7 @@
           "Description": "Alice Cooper - School's Out"
         },
         {
-          "Id": "02c12b26-3bdf-54fb-8664-b106416103b4",
+          "Id": "295ae607-b55e-5976-acaa-1e837ac30a4e",
           "SongId": null,
           "SongHash": "685F013B7417CD056795891EF254BB2B1DE86DB9",
           "ShortName": null,
@@ -104,7 +119,7 @@
           "Description": "Cream - Sunshine Of Your Love"
         },
         {
-          "Id": "15f6b3ca-d929-5d14-8af8-05828d495747",
+          "Id": "9eabf9f7-117a-576b-a63a-ed5961251213",
           "SongId": null,
           "SongHash": "80A793C1986B02BED5EE51410F5315E1B72A808E",
           "ShortName": null,
@@ -126,12 +141,12 @@
       "IsBonus": false
     },
     {
-      "Name": "Boss Battle: Tom Morello",
-      "Id": "5bd39b19-2b89-5283-aa6a-8c9b94b598bb",
+      "Name": "2B. Boss Battle: Tom Morello",
+      "Id": "768d229b-1220-53de-97ef-de4777ed1cc5",
       "Description": "Defeat Tom Morello in a Guitar Battle and rock Bulls on Parade!",
       "Songs": [
         {
-          "Id": "e047f271-c6fa-55e9-8a28-a79f8a4f7713",
+          "Id": "c7e50f2c-344f-5236-afaa-14d8e01a2624",
           "SongId": null,
           "SongHash": "8A709BBC0696F7694B3709357369E15AA845638E",
           "ShortName": null,
@@ -140,7 +155,7 @@
           "Description": "Tom Morello - Guitar Battle vs. Tom Morello"
         },
         {
-          "Id": "c19ed7ee-64b6-59ca-8073-d8048f72859f",
+          "Id": "6b3796ad-68b5-5255-b4d0-3cf615bcdc7a",
           "SongId": null,
           "SongHash": "6FAE12DE04903921A9DCD627C7E394C5FDBA02B8",
           "ShortName": null,
@@ -162,12 +177,12 @@
       "IsBonus": false
     },
     {
-      "Name": "3. Making the Video",
-      "Id": "7b80b325-2b50-58a9-a88b-f3cccd616987",
-      "Description": "Video Shoot — Classic & modern rock hits + Paint It Black encore.",
+      "Name": "3. Video Shoot \u2014 Making the Video",
+      "Id": "3e5c8963-3341-5868-b1be-6c20251d9356",
+      "Description": "Beat 3 of 4 to trigger Paint It Black!",
       "Songs": [
         {
-          "Id": "b6e976ef-3a7e-57bf-892e-7afaeea46db6",
+          "Id": "afdbd72d-ef98-517c-92d9-5d18024fd8c9",
           "SongId": null,
           "SongHash": "B2414D7424EDBFDEDBAD9DBEF14094710A94FA2F",
           "ShortName": null,
@@ -176,7 +191,7 @@
           "Description": "The Killers - When You Were Young"
         },
         {
-          "Id": "6dda8d33-b908-50dd-9af4-c666930d14d7",
+          "Id": "311a29a2-ae54-5fd0-9a33-6f5f396535ed",
           "SongId": null,
           "SongHash": "C32ADC59199EF345EF708DB6624C0573716724FF",
           "ShortName": null,
@@ -185,7 +200,7 @@
           "Description": "AFI - Miss Murder"
         },
         {
-          "Id": "6d61c16f-a908-541e-b533-ea1d40bc290a",
+          "Id": "368089c9-92d4-51a8-a97c-034376141ecc",
           "SongId": null,
           "SongHash": "FF70931BBBAC338C66D5A51143D75F1FFC6AFC14",
           "ShortName": null,
@@ -194,16 +209,34 @@
           "Description": "The Who - The Seeker"
         },
         {
-          "Id": "317123f5-837d-5175-8f44-2e0a45fd2607",
+          "Id": "dc9650c2-c616-5e9e-9560-1b96f10809cf",
           "SongId": null,
           "SongHash": "D1A48F17C31CF2FF570A74B81FAB5B40170468D3",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "Priestess - Lay Down"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 9,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3E. Encore: Paint It Black",
+      "Id": "69a15644-0435-5712-8359-fc00a1182f03",
+      "Description": "Video Shoot Encore \u2014 The Rolling Stones",
+      "Songs": [
         {
-          "Id": "c9dcf56e-5f6a-5098-8acb-a2f514cc56b5",
+          "Id": "b923af62-7506-5024-b551-499e732146cf",
           "SongId": null,
           "SongHash": "DE8879EBCB058935FBF1B4B7E0750B63D4534264",
           "ShortName": null,
@@ -220,17 +253,17 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 9,
+      "UnlockCriteria": 12,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "4. European Invasion",
-      "Id": "759715b9-8c61-54bc-8d00-ca065f99ac22",
-      "Description": "Ye Olde Royal Odeon — Tour Europe from Sabbath to Pearl Jam.",
+      "Name": "4. Ye Olde Royal Odeon \u2014 European Invasion",
+      "Id": "0682ea74-c93f-5c5e-b2b2-df5142dae0cb",
+      "Description": "Tour Europe from Sabbath to Weezer to unlock Even Flow!",
       "Songs": [
         {
-          "Id": "233d50c3-fd82-5865-8d16-300c6712536e",
+          "Id": "9781a133-189b-57d8-8ab7-7cc92445ddfc",
           "SongId": null,
           "SongHash": "F59E9E0B64C3DF29CB5322E005EBBA85642B2DA5",
           "ShortName": null,
@@ -239,7 +272,7 @@
           "Description": "Black Sabbath - Paranoid"
         },
         {
-          "Id": "29d82727-613e-5fc3-b400-92113555e5cb",
+          "Id": "0ab29183-e60e-5cfb-ad1d-790b38c96b50",
           "SongId": null,
           "SongHash": "2B497EF5ABAABDD6ED3895F5F7D689720FA4256D",
           "ShortName": null,
@@ -248,7 +281,7 @@
           "Description": "The Sex Pistols - Anarchy In The UK"
         },
         {
-          "Id": "04ee4849-b32b-558a-af5a-df26cb07e5c8",
+          "Id": "1d066979-7373-5e93-85b3-e8adf90c2900",
           "SongId": null,
           "SongHash": "488F6716618C206CA1B580734B70691ACC934072",
           "ShortName": null,
@@ -257,16 +290,34 @@
           "Description": "Sonic Youth - Kool Thing"
         },
         {
-          "Id": "c7ba8988-cea5-5058-8994-25249817ae8a",
+          "Id": "c94dfac8-bb5c-544b-9367-19a07e627b08",
           "SongId": null,
           "SongHash": "76A2B2C1282726C222416A21937F7C1E6CB76846",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "Weezer - My Name Is Jonas"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 13,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4E. Encore: Even Flow",
+      "Id": "d42865b7-71e9-5a29-892a-3da03c0b0b6c",
+      "Description": "Ye Olde Royal Odeon Encore \u2014 Pearl Jam",
+      "Songs": [
         {
-          "Id": "5062c276-f46a-5d07-a579-55695187d0a2",
+          "Id": "1b2b87e5-4892-5f7e-a999-1d947453de6f",
           "SongId": null,
           "SongHash": "4156BA8EDE7D19F77A7C92565C53D0153B7FBD1C",
           "ShortName": null,
@@ -283,17 +334,17 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 13,
+      "UnlockCriteria": 16,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "5. Bighouse Blues",
-      "Id": "faa50279-6552-57c0-a95f-ae732d5b8a45",
-      "Description": "Shanker's Island — Rock the prison yard to face Slash.",
+      "Name": "5. Shanker's Island \u2014 Bighouse Blues",
+      "Id": "9725c368-cfdd-5646-ae6d-a972bb8aa521",
+      "Description": "Rock the prison yard to face Slash!",
       "Songs": [
         {
-          "Id": "276779c1-b79a-5ec1-a567-102c2eef48d7",
+          "Id": "2d05ed0d-4465-5142-9872-82a989863239",
           "SongId": null,
           "SongHash": "6F2829555296F0E438A3CAE739319ADB6804D87A",
           "ShortName": null,
@@ -302,7 +353,7 @@
           "Description": "The Dead Kennedys - Holiday In Cambodia"
         },
         {
-          "Id": "6ad6e824-8221-513c-8e45-66d9c84b51c2",
+          "Id": "f1ad89ef-8d48-5285-aac3-fad576d35957",
           "SongId": null,
           "SongHash": "ACE77813EF5637A5DB73017779C867A048DABF34",
           "ShortName": null,
@@ -311,7 +362,7 @@
           "Description": "Scorpions - Rock You Like A Hurricane"
         },
         {
-          "Id": "83051c84-9371-57e9-9599-9fad5cbba773",
+          "Id": "fd55fb0c-8d7d-5c71-a0a9-5dc3355ba93a",
           "SongId": null,
           "SongHash": "5E58B30EFF4E1B21F3BE83C741502215E59C67FD",
           "ShortName": null,
@@ -320,7 +371,7 @@
           "Description": "Aerosmith - Same Old Song & Dance"
         },
         {
-          "Id": "579e9f60-a30d-59c2-9c0a-74a1330f58ae",
+          "Id": "988eee4b-e096-59be-a944-8305eba0afc0",
           "SongId": null,
           "SongHash": "733ECC9B4A059C92870622F3338C0014870F42AB",
           "ShortName": null,
@@ -342,12 +393,12 @@
       "IsBonus": false
     },
     {
-      "Name": "Boss Battle: Slash",
-      "Id": "f614f0a2-374d-5af0-a4bc-07f4bdc912d5",
+      "Name": "5B. Boss Battle: Slash",
+      "Id": "b8a4a913-94a7-58a3-ba8a-1ded5a00aa48",
       "Description": "Defeat Slash in a Guitar Battle and tear into Welcome to the Jungle!",
       "Songs": [
         {
-          "Id": "3eb0536c-34d2-58da-b08e-a835ae3e575e",
+          "Id": "728bda18-2823-562a-b87b-6d911f9e4626",
           "SongId": null,
           "SongHash": "39C36A2701FAAD038A7A99E7BB5FA534B64210C4",
           "ShortName": null,
@@ -356,7 +407,7 @@
           "Description": "Slash - Guitar Battle vs. Slash"
         },
         {
-          "Id": "1d04fe82-ca2e-5045-ba1f-fd2c0885f75c",
+          "Id": "fb6bf98b-2435-5cd4-8f24-eb3473b0c16c",
           "SongId": null,
           "SongHash": "0DE878FBD6C08FEB01E7EDFE6C2574B116FEE544",
           "ShortName": null,
@@ -378,12 +429,12 @@
       "IsBonus": false
     },
     {
-      "Name": "6. The Hottest Band on Earth",
-      "Id": "7b2eb819-44e7-5f48-bb44-63c5faa736f7",
-      "Description": "Desert Rock Tour — Festival headliner setlist.",
+      "Name": "6. Desert Rock Tour \u2014 The Hottest Band on Earth",
+      "Id": "e4b24900-fb91-57e3-b461-d2f366d1ca5e",
+      "Description": "Festival headliner setlist leading to Stevie Ray Vaughan!",
       "Songs": [
         {
-          "Id": "1efca340-71c2-56bc-9d33-b62e328c3802",
+          "Id": "6f57de9f-f2bc-56b2-8591-0fc6137d02d0",
           "SongId": null,
           "SongHash": "B8BF869783B8266897B92C97AF5CDA388DC98019",
           "ShortName": null,
@@ -392,7 +443,7 @@
           "Description": "Santana - Black Magic Woman"
         },
         {
-          "Id": "2bfd34e7-711e-5ddf-a918-95a068f8db4c",
+          "Id": "c10eb7c6-9bb3-5e12-b106-e6fcda896c2e",
           "SongId": null,
           "SongHash": "ADF27E5D32FB4B690D06533A95980992A376A861",
           "ShortName": null,
@@ -401,7 +452,7 @@
           "Description": "The Smashing Pumpkins - Cherub Rock"
         },
         {
-          "Id": "f8d873db-c8ee-5070-91e4-1ad2fffa6ca6",
+          "Id": "8845eaa8-665d-5e86-bb72-388f00a9c4fb",
           "SongId": null,
           "SongHash": "A98C31662CEC928479F0D018DA14BA73A80AE2E9",
           "ShortName": null,
@@ -410,16 +461,34 @@
           "Description": "White Zombie - Black Sunshine"
         },
         {
-          "Id": "d656c92b-78c9-5220-951e-78bf25659349",
+          "Id": "448857fe-1e4a-5795-9843-69789babe872",
           "SongId": null,
           "SongHash": "BCACA07E90E60D257B110FEF96AE7F57DA999F38",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "Tenacious D - The Metal"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 22,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6E. Encore: Pride and Joy",
+      "Id": "e10d8357-83de-5847-a63b-a8b0bfe6edf7",
+      "Description": "Desert Rock Tour Encore \u2014 Stevie Ray Vaughan",
+      "Songs": [
         {
-          "Id": "5189817a-817e-5f2e-986b-db3c211ddaa7",
+          "Id": "a154e384-92a3-52b1-9374-3232ff5ac38e",
           "SongId": null,
           "SongHash": "35CB79091989C2A71D0D58F987A5953F02AD98D0",
           "ShortName": null,
@@ -436,17 +505,17 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 22,
+      "UnlockCriteria": 25,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "7. Live in Japan",
-      "Id": "14151f64-785a-5c97-b7f3-a8beb3704612",
-      "Description": "Kaiju Megadome — Relentless riffs in Tokyo.",
+      "Name": "7. Kaiju Megadome \u2014 Live in Japan",
+      "Id": "0eeb77f9-920f-59a2-b8b4-0865da21b32e",
+      "Description": "Relentless riffs in Tokyo to trigger Cult of Personality!",
       "Songs": [
         {
-          "Id": "750c1a77-7039-5cee-a952-ab4996d14917",
+          "Id": "438a4a6e-649b-534d-a4bb-c75447b5fdf2",
           "SongId": null,
           "SongHash": "31254E9E7BFF7E1CF1B3E6A99120B6ADCC8A1D3E",
           "ShortName": null,
@@ -455,7 +524,7 @@
           "Description": "Slipknot - Before I Forget"
         },
         {
-          "Id": "8c1bc997-3f82-5736-8f64-2b48bc07f68c",
+          "Id": "c2c447f8-c768-5cb5-b16e-1919056ba745",
           "SongId": null,
           "SongHash": "5D33C5D6FEEFE6FEC60852D9745FE66B00417DD1",
           "ShortName": null,
@@ -464,7 +533,7 @@
           "Description": "Disturbed - Stricken"
         },
         {
-          "Id": "d2993e99-409d-5de9-86f8-cd89898a3b16",
+          "Id": "06169ace-685d-5078-b1ac-23b1115083e9",
           "SongId": null,
           "SongHash": "0EB4F3FF1ADADCD5B6EF29068B5D6BF136EB6DA4",
           "ShortName": null,
@@ -473,16 +542,34 @@
           "Description": "Queens Of The Stone Age - 3's & 7's"
         },
         {
-          "Id": "66b5ce10-5581-56f0-bb5b-71a665cf52b0",
+          "Id": "bf249a18-16ad-5ae1-8b5b-18842b477fbe",
           "SongId": null,
           "SongHash": "950FB3F229429D445CA08536C10135A93E929E9C",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "Muse - Knights Of Cydonia"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 26,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "7E. Encore: Cult of Personality",
+      "Id": "f2cb47ca-3984-573f-befb-0aceb72d2ee9",
+      "Description": "Kaiju Megadome Encore \u2014 Living Colour",
+      "Songs": [
         {
-          "Id": "848281ff-9555-58b9-a722-e6d69101ecb2",
+          "Id": "7bb105dc-9a95-55e7-b87f-358056625c7f",
           "SongId": null,
           "SongHash": "3BF39BFBDBFA4093EDE2E840FC9E7011AEAFA8CD",
           "ShortName": null,
@@ -499,17 +586,17 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 26,
+      "UnlockCriteria": 29,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "8. Battle for Your Soul",
-      "Id": "fdb6b97c-9d01-54c3-a662-7e88c5ecaff1",
-      "Description": "Lou's Inferno — Survive Slayer, Eric Johnson, Iron Maiden & Metallica.",
+      "Name": "8. Lou's Inferno \u2014 Battle for Your Soul",
+      "Id": "560c8d7b-ff51-5c0a-94b9-9a1e704cf670",
+      "Description": "Survive Slayer, Eric Johnson, Iron Maiden & Metallica!",
       "Songs": [
         {
-          "Id": "baaa6931-0503-56de-9a42-be302118d980",
+          "Id": "653b71e4-0332-5681-9a43-1af96563adc7",
           "SongId": null,
           "SongHash": "BE8FEFCAD4323677E42C4DEFFD5D69758B0EDAD7",
           "ShortName": null,
@@ -518,7 +605,7 @@
           "Description": "Slayer - Raining Blood"
         },
         {
-          "Id": "ae6950fa-6c5b-586d-9173-d5b861df3909",
+          "Id": "840c10cc-be39-5ab4-baa8-ababdb5296af",
           "SongId": null,
           "SongHash": "1AB7E8F80B4AF0EF5722EFC19C48DDE604186365",
           "ShortName": null,
@@ -527,7 +614,7 @@
           "Description": "Eric Johnson - Cliffs Of Dover"
         },
         {
-          "Id": "c3573c51-ab0b-5ea8-9862-f3a3816c0d7c",
+          "Id": "938e5bb0-ccfa-5046-829b-51aec94d9d0d",
           "SongId": null,
           "SongHash": "89DF465C86995DC5B2E3550435783F02BFBD0C21",
           "ShortName": null,
@@ -536,7 +623,7 @@
           "Description": "Iron Maiden - The Number Of The Beast"
         },
         {
-          "Id": "bfb5af30-b9f1-5c3b-b09b-cb1e1546609c",
+          "Id": "4200ea10-f058-5a52-80ec-4b089e6ac092",
           "SongId": null,
           "SongHash": "DD2EC1D96DC6311041B7D2A3B165BCF9598CE341",
           "ShortName": null,
@@ -558,12 +645,12 @@
       "IsBonus": false
     },
     {
-      "Name": "Final Boss Battle: Lou",
-      "Id": "98edd504-ce8e-541f-bcc8-09c8c8d33dcc",
+      "Name": "8B. Final Boss Battle: Lou",
+      "Id": "a2a972dc-b4a6-56ba-8df0-c5985795684c",
       "Description": "Face Lou at the crossroads in The Devil Went Down to Georgia!",
       "Songs": [
         {
-          "Id": "33db4bfe-f20f-57bd-b81c-1593c8afd801",
+          "Id": "8ae297cc-0727-5945-9a17-9297218f3dc1",
           "SongId": null,
           "SongHash": "3DA705010EBFB5C5A2B75DB04006222C80A54309",
           "ShortName": null,
@@ -587,7 +674,7 @@
     {
       "Name": "Credits Encore: Through the Fire and Flames",
       "Id": "5cae4d05-7c3c-5af3-8553-289365be6601",
-      "Description": "The legendary DragonForce credits challenge.",
+      "Description": "The legendary DragonForce credits challenge!",
       "Songs": [
         {
           "Id": "cd0e8995-ce25-531b-9f05-55bef81f9c5a",
@@ -650,7 +737,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Blue Öyster Cult - Cities On Flame With Rock & Roll"
+          "Description": "Blue \u00d6yster Cult - Cities On Flame With Rock & Roll"
         },
         {
           "Id": "3fb09e00-0047-5bc9-a3c1-75da62fd72fd",
@@ -679,7 +766,7 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 1,
+      "UnlockCriteria": 8,
       "CompletionMode": "SingleSong",
       "IsBonus": true
     },
@@ -695,7 +782,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Héroes Del Silencio - Avalancha"
+          "Description": "H\u00e9roes Del Silencio - Avalancha"
         },
         {
           "Id": "b5ab2c32-b469-5660-ae06-2fcf6ca583a1",
@@ -812,7 +899,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Naast - Mauvais Garçon"
+          "Description": "Naast - Mauvais Gar\u00e7on"
         },
         {
           "Id": "dae6b98f-c21d-54a5-9cfc-9449f6e62e46",
@@ -913,9 +1000,12 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 1,
+      "UnlockCriteria": 4,
       "CompletionMode": "SingleSong",
       "IsBonus": true
     }
-  ]
+  ],
+  "Name": "Guitar Hero III: Legends of Rock",
+  "Id": "94017f06-3823-5509-8ee4-732f63e98833",
+  "Type": "Career"
 }

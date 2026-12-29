@@ -1,0 +1,876 @@
+{
+  "Title": "Rock Band 1 \u2014 Drums Solo Tour",
+  "Description": "Authentic 2007 Rock Band 1 Drums Solo Tour across 9 cities (Boston to Moscow \u2014 Dynamite Palace) with city Encores, culminating in Run to the Hills, plus Rio de Janeiro Bonus Songs.",
+  "BackgroundImageName": null,
+  "Source": "rb1",
+  "Version": 1,
+  "Tiers": [
+    {
+      "Name": "1. Boston \u2014 Charles Pub",
+      "Id": "52fac82b-0f83-5adf-a87b-127402bdf3ad",
+      "Description": "Small Club (Boston) \u2014 Clear the set to trigger the Boston Encore!",
+      "Songs": [
+        {
+          "Id": "84101cc8-fd5f-5cce-a949-2fedb1922916",
+          "SongId": null,
+          "SongHash": "5C78B15CF8AF53B44590FEB2947429F76509196E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Garbage - I Think I'm Paranoid"
+        },
+        {
+          "Id": "6961fe53-dae5-58ac-a66e-dd239673ee8c",
+          "SongId": null,
+          "SongHash": "7B9EDB2690E05E25C448B246358A40B062FCB736",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Radiohead - Creep"
+        },
+        {
+          "Id": "516608b7-87f9-54b5-b8b8-5ced984939f1",
+          "SongId": null,
+          "SongHash": "B94A13E455F5662969CFEB11177BBE1D6E8328EF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Weezer - Say It Ain't So"
+        },
+        {
+          "Id": "36aca152-e6fa-5111-9cec-684825d22396",
+          "SongId": null,
+          "SongHash": "7D6F4ED1E3088949E82DB6E84B096015E1BAC2FA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bon Jovi - Wanted Dead or Alive"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "1E. Boston Encore",
+      "Id": "a2b69299-4a71-5e78-ac9f-7cdc99a616ca",
+      "Description": "Charles Pub Encore: Nirvana - In Bloom",
+      "Songs": [
+        {
+          "Id": "ed791bd8-f902-57bc-b8b7-a48d057f57f0",
+          "SongId": null,
+          "SongHash": "1F316C830A669CA90A2C98E604A6AEE53CE1E4A9",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Nirvana - In Bloom"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 3,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2. New York \u2014 Heebie Jeebie's",
+      "Id": "22c1fa36-8a93-5b24-b74c-89bab1105abc",
+      "Description": "Small Club (New York) \u2014 Clear the set to trigger the New York Encore!",
+      "Songs": [
+        {
+          "Id": "4f7c5705-f9a0-562d-8b42-08728989c85f",
+          "SongId": null,
+          "SongHash": "E416B370C1B54A92C5D060398D56791E0EF461CD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Pixies - Wave of Mutilation"
+        },
+        {
+          "Id": "9d013861-ee8b-5022-934a-e6dca152f3e5",
+          "SongId": null,
+          "SongHash": "F1DB2B184D0145CEE36F009C71FA6AECA092C734",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Rolling Stones - Gimme Shelter"
+        },
+        {
+          "Id": "4267d456-59ea-5433-8525-6542f17f1349",
+          "SongId": null,
+          "SongHash": "8EE773A26118D6CA0262227405E05E93A0EFCFDA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Mountain (WaveGroup) - Mississippi Queen"
+        },
+        {
+          "Id": "22ea0791-edb7-5b2e-b2dc-1eeae507776f",
+          "SongId": null,
+          "SongHash": "F26B959CF524413BCE3BC29D8B5CD35663339917",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "OK Go - Here It Goes Again"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 4,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2E. New York Encore",
+      "Id": "7b5d7d68-fa5f-5457-bb71-3d6e2ddcdc0d",
+      "Description": "Heebie Jeebie's Encore: Hole - Celebrity Skin",
+      "Songs": [
+        {
+          "Id": "ea2c26e4-8170-5fdf-beb4-b560b3ed5e25",
+          "SongId": null,
+          "SongHash": "088A601B573243BC54A86AECE1475F624C1E8F70",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Hole - Celebrity Skin"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 7,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3. Chicago \u2014 The Salt House",
+      "Id": "b588c0cc-183e-579a-9c34-9799c9f86bac",
+      "Description": "Big Club (Chicago) \u2014 Clear the set to trigger the Chicago Encore!",
+      "Songs": [
+        {
+          "Id": "f2962863-3466-5bd6-8dc5-dbe634f040fc",
+          "SongId": null,
+          "SongHash": "49C3F53B22B81E6DFF1733047E5C387B2C17F864",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Yeah Yeah Yeahs - Maps"
+        },
+        {
+          "Id": "f5e555c4-dfbe-5380-a91b-83142a6640f3",
+          "SongId": null,
+          "SongHash": "737B3A2F225B136044F7C1DC08A414C8E50F08DD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Faith No More - Epic"
+        },
+        {
+          "Id": "fea3d939-6dff-5830-9c9e-618e4a37b34e",
+          "SongId": null,
+          "SongHash": "16B8EC73A41DE4B0ADF16F2857E9C54C428984C6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Hives - Main Offender"
+        },
+        {
+          "Id": "6cfbff72-153f-512d-ab81-516712996c66",
+          "SongId": null,
+          "SongHash": "C1138400CD405FB519D036BF302DB8F1A69D5A7A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "David Bowie - Suffragette City"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 8,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3E. Chicago Encore",
+      "Id": "cd68ae8a-f3c8-5ae1-bc18-c401b8401351",
+      "Description": "The Salt House Encore: The Strokes - Reptilia",
+      "Songs": [
+        {
+          "Id": "827657c4-23af-5e44-b77b-1e4d5278cb25",
+          "SongId": null,
+          "SongHash": "756CFE666FC8D91F2C959D9E0EEC36A36B67233B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Strokes - Reptilia"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 11,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4. Los Angeles \u2014 The Snake Pit",
+      "Id": "966394e7-676d-50ab-9430-07144f9cf4cf",
+      "Description": "Big Club (Los Angeles) \u2014 Clear the set to trigger the Los Angeles Encore!",
+      "Songs": [
+        {
+          "Id": "532e3d1f-5b32-5814-afe1-220cca0e2b17",
+          "SongId": null,
+          "SongHash": "876FD7522D849C07FB1DE22A53A3DD58C3A30E57",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Clash - Should I Stay or Should I Go"
+        },
+        {
+          "Id": "2e01f156-0c74-5eba-b2cb-1715ae0ff715",
+          "SongId": null,
+          "SongHash": "813028C7DCA9E3E606FA8F62474AE61E6198F57F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Ramones - Blitzkrieg Bop"
+        },
+        {
+          "Id": "21b14e8c-fe03-5c64-a0df-23367a1100f3",
+          "SongId": null,
+          "SongHash": "A7E823A17EA6F08CF02C7AB3D7FE9BCEBFC44E7B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Soundgarden - Black Hole Sun"
+        },
+        {
+          "Id": "01b3374f-008b-50af-9d61-4f81e16a32a8",
+          "SongId": null,
+          "SongHash": "023B7D9020FD30BDA60BED46A7A87BB51C22D66D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Foo Fighters - Learn to Fly"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 12,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4E. Los Angeles Encore",
+      "Id": "3d036bee-f85e-5acb-81c5-7e5f07fa85ef",
+      "Description": "The Snake Pit Encore: Nine Inch Nails - The Hand That Feeds",
+      "Songs": [
+        {
+          "Id": "3bcae682-0201-57a3-b208-ea110007c821",
+          "SongId": null,
+          "SongHash": "2AAB8C8F85E5FAFBDDB782FBFE1E34E552868774",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Nine Inch Nails - The Hand That Feeds"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 15,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5. Seattle \u2014 The Sealth Theater",
+      "Id": "2aa02a06-06d9-5001-ac4f-f2925fe80c06",
+      "Description": "Theater (Seattle) \u2014 Clear the set to trigger the Seattle Encore!",
+      "Songs": [
+        {
+          "Id": "5771680e-74fe-598d-a068-a93cc9cabdda",
+          "SongId": null,
+          "SongHash": "40557314785E803681CD250F140471CBA65425B5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Black Sabbath (WaveGroup) - Paranoid"
+        },
+        {
+          "Id": "85695ba6-b030-5d53-953c-c40598267939",
+          "SongId": null,
+          "SongHash": "BC7724832C917F1BF24C7290C925896FF7A1CEFB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Beastie Boys - Sabotage"
+        },
+        {
+          "Id": "415126ca-9545-50b9-8f5b-05a86399146e",
+          "SongId": null,
+          "SongHash": "0C9EA4BEBBC6355C8461CE5D881244684C97A198",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "R.E.M. - Orange Crush"
+        },
+        {
+          "Id": "e4dc4351-879a-5edc-8e93-34e163f80fc7",
+          "SongId": null,
+          "SongHash": "012D741F84ECD7E306F1F92BA6D4220769BD5FC1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Jet - Are You Gonna Be My Girl"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 16,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5E. Seattle Encore",
+      "Id": "f6e0d580-e303-5ed3-9fcd-a642a0741add",
+      "Description": "The Sealth Theater Encore: Red Hot Chili Peppers - Dani California",
+      "Songs": [
+        {
+          "Id": "73e3d80b-4f1b-58a8-b2ee-5f07d2a68255",
+          "SongId": null,
+          "SongHash": "86D71E88BE29CB64229E2BDA9D98D06202C02846",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Red Hot Chili Peppers - Dani California"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 19,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6. Stockholm \u2014 Swedisphere Theater",
+      "Id": "83af8d96-cb69-5b15-bb81-8497cd66c33e",
+      "Description": "Theater (Stockholm) \u2014 Clear the set to trigger the Stockholm Encore!",
+      "Songs": [
+        {
+          "Id": "3badefbb-8ff6-51ec-9d56-3430235892d0",
+          "SongId": null,
+          "SongHash": "431B05D92E3CF10550545B913DB8FD53CC1A299C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Killers - When You Were Young"
+        },
+        {
+          "Id": "a676fbcb-0174-52f2-b8d2-b163eb788868",
+          "SongId": null,
+          "SongHash": "8D427FA32F979507C4272CC503921F61A01A04D1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Coheed and Cambria - Welcome Home (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "17f896cf-2815-5e2c-b991-079e3e6671eb",
+          "SongId": null,
+          "SongHash": "779B17FE5730EFB3D279C09CA49DFAFC67978026",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Stone Temple Pilots - Vasoline"
+        },
+        {
+          "Id": "ec096c3a-a217-5781-8791-8cd409148b23",
+          "SongId": null,
+          "SongHash": "B726164B2B87600B4B9AF5F5FAF7DF997EA178ED",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The New Pornographers - Electric Version"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 20,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6E. Stockholm Encore",
+      "Id": "65a75cd4-7a25-59a2-a8f3-323562c25b4d",
+      "Description": "Swedisphere Theater Encore: The Outlaws (WaveGroup) - Green Grass and High Tides",
+      "Songs": [
+        {
+          "Id": "1927563e-4204-5595-9b4f-1063b102d4ca",
+          "SongId": null,
+          "SongHash": "83A9DC9E89FE59E0DC284B8B8E3C8720AC251124",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Outlaws (WaveGroup) - Green Grass and High Tides"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 23,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "7. Berlin \u2014 Das Krapfentheater",
+      "Id": "71a82f8c-bf02-5bcb-93b1-0414b3746544",
+      "Description": "Arena (Berlin) \u2014 Clear the set to trigger the Berlin Encore!",
+      "Songs": [
+        {
+          "Id": "db89933b-b08c-55a4-8046-37afd03f6ae6",
+          "SongId": null,
+          "SongHash": "D2D4C3445D780B2A1DEA109048B4FEC4F80156C3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Fall Out Boy - Dead on Arrival"
+        },
+        {
+          "Id": "acbe5e0b-0a10-5dfd-bee4-2980d6b850b1",
+          "SongId": null,
+          "SongHash": "6E73EAE77625A758CFD04EAAC638919B6EE35CE9",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Sweet (WaveGroup) - Ballroom Blitz"
+        },
+        {
+          "Id": "9455962b-cc50-5a8b-acd7-7e5ed2326841",
+          "SongId": null,
+          "SongHash": "1562718C0562C48C58510C2D758958E869DE7CD2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith (WaveGroup) - Train Kept A-Rollin'"
+        },
+        {
+          "Id": "17361fc0-ca46-59d8-b6ec-81f18690dc91",
+          "SongId": null,
+          "SongHash": "37ADAA93BDF2C44075169FAAB183188C37EF3B67",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Queens of the Stone Age - Go with the Flow"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 24,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "7E. Berlin Encore",
+      "Id": "252a0396-d230-58b6-a562-26e4852a9efd",
+      "Description": "Das Krapfentheater Encore: KISS - Detroit Rock City",
+      "Songs": [
+        {
+          "Id": "ddaed4fa-1e57-530c-9953-2a7b610930fc",
+          "SongId": null,
+          "SongHash": "1C86E0E0E23321F0D3FFC8A83D8B8CC17D68EA90",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "KISS - Detroit Rock City"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 27,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "8. London \u2014 Penfold Dome",
+      "Id": "9c1dbb0e-f0ac-5cdd-8a8b-1979a1f9e437",
+      "Description": "Arena (London) \u2014 Clear the set to trigger the London Encore!",
+      "Songs": [
+        {
+          "Id": "e364a1fd-b5b0-560a-9543-825c63e1d29d",
+          "SongId": null,
+          "SongHash": "4DCB53E1E8F2CA7689C66460D2D99FEFFFB30028",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Blue \u00d6yster Cult - (Don't Fear) The Reaper"
+        },
+        {
+          "Id": "33031954-dfb8-5bff-8239-d70f22569260",
+          "SongId": null,
+          "SongHash": "E26CDA56BA28C6D4D6D6C854B745C6457FB8ED32",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Deep Purple - Highway Star"
+        },
+        {
+          "Id": "b0732fab-7851-5069-8e6b-b90d40703dcc",
+          "SongId": null,
+          "SongHash": "9E1580D4AD79AD9076518DF4E7F028F2E76A9173",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Smashing Pumpkins - Cherub Rock"
+        },
+        {
+          "Id": "0cd10485-ad97-55e1-b3f2-f2c983ae22d3",
+          "SongId": null,
+          "SongHash": "32F27250CF57BA895B758EC1925132D946BC8C72",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica - Enter Sandman"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 28,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "8E. London Encore",
+      "Id": "84608427-31a7-5373-8342-02550563cba7",
+      "Description": "Penfold Dome Encore: Boston - Foreplay / Long Time",
+      "Songs": [
+        {
+          "Id": "aaf580c0-1219-5a3e-9be5-535d6431d73a",
+          "SongId": null,
+          "SongHash": "77D873CF2DDB1CDBD3ADBF353383577554D9CA3A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Boston - Foreplay Long Time"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 31,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "9. Moscow \u2014 Dynamite Palace",
+      "Id": "056de151-6cea-54af-91a2-8807c90d0f91",
+      "Description": "Arena \u2014 World Tour Finale (Moscow) \u2014 Clear the set to trigger the Moscow Encore!",
+      "Songs": [
+        {
+          "Id": "39e9f4cf-f275-501d-81e4-13890921f34a",
+          "SongId": null,
+          "SongHash": "478361F86E4B72E3B4AA3F3430FF1E54A018031B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Molly Hatchet - Flirtin' with Disaster"
+        },
+        {
+          "Id": "30b39fa3-7eb5-5cd5-9c48-e7851e2f2572",
+          "SongId": null,
+          "SongHash": "C425749EEBCDE94E24D98741307D8960A58F9451",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rush (WaveGroup) - Tom Sawyer (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "c2aa4352-2df0-5492-a628-843e5e65c162",
+          "SongId": null,
+          "SongHash": "6C07D4C0BC353DAA24AB50A1BDC3A840451DDE17",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Police - Next to You"
+        },
+        {
+          "Id": "ff9c42d2-1139-5c72-8d60-bb20aef93215",
+          "SongId": null,
+          "SongHash": "6A3C72E5A19BC331A91CF60CA39F544D53F67005",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Who - Won't Get Fooled Again"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 32,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "9E. Moscow Encore",
+      "Id": "a95b8e9f-49c6-5beb-ae3c-017dee0f12ef",
+      "Description": "Dynamite Palace Encore: Iron Maiden (WaveGroup) - Run to the Hills",
+      "Songs": [
+        {
+          "Id": "ee53adbf-d7bd-54da-8970-e4ae4eafcc06",
+          "SongId": null,
+          "SongHash": "7E3766BA6B3970473B9834C4C6A681F1FD20F046",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Iron Maiden (WaveGroup) - Run to the Hills"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 35,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "Bonus City: Rio de Janeiro",
+      "Id": "9d9ade6f-3990-55c9-bad1-5ef22a734368",
+      "Description": "All 13 original unlockable Rock Band 1 Bonus Songs.",
+      "Songs": [
+        {
+          "Id": "69a29831-4e76-5638-bab7-482dc6569944",
+          "SongId": null,
+          "SongHash": "C914E2F89F7BB988139DF0EC7E5B1BE90B2A12D0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Konks - 29 Fingers"
+        },
+        {
+          "Id": "3ea2f71c-2c43-57f2-8bf5-9134cce4e60f",
+          "SongId": null,
+          "SongHash": "2EC1F0636C9E0124D70F40DA29D460828D07B5CE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Anarchy Club - Blood Doll"
+        },
+        {
+          "Id": "dacc0884-3211-5706-a55b-b14dd6550846",
+          "SongId": null,
+          "SongHash": "A4181B0D4D7FC76C9388514F1ECFC1E1C160BF64",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "VAGIANT - Seven"
+        },
+        {
+          "Id": "53726bbb-8be5-592e-86ad-3a10362c62ca",
+          "SongId": null,
+          "SongHash": "6DEEC1EA48ED78B94975810F46B0FA959707A18D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bang Camaro - Pleasure (Pleasure)"
+        },
+        {
+          "Id": "cc5e97e3-f419-5733-822e-c6edd527eaa8",
+          "SongId": null,
+          "SongHash": "51B04BCC4205D663C13A63FFCBF2D9A0ED95B16D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Crooked X - Nightmare (2x Bass Pedal Expert+)"
+        },
+        {
+          "Id": "651be03b-264e-5904-8a58-5438a9c4973e",
+          "SongId": null,
+          "SongHash": "D526FC8B200BDFE0B8D8B2C69B9B086FEF27CA25",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Flyleaf - I'm So Sick"
+        },
+        {
+          "Id": "13521dda-f9ba-509e-a846-f643aa171194",
+          "SongId": null,
+          "SongHash": "F592E9888DA803191B7E2DF5D36253660EC7EF33",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Acro-brats - Day Late, Dollar Short"
+        },
+        {
+          "Id": "08b557ab-e3a6-56b3-83f2-114a49257e87",
+          "SongId": null,
+          "SongHash": "A8D475F6147CCF05CF5864A6A05E4CCE2C6B0175",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Mother Hips - Time We Had"
+        },
+        {
+          "Id": "ee4e12df-adb8-536b-a3f6-9e8f443cb316",
+          "SongId": null,
+          "SongHash": "3E1B9D42F7B070C64E7A305295BD381A4BB49EDE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Death of the Cool - Can't Let Go"
+        },
+        {
+          "Id": "1effc5e4-9b94-5884-86bb-b33c36d32a48",
+          "SongId": null,
+          "SongHash": "73D78D86656163235C1FE4F255E2FE3430FBEC35",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Freezepop - Brainpower"
+        },
+        {
+          "Id": "59c960e3-bd40-57e3-b52d-76c51261361b",
+          "SongId": null,
+          "SongHash": "820FBB2EDC178380E22A34CF220F25FD7ECE01F8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Honest Bob and the Factory-to-Dealer Incentives - I Get By"
+        },
+        {
+          "Id": "55740c6a-91f4-505c-a574-7dd48d839eaf",
+          "SongId": null,
+          "SongHash": "A16936E6F73134DBC707A48520FC9ACA4A575C50",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Timmy & the Lords of the Underworld - Timmy & the Lords of the Underworld"
+        },
+        {
+          "Id": "924ea891-474f-5972-92bf-57d04be48399",
+          "SongId": null,
+          "SongHash": "EE6F9FDD16F02536EAB5E188BF23BB112E06CBBC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tribe - Outside"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 9,
+      "CompletionMode": "SingleSong",
+      "IsBonus": true
+    }
+  ],
+  "Name": "Rock Band 1 \u2014 Drums Solo Tour",
+  "Id": "fcfc5143-25ce-50da-ac16-a73ae9a258a8",
+  "Type": "Career"
+}

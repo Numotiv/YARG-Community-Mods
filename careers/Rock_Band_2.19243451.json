@@ -4,14 +4,11 @@
   "BackgroundImageName": null,
   "Source": "rb2",
   "Version": 1,
-  "Name": "Rock Band 2",
-  "Id": "19243451-589b-5d2b-9feb-d8002f998b60",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Warmup",
       "Id": "223ea41e-b52f-56ea-96f4-71a84b0411ec",
-      "Description": "Difficulty Tier 1 (12 songs)",
+      "Description": "Band Difficulty Tier 1 (12 songs)",
       "Songs": [
         {
           "Id": "3310bb9c-0923-5baf-b81e-77be08f87f81",
@@ -137,7 +134,7 @@
     {
       "Name": "2. Apprentice",
       "Id": "9d3d8f7a-9b3f-524b-8af4-05e2d8c0ab5a",
-      "Description": "Difficulty Tier 2 (11 songs)",
+      "Description": "Band Difficulty Tier 2 (11 songs)",
       "Songs": [
         {
           "Id": "60d79587-b430-5685-a732-59a0ad56b71d",
@@ -247,14 +244,14 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 8,
+      "UnlockCriteria": 9,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "3. Solid",
       "Id": "e0be682f-acd8-563c-bc25-be04454643f1",
-      "Description": "Difficulty Tier 3 (6 songs)",
+      "Description": "Band Difficulty Tier 3 (6 songs)",
       "Songs": [
         {
           "Id": "f0ac2ccf-833b-5fe0-b2a6-40ea0a1c9c5a",
@@ -319,14 +316,14 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 16,
+      "UnlockCriteria": 17,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "4. Moderate",
       "Id": "0ce51cae-a051-5861-9cb8-a22d77708905",
-      "Description": "Difficulty Tier 4 (5 songs)",
+      "Description": "Band Difficulty Tier 4 (5 songs)",
       "Songs": [
         {
           "Id": "6c03d7b4-9235-5456-b8dc-6fb6f049e1bb",
@@ -382,14 +379,14 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 20,
+      "UnlockCriteria": 21,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "5. Challenging",
       "Id": "98f80b77-e25b-58aa-b2e8-fab51abb43a7",
-      "Description": "Difficulty Tier 5 (6 songs)",
+      "Description": "Band Difficulty Tier 5 (6 songs)",
       "Songs": [
         {
           "Id": "d2885c4c-c367-555a-92e6-bc828b120bf5",
@@ -454,14 +451,14 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 24,
+      "UnlockCriteria": 25,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "6. Nightmare",
       "Id": "b3b18b64-6b53-52db-a27a-665bd765bf7e",
-      "Description": "Difficulty Tier 6 (11 songs)",
+      "Description": "Band Difficulty Tier 6 (11 songs)",
       "Songs": [
         {
           "Id": "96be0471-bea7-5012-8b5a-ae60a3083516",
@@ -571,14 +568,14 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 28,
+      "UnlockCriteria": 29,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "7. Impossible",
       "Id": "117aa24a-24a2-52de-9bfb-38f5f0d7181e",
-      "Description": "Difficulty Tier 7 (33 songs)",
+      "Description": "Band Difficulty Tier 7 (33 songs)",
       "Songs": [
         {
           "Id": "d49bbf65-f49a-5336-bc33-3a1a69befc55",
@@ -812,7 +809,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Motörhead - Ace of Spades '08"
+          "Description": "Mot\u00f6rhead - Ace of Spades '08"
         },
         {
           "Id": "0bbca5a1-6076-54d5-ba8b-b65adf1b9fea",
@@ -886,9 +883,12 @@
       "VenueSize": "Epic",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 36,
+      "UnlockCriteria": 37,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ]
+  ],
+  "Name": "Rock Band 2",
+  "Id": "19243451-589b-5d2b-9feb-d8002f998b60",
+  "Type": "Career"
 }

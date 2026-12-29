@@ -1,0 +1,615 @@
+{
+  "Title": "Guitar Hero: Van Halen \u2014 Guitar Career",
+  "Description": "Authentic Guitar Hero: Van Halen Guitar Solo Career venue progression.",
+  "BackgroundImageName": null,
+  "Source": "ghvh",
+  "Version": 1,
+  "Tiers": [
+    {
+      "Name": "1. Van Halen Intro",
+      "Id": "5b09d443-f880-56fd-bce0-a8fd3bedcb18",
+      "Description": "Venue 1 \u2014 Van Halen Intro",
+      "Songs": [
+        {
+          "Id": "4a099f60-cae4-5a78-9143-705619f83e96",
+          "SongId": null,
+          "SongHash": "7FCB39928EFD26A07B49926BD87BFB4AF8E7C84B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Panama"
+        },
+        {
+          "Id": "76f914bd-1b65-5749-9cb4-2720185ee33c",
+          "SongId": null,
+          "SongHash": "55C42F84926622EA3B4DF7C9D751A56FF32F98D5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Runnin_ With the Devil"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2. Los Angeles",
+      "Id": "b227840d-9001-5634-84c8-3a3ad72ece8d",
+      "Description": "Venue 2 \u2014 Los Angeles",
+      "Songs": [
+        {
+          "Id": "55e39292-accd-5833-b4df-dfce020f34f8",
+          "SongId": null,
+          "SongHash": "1162AE53CCD29719BBBF2489C5A61679D010E16E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Billy Idol - White Wedding (Part 1)"
+        },
+        {
+          "Id": "bb44fc95-d395-56bc-b1a7-e536302ddb97",
+          "SongId": null,
+          "SongHash": "2084A8667E93C7A11195DF075B4200DF7BC77A72",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Blink-182 - First Date"
+        },
+        {
+          "Id": "4c77db3d-d2a7-5874-a854-09a0eeacdcee",
+          "SongId": null,
+          "SongHash": "04BCCBA8F2E886A0E52FEE416C0462AD94B17522",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Clash - Safe European Home"
+        },
+        {
+          "Id": "026ae11a-8f13-565b-b413-c74de5a43b6d",
+          "SongId": null,
+          "SongHash": "A526D49205E370D0D2D8690F3B811FAAFB6EBEEC",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Fountains of Wayne - Stacy_s Mom"
+        },
+        {
+          "Id": "b9be9b36-6d83-5e53-987b-9b79be829f69",
+          "SongId": null,
+          "SongHash": "BA1C9782BECF7342ABA52164F1BD7E16318326EA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Third Eye Blind - Semi-Charmed Life"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 2,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3. West Hollywood",
+      "Id": "2220fecc-350c-58a9-9214-e38ef9d8724b",
+      "Description": "Venue 3 \u2014 West Hollywood",
+      "Songs": [
+        {
+          "Id": "130124c7-3cf4-53a4-bb83-04dbc462c0c3",
+          "SongId": null,
+          "SongHash": "F215227712DC615BD7C44884D232517BE1020C3C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Dance the Night Away"
+        },
+        {
+          "Id": "43f78a40-8a2e-54f6-b396-f1a7d872f017",
+          "SongId": null,
+          "SongHash": "598FCD78A9C2948DC183E32B15733F74A1716464",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Jamie_s Cryin_"
+        },
+        {
+          "Id": "300fd6bf-069b-5a07-8977-66406db72c11",
+          "SongId": null,
+          "SongHash": "8D0825F97376507521F7EF8F6DB4C4A83825D4CE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Ain_t Talkin_ _Bout Love"
+        },
+        {
+          "Id": "4122abf8-fbb6-5c19-b602-cca995c425f6",
+          "SongId": null,
+          "SongHash": "BC741A202E42FEA3B7DF8E8444E6A83B2729B030",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Atomic Punk"
+        },
+        {
+          "Id": "91681a5f-9c1d-5345-a74a-12fe0d36fff0",
+          "SongId": null,
+          "SongHash": "F5AB4B3CBBBFF639699D58E170F2621B3F7F46AE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Intruder (Oh) Pretty Woman"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 6,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4. Rome",
+      "Id": "44852d1f-fb55-5a3d-a3c3-c63175e3c4db",
+      "Description": "Venue 4 \u2014 Rome",
+      "Songs": [
+        {
+          "Id": "9d3d96a1-74a1-5ce7-9ed3-61917e6aaa6d",
+          "SongId": null,
+          "SongHash": "CF8AE261C8A9554E0C7BF649AACA3F4E1A63666D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Foo Fighters - Best of You"
+        },
+        {
+          "Id": "eed5765d-aaa4-51a8-81d2-7f23de9b7b74",
+          "SongId": null,
+          "SongHash": "5CB61735C59940755B94FA3D868ACF1F3D791106",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Jimmy Eat World - Pain"
+        },
+        {
+          "Id": "1a3b75c9-6e8f-549e-908d-d6ec688090bb",
+          "SongId": null,
+          "SongHash": "CA5F5BFEAEB9626A4C9EEFAC393BDB7C1CEDE3E2",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Foreigner - Double Vision"
+        },
+        {
+          "Id": "62a5bf7e-4abc-5ac5-aad2-a714464dab91",
+          "SongId": null,
+          "SongHash": "0AF879869D07F772AC7D9BD3986516EA8C6C3606",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Lenny Kravitz - Rock and Roll Is Dead"
+        },
+        {
+          "Id": "65d97f0b-1005-5701-ab66-5f2c6276015d",
+          "SongId": null,
+          "SongHash": "E82CE7139BEF977DEBAC9C5614E7B346311DA7A7",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Weezer - Dope Nose"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 10,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5. New York City",
+      "Id": "de39123d-71f0-537d-98d0-41b1c58e8474",
+      "Description": "Venue 5 \u2014 New York City",
+      "Songs": [
+        {
+          "Id": "f594cdc0-ce54-5769-82b1-f1db573b5d51",
+          "SongId": null,
+          "SongHash": "6E786518A5F66A892B8662DC02EE8AC2E530D111",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - And the Cradle Will Rock"
+        },
+        {
+          "Id": "faa17989-f47b-59a7-ad33-c142debe3066",
+          "SongId": null,
+          "SongHash": "529A9986524E899E79D6CCCE79F2475CB9F6ECC8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Everybody Wants Some!!"
+        },
+        {
+          "Id": "81c7c481-e346-5b6f-a037-0c7e41b45f13",
+          "SongId": null,
+          "SongHash": "154ABB16757086A98A16F5B1FAE355653EE42885",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Unchained"
+        },
+        {
+          "Id": "449de00c-4b71-5aa2-bc90-2923e1639a8f",
+          "SongId": null,
+          "SongHash": "DB18A8785416B57DBC1AEED2DA1343A25E852953",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - You Really Got Me"
+        },
+        {
+          "Id": "cbd98db7-942f-5bbf-83a9-a0daba980d4e",
+          "SongId": null,
+          "SongHash": "3D1231B6270D79806788ED93A89FF50F90423A80",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Jump"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 14,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6. Berlin",
+      "Id": "4af8c088-0eb6-55d1-a7a0-9ffb9d4e725e",
+      "Description": "Venue 6 \u2014 Berlin",
+      "Songs": [
+        {
+          "Id": "f1e2bccb-0632-59c9-a4e6-b316a1b690c5",
+          "SongId": null,
+          "SongHash": "7336A3FCE597FBB08012BC4B48D51CF0A025698B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Alter Bridge - Come to Life"
+        },
+        {
+          "Id": "4abf25c8-2aa9-5ab8-b46d-e8fa5d718f7e",
+          "SongId": null,
+          "SongHash": "480DA0C850F28D3023031FF677344A58AE9771ED",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Offspring - Pretty Fly (For a White Guy)"
+        },
+        {
+          "Id": "d4989e3d-3408-5ac6-a032-69510de680d7",
+          "SongId": null,
+          "SongHash": "FE6B2E77AFF893E66670922BB1B9E1DA04F56508",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Queen - I Want It All"
+        },
+        {
+          "Id": "24140deb-b88a-54be-8b08-3f248a78e1fc",
+          "SongId": null,
+          "SongHash": "387DFBAFF15B87CF60E1BFC7A1A41C7E4AE9F9CA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Deep Purple - Space Truckin_"
+        },
+        {
+          "Id": "75d12165-5d55-5c79-8555-c3c96b61a6f4",
+          "SongId": null,
+          "SongHash": "2AEC8C9D1A7F50E0015A80AE79497FAE748DA67F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Yellowcard - The Takedown"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 18,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "7. Dallas",
+      "Id": "a348a0c5-8752-5a16-8624-274c950cfc28",
+      "Description": "Venue 7 \u2014 Dallas",
+      "Songs": [
+        {
+          "Id": "9a231c6a-1eab-5b8e-99a7-d0f1007dc863",
+          "SongId": null,
+          "SongHash": "17F113A37533FE2AAF5ED4A6E69B674A3BF98B54",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Feel Your Love Tonight"
+        },
+        {
+          "Id": "95cb344c-bb59-5f59-b9f4-8561f6ccb6c1",
+          "SongId": null,
+          "SongHash": "E8B05AAF1EF5E99A06CBBFD2600041517B6E1756",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Hear About It Later"
+        },
+        {
+          "Id": "2529b219-5c2c-5aa0-9d8a-1b6d300e403b",
+          "SongId": null,
+          "SongHash": "4C38434BE2733E08084EA3B5AD1B7F8C89475A00",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Ice Cream Man"
+        },
+        {
+          "Id": "6acbec26-a9d3-5000-b3d2-c12cb4134f3e",
+          "SongId": null,
+          "SongHash": "E12693D0A47B4E3B2C181914653011A6584EF9C4",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - So This Is Love"
+        },
+        {
+          "Id": "1b225ea6-22dc-5fe4-99df-6e7d54ccd890",
+          "SongId": null,
+          "SongHash": "90C0A6D342520E03E9A709DA6978493C196019B1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Beautiful Girls"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 22,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "8. London",
+      "Id": "c8fa6680-b5e2-5bff-87c4-acf2ac263aed",
+      "Description": "Venue 8 \u2014 London",
+      "Songs": [
+        {
+          "Id": "988df2ac-1429-5663-a467-7941dc4bdb00",
+          "SongId": null,
+          "SongHash": "EBB9FE54062E299B4BA01B6B697868ADE3389DBE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Queens of the Stone Age - Sick, Sick, Sick"
+        },
+        {
+          "Id": "89191884-190c-5e79-9e87-15c5d6bd9d5e",
+          "SongId": null,
+          "SongHash": "F31666370E93079CA8B80AA72FB93EE2075E5144",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Judas Priest - Painkiller"
+        },
+        {
+          "Id": "ae39e5a2-0a2a-5970-94d3-0fa572189ff2",
+          "SongId": null,
+          "SongHash": "204C8DDCAF832A41DC2D43937FAAFA2F1D01175A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Killswitch Engage - The End of Heartache"
+        },
+        {
+          "Id": "3a789887-266c-54f6-9400-cbea3f759417",
+          "SongId": null,
+          "SongHash": "92BA60BA7C81DF553F13B5DF6297E83B4A6E0A16",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tenacious D - Master Exploder"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 26,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "9. The Netherlands",
+      "Id": "6a5a99cb-4057-5cc6-a95e-a2fad9d9b3ef",
+      "Description": "Venue 9 \u2014 The Netherlands",
+      "Songs": [
+        {
+          "Id": "03eeb499-d5ff-5535-83e1-4cc2c0a69e5d",
+          "SongId": null,
+          "SongHash": "C2DD5D5EF50734055A09A0557531D4EA84ED7F1F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Mean Street"
+        },
+        {
+          "Id": "3f4f3657-4b46-5f9a-b30a-1d7a65822bb6",
+          "SongId": null,
+          "SongHash": "9698C55F433CA07C77F15D76394F2CA198A2D350",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Little Guitars"
+        },
+        {
+          "Id": "3a8885a2-6c3f-56bc-8143-133d4de08e48",
+          "SongId": null,
+          "SongHash": "F29C53A921569CEA493FFE03FAA04C89A899F505",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Somebody Get Me a Doctor"
+        },
+        {
+          "Id": "3cade7ab-ecc2-5140-bbc6-5ff29514f391",
+          "SongId": null,
+          "SongHash": "C781D17A415DE4963B108CEB41B3A367E724106E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Hang _Em High"
+        },
+        {
+          "Id": "a6000c03-5191-5292-83a0-af09c90514ab",
+          "SongId": null,
+          "SongHash": "3B8CC47CE414771B3C5A2D26DA5C0F4ACEA6AA92",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Loss of Control"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 29,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "10. The Early Years",
+      "Id": "f9cddb23-75f1-5145-8645-1fba9f32fe6f",
+      "Description": "Venue 10 \u2014 The Early Years",
+      "Songs": [
+        {
+          "Id": "4faeeddc-4fcd-57a3-af40-19e3aae0b21f",
+          "SongId": null,
+          "SongHash": "08EB2672C1B50D74DF41A0CF2FEB4C390BEFE20B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Romeo Delight"
+        },
+        {
+          "Id": "57f7b41d-9980-59b1-a129-7884de298bc1",
+          "SongId": null,
+          "SongHash": "E079B45598896E04CEEF307053CB6A72F6897B64",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Hot for Teacher"
+        },
+        {
+          "Id": "c6aa59fd-58bd-5b52-b9bd-d48bc9df4999",
+          "SongId": null,
+          "SongHash": "18C81D1CDC08E5730FB12EBC2B0CA61F0B25F5D1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - I_m the One"
+        },
+        {
+          "Id": "c4e1b822-3c1c-5673-81aa-d9f545db2dc8",
+          "SongId": null,
+          "SongHash": "93476DBCE6227ABFB89FDFEFB611F53FB16847D1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Cathedral"
+        },
+        {
+          "Id": "4542f38d-c484-5f9e-932e-685492cdd2f1",
+          "SongId": null,
+          "SongHash": "20132371D975AC323F536757BCF63F562B4B8F1F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Spanish Fly"
+        },
+        {
+          "Id": "11597332-8d51-52bb-9f6a-b6deb3db976b",
+          "SongId": null,
+          "SongHash": "BA95511C12F79779D371718CA3BDA440D97AD22D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - Eruption"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 33,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    }
+  ],
+  "Name": "Guitar Hero: Van Halen \u2014 Guitar Career",
+  "Id": "d18a02c6-2b03-58e1-9571-f047e93a5d15",
+  "Type": "Career"
+}

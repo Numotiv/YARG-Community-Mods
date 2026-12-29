@@ -4,14 +4,11 @@
   "BackgroundImageName": null,
   "Source": "ghot",
   "Version": 1,
-  "Name": "Guitar Hero: On Tour",
-  "Id": "93255bd5-a6e5-5613-b955-e3ec50eb8a60",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Subway",
       "Id": "7a703f52-7764-5ae3-8768-4ab7aad56b83",
-      "Description": "Set 1 of 5",
+      "Description": "Venue 1 of 5",
       "Songs": [
         {
           "Id": "dd1d1116-e96c-5e32-8321-39693792c1c2",
@@ -92,7 +89,7 @@
     {
       "Name": "2. Rooftop",
       "Id": "dcb41c36-b6e3-5c60-933e-db224a8e5334",
-      "Description": "Set 2 of 5",
+      "Description": "Venue 2 of 5",
       "Songs": [
         {
           "Id": "07579f84-054a-507d-9ca2-0def63950bab",
@@ -164,7 +161,7 @@
     {
       "Name": "3. Parade",
       "Id": "bbc13dab-f29c-521a-9b99-e2b6650b9dcd",
-      "Description": "Set 3 of 5",
+      "Description": "Venue 3 of 5",
       "Songs": [
         {
           "Id": "77c42815-d359-5aaa-a776-c06518ea9b7f",
@@ -200,7 +197,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Mademoiselle K - Ça Me Vexe"
+          "Description": "Mademoiselle K - \u00c7a Me Vexe"
         },
         {
           "Id": "67e3c14b-1dd8-5c57-80b3-cb7f08edaadc",
@@ -236,7 +233,7 @@
     {
       "Name": "4. Greek Arena",
       "Id": "1cbf4148-64ab-56c0-afcf-130ee2bb0074",
-      "Description": "Set 4 of 5",
+      "Description": "Venue 4 of 5",
       "Songs": [
         {
           "Id": "2d42a787-5b61-5a3e-92a4-53d3bf152cd4",
@@ -290,7 +287,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Héroes Del Silencio - Avalancha"
+          "Description": "H\u00e9roes Del Silencio - Avalancha"
         }
       ],
       "CustomUnlockText": null,
@@ -308,7 +305,7 @@
     {
       "Name": "5. Battleship",
       "Id": "eb4cca33-b653-5553-a77e-8950df7115a7",
-      "Description": "Set 5 of 5",
+      "Description": "Venue 5 of 5",
       "Songs": [
         {
           "Id": "6a70f89f-1cc7-5ef3-9a34-9bbc9a720689",
@@ -377,5 +374,8 @@
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ]
+  ],
+  "Name": "Guitar Hero: On Tour",
+  "Id": "93255bd5-a6e5-5613-b955-e3ec50eb8a60",
+  "Type": "Career"
 }

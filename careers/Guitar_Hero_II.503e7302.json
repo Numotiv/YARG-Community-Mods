@@ -1,20 +1,17 @@
 {
   "Title": "Guitar Hero II",
-  "Description": "Original 8-tier Guitar Hero II (Xbox 360) career culminating in Free Bird, plus all 26 bonus tracks.",
+  "Description": "Authentic Xbox 360 Guitar Hero II career across all 8 venues with all 8 Encores culminating in Free Bird, plus 26 bonus tracks.",
   "BackgroundImageName": null,
   "Source": "gh2",
   "Version": 1,
-  "Name": "Guitar Hero II",
-  "Id": "503e7302-46aa-5f9c-93f9-737c872b6311",
-  "Type": "Career",
   "Tiers": [
     {
-      "Name": "1. Opening Licks",
-      "Id": "a74a59c7-18f3-506f-9f63-c63d9ad39cd6",
-      "Description": "The Rat Cellar — First gig on the GH2 tour.",
+      "Name": "1. Nilbog High School \u2014 Opening Licks",
+      "Id": "76c4b9e4-fbcb-5f52-a3af-a8e90c0cf395",
+      "Description": "High school battle of the bands \u2014 Beat 4 of 5 to trigger the Encore!",
       "Songs": [
         {
-          "Id": "c81a5ef5-fe3e-501a-b37c-670491fcfdb2",
+          "Id": "4238c3b1-c5cb-5806-b482-c20762c81b38",
           "SongId": null,
           "SongHash": "C09F94CBD8AFB2C3403D676A552DC2DC0838BEA0",
           "ShortName": null,
@@ -23,7 +20,7 @@
           "Description": "Cheap Trick - Surrender"
         },
         {
-          "Id": "2bdb7f58-d537-5da8-8716-51c2c6ac4d46",
+          "Id": "441b278d-cb06-5c0d-95b6-9a7455fcfd24",
           "SongId": null,
           "SongHash": "E93BD1C747E3846E50C9BAAD5209B046EB0B1074",
           "ShortName": null,
@@ -32,7 +29,7 @@
           "Description": "Toadies - Possum Kingdom"
         },
         {
-          "Id": "93de2c09-c9fd-55ab-bb07-ab2e8d91d8b3",
+          "Id": "2a4fe750-03c7-57e5-a876-4b244aa5697a",
           "SongId": null,
           "SongHash": "3D85AE9A5AE3FCA11C4593BE9442090F89489A65",
           "ShortName": null,
@@ -41,7 +38,7 @@
           "Description": "Nirvana - Heart-Shaped Box"
         },
         {
-          "Id": "1a5fc5f1-0c17-578c-a6e2-15d172d48f1a",
+          "Id": "5bcd6755-4cdb-5a9c-a727-3a93c3f9969d",
           "SongId": null,
           "SongHash": "BD1783EC63D6A762A62128EAE1B280B03C2272D5",
           "ShortName": null,
@@ -50,22 +47,13 @@
           "Description": "Rancid - Salvation"
         },
         {
-          "Id": "43925102-21ff-502f-83af-060e10abe5a7",
+          "Id": "493a9478-8ee7-5b14-be18-9ef27812e769",
           "SongId": null,
           "SongHash": "75FD94619B551695F3D2B972DEC72232B21D416F",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "Kiss - Strutter"
-        },
-        {
-          "Id": "ebc3960e-071a-52d9-becb-a27f619960f5",
-          "SongId": null,
-          "SongHash": "E069E6FE62099A79F57738DB343E0C7B4093E74A",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Mötley Crüe - Shout at the Devil"
         }
       ],
       "CustomUnlockText": null,
@@ -81,63 +69,18 @@
       "IsBonus": false
     },
     {
-      "Name": "2. Amp-Warmers",
-      "Id": "311c13d6-da05-5cb1-802f-8197274456ba",
-      "Description": "Blackout Bar — Warming up the stacks.",
+      "Name": "1E. Encore: Shout At The Devil",
+      "Id": "f2969237-4622-5c16-9f5e-fa3e8be22f2b",
+      "Description": "Venue 1 Encore \u2014 M\u00f6tley Cr\u00fce (WaveGroup) - Shout At The Devil",
       "Songs": [
         {
-          "Id": "740d428f-7a1f-59fd-b645-abf4db38e151",
+          "Id": "93026d89-529f-59f1-809b-5b1719a068fb",
           "SongId": null,
-          "SongHash": "15E88EC03FC59513B8681BD1CF652889349E3F71",
+          "SongHash": "E069E6FE62099A79F57738DB343E0C7B4093E74A",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Danzig - Mother"
-        },
-        {
-          "Id": "d2647fe3-6a22-5096-ac0b-145725274f93",
-          "SongId": null,
-          "SongHash": "03292022F7825A7C663EE04C6FB7C4027DE11875",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Pearl Jam - Life Wasted"
-        },
-        {
-          "Id": "5d0d468e-842d-50a6-a7d7-9f2a9ed6e121",
-          "SongId": null,
-          "SongHash": "92FE3E536D6B699D323DF245712E187915A4FE6A",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Warrant - Cherry Pie"
-        },
-        {
-          "Id": "014fa5a1-2b21-59ed-b5f7-f89133ba47e4",
-          "SongId": null,
-          "SongHash": "770FE05FE4C7AD1030495C867CF898BACA99E398",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Wolfmother - Woman"
-        },
-        {
-          "Id": "80b976c4-4e37-5076-93ae-729f0124633c",
-          "SongId": null,
-          "SongHash": "28426C4E98BF66DF578DD86821418667A55F10A6",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Van Halen - You Really Got Me"
-        },
-        {
-          "Id": "74d959d7-c1f3-51dd-b500-6c534dbec3b1",
-          "SongId": null,
-          "SongHash": "C1AFDB17CECE53BC9079775A94DEFFD58D5CAABA",
-          "ShortName": null,
-          "SongTuple": null,
-          "Identifier": "SongHash",
-          "Description": "Spinal Tap - Tonight I'm Gonna Rock You Tonight"
+          "Description": "M\u00f6tley Cr\u00fce - Shout at the Devil"
         }
       ],
       "CustomUnlockText": null,
@@ -153,12 +96,102 @@
       "IsBonus": false
     },
     {
-      "Name": "3. String-Snappers",
-      "Id": "cbdb67ee-6965-5107-ba9c-101eb8fd7780",
-      "Description": "RedOctane Club — Classic rock and grunge favorites.",
+      "Name": "2. The Rat Cellar \u2014 Amp-Warmers",
+      "Id": "1be431aa-5a6b-5e0b-b17c-8bf6603cac5b",
+      "Description": "Underground rock club \u2014 Beat 4 of 5 to trigger the Encore!",
       "Songs": [
         {
-          "Id": "12f64305-26c3-5dd9-bd55-ace91d1b57f8",
+          "Id": "b9b18828-ff55-50fa-a4a0-351f4a4f7504",
+          "SongId": null,
+          "SongHash": "15E88EC03FC59513B8681BD1CF652889349E3F71",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Danzig - Mother"
+        },
+        {
+          "Id": "e201631a-73b8-5163-ac99-1a58e6a07534",
+          "SongId": null,
+          "SongHash": "03292022F7825A7C663EE04C6FB7C4027DE11875",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Pearl Jam - Life Wasted"
+        },
+        {
+          "Id": "65535803-4791-5285-9f8e-8012d53303d2",
+          "SongId": null,
+          "SongHash": "92FE3E536D6B699D323DF245712E187915A4FE6A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Warrant - Cherry Pie"
+        },
+        {
+          "Id": "d85755d8-0ecf-580f-a9f3-7020817b9971",
+          "SongId": null,
+          "SongHash": "770FE05FE4C7AD1030495C867CF898BACA99E398",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Wolfmother - Woman"
+        },
+        {
+          "Id": "013d5e2f-4ce7-5907-9806-84d306502ed3",
+          "SongId": null,
+          "SongHash": "28426C4E98BF66DF578DD86821418667A55F10A6",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Van Halen - You Really Got Me"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 5,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2E. Encore: Tonight I'm Gonna Rock You Tonight",
+      "Id": "ea579833-1b94-50a2-a8c6-0f74f9385806",
+      "Description": "Venue 2 Encore \u2014 Spinal Tap (WaveGroup) - Tonight I'm Gonna Rock You Tonight",
+      "Songs": [
+        {
+          "Id": "7a70155f-09e0-51fc-a8ac-174e2ff34702",
+          "SongId": null,
+          "SongHash": "C1AFDB17CECE53BC9079775A94DEFFD58D5CAABA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Spinal Tap - Tonight I'm Gonna Rock You Tonight"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 9,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3. Blackout Bar \u2014 String-Snappers",
+      "Id": "3f3e6818-5477-5020-bcf8-1a7873758803",
+      "Description": "Packed dive bar gig \u2014 Beat 4 of 5 to trigger the Encore!",
+      "Songs": [
+        {
+          "Id": "308305dc-fd25-5835-aa5d-19bc697fb80a",
           "SongId": null,
           "SongHash": "8DAB55306E139FA37F2805F8D954AAF90B12A7A7",
           "ShortName": null,
@@ -167,7 +200,7 @@
           "Description": "Kansas - Carry On Wayward Son"
         },
         {
-          "Id": "1030a292-139d-5989-825c-13393f3d66c6",
+          "Id": "ce79581a-4bc4-5e8a-ab6d-f2b78208cba8",
           "SongId": null,
           "SongHash": "4461F0ADC10798FADD0395D1678F8A9C286C189C",
           "ShortName": null,
@@ -176,7 +209,7 @@
           "Description": "Iggy Pop and the Stooges - Search and Destroy"
         },
         {
-          "Id": "86cd5a43-a20b-54a7-ac5b-1230d48d93a1",
+          "Id": "910e056e-ce6d-5ee2-8535-d7ec6f430d5b",
           "SongId": null,
           "SongHash": "9AF49472E056AAE8E0CE4DF8DCFA45AD807F1F84",
           "ShortName": null,
@@ -185,7 +218,7 @@
           "Description": "The Police - Message in a Bottle"
         },
         {
-          "Id": "2bf96b56-a2b0-5c0b-8ed9-e249df76b4c9",
+          "Id": "d36b3f8a-b496-541c-a78f-e2cf1149e420",
           "SongId": null,
           "SongHash": "990C33E76772082768A57505DC8A5D8EE541E282",
           "ShortName": null,
@@ -194,16 +227,34 @@
           "Description": "Alice Cooper - Billion Dollar Babies"
         },
         {
-          "Id": "d7c7dd57-31c0-57ce-a5a3-0e35b0905e2c",
+          "Id": "570b611e-b766-5f13-8967-37c2a0675872",
           "SongId": null,
           "SongHash": "829BDBB6469906D1B580B9EE8AB91F4CE59C32C6",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "Alice in Chains - Them Bones"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 10,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3E. Encore: War Pigs",
+      "Id": "e45caa40-12e1-525c-96cc-265a7644d1f4",
+      "Description": "Venue 3 Encore \u2014 Black Sabbath (WaveGroup) - War Pigs",
+      "Songs": [
         {
-          "Id": "0a667916-9ff8-5190-9175-a082d21b1ce1",
+          "Id": "873329ad-9ef9-51b2-bcf7-bc31f2cabdd4",
           "SongId": null,
           "SongHash": "4CC59E94A63705CC975F914037753C29D6D5594B",
           "ShortName": null,
@@ -220,17 +271,17 @@
       "VenueSize": "Small",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 8,
+      "UnlockCriteria": 14,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "4. Thrash and Burn",
-      "Id": "c53c2c41-76ac-531a-b69c-984cf91832e8",
-      "Description": "Rock City Theater — Arena riffs and iconic solos.",
+      "Name": "4. RedOctane Club \u2014 Thrash and Burn",
+      "Id": "afcd6e47-14be-5ea9-a651-cc77c4b018fb",
+      "Description": "Mid-size rock club \u2014 Beat 4 of 5 to trigger the Encore!",
       "Songs": [
         {
-          "Id": "88accb0d-0108-529f-99c0-af0e0b231535",
+          "Id": "3566d71f-d873-572c-a1b6-76c4b9a61730",
           "SongId": null,
           "SongHash": "DB7E31B81C4FF7E3CBA5F67F7D054949F79C1A99",
           "ShortName": null,
@@ -239,7 +290,7 @@
           "Description": "Foo Fighters - Monkey Wrench"
         },
         {
-          "Id": "a1041426-f659-56fb-8132-bf449f765db8",
+          "Id": "8e94125c-ae49-5d46-851f-0fcaadcba6b3",
           "SongId": null,
           "SongHash": "439F8B2D6EAE69797AFFBA5808203EB9A922DEDB",
           "ShortName": null,
@@ -248,7 +299,7 @@
           "Description": "Deep Purple - Hush"
         },
         {
-          "Id": "af66419d-2e95-5ebc-8dfd-2ade087b543f",
+          "Id": "06ee60e3-997e-5111-b344-3bba5804d7be",
           "SongId": null,
           "SongHash": "D98A2FC8DD0C30EBB685B4FCF69DFFE9DE7E904F",
           "ShortName": null,
@@ -257,7 +308,7 @@
           "Description": "Matthew Sweet - Girlfriend"
         },
         {
-          "Id": "392d117b-18f0-570d-81ac-ec3e73f90d8c",
+          "Id": "b2db9ec0-4df1-5218-af66-064082c08ce1",
           "SongId": null,
           "SongHash": "D79AE960C858B3AD10AFE8D533F9A5F9E9A03BB9",
           "ShortName": null,
@@ -266,16 +317,34 @@
           "Description": "The Butthole Surfers - Who Was in My Room Last Night"
         },
         {
-          "Id": "c2f40d97-a883-5ecb-b7c0-18b0dfa1ae70",
+          "Id": "4bed52e8-c9dd-50ff-b994-ff7e3d0c1e6c",
           "SongId": null,
           "SongHash": "5D8E763F89E4814A645EC9319DF7C444E9AF3312",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "The Rolling Stones - Can't You Hear Me Knockin"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 15,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4E. Encore: Sweet Child O' Mine",
+      "Id": "3427546a-e17a-5c74-bbd3-f251375dfab7",
+      "Description": "Venue 4 Encore \u2014 Guns n' Roses (WaveGroup) - Sweet Child O' Mine",
+      "Songs": [
         {
-          "Id": "961173f4-b38c-5fe0-bf91-f1044fb0641f",
+          "Id": "cd77d24e-526e-563b-9099-5276536d3a45",
           "SongId": null,
           "SongHash": "54FF3FF822277A0DC4DC1FC29EBE887FF77801FB",
           "ShortName": null,
@@ -289,20 +358,20 @@
       "CompletionBonusText": null,
       "CompletionBonus": "None",
       "MediaFilename": null,
-      "VenueSize": "Small",
+      "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 12,
+      "UnlockCriteria": 19,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "5. Return of the Shred",
-      "Id": "7c9cf719-2921-5963-81b4-98a41efa9329",
-      "Description": "Vans Warped Tour — Fast tempos and tricky bridges.",
+      "Name": "5. Rock City Theater \u2014 Return of the Shred",
+      "Id": "790aa384-a731-5086-ad72-cfc753d28da4",
+      "Description": "Classic theater headliner \u2014 Beat 4 of 5 to trigger the Encore!",
       "Songs": [
         {
-          "Id": "5d197e5a-9131-5644-a93d-045d99bc6454",
+          "Id": "571c43fe-59aa-5233-8789-b13ed140494c",
           "SongId": null,
           "SongHash": "B2F4A01712B0812282073C13DB2C17C01803DBC8",
           "ShortName": null,
@@ -311,7 +380,7 @@
           "Description": "Rick Derringer - Rock and Roll, Hoochie Koo"
         },
         {
-          "Id": "f8f3ba1b-86c8-5e07-b0c9-e155c1eacfed",
+          "Id": "97194320-92f1-53c2-862f-e6812f1f3d8e",
           "SongId": null,
           "SongHash": "C9806EEC907183DB0367F56C8448906C42D54312",
           "ShortName": null,
@@ -320,7 +389,7 @@
           "Description": "The Pretenders - Tattooed Love Boys"
         },
         {
-          "Id": "089472e4-431e-5181-833a-418b6e7eef1b",
+          "Id": "c13b25b7-a9a6-52ed-9417-d44aa1d7a3be",
           "SongId": null,
           "SongHash": "028C3DE60B837DDA3F972E5322AE834768E8449A",
           "ShortName": null,
@@ -329,7 +398,7 @@
           "Description": "Primus - John the Fisherman"
         },
         {
-          "Id": "95878221-b0a6-5700-b3be-e2589559b520",
+          "Id": "1bc8afe5-8a93-5945-b64f-7e97c94ff7bc",
           "SongId": null,
           "SongHash": "062A267F4576B5D6DF05F57B5DC6BFC6310F8D29",
           "ShortName": null,
@@ -338,16 +407,34 @@
           "Description": "The Allman Brothers Band - Jessica"
         },
         {
-          "Id": "067e801b-1272-503a-a0a3-b294a61818f1",
+          "Id": "d528b836-31de-5ec4-ad0d-2c1ef75642d3",
           "SongId": null,
           "SongHash": "14D16052006C242F3D3D7204BC9C1692B13524B6",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "Thin Lizzy - Bad Reputation"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 20,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5E. Encore: Last Child",
+      "Id": "7b07fe0f-97e6-54a7-a510-639c72976112",
+      "Description": "Venue 5 Encore \u2014 Aerosmith (WaveGroup) - Last Child",
+      "Songs": [
         {
-          "Id": "49fe0a75-690f-5387-b42b-b108904b68b4",
+          "Id": "5ef531da-64e4-5de7-a69c-8c1998465717",
           "SongId": null,
           "SongHash": "85A9C5050A84BB8F1F85D8203913C2F1BEEA7704",
           "ShortName": null,
@@ -364,17 +451,17 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 16,
+      "UnlockCriteria": 24,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "6. Relentless Riffs",
-      "Id": "d4afe0e5-c6b6-5ebe-83fe-02ce9b4a0bcb",
-      "Description": "Harmonix Arena — Heavy grooves and shredding.",
+      "Name": "6. Vans Warped Tour \u2014 Relentless Riffs",
+      "Id": "d5206c8a-9358-500b-a9f6-d6fe19b9e2e6",
+      "Description": "Outdoor festival stage \u2014 Beat 4 of 5 to trigger the Encore!",
       "Songs": [
         {
-          "Id": "88d8dd9b-fe71-5751-ad67-4e366cb1d39c",
+          "Id": "2f26fd83-6744-5bd5-9356-53bf39b91df7",
           "SongId": null,
           "SongHash": "D648E0132BF4FD40242137A0E713C532ECC41B4A",
           "ShortName": null,
@@ -383,7 +470,7 @@
           "Description": "Heart - Crazy on You"
         },
         {
-          "Id": "02b68309-dcc2-5922-8806-4ecb4e6c0caa",
+          "Id": "73a4220d-c09d-58a9-8648-c761c54bc3a5",
           "SongId": null,
           "SongHash": "FBBD97206E10387AEAAFD2F39B6C38AEF4DAD23A",
           "ShortName": null,
@@ -392,7 +479,7 @@
           "Description": "Stone Temple Pilots - Trippin' on a Hole in a Paper Heart"
         },
         {
-          "Id": "c0fd38f8-a47d-5894-906e-a73cc9e518c0",
+          "Id": "fcde1f5c-a18e-5dba-bf6f-84ad3e05cd20",
           "SongId": null,
           "SongHash": "DA5B5C411471BD02770C3D56792048215D2F41D1",
           "ShortName": null,
@@ -401,7 +488,7 @@
           "Description": "My Chemical Romance - Dead!"
         },
         {
-          "Id": "3c872f80-caff-57aa-b3de-b1036969e375",
+          "Id": "d9bd8063-0b9d-5941-ba9a-f2997e580ff6",
           "SongId": null,
           "SongHash": "1B6CB4091F6310748B77238C66DA821675D9B82A",
           "ShortName": null,
@@ -410,16 +497,34 @@
           "Description": "Rage Against the Machine - Killing in the Name"
         },
         {
-          "Id": "89535144-a894-55a9-bba3-aee7e3fd11f2",
+          "Id": "a494a423-e6af-530c-9176-56eef35d9f04",
           "SongId": null,
           "SongHash": "B269300180BFD230B92B1C90BA3F8C8412E91B7F",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "The Sword - Freya"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 25,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6E. Encore: Stop",
+      "Id": "3ef0b5b1-1a53-5378-b1ec-fcb4df6ac9d1",
+      "Description": "Venue 6 Encore \u2014 Jane's Addiction - Stop",
+      "Songs": [
         {
-          "Id": "2588a5ab-cc15-5f31-84d5-6f1e728cfd2e",
+          "Id": "5021ef9b-97d4-59ad-afc7-438b789e60a4",
           "SongId": null,
           "SongHash": "D63F145CEA32E1BD507B09A62CF502D0F2857CF9",
           "ShortName": null,
@@ -433,20 +538,20 @@
       "CompletionBonusText": null,
       "CompletionBonus": "None",
       "MediaFilename": null,
-      "VenueSize": "Medium",
+      "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 20,
+      "UnlockCriteria": 29,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "7. Furious Fretwork",
-      "Id": "2f2d499c-cc8f-5de6-82bc-19b3fe838085",
-      "Description": "Stonehenge — Metal and speed-rock gauntlet.",
+      "Name": "7. Harmonix Arena \u2014 Furious Fretwork",
+      "Id": "a4c7cb27-5918-5cf0-b56a-584e33bdb9f3",
+      "Description": "Sold-out arena metal gauntlet \u2014 Beat 4 of 5 to trigger the Encore!",
       "Songs": [
         {
-          "Id": "2a4c5610-6fe6-5710-903f-581d01594d0a",
+          "Id": "14113ac1-04e1-503a-89ad-c3c00d904415",
           "SongId": null,
           "SongHash": "B113DDC43AE2BE1A7E00E84D4C4919326B7B6E93",
           "ShortName": null,
@@ -455,7 +560,7 @@
           "Description": "Anthrax - Madhouse"
         },
         {
-          "Id": "d9e2b5bc-4544-5d70-8708-7ef5954a4aff",
+          "Id": "e59feb40-bdf5-5733-94ff-046f7675f3e8",
           "SongId": null,
           "SongHash": "2C9891EBDCE3316AD954C20C0952513002BBEA8B",
           "ShortName": null,
@@ -464,7 +569,7 @@
           "Description": "Iron Maiden - The Trooper"
         },
         {
-          "Id": "c5d8e6e3-83d4-5958-bcf0-869378a33b29",
+          "Id": "2686910e-4273-5546-804f-8db16e28d5af",
           "SongId": null,
           "SongHash": "4B18DAB58A47A6F8C643F3F4845A321030874B80",
           "ShortName": null,
@@ -473,7 +578,7 @@
           "Description": "Stray Cats - Rock This Town"
         },
         {
-          "Id": "501cb6c0-9740-59d3-b9d6-d42f5c43593a",
+          "Id": "56d2115f-e91b-5927-b301-ad94a09e47fa",
           "SongId": null,
           "SongHash": "478993AF5F92DA13A168B9D1CFA92A45CAA8DDE2",
           "ShortName": null,
@@ -482,16 +587,34 @@
           "Description": "Lamb of God - Laid to Rest"
         },
         {
-          "Id": "3f62d510-f124-57d7-92bf-a6b08f54a286",
+          "Id": "a2219a83-1ac0-55d7-b0c3-d82db3335a85",
           "SongId": null,
           "SongHash": "97C5CFABD6A26D7B1791F9EAE19F683AA4BD35E5",
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
           "Description": "Reverend Horton Heat - Psychobilly Freakout"
-        },
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 30,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "7E. Encore: YYZ",
+      "Id": "0f12d8ef-7604-51c4-9319-7f4a3d717296",
+      "Description": "Venue 7 Encore \u2014 Rush (WaveGroup) - YYZ",
+      "Songs": [
         {
-          "Id": "6b83147f-497c-57d3-96cf-9405f3c888fa",
+          "Id": "0c39bef7-b9a0-53db-a7c6-1ac74a872e1c",
           "SongId": null,
           "SongHash": "9E5F7717B92C4687A6A814AE98F008CEDBB37831",
           "ShortName": null,
@@ -508,17 +631,17 @@
       "VenueSize": "Large",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 24,
+      "UnlockCriteria": 34,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
-      "Name": "8. Face-Melters",
-      "Id": "4b1c96ee-9d59-56da-bffb-e47a989b937a",
-      "Description": "The Final Showdown — Build up to Free Bird!",
+      "Name": "8. Stonehenge \u2014 Face-Melters",
+      "Id": "71618640-9b33-5041-8fa8-84b1b7bd81e9",
+      "Description": "The legendary final showdown \u2014 Beat 4 of 5 to trigger the Encore!",
       "Songs": [
         {
-          "Id": "027c4f8a-86c8-5f87-8cd4-bdb387adb2a4",
+          "Id": "b1396de9-ba2a-5a7b-aa79-b9823ecc3acd",
           "SongId": null,
           "SongHash": "5EDA68062A198C9E7A4210421FD7C970003E566F",
           "ShortName": null,
@@ -527,7 +650,7 @@
           "Description": "Avenged Sevenfold - Beast and the Harlot"
         },
         {
-          "Id": "ddc06146-33ba-5bc2-8a47-1087b58750b5",
+          "Id": "b35d0b05-0aea-5466-a988-6494a864076e",
           "SongId": null,
           "SongHash": "ABE17E0C9C28775F3FD1DE6148A61A2320122FA2",
           "ShortName": null,
@@ -536,7 +659,7 @@
           "Description": "The Living End - Carry Me Home"
         },
         {
-          "Id": "e1e9fa72-83ea-535b-95d6-fca561a9f966",
+          "Id": "ba7fef8a-6f81-55be-a33f-37a20bb3add9",
           "SongId": null,
           "SongHash": "9E4BE263995C9773981AC544E2ECEA9F907E0DCB",
           "ShortName": null,
@@ -545,7 +668,7 @@
           "Description": "Suicidal Tendencies - Institutionalized"
         },
         {
-          "Id": "b1e6de4a-49cc-5712-942d-cbb969faee9d",
+          "Id": "30a2825a-4361-53bd-80ce-d1b754aa274f",
           "SongId": null,
           "SongHash": "0BA5F95F53883A60D9D6956F839E9B9C4BCACA37",
           "ShortName": null,
@@ -554,7 +677,7 @@
           "Description": "Dick Dale - Misirlou"
         },
         {
-          "Id": "2d2942b7-498c-50e4-b36b-b2cb802bb69f",
+          "Id": "d2462e27-ef07-59c0-a3fd-2a20a33ed524",
           "SongId": null,
           "SongHash": "17E036B98C89465082366D28688A01434CF40917",
           "ShortName": null,
@@ -568,17 +691,17 @@
       "CompletionBonusText": null,
       "CompletionBonus": "None",
       "MediaFilename": null,
-      "VenueSize": "Large",
+      "VenueSize": "Epic",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 28,
+      "UnlockCriteria": 35,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
     {
       "Name": "Final Encore: Free Bird",
       "Id": "b508335b-bb52-566e-9faf-6df1f2d8fb0f",
-      "Description": "The crowd demands Free Bird!",
+      "Description": "Venue 8 Encore \u2014 Lynyrd Skynyrd (WaveGroup) - Free Bird",
       "Songs": [
         {
           "Id": "4113b260-6038-513e-a63d-e8c371da99a6",
@@ -598,7 +721,7 @@
       "VenueSize": "Epic",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 32,
+      "UnlockCriteria": 39,
       "CompletionMode": "SingleSong",
       "IsBonus": false
     },
@@ -850,9 +973,12 @@
       "VenueSize": "Medium",
       "VenueHint": null,
       "UnlockType": "CompletionCount",
-      "UnlockCriteria": 1,
+      "UnlockCriteria": 5,
       "CompletionMode": "SingleSong",
       "IsBonus": true
     }
-  ]
+  ],
+  "Name": "Guitar Hero II",
+  "Id": "503e7302-46aa-5f9c-93f9-737c872b6311",
+  "Type": "Career"
 }
