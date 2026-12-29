@@ -353,15 +353,15 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
             if (chosenSide != null)
                 clone.SideImage = new FileInfo(chosenSide);
 
-            // Keep colors neutral/bright so custom highway artwork renders cleanly without dark/red tinting
+            // Keep colors neutral/bright so custom highway artwork & rails render cleanly without tinting
             clone.BackgroundBaseColor1 = Hex("FFFFFFFF");
             clone.BackgroundBaseColor2 = Hex("FFFFFF00");
             clone.BackgroundBaseColor3 = Hex("FFFFFF00");
-            clone.BackgroundPatternColor = Hex("FFFFFF40");
+            clone.BackgroundPatternColor = chosenSide != null ? Hex("FFFFFFFF") : Hex("FFFFFF40");
             clone.BackgroundGrooveBaseColor1 = Hex("FFFFFFFF");
             clone.BackgroundGrooveBaseColor2 = Hex("FFFFFF00");
             clone.BackgroundGrooveBaseColor3 = Hex("FFFFFF00");
-            clone.BackgroundGroovePatternColor = Hex("FFFFFF60");
+            clone.BackgroundGroovePatternColor = chosenSide != null ? Hex("FFFFFFFF") : Hex("FFFFFF60");
             clone.BaseWaviness = 0f;
             clone.SideWaviness = 0f;
 
