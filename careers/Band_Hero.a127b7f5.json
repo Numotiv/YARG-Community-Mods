@@ -4,14 +4,11 @@
   "BackgroundImageName": null,
   "Source": "bh",
   "Version": 1,
-  "Name": "Band Hero",
-  "Id": "a127b7f5-9c2f-5d38-b6b5-8c19b449dc0a",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Mall Of Fame Tour",
       "Id": "0238661d-ea62-5be2-9d3d-6b1081783f89",
-      "Description": "Venue 1 — Mall Of Fame Tour (beat set to unlock Encore!)",
+      "Description": "Venue 1 \u2014 Mall Of Fame Tour (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "21564310-71f9-54c5-9e19-bef4c25e3dfb",
@@ -110,7 +107,7 @@
     {
       "Name": "2. Smoke & Water Festival",
       "Id": "3e79d34b-4f93-5f24-890f-d3f7710169f3",
-      "Description": "Venue 2 — Smoke & Water Festival (beat set to unlock Encore!)",
+      "Description": "Venue 2 \u2014 Smoke & Water Festival (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "409b1c78-a584-5fe0-86fa-23f6b7914b51",
@@ -209,7 +206,7 @@
     {
       "Name": "3. Club La Noza",
       "Id": "e8d47390-e1cc-5463-a6cb-b9dd3853e3d2",
-      "Description": "Venue 3 — Club La Noza (beat set to unlock Encore!)",
+      "Description": "Venue 3 \u2014 Club La Noza (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "f092ca90-9c09-5fd3-b124-ac8b890265f0",
@@ -308,7 +305,7 @@
     {
       "Name": "4. Summer Park Festival",
       "Id": "3ea0663c-1702-5311-9813-296929b1e101",
-      "Description": "Venue 4 — Summer Park Festival (beat set to unlock Encore!)",
+      "Description": "Venue 4 \u2014 Summer Park Festival (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "4a279e7b-98ab-58bf-b030-1797a89c5e44",
@@ -407,7 +404,7 @@
     {
       "Name": "5. Harajuku",
       "Id": "55505369-e49e-5c30-ad6c-1a7a69dfe85a",
-      "Description": "Venue 5 — Harajuku (beat set to unlock Encore!)",
+      "Description": "Venue 5 \u2014 Harajuku (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "40201bab-39c3-5fa0-a68b-c29e36fc7a01",
@@ -506,7 +503,7 @@
     {
       "Name": "6. La Luz De Madrid",
       "Id": "88d11fcf-6a62-5e7b-8339-0ed108e2c55c",
-      "Description": "Venue 6 — La Luz De Madrid (beat set to unlock Encore!)",
+      "Description": "Venue 6 \u2014 La Luz De Madrid (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "f6f98330-d07c-5ef9-afed-55dcfebe0e1d",
@@ -605,7 +602,7 @@
     {
       "Name": "7. Everpop Awards",
       "Id": "1b1b1123-d7a1-5524-8717-4f50798e1a7e",
-      "Description": "Venue 7 — Everpop Awards (beat set to unlock Encore!)",
+      "Description": "Venue 7 \u2014 Everpop Awards (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "a83c7439-d774-5973-919c-931cf6c72283",
@@ -704,7 +701,7 @@
     {
       "Name": "8. Red River Canyon",
       "Id": "a28b8089-6356-50b4-827a-306a663668a1",
-      "Description": "Venue 8 — Red River Canyon (beat set to unlock Encore!)",
+      "Description": "Venue 8 \u2014 Red River Canyon (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "cc7ef4ac-81e4-53c1-afd1-53f24b483f82",
@@ -794,7 +791,7 @@
     {
       "Name": "9. Paris",
       "Id": "a301fae6-7139-5f04-807c-f91a4de4cd91",
-      "Description": "Venue 9 — Paris (beat set to unlock Encore!)",
+      "Description": "Venue 9 \u2014 Paris (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "079c43ed-06d3-548f-be89-94f0a83ccdda",
@@ -875,7 +872,7 @@
     {
       "Name": "10. Amp Orbiter",
       "Id": "162a72e6-6fbe-5c28-b02c-7129260ba587",
-      "Description": "Venue 10 — Amp Orbiter (beat set to unlock Encore!)",
+      "Description": "Venue 10 \u2014 Amp Orbiter (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "391c3e37-0ee1-5283-801b-51f0a55e2616",
@@ -971,5 +968,8 @@
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ]
+  ],
+  "Name": "Band Hero",
+  "Id": "a127b7f5-9c2f-5d38-b6b5-8c19b449dc0a",
+  "Type": "Career"
 }

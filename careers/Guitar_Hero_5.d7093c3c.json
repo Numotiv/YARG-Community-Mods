@@ -4,14 +4,11 @@
   "BackgroundImageName": null,
   "Source": "gh5",
   "Version": 1,
-  "Name": "Guitar Hero 5",
-  "Id": "d7093c3c-7604-501d-941a-d6d453e2f9e2",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. The 13th Rail",
       "Id": "62a66023-9515-5824-bc71-7fc63f8ea2b7",
-      "Description": "Venue 1 — The 13th Rail (beat set to unlock Encore!)",
+      "Description": "Venue 1 \u2014 The 13th Rail (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "f16675f5-99aa-5638-a58e-369f73d47a9e",
@@ -110,7 +107,7 @@
     {
       "Name": "2. Club Boson",
       "Id": "730c078c-11a0-53d3-9ca4-742359099b2e",
-      "Description": "Venue 2 — Club Boson (beat set to unlock Encore!)",
+      "Description": "Venue 2 \u2014 Club Boson (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "4c6268c9-abd3-5588-80d4-13d9cf566a31",
@@ -209,7 +206,7 @@
     {
       "Name": "3. Sideshow",
       "Id": "2220cd78-68a3-502f-959e-8a4495ed2a10",
-      "Description": "Venue 3 — Sideshow (beat set to unlock Encore!)",
+      "Description": "Venue 3 \u2014 Sideshow (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "b4905b7a-ea9e-5cae-9822-76e0ef2174ce",
@@ -308,7 +305,7 @@
     {
       "Name": "4. Angel's Crypt",
       "Id": "103be7d9-03df-5608-829e-93e50bcd5b07",
-      "Description": "Venue 4 — Angel's Crypt (beat set to unlock Encore!)",
+      "Description": "Venue 4 \u2014 Angel's Crypt (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "db32617f-a39c-5f97-8942-5562d97382c4",
@@ -407,7 +404,7 @@
     {
       "Name": "5. O'Connell's Corner",
       "Id": "cd353bb9-a37c-583c-8395-a58d8d3a2397",
-      "Description": "Venue 5 — O'Connell's Corner (beat set to unlock Encore!)",
+      "Description": "Venue 5 \u2014 O'Connell's Corner (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "ca5e272f-d2ad-551a-84b6-b70e995b4c78",
@@ -515,7 +512,7 @@
     {
       "Name": "6. The Aqueduct",
       "Id": "fbea1fd2-7017-54a2-ab48-6b2eec5443a5",
-      "Description": "Venue 6 — The Aqueduct (beat set to unlock Encore!)",
+      "Description": "Venue 6 \u2014 The Aqueduct (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "365f7ca2-b21b-525d-8806-6ae3e8a2f760",
@@ -587,7 +584,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Mötley Crüe - Looks That Kill"
+          "Description": "M\u00f6tley Cr\u00fce - Looks That Kill"
         }
       ],
       "CustomUnlockText": null,
@@ -605,7 +602,7 @@
     {
       "Name": "7. Guitarhenge",
       "Id": "75586d63-f922-5a7a-abf2-d26539a87ae1",
-      "Description": "Venue 7 — Guitarhenge (beat set to unlock Encore!)",
+      "Description": "Venue 7 \u2014 Guitarhenge (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "a8dbb901-9445-505e-9e30-3c54614fb84e",
@@ -695,7 +692,7 @@
     {
       "Name": "8. Neon Oasis",
       "Id": "19964a70-8fb3-5e98-8f5e-cbe3844e148e",
-      "Description": "Venue 8 — Neon Oasis (beat set to unlock Encore!)",
+      "Description": "Venue 8 \u2014 Neon Oasis (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "920993f1-9fa0-5dce-ae50-3c6da309002e",
@@ -785,7 +782,7 @@
     {
       "Name": "9. Electric Honky Tonk",
       "Id": "723fb2bd-5689-5b88-8d52-2e75692165d0",
-      "Description": "Venue 9 — Electric Honky Tonk (beat set to unlock Encore!)",
+      "Description": "Venue 9 \u2014 Electric Honky Tonk (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "541c0dcb-a54f-5980-97d8-8aeea787e5ee",
@@ -866,7 +863,7 @@
     {
       "Name": "10. Calavera Square",
       "Id": "4cf0330a-ff6f-5c61-80da-d7ab38f8c859",
-      "Description": "Venue 10 — Calavera Square (beat set to unlock Encore!)",
+      "Description": "Venue 10 \u2014 Calavera Square (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "bc1c26c4-2627-5133-8e24-8a9650321211",
@@ -956,7 +953,7 @@
     {
       "Name": "11. Cairo Bazaar",
       "Id": "97938d07-bb54-557a-823d-a2cc6179d24f",
-      "Description": "Venue 11 — Cairo Bazaar (beat set to unlock Encore!)",
+      "Description": "Venue 11 \u2014 Cairo Bazaar (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "6d48d8c1-a031-5d92-ab77-c30716b80a34",
@@ -1046,7 +1043,7 @@
     {
       "Name": "12. The Golden Gate",
       "Id": "ed695b60-1397-575d-9050-e3a1c3016f07",
-      "Description": "Venue 12 — The Golden Gate (beat set to unlock Encore!)",
+      "Description": "Venue 12 \u2014 The Golden Gate (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "7aa484d1-0bfd-59f5-ac87-9f43f391c6ea",
@@ -1136,7 +1133,7 @@
     {
       "Name": "13. Fjord of Swords",
       "Id": "34bf2e2a-5380-5a19-b868-ee62de1a516d",
-      "Description": "Venue 13 — Fjord of Swords (beat set to unlock Encore!)",
+      "Description": "Venue 13 \u2014 Fjord of Swords (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "d57d5435-7e7f-5fdf-ad15-29a6af76ab0c",
@@ -1322,5 +1319,8 @@
       "CompletionMode": "SingleSong",
       "IsBonus": true
     }
-  ]
+  ],
+  "Name": "Guitar Hero 5",
+  "Id": "d7093c3c-7604-501d-941a-d6d453e2f9e2",
+  "Type": "Career"
 }

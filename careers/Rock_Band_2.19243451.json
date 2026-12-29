@@ -4,9 +4,6 @@
   "BackgroundImageName": null,
   "Source": "rb2",
   "Version": 1,
-  "Name": "Rock Band 2",
-  "Id": "19243451-589b-5d2b-9feb-d8002f998b60",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Warmup",
@@ -812,7 +809,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Motörhead - Ace of Spades '08"
+          "Description": "Mot\u00f6rhead - Ace of Spades '08"
         },
         {
           "Id": "0bbca5a1-6076-54d5-ba8b-b65adf1b9fea",
@@ -890,5 +887,8 @@
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ]
+  ],
+  "Name": "Rock Band 2",
+  "Id": "19243451-589b-5d2b-9feb-d8002f998b60",
+  "Type": "Career"
 }

@@ -1,17 +1,14 @@
 {
-  "Title": "Guitar Hero: Metallica — Drum Career",
+  "Title": "Guitar Hero: Metallica \u2014 Drum Career",
   "Description": "Authentic Guitar Hero: Metallica Drum Solo Career venue progression.",
   "BackgroundImageName": null,
   "Source": "ghm",
   "Version": 1,
-  "Name": "Guitar Hero: Metallica — Drum Career",
-  "Id": "0682a755-f486-561d-8330-9eeaa391de12",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. The Forum",
       "Id": "1d4dff6a-18da-51bf-8237-14f3fc4624f8",
-      "Description": "Venue 1 — The Forum (beat set to unlock Encore!)",
+      "Description": "Venue 1 \u2014 The Forum (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "faf30ecc-078f-5466-b758-d5624a07d304",
@@ -65,7 +62,7 @@
     {
       "Name": "2. Tushino Air Field",
       "Id": "7b34b089-516c-5488-8024-f3d32d384200",
-      "Description": "Venue 2 — Tushino Air Field",
+      "Description": "Venue 2 \u2014 Tushino Air Field",
       "Songs": [
         {
           "Id": "5e930d6f-13c6-5519-a5c8-ebafadb284b5",
@@ -128,7 +125,7 @@
     {
       "Name": "3. Metallica at Tushino",
       "Id": "1551ebfa-1748-5bad-a042-b6f8476faed4",
-      "Description": "Venue 3 — Metallica at Tushino",
+      "Description": "Venue 3 \u2014 Metallica at Tushino",
       "Songs": [
         {
           "Id": "5a52765f-588a-50de-b23c-189f762c2e8e",
@@ -191,7 +188,7 @@
     {
       "Name": "4. Hammersmith Apollo",
       "Id": "f1b58dbc-1278-5199-825a-2368c7addbd8",
-      "Description": "Venue 4 — Hammersmith Apollo",
+      "Description": "Venue 4 \u2014 Hammersmith Apollo",
       "Songs": [
         {
           "Id": "251f0c88-b5a0-5672-9b13-01399e1e35c9",
@@ -209,7 +206,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Motörhead - Ace of Spades"
+          "Description": "Mot\u00f6rhead - Ace of Spades"
         },
         {
           "Id": "ee07c23b-d014-561d-90d7-03ea8eec42c1",
@@ -299,7 +296,7 @@
     {
       "Name": "5. Damaged Justice Tour",
       "Id": "3ee88707-83d9-5309-b52f-3296292c096d",
-      "Description": "Venue 5 — Damaged Justice Tour",
+      "Description": "Venue 5 \u2014 Damaged Justice Tour",
       "Songs": [
         {
           "Id": "5848a220-e22f-5b4b-b14f-fac05ea0afca",
@@ -407,7 +404,7 @@
     {
       "Name": "6. The Meadowlands",
       "Id": "f516d00f-2edd-5338-9f7b-536c31c2af8e",
-      "Description": "Venue 6 — The Meadowlands",
+      "Description": "Venue 6 \u2014 The Meadowlands",
       "Songs": [
         {
           "Id": "a7f8fc34-42e0-5c8c-970e-36ea7bf4c6f3",
@@ -497,7 +494,7 @@
     {
       "Name": "7. Donington Park",
       "Id": "6ca04145-a13d-59e1-92af-cd3cf2e13e14",
-      "Description": "Venue 7 — Donington Park",
+      "Description": "Venue 7 \u2014 Donington Park",
       "Songs": [
         {
           "Id": "c437f724-e687-5d08-a5a6-2c7a128369f6",
@@ -587,7 +584,7 @@
     {
       "Name": "8. The Ice Cave",
       "Id": "4b27241c-3261-5d53-b6e2-c9f088666e8a",
-      "Description": "Venue 8 — The Ice Cave",
+      "Description": "Venue 8 \u2014 The Ice Cave",
       "Songs": [
         {
           "Id": "09a1d5bb-6500-51ff-9ff8-9e9e45fdbdc8",
@@ -611,5 +608,8 @@
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ]
+  ],
+  "Name": "Guitar Hero: Metallica \u2014 Drum Career",
+  "Id": "0682a755-f486-561d-8330-9eeaa391de12",
+  "Type": "Career"
 }

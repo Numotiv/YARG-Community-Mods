@@ -8,17 +8,17 @@ Clean, plug-and-play community mods and progression-based Career Mode setlists f
 | :--- | :--- | :--- | :--- |
 | **[1. Pro Cymbal Toggles](#1-yarg-pro-cymbal-toggles-yargcymbaltogglesdll)** | Rock Band-style selective Pro Drum cymbal toggles (play Pro Drums with 1 or 2 cymbals!) + anti-static burst & noise filter | **Stable & Nightly** | Yes (auto-installed) |
 | **[2. Game Style Switcher](#2-yarg-game-style-switcher-yarggamestyleswitcherdll)** | Auto-switches authentic visuals (round vs rectangular gems, camera, fretboard, Star Power colors) **and** authentic era timing engines per GH/RB game + keeps the classic blue multiplier circle + auto-hides overlapping intro text on Rock Band videos | **Nightly** | Yes (auto-installed) |
-| **[3. 32 Classic Careers](#3-32-classic-career-mode-campaigns-careers)** | Authentic venue-by-venue campaigns with real city/venue names, Encores & Boss Battles for Guitar Hero 1–Van Halen + On Tour, Rock Band 1–4, LEGO (w/ Rock Power Challenges), Beatles & Green Day — including dedicated Solo Instrument Tours where the original games had separate Guitar/Drum/Vocals progressions! | **Nightly** | No |
+| **[3. 33 Classic Careers](#3-33-classic-career-mode-campaigns-careers)** | Authentic venue-by-venue campaigns with real city/venue names, mandatory Encores, Boss Battles & Quest Mode for Guitar Hero 1–Warriors of Rock + On Tour, Rock Band 1–4, LEGO (w/ Rock Power Challenges), Beatles & Green Day — including dedicated Solo Instrument Tours! | **Nightly** | No |
 
 ---
 
 ## 1-Click Install (Windows — Easiest Method)
 
 1. Download whichever `.zip` you want from **[Releases](https://github.com/Numotiv/YARG-Community-Mods/releases/latest)**:
-   - `YARG-Complete-Community-Pack-v1.2.0.zip` *(all 3 together — pick what you want in the installer)*
+   - `YARG-Complete-Community-Pack-v1.2.2.zip` *(all 3 together — pick what you want in the installer)*
    - `YARG-Pro-Cymbal-Toggles-v1.0.0.zip` *(just the 1/2/3-cymbal Pro Drums & anti-static mod)*
-   - `YARG-Game-Style-Switcher-v1.2.0.zip` *(just the era style/timing switcher, Cyan SP notes, custom highway loader & video HUD fix)*
-   - `YARG-Classic-Careers-Pack-v1.1.0.zip` *(just the 32 authentic Career Mode setlists)*
+   - `YARG-Game-Style-Switcher-v1.2.2.zip` *(just the era style/timing switcher, Cyan SP notes, Bass Groove blue glow, custom highway loader & video HUD fix)*
+   - `YARG-Classic-Careers-Pack-v1.2.0.zip` *(just the 33 authentic Career Mode setlists, now including GH: Warriors of Rock Quest Mode!)*
 2. **Close YARG** if it is currently running.
 3. Extract the `.zip` anywhere (Desktop, Downloads, etc.) and double-click **`Install.bat`**.
 4. Pick your YARG installation (auto-detected from YARC Launcher, or paste a custom path) and choose what to install!
@@ -76,11 +76,11 @@ Automatically hot-swaps YARG Nightly's **look and timing feel** to match whichev
 
 ---
 
-### 3. 32 Classic Career Mode Campaigns (`careers/`)
-Includes authentic venue-by-venue progressions with real city/venue names, separate locked **Encores**, **Boss Battles**, **Rock Power Challenges**, and dedicated **Solo Instrument Tours** for every game that had differing instrument progressions (see [careers/CAREERS.md](careers/CAREERS.md) for the complete table):
-- **Rock Band 1 (4 Campaigns):** Band World Tour (Warmup → Impossible) **PLUS** authentic 9-city Solo Tours for **Guitar**, **Drums**, and **Vocals** (*Boston — Charles Pub* → *Moscow — Dynamite Palace* with city Encores culminating in *Green Grass and High Tides*, *Run to the Hills*, and *Won't Get Fooled Again*, plus *Rio de Janeiro* Bonus Songs!).
-- **Guitar Hero Classic (5 Campaigns):** GH1 (exact 6 venues), GH II Xbox 360 (exact 8 venues + all 8 Encores culminating in *Free Bird*), GH Encore: Rocks the 80s (exact 6 venues + all 6 Encores), GH III: Legends of Rock (exact 8 venues + all 5 Encores + Tom Morello, Slash & Lou Boss Battles + *TTFAF* Credits Encore), and GH: Aerosmith (exact 6 historical venues + all 6 Encores + Joe Perry Guitar Battle).
-- **Guitar Hero Band & Solo Era (14 Campaigns):** GH World Tour, GH: Metallica, GH: Smash Hits, and GH: Van Halen each include **Band Tour**, **Guitar Career**, and **Drum Career** with their exact original venue orders and Encores — plus unified authentic venue/encore tours for **Guitar Hero 5** (14 venues) and **Band Hero** (11 venues).
+### 3. 33 Classic Career Mode Campaigns (`careers/`)
+Includes authentic venue-by-venue progressions with real city/venue names, mandatory locked **Encores**, **Boss Battles**, **Quest Mode**, **Rock Power Challenges**, and dedicated **Solo Instrument Tours** for every game that had differing instrument progressions (see [careers/CAREERS.md](careers/CAREERS.md) for the complete table):
+- **Rock Band 1 (4 Campaigns):** Band World Tour (Warmup → Impossible) **PLUS** authentic 9-city Solo Tours for **Guitar**, **Drums**, and **Vocals** (*Boston — Charles Pub* → *Moscow — Dynamite Palace* with mandatory city Encores culminating in *Green Grass and High Tides*, *Run to the Hills*, and *Won't Get Fooled Again*, plus *Rio de Janeiro* Bonus Songs!).
+- **Guitar Hero Classic (5 Campaigns):** GH1 (exact 6 venues), GH II Xbox 360 (exact 8 venues + all 8 mandatory Encores culminating in *Free Bird*), GH Encore: Rocks the 80s (exact 6 venues + all 6 Encores), GH III: Legends of Rock (exact 8 venues + all 5 Encores + Tom Morello, Slash & Lou Boss Battles + *TTFAF* Credits Encore), and GH: Aerosmith (exact 6 historical venues + all 6 Encores + Joe Perry Guitar Battle).
+- **Guitar Hero Band, Solo & Quest Era (15 Campaigns):** GH World Tour, GH: Metallica, GH: Smash Hits, and GH: Van Halen each include **Band Tour**, **Guitar Career**, and **Drum Career** with their exact original venue orders and Encores — plus unified authentic tours for **Guitar Hero 5** (14 venues), **Band Hero** (11 venues), and **Guitar Hero: Warriors of Rock** (all 11 **Quest Mode** chapters incl. Rush *2112*, Battle With The Beast & Demi-God of Rock!).
 - **Guitar Hero On Tour Trilogy (3 Campaigns):** On Tour, Decades, and Modern Hits.
 - **Rock Band 2–4 & Spin-Offs (6 Campaigns):** Rock Band 2, Rock Band 3, Rock Band 4, **LEGO Rock Band** (all 7 Story tiers + all 9 authentic LEGO **Rock Power Challenges**), **The Beatles: Rock Band** (chronological 8-chapter Story Mode + DLC), and **Green Day: Rock Band** (3-venue chronological Story Mode).
 

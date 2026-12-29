@@ -4,9 +4,6 @@
   "BackgroundImageName": null,
   "Source": "rb1",
   "Version": 1,
-  "Name": "Rock Band 1",
-  "Id": "1104b3ed-3a61-5595-8816-907aa7f7edc5",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Warmup",
@@ -452,7 +449,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Blue Öyster Cult - (Don't Fear) The Reaper"
+          "Description": "Blue \u00d6yster Cult - (Don't Fear) The Reaper"
         },
         {
           "Id": "a32cb732-a73a-5fbe-982b-673d30c30ab7",
@@ -674,5 +671,8 @@
       "CompletionMode": "SingleSong",
       "IsBonus": true
     }
-  ]
+  ],
+  "Name": "Rock Band 1",
+  "Id": "1104b3ed-3a61-5595-8816-907aa7f7edc5",
+  "Type": "Career"
 }

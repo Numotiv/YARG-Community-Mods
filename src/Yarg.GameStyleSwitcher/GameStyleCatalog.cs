@@ -360,12 +360,17 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
             //   Layer 2 = BackgroundImage (_Layer_2_Texture) -> MUST be FFFFFFFF (100% opacity!) to be visible!
             //   Layer 3 = unused overlay -> 0% alpha
             //   Layer 4 = SideImage (_Layer_4_Texture) -> 0% alpha unless a dedicated YARG side pattern is present
+            // On Bass (or Rock Band Groove), give GrooveMode Rock Band's classic electric-blue 5x/6x Bass Groove glow!
+            bool isBass = instStem == "bass";
+            bool isRb = gameFolderKey is "RB1" or "RB2" or "RB3" or "RB4" or "Beatles" or "Lego" or "GreenDay";
             clone.BackgroundBaseColor1 = Hex("08080CFF");
             clone.BackgroundBaseColor2 = Hex("FFFFFFFF");
             clone.BackgroundBaseColor3 = Hex("FFFFFF00");
             clone.BackgroundPatternColor = chosenSide != null ? Hex("FFFFFFFF") : Hex("FFFFFF00");
-            clone.BackgroundGrooveBaseColor1 = Hex("08080CFF");
-            clone.BackgroundGrooveBaseColor2 = Hex("FFFFFFFF");
+            clone.BackgroundGrooveBaseColor1 = (isBass || isRb) ? Hex("001E5CFF") : Hex("08080CFF");
+            clone.BackgroundGrooveBaseColor2 = isBass
+                ? Hex("6BB4FFFF")
+                : (isRb ? Hex("B8D6FFFF") : Hex("FFFFFFFF"));
             clone.BackgroundGrooveBaseColor3 = Hex("FFFFFF00");
             clone.BackgroundGroovePatternColor = chosenSide != null ? Hex("FFFFFFFF") : Hex("FFFFFF00");
             clone.BaseWaviness = 0f;

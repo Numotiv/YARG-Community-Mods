@@ -4,9 +4,6 @@
   "BackgroundImageName": null,
   "Source": "ghotd",
   "Version": 1,
-  "Name": "Guitar Hero On Tour: Decades",
-  "Id": "b28b0485-de9b-5b6e-8941-134eb6876760",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Modern Era",
@@ -422,5 +419,8 @@
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ]
+  ],
+  "Name": "Guitar Hero On Tour: Decades",
+  "Id": "b28b0485-de9b-5b6e-8941-134eb6876760",
+  "Type": "Career"
 }

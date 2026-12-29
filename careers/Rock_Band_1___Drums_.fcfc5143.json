@@ -1,17 +1,14 @@
 {
-  "Title": "Rock Band 1 — Drums Solo Tour",
-  "Description": "Authentic 2007 Rock Band 1 Drums Solo Tour across 9 cities (Boston to Moscow — Dynamite Palace) with city Encores, culminating in Run to the Hills, plus Rio de Janeiro Bonus Songs.",
+  "Title": "Rock Band 1 \u2014 Drums Solo Tour",
+  "Description": "Authentic 2007 Rock Band 1 Drums Solo Tour across 9 cities (Boston to Moscow \u2014 Dynamite Palace) with city Encores, culminating in Run to the Hills, plus Rio de Janeiro Bonus Songs.",
   "BackgroundImageName": null,
   "Source": "rb1",
   "Version": 1,
-  "Name": "Rock Band 1 — Drums Solo Tour",
-  "Id": "fcfc5143-25ce-50da-ac16-a73ae9a258a8",
-  "Type": "Career",
   "Tiers": [
     {
-      "Name": "1. Boston — Charles Pub",
+      "Name": "1. Boston \u2014 Charles Pub",
       "Id": "52fac82b-0f83-5adf-a87b-127402bdf3ad",
-      "Description": "Small Club (Boston) — Clear the set to trigger the Boston Encore!",
+      "Description": "Small Club (Boston) \u2014 Clear the set to trigger the Boston Encore!",
       "Songs": [
         {
           "Id": "84101cc8-fd5f-5cce-a949-2fedb1922916",
@@ -90,9 +87,9 @@
       "IsBonus": false
     },
     {
-      "Name": "2. New York — Heebie Jeebie's",
+      "Name": "2. New York \u2014 Heebie Jeebie's",
       "Id": "22c1fa36-8a93-5b24-b74c-89bab1105abc",
-      "Description": "Small Club (New York) — Clear the set to trigger the New York Encore!",
+      "Description": "Small Club (New York) \u2014 Clear the set to trigger the New York Encore!",
       "Songs": [
         {
           "Id": "4f7c5705-f9a0-562d-8b42-08728989c85f",
@@ -171,9 +168,9 @@
       "IsBonus": false
     },
     {
-      "Name": "3. Chicago — The Salt House",
+      "Name": "3. Chicago \u2014 The Salt House",
       "Id": "b588c0cc-183e-579a-9c34-9799c9f86bac",
-      "Description": "Big Club (Chicago) — Clear the set to trigger the Chicago Encore!",
+      "Description": "Big Club (Chicago) \u2014 Clear the set to trigger the Chicago Encore!",
       "Songs": [
         {
           "Id": "f2962863-3466-5bd6-8dc5-dbe634f040fc",
@@ -252,9 +249,9 @@
       "IsBonus": false
     },
     {
-      "Name": "4. Los Angeles — The Snake Pit",
+      "Name": "4. Los Angeles \u2014 The Snake Pit",
       "Id": "966394e7-676d-50ab-9430-07144f9cf4cf",
-      "Description": "Big Club (Los Angeles) — Clear the set to trigger the Los Angeles Encore!",
+      "Description": "Big Club (Los Angeles) \u2014 Clear the set to trigger the Los Angeles Encore!",
       "Songs": [
         {
           "Id": "532e3d1f-5b32-5814-afe1-220cca0e2b17",
@@ -333,9 +330,9 @@
       "IsBonus": false
     },
     {
-      "Name": "5. Seattle — The Sealth Theater",
+      "Name": "5. Seattle \u2014 The Sealth Theater",
       "Id": "2aa02a06-06d9-5001-ac4f-f2925fe80c06",
-      "Description": "Theater (Seattle) — Clear the set to trigger the Seattle Encore!",
+      "Description": "Theater (Seattle) \u2014 Clear the set to trigger the Seattle Encore!",
       "Songs": [
         {
           "Id": "5771680e-74fe-598d-a068-a93cc9cabdda",
@@ -414,9 +411,9 @@
       "IsBonus": false
     },
     {
-      "Name": "6. Stockholm — Swedisphere Theater",
+      "Name": "6. Stockholm \u2014 Swedisphere Theater",
       "Id": "83af8d96-cb69-5b15-bb81-8497cd66c33e",
-      "Description": "Theater (Stockholm) — Clear the set to trigger the Stockholm Encore!",
+      "Description": "Theater (Stockholm) \u2014 Clear the set to trigger the Stockholm Encore!",
       "Songs": [
         {
           "Id": "3badefbb-8ff6-51ec-9d56-3430235892d0",
@@ -495,9 +492,9 @@
       "IsBonus": false
     },
     {
-      "Name": "7. Berlin — Das Krapfentheater",
+      "Name": "7. Berlin \u2014 Das Krapfentheater",
       "Id": "71a82f8c-bf02-5bcb-93b1-0414b3746544",
-      "Description": "Arena (Berlin) — Clear the set to trigger the Berlin Encore!",
+      "Description": "Arena (Berlin) \u2014 Clear the set to trigger the Berlin Encore!",
       "Songs": [
         {
           "Id": "db89933b-b08c-55a4-8046-37afd03f6ae6",
@@ -576,9 +573,9 @@
       "IsBonus": false
     },
     {
-      "Name": "8. London — Penfold Dome",
+      "Name": "8. London \u2014 Penfold Dome",
       "Id": "9c1dbb0e-f0ac-5cdd-8a8b-1979a1f9e437",
-      "Description": "Arena (London) — Clear the set to trigger the London Encore!",
+      "Description": "Arena (London) \u2014 Clear the set to trigger the London Encore!",
       "Songs": [
         {
           "Id": "e364a1fd-b5b0-560a-9543-825c63e1d29d",
@@ -587,7 +584,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Blue Öyster Cult - (Don't Fear) The Reaper"
+          "Description": "Blue \u00d6yster Cult - (Don't Fear) The Reaper"
         },
         {
           "Id": "33031954-dfb8-5bff-8239-d70f22569260",
@@ -657,9 +654,9 @@
       "IsBonus": false
     },
     {
-      "Name": "9. Moscow — Dynamite Palace",
+      "Name": "9. Moscow \u2014 Dynamite Palace",
       "Id": "056de151-6cea-54af-91a2-8807c90d0f91",
-      "Description": "Arena — World Tour Finale (Moscow) — Clear the set to trigger the Moscow Encore!",
+      "Description": "Arena \u2014 World Tour Finale (Moscow) \u2014 Clear the set to trigger the Moscow Encore!",
       "Songs": [
         {
           "Id": "39e9f4cf-f275-501d-81e4-13890921f34a",
@@ -872,5 +869,8 @@
       "CompletionMode": "SingleSong",
       "IsBonus": true
     }
-  ]
+  ],
+  "Name": "Rock Band 1 \u2014 Drums Solo Tour",
+  "Id": "fcfc5143-25ce-50da-ac16-a73ae9a258a8",
+  "Type": "Career"
 }

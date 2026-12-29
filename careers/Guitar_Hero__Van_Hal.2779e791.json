@@ -4,14 +4,11 @@
   "BackgroundImageName": null,
   "Source": "ghvh",
   "Version": 1,
-  "Name": "Guitar Hero: Van Halen",
-  "Id": "2779e791-8502-56db-9e6e-cafc843fd498",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Van Halen Intro",
       "Id": "569a1009-fe6c-5c36-b1b1-607928501adc",
-      "Description": "Venue 1 — Van Halen Intro",
+      "Description": "Venue 1 \u2014 Van Halen Intro",
       "Songs": [
         {
           "Id": "4ff143e2-894c-5407-9c33-283f4d2cb112",
@@ -47,7 +44,7 @@
     {
       "Name": "2. Los Angeles",
       "Id": "fd62877d-068d-573a-a037-1aad127803f7",
-      "Description": "Venue 2 — Los Angeles",
+      "Description": "Venue 2 \u2014 Los Angeles",
       "Songs": [
         {
           "Id": "6617a6d7-6c44-5feb-b1a2-9990334d090c",
@@ -110,7 +107,7 @@
     {
       "Name": "3. West Hollywood",
       "Id": "b9bc72c8-3900-5c90-9753-118f5049be38",
-      "Description": "Venue 3 — West Hollywood",
+      "Description": "Venue 3 \u2014 West Hollywood",
       "Songs": [
         {
           "Id": "5d159a82-a5a8-5d6b-8e32-4d25a0710445",
@@ -173,7 +170,7 @@
     {
       "Name": "4. Rome",
       "Id": "fdb6815f-ef89-52d4-b006-7abfd2876d97",
-      "Description": "Venue 4 — Rome",
+      "Description": "Venue 4 \u2014 Rome",
       "Songs": [
         {
           "Id": "bb61e5c9-55e2-59c2-b3d7-e39595a2f638",
@@ -236,7 +233,7 @@
     {
       "Name": "5. New York City",
       "Id": "743e4210-81ea-5cbc-b2d9-f913f9147681",
-      "Description": "Venue 5 — New York City",
+      "Description": "Venue 5 \u2014 New York City",
       "Songs": [
         {
           "Id": "db51e420-93b6-5a1a-902e-ef9962a87f9c",
@@ -299,7 +296,7 @@
     {
       "Name": "6. Berlin",
       "Id": "d15c138f-a351-5bb1-a091-4dc0fbfecbaf",
-      "Description": "Venue 6 — Berlin",
+      "Description": "Venue 6 \u2014 Berlin",
       "Songs": [
         {
           "Id": "80c71688-edf7-51da-9ad7-3ae7c04c6adb",
@@ -362,7 +359,7 @@
     {
       "Name": "7. Dallas",
       "Id": "784e10d0-d01b-5763-9f40-8b55707e826e",
-      "Description": "Venue 7 — Dallas",
+      "Description": "Venue 7 \u2014 Dallas",
       "Songs": [
         {
           "Id": "e80976b1-530a-5c0a-a345-8a01acfadcd6",
@@ -425,7 +422,7 @@
     {
       "Name": "8. London",
       "Id": "92b7906e-0403-5a86-aaf3-8432944c2c42",
-      "Description": "Venue 8 — London",
+      "Description": "Venue 8 \u2014 London",
       "Songs": [
         {
           "Id": "9a647ca3-7fef-52a2-8bf5-ca60091d6696",
@@ -479,7 +476,7 @@
     {
       "Name": "9. The Netherlands",
       "Id": "382665e8-1093-5b71-9920-0b4fb017acfc",
-      "Description": "Venue 9 — The Netherlands",
+      "Description": "Venue 9 \u2014 The Netherlands",
       "Songs": [
         {
           "Id": "b6efe243-f7e9-5ab4-bd6b-14c0698795df",
@@ -542,7 +539,7 @@
     {
       "Name": "10. The Early Years",
       "Id": "ab5d16c2-2170-5e27-8604-f038a24005d4",
-      "Description": "Venue 10 — The Early Years",
+      "Description": "Venue 10 \u2014 The Early Years",
       "Songs": [
         {
           "Id": "8d987f01-d3bb-51f8-a579-d116ca5c5799",
@@ -611,5 +608,8 @@
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ]
+  ],
+  "Name": "Guitar Hero: Van Halen",
+  "Id": "2779e791-8502-56db-9e6e-cafc843fd498",
+  "Type": "Career"
 }

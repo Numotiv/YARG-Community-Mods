@@ -4,9 +4,6 @@
   "BackgroundImageName": null,
   "Source": "lrb",
   "Version": 1,
-  "Name": "LEGO Rock Band",
-  "Id": "c275c1c6-ea05-5a3e-b463-8d79da358bc8",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Local Hero",
@@ -72,7 +69,7 @@
       "IsBonus": false
     },
     {
-      "Name": "RPC 1: Bill Ditt Construction Co. — Wreck 'n' Roll",
+      "Name": "RPC 1: Bill Ditt Construction Co. \u2014 Wreck 'n' Roll",
       "Id": "86356eda-0e2f-5ede-8d61-f33056738120",
       "Description": "Demolish the building with Tick Tick Boom!",
       "Songs": [
@@ -171,7 +168,7 @@
       "IsBonus": false
     },
     {
-      "Name": "RPC 2: Brickton Manor — Shock Band",
+      "Name": "RPC 2: Brickton Manor \u2014 Shock Band",
       "Id": "fbb17d03-7e67-5cf6-b463-b275ce0f5cfa",
       "Description": "Bust the ghosts with Ghostbusters!",
       "Songs": [
@@ -261,7 +258,7 @@
       "IsBonus": false
     },
     {
-      "Name": "RPC 3: The Jolly Rocker — Rocktopus",
+      "Name": "RPC 3: The Jolly Rocker \u2014 Rocktopus",
       "Id": "94b848c8-ffae-5f4e-8811-49ff92d6ba7f",
       "Description": "Fend off the giant octopus with In Too Deep!",
       "Songs": [
@@ -288,7 +285,7 @@
       "IsBonus": false
     },
     {
-      "Name": "RPC 4: Stud Farm — Rock the Crop",
+      "Name": "RPC 4: Stud Farm \u2014 Rock the Crop",
       "Id": "650722cf-8bed-57cd-9fd1-cd0ec1c1b0aa",
       "Description": "Summon the storm with Thunder!",
       "Songs": [
@@ -369,7 +366,7 @@
       "IsBonus": false
     },
     {
-      "Name": "RPC 5: Bone Cave — Securi-T-Rex",
+      "Name": "RPC 5: Bone Cave \u2014 Securi-T-Rex",
       "Id": "7fa2cf5f-ff23-5ad0-bcec-bf4bbc0949c9",
       "Description": "Escape the T-Rex with Monster!",
       "Songs": [
@@ -459,7 +456,7 @@
       "IsBonus": false
     },
     {
-      "Name": "RPC 6: The Abyss — Rock the Boat",
+      "Name": "RPC 6: The Abyss \u2014 Rock the Boat",
       "Id": "b1c04e08-a638-57c1-8586-83952967f6d7",
       "Description": "Power through the deep with Breakout!",
       "Songs": [
@@ -497,7 +494,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "The Kooks - Naïve"
+          "Description": "The Kooks - Na\u00efve"
         },
         {
           "Id": "4919ced0-41a9-56e2-8cad-6322e6a2da98",
@@ -549,7 +546,7 @@
       "IsBonus": false
     },
     {
-      "Name": "RPC 7: Brickingham Castle — Kings of Rock 'n' Troll",
+      "Name": "RPC 7: Brickingham Castle \u2014 Kings of Rock 'n' Troll",
       "Id": "692cce8e-403a-5e05-87e0-61155968025d",
       "Description": "Defeat the castle trolls with So What!",
       "Songs": [
@@ -576,7 +573,7 @@
       "IsBonus": false
     },
     {
-      "Name": "RPC 8: Wembrick Stadium — Rock-It Fuel",
+      "Name": "RPC 8: Wembrick Stadium \u2014 Rock-It Fuel",
       "Id": "215f08ec-86ba-59ee-b810-034e0dc4c7fe",
       "Description": "Blast off to space with The Final Countdown!",
       "Songs": [
@@ -675,7 +672,7 @@
       "IsBonus": false
     },
     {
-      "Name": "RPC 9: Space Rock Festival — Stop the Rock",
+      "Name": "RPC 9: Space Rock Festival \u2014 Stop the Rock",
       "Id": "3f78e302-8614-5ca7-8c4a-1ad3d944dcf5",
       "Description": "Save the galaxy with Crash!",
       "Songs": [
@@ -701,5 +698,8 @@
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ]
+  ],
+  "Name": "LEGO Rock Band",
+  "Id": "c275c1c6-ea05-5a3e-b463-8d79da358bc8",
+  "Type": "Career"
 }

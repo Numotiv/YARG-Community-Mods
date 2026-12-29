@@ -4,14 +4,11 @@
   "BackgroundImageName": null,
   "Source": "gh2",
   "Version": 1,
-  "Name": "Guitar Hero II",
-  "Id": "503e7302-46aa-5f9c-93f9-737c872b6311",
-  "Type": "Career",
   "Tiers": [
     {
-      "Name": "1. Nilbog High School — Opening Licks",
+      "Name": "1. Nilbog High School \u2014 Opening Licks",
       "Id": "76c4b9e4-fbcb-5f52-a3af-a8e90c0cf395",
-      "Description": "High school battle of the bands — Clear all 5 songs to trigger the Encore!",
+      "Description": "High school battle of the bands \u2014 Clear all 5 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "4238c3b1-c5cb-5806-b482-c20762c81b38",
@@ -74,7 +71,7 @@
     {
       "Name": "1E. Encore: Shout At The Devil",
       "Id": "f2969237-4622-5c16-9f5e-fa3e8be22f2b",
-      "Description": "Venue 1 Encore — Mötley Crüe (WaveGroup) - Shout At The Devil",
+      "Description": "Venue 1 Encore \u2014 M\u00f6tley Cr\u00fce (WaveGroup) - Shout At The Devil",
       "Songs": [
         {
           "Id": "93026d89-529f-59f1-809b-5b1719a068fb",
@@ -83,7 +80,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Mötley Crüe - Shout at the Devil"
+          "Description": "M\u00f6tley Cr\u00fce - Shout at the Devil"
         }
       ],
       "CustomUnlockText": null,
@@ -99,9 +96,9 @@
       "IsBonus": false
     },
     {
-      "Name": "2. The Rat Cellar — Amp-Warmers",
+      "Name": "2. The Rat Cellar \u2014 Amp-Warmers",
       "Id": "1be431aa-5a6b-5e0b-b17c-8bf6603cac5b",
-      "Description": "Underground rock club — Clear all 5 songs to trigger the Encore!",
+      "Description": "Underground rock club \u2014 Clear all 5 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "b9b18828-ff55-50fa-a4a0-351f4a4f7504",
@@ -164,7 +161,7 @@
     {
       "Name": "2E. Encore: Tonight I'm Gonna Rock You Tonight",
       "Id": "ea579833-1b94-50a2-a8c6-0f74f9385806",
-      "Description": "Venue 2 Encore — Spinal Tap (WaveGroup) - Tonight I'm Gonna Rock You Tonight",
+      "Description": "Venue 2 Encore \u2014 Spinal Tap (WaveGroup) - Tonight I'm Gonna Rock You Tonight",
       "Songs": [
         {
           "Id": "7a70155f-09e0-51fc-a8ac-174e2ff34702",
@@ -189,9 +186,9 @@
       "IsBonus": false
     },
     {
-      "Name": "3. Blackout Bar — String-Snappers",
+      "Name": "3. Blackout Bar \u2014 String-Snappers",
       "Id": "3f3e6818-5477-5020-bcf8-1a7873758803",
-      "Description": "Packed dive bar gig — Clear all 5 songs to trigger the Encore!",
+      "Description": "Packed dive bar gig \u2014 Clear all 5 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "308305dc-fd25-5835-aa5d-19bc697fb80a",
@@ -254,7 +251,7 @@
     {
       "Name": "3E. Encore: War Pigs",
       "Id": "e45caa40-12e1-525c-96cc-265a7644d1f4",
-      "Description": "Venue 3 Encore — Black Sabbath (WaveGroup) - War Pigs",
+      "Description": "Venue 3 Encore \u2014 Black Sabbath (WaveGroup) - War Pigs",
       "Songs": [
         {
           "Id": "873329ad-9ef9-51b2-bcf7-bc31f2cabdd4",
@@ -279,9 +276,9 @@
       "IsBonus": false
     },
     {
-      "Name": "4. RedOctane Club — Thrash and Burn",
+      "Name": "4. RedOctane Club \u2014 Thrash and Burn",
       "Id": "afcd6e47-14be-5ea9-a651-cc77c4b018fb",
-      "Description": "Mid-size rock club — Clear all 5 songs to trigger the Encore!",
+      "Description": "Mid-size rock club \u2014 Clear all 5 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "3566d71f-d873-572c-a1b6-76c4b9a61730",
@@ -344,7 +341,7 @@
     {
       "Name": "4E. Encore: Sweet Child O' Mine",
       "Id": "3427546a-e17a-5c74-bbd3-f251375dfab7",
-      "Description": "Venue 4 Encore — Guns n' Roses (WaveGroup) - Sweet Child O' Mine",
+      "Description": "Venue 4 Encore \u2014 Guns n' Roses (WaveGroup) - Sweet Child O' Mine",
       "Songs": [
         {
           "Id": "cd77d24e-526e-563b-9099-5276536d3a45",
@@ -369,9 +366,9 @@
       "IsBonus": false
     },
     {
-      "Name": "5. Rock City Theater — Return of the Shred",
+      "Name": "5. Rock City Theater \u2014 Return of the Shred",
       "Id": "790aa384-a731-5086-ad72-cfc753d28da4",
-      "Description": "Classic theater headliner — Clear all 5 songs to trigger the Encore!",
+      "Description": "Classic theater headliner \u2014 Clear all 5 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "571c43fe-59aa-5233-8789-b13ed140494c",
@@ -434,7 +431,7 @@
     {
       "Name": "5E. Encore: Last Child",
       "Id": "7b07fe0f-97e6-54a7-a510-639c72976112",
-      "Description": "Venue 5 Encore — Aerosmith (WaveGroup) - Last Child",
+      "Description": "Venue 5 Encore \u2014 Aerosmith (WaveGroup) - Last Child",
       "Songs": [
         {
           "Id": "5ef531da-64e4-5de7-a69c-8c1998465717",
@@ -459,9 +456,9 @@
       "IsBonus": false
     },
     {
-      "Name": "6. Vans Warped Tour — Relentless Riffs",
+      "Name": "6. Vans Warped Tour \u2014 Relentless Riffs",
       "Id": "d5206c8a-9358-500b-a9f6-d6fe19b9e2e6",
-      "Description": "Outdoor festival stage — Clear all 5 songs to trigger the Encore!",
+      "Description": "Outdoor festival stage \u2014 Clear all 5 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "2f26fd83-6744-5bd5-9356-53bf39b91df7",
@@ -524,7 +521,7 @@
     {
       "Name": "6E. Encore: Stop",
       "Id": "3ef0b5b1-1a53-5378-b1ec-fcb4df6ac9d1",
-      "Description": "Venue 6 Encore — Jane's Addiction - Stop",
+      "Description": "Venue 6 Encore \u2014 Jane's Addiction - Stop",
       "Songs": [
         {
           "Id": "5021ef9b-97d4-59ad-afc7-438b789e60a4",
@@ -549,9 +546,9 @@
       "IsBonus": false
     },
     {
-      "Name": "7. Harmonix Arena — Furious Fretwork",
+      "Name": "7. Harmonix Arena \u2014 Furious Fretwork",
       "Id": "a4c7cb27-5918-5cf0-b56a-584e33bdb9f3",
-      "Description": "Sold-out arena metal gauntlet — Clear all 5 songs to trigger the Encore!",
+      "Description": "Sold-out arena metal gauntlet \u2014 Clear all 5 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "14113ac1-04e1-503a-89ad-c3c00d904415",
@@ -614,7 +611,7 @@
     {
       "Name": "7E. Encore: YYZ",
       "Id": "0f12d8ef-7604-51c4-9319-7f4a3d717296",
-      "Description": "Venue 7 Encore — Rush (WaveGroup) - YYZ",
+      "Description": "Venue 7 Encore \u2014 Rush (WaveGroup) - YYZ",
       "Songs": [
         {
           "Id": "0c39bef7-b9a0-53db-a7c6-1ac74a872e1c",
@@ -639,9 +636,9 @@
       "IsBonus": false
     },
     {
-      "Name": "8. Stonehenge — Face-Melters",
+      "Name": "8. Stonehenge \u2014 Face-Melters",
       "Id": "71618640-9b33-5041-8fa8-84b1b7bd81e9",
-      "Description": "The legendary final showdown — Clear all 5 songs to trigger the Encore!",
+      "Description": "The legendary final showdown \u2014 Clear all 5 songs to trigger the Encore!",
       "Songs": [
         {
           "Id": "b1396de9-ba2a-5a7b-aa79-b9823ecc3acd",
@@ -704,7 +701,7 @@
     {
       "Name": "Final Encore: Free Bird",
       "Id": "b508335b-bb52-566e-9faf-6df1f2d8fb0f",
-      "Description": "Venue 8 Encore — Lynyrd Skynyrd (WaveGroup) - Free Bird",
+      "Description": "Venue 8 Encore \u2014 Lynyrd Skynyrd (WaveGroup) - Free Bird",
       "Songs": [
         {
           "Id": "4113b260-6038-513e-a63d-e8c371da99a6",
@@ -980,5 +977,8 @@
       "CompletionMode": "SingleSong",
       "IsBonus": true
     }
-  ]
+  ],
+  "Name": "Guitar Hero II",
+  "Id": "503e7302-46aa-5f9c-93f9-737c872b6311",
+  "Type": "Career"
 }

@@ -4,9 +4,6 @@
   "BackgroundImageName": null,
   "Source": "rb4",
   "Version": 1,
-  "Name": "Rock Band 4",
-  "Id": "b0851f58-d529-51b6-9863-0ea8ebe0209c",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Warmup",
@@ -686,7 +683,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Dream Theater - Metropolis—Part I 'The Miracle and the Sleeper' (2x Bass Pedal Expert+)"
+          "Description": "Dream Theater - Metropolis\u2014Part I 'The Miracle and the Sleeper' (2x Bass Pedal Expert+)"
         },
         {
           "Id": "5e82de82-92bd-526e-89e1-330d9ae36c6d",
@@ -719,5 +716,8 @@
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ]
+  ],
+  "Name": "Rock Band 4",
+  "Id": "b0851f58-d529-51b6-9863-0ea8ebe0209c",
+  "Type": "Career"
 }

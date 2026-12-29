@@ -4,14 +4,11 @@
   "BackgroundImageName": null,
   "Source": "tbrb",
   "Version": 1,
-  "Name": "The Beatles: Rock Band",
-  "Id": "e48314cf-3f82-55d9-87cb-d31040e251c2",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. The Cavern Club (1963)",
       "Id": "5d491c30-335b-5288-bf27-9408cf64b65d",
-      "Description": "Liverpool — Where it all began.",
+      "Description": "Liverpool \u2014 Where it all began.",
       "Songs": [
         {
           "Id": "187df4d5-a5f9-5b5b-a447-c79cf78dc65e",
@@ -65,7 +62,7 @@
     {
       "Name": "2. The Ed Sullivan Show (1964)",
       "Id": "5cdb2405-6155-5779-91dc-406e9e2bbe94",
-      "Description": "New York City — Beatlemania hits America.",
+      "Description": "New York City \u2014 Beatlemania hits America.",
       "Songs": [
         {
           "Id": "e190c695-afcf-51aa-aa86-84d43cc534ab",
@@ -200,7 +197,7 @@
     {
       "Name": "4. Budokan (1966)",
       "Id": "47ae16a1-825e-5dd9-88c7-48bfdf542854",
-      "Description": "Tokyo — The final world tour.",
+      "Description": "Tokyo \u2014 The final world tour.",
       "Songs": [
         {
           "Id": "256bdece-8dec-52a1-a14d-49b35370644f",
@@ -252,7 +249,7 @@
       "IsBonus": false
     },
     {
-      "Name": "5. Abbey Road (1966–67)",
+      "Name": "5. Abbey Road (1966\u201367)",
       "Id": "e6c8d07f-673c-55a5-85ed-bf75d211f593",
       "Description": "Sgt. Pepper & Magical Mystery Tour studio dreamscapes.",
       "Songs": [
@@ -333,7 +330,7 @@
       "IsBonus": false
     },
     {
-      "Name": "6. Abbey Road (1967–68)",
+      "Name": "6. Abbey Road (1967\u201368)",
       "Id": "64616e24-1773-54f7-9b97-c940a0cbf0fe",
       "Description": "The White Album sessions.",
       "Songs": [
@@ -414,7 +411,7 @@
       "IsBonus": false
     },
     {
-      "Name": "7. Abbey Road (1968–69)",
+      "Name": "7. Abbey Road (1968\u201369)",
       "Id": "55ccb570-9796-550e-a6e6-7f65dc4697ee",
       "Description": "The Abbey Road studio masterpiece.",
       "Songs": [
@@ -722,7 +719,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "The Beatles - Sgt. Pepper’s Lonely Hearts Club Band (Reprise)"
+          "Description": "The Beatles - Sgt. Pepper\u2019s Lonely Hearts Club Band (Reprise)"
         },
         {
           "Id": "9d169c09-25da-519f-9856-350ba3da3ecf",
@@ -827,5 +824,8 @@
       "CompletionMode": "SingleSong",
       "IsBonus": true
     }
-  ]
+  ],
+  "Name": "The Beatles: Rock Band",
+  "Id": "e48314cf-3f82-55d9-87cb-d31040e251c2",
+  "Type": "Career"
 }

@@ -1,0 +1,1218 @@
+{
+  "Title": "Guitar Hero: Warriors of Rock",
+  "Description": "Authentic Quest Mode across all 11 chapters (Johnny Napalm, Echo Tesla, Judy Nails, Austin Tejas, Rush 2112 Legendary Guitar Stage, Pandora, Lars Umlaut, Casey Lynch, Axel Steel, Battle With The Beast & Demi-God of Rock) with all chapter Encores!",
+  "BackgroundImageName": null,
+  "Source": "ghwor",
+  "Version": 1,
+  "Tiers": [
+    {
+      "Name": "1. Johnny Napalm",
+      "Id": "6fa31dc5-c0b4-5430-8b2d-ead7c0f9d770",
+      "Description": "Venue 1 \u2014 Johnny Napalm (beat set to unlock Encore!)",
+      "Songs": [
+        {
+          "Id": "d5409aa0-d2ce-5ef8-9ebf-46ee82d6a880",
+          "SongId": null,
+          "SongHash": "08329B7FD979A693A10CA1D0F8DDA9CB77B4848F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Buzzcocks - What Do I Get"
+        },
+        {
+          "Id": "366fa006-ae29-535f-ab79-151fda2193a0",
+          "SongId": null,
+          "SongHash": "A7BD399CF3E3043BD9E1647F252ACBEF872E216B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Twisted Sister - We're Not Gonna Take It"
+        },
+        {
+          "Id": "7d5040da-298e-5c85-83d7-5b015ed017bf",
+          "SongId": null,
+          "SongHash": "39D1965243C296CF051A805A511CAF1EAEE4D876",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Runaways - Cherry Bomb"
+        },
+        {
+          "Id": "cde28589-a75b-5b59-9bf9-c8b00e725c24",
+          "SongId": null,
+          "SongHash": "94384A040EB4CB8AD48A71272031BDCE8292AA8D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Offspring - Self Esteem"
+        },
+        {
+          "Id": "4ca85958-232c-5669-9468-56d9450d7d6c",
+          "SongId": null,
+          "SongHash": "A59069919BDE5728D32B5EDA9935EB4B9D01D9B1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Sum 41 - Motivation"
+        },
+        {
+          "Id": "1e8bb84d-48d6-586d-86c2-ec5dededc64b",
+          "SongId": null,
+          "SongHash": "D2171D97B5A000FBC381538812C00C245BB862E7",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bad Brains - Re-Ignition (Live)"
+        },
+        {
+          "Id": "3e3d8c5e-da56-582c-8b71-6c0f229fc799",
+          "SongId": null,
+          "SongHash": "16BB6DC8C8726F5B49F85DA8067891217C377E05",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Soundgarden - Black Rain"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 0,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "1E. Johnny Napalm Encore",
+      "Id": "590039ba-91f6-51d4-ba3e-440c7e7844c4",
+      "Description": "Encore: Theme from Spiderman",
+      "Songs": [
+        {
+          "Id": "15a487ab-9ed7-5f47-9747-9e8b927098de",
+          "SongId": null,
+          "SongHash": "8742F774B4AB09E8B17CD8003BB24DDCE0B28BCA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Ramones - Theme from Spiderman"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 7,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2. Echo Tesla",
+      "Id": "a6bb5532-d1a3-5f6d-ba87-659e83be55c9",
+      "Description": "Venue 2 \u2014 Echo Tesla (beat set to unlock Encore!)",
+      "Songs": [
+        {
+          "Id": "4386e374-c1d0-52ca-976f-14745330e903",
+          "SongId": null,
+          "SongHash": "F1AE2FB0BCE371FACE9A2AB8230E3FF9ABCDACEF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Linkin Park - Bleed It Out"
+        },
+        {
+          "Id": "2b9cba2f-b796-5347-899f-0d5752bfefa8",
+          "SongId": null,
+          "SongHash": "64967C6AA7618E432AE39955B57A41E7C8FE262E",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Hives - Tick Tick Boom"
+        },
+        {
+          "Id": "378da7c3-33a7-5621-909d-981645a6bfcf",
+          "SongId": null,
+          "SongHash": "A9AD276963EFDDEB9FFA9582C05D52DECFBA0790",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Vines - Get Free"
+        },
+        {
+          "Id": "d96958c3-70db-57e0-b0f9-edfe7130c11a",
+          "SongId": null,
+          "SongHash": "9364441F5A040422AF582DB9073E7E1B1C12C957",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Bush - Machinehead"
+        },
+        {
+          "Id": "0abd397a-84a3-5642-b5b7-7064c68221e3",
+          "SongId": null,
+          "SongHash": "9C93A4D29B454213967E154398250B59722F40A8",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Band of Skulls - I Know What I Am"
+        },
+        {
+          "Id": "120c302d-1c97-50c6-9f71-e772c3992d53",
+          "SongId": null,
+          "SongHash": "999FE38A8AAB08C798CAD6AE0FA3657AB41D8128",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Flyleaf - Again"
+        },
+        {
+          "Id": "c664d89f-5af4-509a-b95a-55cbd2c30171",
+          "SongId": null,
+          "SongHash": "C2D291D8121DA634E0E951B04A6996E72E063473",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Phoenix - Lasso"
+        },
+        {
+          "Id": "ab1eea5c-6077-5fce-8343-df6532f18a39",
+          "SongId": null,
+          "SongHash": "A91CA10EABF782A00A70CF4EC49A33AE56D95B65",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Interpol - Slow Hands"
+        },
+        {
+          "Id": "a242c163-7b82-5fd3-bccf-385665edc53b",
+          "SongId": null,
+          "SongHash": "2237B0A80D19B35F8496D43916A92B77EA83F742",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Nine Inch Nails - Wish"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 8,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "2E. Echo Tesla Encore",
+      "Id": "4e3dd365-5689-55c3-a3d3-89afa433913c",
+      "Description": "Encore: Uprising",
+      "Songs": [
+        {
+          "Id": "0daa2d26-6d02-5cf1-8cf4-4bf4de1b775c",
+          "SongId": null,
+          "SongHash": "EB2C85CC751EF2B9E7CF04666813521B71027F7D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Muse - Uprising"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Starter",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 17,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3. Judy Nails",
+      "Id": "edcf72f4-b16a-5431-95e7-720013639587",
+      "Description": "Venue 3 \u2014 Judy Nails (beat set to unlock Encore!)",
+      "Songs": [
+        {
+          "Id": "bf8b68f2-47e4-59c4-a396-3829496d50c1",
+          "SongId": null,
+          "SongHash": "F91FF0F20B4EC7C6425864515C834DBF43E171FD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Queen - Bohemian Rhapsody"
+        },
+        {
+          "Id": "cc33246a-3c94-5323-b490-a8992c5896a8",
+          "SongId": null,
+          "SongHash": "42AAD17961CE4B6E50ECD39AB50413A8D8F41F70",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The White Stripes - Seven Nation Army"
+        },
+        {
+          "Id": "f309f850-c283-561f-84e0-94dc37452851",
+          "SongId": null,
+          "SongHash": "F722BD3CC80A0915F01EFD80BE383E20AB6911B3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Cure - Fascination Street"
+        },
+        {
+          "Id": "6fb742c5-26a0-504f-8c9c-10d244563c91",
+          "SongId": null,
+          "SongHash": "375EC91F7365139F2C8A2EAB783EF28336988940",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "R.E.M. - Losing My Religion"
+        },
+        {
+          "Id": "0fd82224-73e5-5835-9cac-892b1a5fad0c",
+          "SongId": null,
+          "SongHash": "4FFC25483AB845B6116FAD2D643016B6AD62EF12",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Blind Melon - Tones of Home"
+        },
+        {
+          "Id": "477812e8-716f-5543-8269-e3cf1e3b5b42",
+          "SongId": null,
+          "SongHash": "0D9E38D027321F7566F48CEB182F29EB61B21424",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Foo Fighters - No Way Back"
+        },
+        {
+          "Id": "ee0537f1-b160-5f19-a762-ffc6ee53bcb0",
+          "SongId": null,
+          "SongHash": "5072F410230BADFBE83DAC11CAF8B9EA6D9A39E0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Third Eye Blind - Graduate"
+        },
+        {
+          "Id": "b13080d8-a42b-5be3-819b-4f332e930746",
+          "SongId": null,
+          "SongHash": "636B4BED211CE1601CB4FAF27287C81912EF0F0F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Stone Temple Pilots - Interstate Love Song"
+        },
+        {
+          "Id": "949e109e-8ad2-5352-84e7-cd62d95b4d9c",
+          "SongId": null,
+          "SongHash": "884B94C87B10A6D1A04122B195D034FFFFC5C0FF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Nickelback - How You Remind Me"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 18,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "3E. Judy Nails Encore",
+      "Id": "7a949d9a-5210-54d9-a2d5-1156b36e3fd7",
+      "Description": "Encore: Been Caught Stealing",
+      "Songs": [
+        {
+          "Id": "23a076b1-c750-5275-9fbb-95db00f99bff",
+          "SongId": null,
+          "SongHash": "31018CD3F33235EDC9B1D756A47134F5760221DA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Jane's Addiction - Been Caught Stealing"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 27,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4. Austin Tejas",
+      "Id": "6143edc3-1c4c-56d9-b5f5-f7f7ddff37a1",
+      "Description": "Venue 4 \u2014 Austin Tejas (beat set to unlock Encore!)",
+      "Songs": [
+        {
+          "Id": "ddebaa85-dede-5246-8678-79a25cb1ac0e",
+          "SongId": null,
+          "SongHash": "15579B8ADFBA8430D3F775CD8F5CD9570F2DD7DB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Red Rider - Lunatic Fringe"
+        },
+        {
+          "Id": "11a2196d-0e4a-57c0-9c29-1f1a043086e6",
+          "SongId": null,
+          "SongHash": "ED1A287C5D10B9EB499775EB79B007213FB7DC69",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Creedence Clearwater Revival - Fortunate Son"
+        },
+        {
+          "Id": "15e67cd1-5920-53a1-872e-66b57c6a352d",
+          "SongId": null,
+          "SongHash": "5B38DC68CEC265D0B11BCF51B4BF50CFA8C6D501",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tom Petty & The Heartbreakers - Listen to Her Heart"
+        },
+        {
+          "Id": "e14e8b6a-de8b-5f50-8108-5be31595a5aa",
+          "SongId": null,
+          "SongHash": "6B6A18CB41D5EB68AA016F8CDB5F30F9A3E64BFB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Rolling Stones - Stray Cat Blues"
+        },
+        {
+          "Id": "ec23409c-c974-5646-92ad-55773073e27a",
+          "SongId": null,
+          "SongHash": "4809211899CF25F11380720BD6FE4DD27BFAB419",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Blue Oyster Cult - Burnin' for You"
+        },
+        {
+          "Id": "4de9c27c-93a9-517d-a2ae-fd78a1b795b5",
+          "SongId": null,
+          "SongHash": "210AB2785633C32A30F4EA9FF14B03628E74A694",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Edgar Winter - Free Ride"
+        },
+        {
+          "Id": "88778ba2-ebf5-5143-ae2a-84f5b581d98f",
+          "SongId": null,
+          "SongHash": "4B26813DB8220E20C3CC27B029AA6CE13005B81D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Aerosmith - Cryin'"
+        },
+        {
+          "Id": "0a9d40e7-d4e3-5512-a546-bfc36596730e",
+          "SongId": null,
+          "SongHash": "CC8B7FFC32A5D1B701D2B7C4E7EBC27DC47A62C1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Dire Straits - Money for Nothing"
+        },
+        {
+          "Id": "350303ac-4dcc-5c0c-8c5e-498acd271a4e",
+          "SongId": null,
+          "SongHash": "E28824A7670DEFE6D540911F105B82A67AAFEA25",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Neil Young - Rockin' in the Free World"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 28,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "4E. Austin Tejas Encore",
+      "Id": "2a29be18-8b03-584d-95c8-257ee3d63348",
+      "Description": "Encore: Children of the Grave",
+      "Songs": [
+        {
+          "Id": "fb314338-3f6e-5a6b-a602-1318a1fe3c32",
+          "SongId": null,
+          "SongHash": "1625A58E612187267CE759C48C23749CA7687F37",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Black Sabbath - Children of the Grave"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Small",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 37,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "5. Legendary Guitar Stage",
+      "Id": "4ec53eac-77e6-5922-a5c5-a4d212430ff2",
+      "Description": "Venue 5 \u2014 Legendary Guitar Stage",
+      "Songs": [
+        {
+          "Id": "3b393436-512f-5a70-b6d0-0a1bd5e4bf06",
+          "SongId": null,
+          "SongHash": "F5B8FCC251BCC4A50CD0A7AB50C8A5AE02DD9A86",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rush - 2112 Pt. 1 - Overture"
+        },
+        {
+          "Id": "43b14e33-ad69-5de9-8c1e-dbc2df941be8",
+          "SongId": null,
+          "SongHash": "DECEEE249F19067A9FA3A25D45481039ECBD7C4C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rush - 2112 Pt. 2 - The Temples of Syrinx"
+        },
+        {
+          "Id": "74ca914f-1756-55e1-b4ea-7de73068fd80",
+          "SongId": null,
+          "SongHash": "31CCE678415411F45A806CD01D2868A264FA1999",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rush - 2112 Pt. 3 - Discovery"
+        },
+        {
+          "Id": "adb4c579-d48e-53fd-99c8-1dd95ac1f404",
+          "SongId": null,
+          "SongHash": "D0BC2AA55A38EC2BD3DF90C622D6A0E4B91C3649",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rush - 2112 Pt. 4 - Presentation"
+        },
+        {
+          "Id": "ffe3daa8-8753-5e66-9f25-c603f1d00151",
+          "SongId": null,
+          "SongHash": "6C5D86E61A917A43624E7B411CD2BB9669934935",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rush - 2112 Pt. 5 - Oracle The Dream"
+        },
+        {
+          "Id": "216e03f4-0eff-55f2-a799-a7af7d099660",
+          "SongId": null,
+          "SongHash": "1F35F4CB78AA9DAC8C95B14DD0449C236A2FC96A",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rush - 2112 Pt. 6 - Soliloquy"
+        },
+        {
+          "Id": "9b2d91f7-1b21-5626-a223-db40b8780149",
+          "SongId": null,
+          "SongHash": "A111D6C07B7A950DCEFDCCB31515545AF06C5790",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rush - 2112 Pt. 7 - Grand Finale"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 38,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6. Pandora",
+      "Id": "200c591c-4af4-5260-a9dd-356f518f3075",
+      "Description": "Venue 6 \u2014 Pandora (beat set to unlock Encore!)",
+      "Songs": [
+        {
+          "Id": "5827afce-a9a8-50de-864e-80c5db8be191",
+          "SongId": null,
+          "SongHash": "CD4B6F87FCB3BF91F9FC2D5E43DA67130A09A5AE",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Orianthi - Suffocated"
+        },
+        {
+          "Id": "0101233d-ca0b-5fe5-a477-0dc7ada945ed",
+          "SongId": null,
+          "SongHash": "90A92115D33C8AA928AFD5F7007E24202DCCBABB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "My Chemical Romance - I'm Not Okay (I Promise)"
+        },
+        {
+          "Id": "8daa17f0-081d-5af6-a0b6-3180e2d51d23",
+          "SongId": null,
+          "SongHash": "19A68A413CDBE53B9AAE6654453CCBECC5095E17",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Fall Out Boy - Dance, Dance"
+        },
+        {
+          "Id": "ab4a6cc7-7c1d-551e-b694-fb06516519d2",
+          "SongId": null,
+          "SongHash": "1E029BA4FFC256F9203542E3A63A9FB97EBF62C1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Silversun Pickups - There's No Secrets This Year"
+        },
+        {
+          "Id": "f290f819-b726-50b4-9b92-eddd0f674240",
+          "SongId": null,
+          "SongHash": "B20CD6ABD984AF90C84A46E506BE14B94DEDADFF",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "RX Bandits - It's Only Another Parsec"
+        },
+        {
+          "Id": "a8a7854c-0342-5882-bb9b-2c93ce41a508",
+          "SongId": null,
+          "SongHash": "C33517BB9B2632837C7DE42B7A83FE78DF8B8F23",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Anberlin - The Feel Good Drag"
+        },
+        {
+          "Id": "235eb34b-5dfd-5839-b318-2651804883a4",
+          "SongId": null,
+          "SongHash": "CD0389B8F87860EC2F0E9E9E9ABBA23EEE2B4D70",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "A Perfect Circle - The Outsider"
+        },
+        {
+          "Id": "ffec1fd7-1a25-50ce-8f48-1fb908cbe2a5",
+          "SongId": null,
+          "SongHash": "44B601BA6CA508282148E6E40D95B7BB30E8DAC5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rise Against - Savior"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 43,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "6E. Pandora Encore",
+      "Id": "814c956f-df39-5109-b0f1-f19d3e41013f",
+      "Description": "Encore: Bodies",
+      "Songs": [
+        {
+          "Id": "9d6984ce-b2d7-566c-a836-b1863e4af759",
+          "SongId": null,
+          "SongHash": "BDE4EC27DAF91F127D0EB79EB8FADE5D96F584E0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Drowning Pool - Bodies"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 51,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "7. Lars Umlaut",
+      "Id": "a7feb556-1595-5fb2-8ceb-517d87a85a00",
+      "Description": "Venue 7 \u2014 Lars Umlaut (beat set to unlock Encore!)",
+      "Songs": [
+        {
+          "Id": "00491ccb-85da-5258-a9c5-65cec32b1c9f",
+          "SongId": null,
+          "SongHash": "8AD8EF1E096A2EED17F61377F5395538EEE34ACB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Rammstein - Waidmanns Heil"
+        },
+        {
+          "Id": "e1bb1971-02a3-5136-951f-2636c2b7b668",
+          "SongId": null,
+          "SongHash": "7D0D07DF9C4965DB7370F4FF1AD40D9297DC1301",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Pantera - I'm Broken"
+        },
+        {
+          "Id": "d80ca9bf-26f2-5111-a4a0-2e8f5b695c3b",
+          "SongId": null,
+          "SongHash": "97821B49144ABC072051159D5F344A7C56318FE5",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "AFI - Dancing Through Sunday"
+        },
+        {
+          "Id": "4ca69bd1-23b8-52c8-861e-736f1b0068d0",
+          "SongId": null,
+          "SongHash": "1025B7BBF934F633AEC55EB981234E43180B444F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Five Finger Death Punch - Hard to See"
+        },
+        {
+          "Id": "76855cec-721f-5ed7-b70d-92438d6abd0b",
+          "SongId": null,
+          "SongHash": "6844D0D7EA5AB96C12D280E0E56BA7E73978BA38",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Dethklok - Bloodlines"
+        },
+        {
+          "Id": "e576e86b-c195-5daf-a8f7-d9b5a9199abb",
+          "SongId": null,
+          "SongHash": "8BB85CF725373128604684D18769624632837A25",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Atreyu - Ravenous"
+        },
+        {
+          "Id": "30ef668a-0150-5eaf-97e4-d99eaa73e5e2",
+          "SongId": null,
+          "SongHash": "EDD0E211CC563564EF676618D0FBFB74DE684151",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Slipknot - Psychosocial"
+        },
+        {
+          "Id": "accf36bd-c6cc-5e81-8e2f-155bcb4ff3e6",
+          "SongId": null,
+          "SongHash": "5E58276D10C9645046F499CE2B638AEBC6733E32",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Alter Bridge - Ties That Bind"
+        },
+        {
+          "Id": "ddc28a80-b8e3-5949-8d12-22d67e0dd43b",
+          "SongId": null,
+          "SongHash": "A279B19BA01111C8D69987BF0EC6285922CB950F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Strung Out - Calling"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 52,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "7E. Lars Umlaut Encore",
+      "Id": "287d929d-c6d9-5b9e-a7e7-35d3a124595c",
+      "Description": "Encore: Paranoid (Live)",
+      "Songs": [
+        {
+          "Id": "334a292e-77cb-534c-b838-13a4362b2d56",
+          "SongId": null,
+          "SongHash": "3F30CA137CB5C383FDC3D982DF1158BAC0D0AA28",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Metallica & Ozzy Osbourne - Paranoid (Live)"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 61,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "8. Casey Lynch",
+      "Id": "d14f9687-b133-514d-862c-30a0c154246f",
+      "Description": "Venue 8 \u2014 Casey Lynch (beat set to unlock Encore!)",
+      "Songs": [
+        {
+          "Id": "bf15d364-dc11-5d01-b28c-e0db5290cf12",
+          "SongId": null,
+          "SongHash": "CE4F284285FCB067CD1C08634E98062CDB7FDA64",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Kiss - Love Gun"
+        },
+        {
+          "Id": "061e6025-2120-51cb-883a-5c00bb00fa2b",
+          "SongId": null,
+          "SongHash": "6259F02DD63CB734C424EFA7B081511D99DC0794",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Alice Cooper - No More Mr. Nice Guy"
+        },
+        {
+          "Id": "365c47bf-7df8-5d7e-b027-9d5c9ee63cf8",
+          "SongId": null,
+          "SongHash": "3D9577565EC06FFB7952D009F2D576BDF94935C0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "ZZ Top - Sharp Dressed Man (Live)"
+        },
+        {
+          "Id": "57eb1077-6dd4-5d3c-a6e4-4e0608c288a2",
+          "SongId": null,
+          "SongHash": "952EADA2AA7FFDDDA88B0A4DCEB52A08010E9547",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Them Crooked Vultures - Scumbag Blues"
+        },
+        {
+          "Id": "30a16017-c74d-5f2d-829b-ce4a648743bc",
+          "SongId": null,
+          "SongHash": "405702FBC7A4045C8AB32D82DA9C75C5E2D58ADB",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Foreigner - Feels Like the First Time"
+        },
+        {
+          "Id": "3f568040-1302-5ad7-b232-4af149bd4104",
+          "SongId": null,
+          "SongHash": "1F541A0C2E8B21AF9A0B1986E5441AD436D453D9",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Jethro Tull - Aqualung"
+        },
+        {
+          "Id": "65b19d68-dc17-5c0b-987b-ed5f1f98e289",
+          "SongId": null,
+          "SongHash": "B22C817B733348F38AFF6D1110DCD9774E06ED7F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "George Thorogood & The Destroyers - Move It On Over (Live)"
+        },
+        {
+          "Id": "32e2df6e-1855-51fc-9989-36240db66b75",
+          "SongId": null,
+          "SongHash": "F356729467383FCE0D8B9DA3B4B9F6596F1ACFBD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Lynyrd Skynyrd - Call Me the Breeze (Live)"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 62,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "8E. Casey Lynch Encore",
+      "Id": "cbdac76b-b905-5990-906a-46e7a0efc74a",
+      "Description": "Encore: Renegade",
+      "Songs": [
+        {
+          "Id": "8b864ea8-d24f-5ef6-8aa3-c73912e4f772",
+          "SongId": null,
+          "SongHash": "BB80827386FB633D45278343D9AC3E49A1BDB77C",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Styx - Renegade"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 70,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "9. Axel Steel",
+      "Id": "4b9e1e8a-5e23-59a6-8fb1-2965f493d29d",
+      "Description": "Venue 9 \u2014 Axel Steel (beat set to unlock Encore!)",
+      "Songs": [
+        {
+          "Id": "962ac2b1-7b52-563f-8088-d5389de09e3a",
+          "SongId": null,
+          "SongHash": "5D542AF6DBC9A6ADCFEA7E180AF3460211745DB1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Def Leppard - Pour Some Sugar on Me (Live)"
+        },
+        {
+          "Id": "4d336bf6-d4b5-56bb-b9ce-0c7854910429",
+          "SongId": null,
+          "SongHash": "F424250E173C17A0DDFA5DDC3066F4A610894D0D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Queensr\u00ffche - Jet City Woman"
+        },
+        {
+          "Id": "46983b88-2776-5945-916e-b923ad4f4376",
+          "SongId": null,
+          "SongHash": "F79D4A33CDEFDADA08313E2F92B5F6611FAC40CA",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Slash ft Ian Astbury - Ghost"
+        },
+        {
+          "Id": "726d5d5a-7547-5d37-8dbd-9d1136c3d2ba",
+          "SongId": null,
+          "SongHash": "9057794065321AF4F68FF77196B838088D3E882B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Poison - Unskinny Bop"
+        },
+        {
+          "Id": "99440acd-e658-5793-9992-6209941d51cd",
+          "SongId": null,
+          "SongHash": "B0D7D20B014FD3379B3035CA948D4900072CC231",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Tesla - Modern Day Cowboy"
+        },
+        {
+          "Id": "c88afa27-ba26-5d8d-863f-ac74ed8ca9fe",
+          "SongId": null,
+          "SongHash": "C5022EE0ACE544368737FCC200906C3F1664D40B",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Night Ranger - (You Can Still) Rock in America"
+        },
+        {
+          "Id": "922087e9-d1d0-517f-9c1b-cfac3a336aaa",
+          "SongId": null,
+          "SongHash": "DDC59A5FA43872618E71AC5A04CDE0FA76C139B0",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Deep Purple - Burn"
+        },
+        {
+          "Id": "f5672289-d657-53e5-a88b-26c73a62b222",
+          "SongId": null,
+          "SongHash": "FDD03253E8533DFBACA06B7568E098CB01E3A5D1",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Anthrax - Indians"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 71,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "9E. Axel Steel Encore",
+      "Id": "e002a301-c634-5c09-81f7-1ef3c152551e",
+      "Description": "Encore: Bat Country",
+      "Songs": [
+        {
+          "Id": "f8e37a77-8e85-5a56-bb42-e83928f7cf31",
+          "SongId": null,
+          "SongHash": "84C9CFCEF27E6A37858B7AB4CAF1DAA04F89AB21",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Avenged Sevenfold - Bat Country"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Large",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 79,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "10. Battle With The Beast",
+      "Id": "2367a635-5b77-5231-aa58-a95f4f49562e",
+      "Description": "Venue 10 \u2014 Battle With The Beast",
+      "Songs": [
+        {
+          "Id": "81c0f0b4-d4cd-578f-be21-90df626b6776",
+          "SongId": null,
+          "SongHash": "87D8593B4538C847EBDF1252962467BC953F3744",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Megadeth - Holy Wars... The Punishment Due"
+        },
+        {
+          "Id": "c35bcea6-686b-5c24-b4a9-f3e7254638e1",
+          "SongId": null,
+          "SongHash": "78736799400D9AFA4ABAD999CCFC8B5F74293882",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Megadeth - This Day We Fight!"
+        },
+        {
+          "Id": "b84e901e-75b6-5f98-8a80-faba85c8f205",
+          "SongId": null,
+          "SongHash": "91CB7AF85CAC4F121A319B479B87148AB0B97D58",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Megadeth - Sudden Death"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 80,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "11. Demi-God of Rock",
+      "Id": "d8438d27-f261-57e2-88d7-359a83165363",
+      "Description": "Venue 11 \u2014 Demi-God of Rock",
+      "Songs": [
+        {
+          "Id": "e575a015-88ea-5ea3-8315-7a6fb4556d07",
+          "SongId": null,
+          "SongHash": "F12041C9AC2AE0BEE174A714B793B2C2F865EF5D",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "The Dillinger Escape Plan - Setting Fire to Sleeping Giants"
+        },
+        {
+          "Id": "2f06d196-0239-56fb-9fdf-317485323e7e",
+          "SongId": null,
+          "SongHash": "6B31511512C9074E21592AA56347D60F75E3D00F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Steve Vai - Speeding (Vault Version)"
+        },
+        {
+          "Id": "ced9e8f0-bbe9-505c-885b-24f0fdb0f2b6",
+          "SongId": null,
+          "SongHash": "B1B12E50317A7F3D785C09999ADEDC60070A50F3",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "John 5 featuring Jim Root - Black Widow of La Porte"
+        },
+        {
+          "Id": "1aa4e7e4-af2d-5901-b96c-d7f3e0c101f5",
+          "SongId": null,
+          "SongHash": "CDC15E43831D14C39C14FD668132B8CBBD291521",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "DragonForce - Fury of the Storm"
+        },
+        {
+          "Id": "a380be40-146d-54ae-954f-d8aeaebd032e",
+          "SongId": null,
+          "SongHash": "B449DF58AF511A616A84579F6274613187A7A830",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Arch Enemy - Nemesis"
+        },
+        {
+          "Id": "f9fe5fff-2370-5235-a770-8e59c525577b",
+          "SongId": null,
+          "SongHash": "B687BAC087F4DB14FC4CDB9CBB2561D0DCCA5120",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Snot - Deadfall"
+        },
+        {
+          "Id": "522fe9ac-dd10-5029-b0f4-278c4d18e18b",
+          "SongId": null,
+          "SongHash": "D455184F5E7B278F9CAABF76BF4D7A8FC109BD6F",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Children of Bodom - If You Want Peace... Prepare for War"
+        },
+        {
+          "Id": "2bf8f6a7-1585-5a21-bcb6-b64b98369976",
+          "SongId": null,
+          "SongHash": "8CAD14AED9B098E2D1E97C775497A196535BFEBD",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Slayer - Chemical Warfare"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Epic",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 82,
+      "CompletionMode": "SingleSong",
+      "IsBonus": false
+    },
+    {
+      "Name": "Bonus & Quickplay+ Tracks",
+      "Id": "cd86b446-69ae-58a0-980b-5f56357867a7",
+      "Description": "Extra & hidden bonus tracks (1 songs).",
+      "Songs": [
+        {
+          "Id": "3992986c-3213-52ee-b75f-7865de6f2a82",
+          "SongId": null,
+          "SongHash": "0203966691535919C78712D347E96E3221919D52",
+          "ShortName": null,
+          "SongTuple": null,
+          "Identifier": "SongHash",
+          "Description": "Megadeth - Sudden Death (Career Version)"
+        }
+      ],
+      "CustomUnlockText": null,
+      "BackgroundImage": null,
+      "CompletionBonusText": null,
+      "CompletionBonus": "None",
+      "MediaFilename": null,
+      "VenueSize": "Medium",
+      "VenueHint": null,
+      "UnlockType": "CompletionCount",
+      "UnlockCriteria": 8,
+      "CompletionMode": "SingleSong",
+      "IsBonus": true
+    }
+  ],
+  "Name": "Guitar Hero: Warriors of Rock",
+  "Id": "954de285-2fde-55a7-a23f-deafa06838b1",
+  "Type": "Career"
+}

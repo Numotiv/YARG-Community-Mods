@@ -4,14 +4,11 @@
   "BackgroundImageName": null,
   "Source": "ghwt",
   "Version": 1,
-  "Name": "Guitar Hero World Tour",
-  "Id": "83d715b1-503d-5960-a0bc-b4b33e1bcab2",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. House of Blues",
       "Id": "8b39392b-3578-59a2-b8e9-cbe62c1f338d",
-      "Description": "Venue 1 — House of Blues (beat set to unlock Encore!)",
+      "Description": "Venue 1 \u2014 House of Blues (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "60a7284e-5d72-559b-8dae-9e6008269711",
@@ -74,7 +71,7 @@
     {
       "Name": "2. Phi Psi Kappa",
       "Id": "894c3224-1694-5c9b-a94a-1cc0ba92d6bd",
-      "Description": "Venue 2 — Phi Psi Kappa (beat set to unlock Encore!)",
+      "Description": "Venue 2 \u2014 Phi Psi Kappa (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "ca19d0da-50b6-5807-a3d2-e80a8c4cb372",
@@ -137,7 +134,7 @@
     {
       "Name": "3. Pang Tang Bay",
       "Id": "33120723-2df8-557f-9eb8-48e89f1f8a81",
-      "Description": "Venue 3 — Pang Tang Bay (beat set to unlock Encore!)",
+      "Description": "Venue 3 \u2014 Pang Tang Bay (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "bd8a136c-3a8d-55ff-a31c-50fcb49443d0",
@@ -200,7 +197,7 @@
     {
       "Name": "4. Bone Church",
       "Id": "9061f274-2696-5ebe-a963-51ff62996dbb",
-      "Description": "Venue 4 — Bone Church (beat set to unlock Encore!)",
+      "Description": "Venue 4 \u2014 Bone Church (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "0112fef7-d08c-55fa-962d-254c4370a6be",
@@ -272,7 +269,7 @@
     {
       "Name": "5. Swamp Shack",
       "Id": "00033946-c357-56f7-b70b-20b41ba8da61",
-      "Description": "Venue 5 — Swamp Shack (beat set to unlock Encore!)",
+      "Description": "Venue 5 \u2014 Swamp Shack (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "8c6f4882-2954-58d2-9834-18cbfb250bec",
@@ -344,7 +341,7 @@
     {
       "Name": "6. Tool",
       "Id": "7a2dcfcb-b425-5825-846e-cd35dfec6dca",
-      "Description": "Venue 6 — Tool",
+      "Description": "Venue 6 \u2014 Tool",
       "Songs": [
         {
           "Id": "ee6133ef-44c2-5de5-bfa5-33cceaea808c",
@@ -389,7 +386,7 @@
     {
       "Name": "7. Amoeba Records",
       "Id": "c9447faa-907a-56eb-8606-9bb846c0e22a",
-      "Description": "Venue 7 — Amoeba Records (beat set to unlock Encore!)",
+      "Description": "Venue 7 \u2014 Amoeba Records (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "5b892a4e-af4b-5a88-b2d2-7fbe2ee5ded6",
@@ -470,7 +467,7 @@
     {
       "Name": "8. Wilted Orchid",
       "Id": "a1b9c41a-f914-56c9-878a-4af54acb31d4",
-      "Description": "Venue 8 — Wilted Orchid (beat set to unlock Encore!)",
+      "Description": "Venue 8 \u2014 Wilted Orchid (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "6bd4ba43-6950-52fc-a17f-4942dc789b8b",
@@ -551,7 +548,7 @@
     {
       "Name": "9. Strutter's Farm",
       "Id": "eb58cd42-64fa-52bb-9268-bba235f5c069",
-      "Description": "Venue 9 — Strutter's Farm (beat set to unlock Encore!)",
+      "Description": "Venue 9 \u2014 Strutter's Farm (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "20d32edd-fae7-5f55-a422-06f7843b10f3",
@@ -632,7 +629,7 @@
     {
       "Name": "10. Rock Brigade",
       "Id": "7a572514-17c4-5fd8-bed6-00d7cae4c5c1",
-      "Description": "Venue 10 — Rock Brigade (beat set to unlock Encore!)",
+      "Description": "Venue 10 \u2014 Rock Brigade (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "ce5d568f-7a71-5f66-bb7c-eb15a55eda03",
@@ -713,7 +710,7 @@
     {
       "Name": "11. Ted's Tiki Hut",
       "Id": "86930b3b-f3e5-5904-8d95-4c28b417c731",
-      "Description": "Venue 11 — Ted's Tiki Hut",
+      "Description": "Venue 11 \u2014 Ted's Tiki Hut",
       "Songs": [
         {
           "Id": "446fefa8-6999-5898-82cf-cf8259633e34",
@@ -776,7 +773,7 @@
     {
       "Name": "12. Will Heilm's Keep",
       "Id": "b781917b-719d-5886-ba5e-2c5523b479de",
-      "Description": "Venue 12 — Will Heilm's Keep (beat set to unlock Encore!)",
+      "Description": "Venue 12 \u2014 Will Heilm's Keep (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "334f1cc1-df9a-5bd9-af64-b2a80265af83",
@@ -857,7 +854,7 @@
     {
       "Name": "13. Recording Studio",
       "Id": "00424f93-8644-5855-9cfd-c2475a5a9a4b",
-      "Description": "Venue 13 — Recording Studio (beat set to unlock Encore!)",
+      "Description": "Venue 13 \u2014 Recording Studio (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "d984cdfb-4953-595c-b391-5876794cd68b",
@@ -938,7 +935,7 @@
     {
       "Name": "14. AT&T Park",
       "Id": "6f41de8c-edae-533d-971a-0b9e728f2185",
-      "Description": "Venue 14 — AT&T Park (beat set to unlock Encore!)",
+      "Description": "Venue 14 \u2014 AT&T Park (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "8bfc2e3f-2af1-5f1d-add0-e4328f645130",
@@ -1028,7 +1025,7 @@
     {
       "Name": "15. Tesla's Coil",
       "Id": "7d16ea98-adff-5e74-aafa-28ba01ad2768",
-      "Description": "Venue 15 — Tesla's Coil (beat set to unlock Encore!)",
+      "Description": "Venue 15 \u2014 Tesla's Coil (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "9b88ba86-082d-57ba-b1eb-11817ad0e7c3",
@@ -1109,7 +1106,7 @@
     {
       "Name": "16. Ozzfest",
       "Id": "24e696a8-426d-5c63-acf9-ce4856c8914d",
-      "Description": "Venue 16 — Ozzfest (beat set to unlock Encore!)",
+      "Description": "Venue 16 \u2014 Ozzfest (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "aa1cc7c0-6ff2-584b-86f0-21cfdb16f4fd",
@@ -1118,7 +1115,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "Motörhead - Overkill"
+          "Description": "Mot\u00f6rhead - Overkill"
         },
         {
           "Id": "94a489e0-091e-5e68-93bc-31d1aa6c6180",
@@ -1199,7 +1196,7 @@
     {
       "Name": "17. Times Square",
       "Id": "cbed866a-bf54-5034-a1b6-eb00488f230a",
-      "Description": "Venue 17 — Times Square (beat set to unlock Encore!)",
+      "Description": "Venue 17 \u2014 Times Square (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "3fcf3c22-6c3c-5e03-8421-318768b87851",
@@ -1298,7 +1295,7 @@
     {
       "Name": "18. Sunna's Chariot",
       "Id": "c85b203d-6aa0-5cd1-ac3e-0755c661828b",
-      "Description": "Venue 18 — Sunna's Chariot (beat set to unlock Encore!)",
+      "Description": "Venue 18 \u2014 Sunna's Chariot (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "f5057c39-1146-506f-a849-e11828fe0e2a",
@@ -1379,7 +1376,7 @@
     {
       "Name": "19. class=\"blankcell\" |",
       "Id": "8ef21422-e9ad-53fa-bfae-942f3fe8e137",
-      "Description": "Venue 19 — class=\"blankcell\" |",
+      "Description": "Venue 19 \u2014 class=\"blankcell\" |",
       "Songs": [
         {
           "Id": "a9afbeba-a48d-5403-b4a1-71d9955d67ff",
@@ -1412,5 +1409,8 @@
       "CompletionMode": "SingleSong",
       "IsBonus": false
     }
-  ]
+  ],
+  "Name": "Guitar Hero World Tour",
+  "Id": "83d715b1-503d-5960-a0bc-b4b33e1bcab2",
+  "Type": "Career"
 }

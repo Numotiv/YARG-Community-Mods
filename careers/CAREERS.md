@@ -1,4 +1,4 @@
-# Included Authentic Classic Career Mode Campaigns (32 Campaigns)
+# Included Authentic Classic Career Mode Campaigns (33 Campaigns)
 
 Copy all `.json` files from this folder into `%LOCALAPPDATA%Low\YARC\YARG\nightly\custom\careers\` (or run `Install.bat`).
 
@@ -27,6 +27,7 @@ Copy all `.json` files from this folder into `%LOCALAPPDATA%Low\YARC\YARG\nightl
 | **Guitar Hero: Van Halen** | 10 | 47 | Authentic Guitar Hero: Van Halen Band Career across all real world tour venues. |
 | **Guitar Hero: Van Halen — Drum Career** | 11 | 47 | Authentic Guitar Hero: Van Halen Drum Solo Career venue progression. |
 | **Guitar Hero: Van Halen — Guitar Career** | 10 | 47 | Authentic Guitar Hero: Van Halen Guitar Solo Career venue progression. |
+| **Guitar Hero: Warriors of Rock** | 20 | 94 | Authentic Quest Mode across all 11 chapters (Johnny Napalm, Echo Tesla, Judy Nails, Austin Tejas, Rush 2112 Legendary Guitar Stage, Pandora, Lars Umlaut, Casey Lynch, Axel Steel, Battle With The Beast & Demi-God of Rock) with all chapter Encores! |
 | **LEGO Rock Band** | 16 | 45 | Authentic LEGO Rock Band Story Mode across all 7 career tiers and all 9 Rock Power Challenges (Wreck 'n' Roll, Ghostbusters, The Final Countdown & Space Rock Festival)! |
 | **Rock Band 1** | 8 | 58 | Rock Band (2007) Band World Tour progression from Warmup to Impossible, plus Rio de Janeiro's 13 unlockable bonus songs. |
 | **Rock Band 1 — Drums Solo Tour** | 19 | 58 | Authentic 2007 Rock Band 1 Drums Solo Tour across 9 cities (Boston to Moscow — Dynamite Palace) with city Encores, culminating in Run to the Hills, plus Rio de Janeiro Bonus Songs. |

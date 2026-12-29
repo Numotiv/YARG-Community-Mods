@@ -4,14 +4,11 @@
   "BackgroundImageName": null,
   "Source": "ghsh",
   "Version": 1,
-  "Name": "Guitar Hero: Smash Hits",
-  "Id": "6d3bd9f5-e294-5fdd-8dec-96a0891dcd4b",
-  "Type": "Career",
   "Tiers": [
     {
       "Name": "1. Amazon Rain Forest",
       "Id": "a227f183-95db-51b0-9de6-47fb2f74d7af",
-      "Description": "Venue 1 — Amazon Rain Forest (beat set to unlock Encore!)",
+      "Description": "Venue 1 \u2014 Amazon Rain Forest (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "8f944ae0-d58b-5e27-b88b-2ef750ac4e70",
@@ -110,7 +107,7 @@
     {
       "Name": "2. Grand Canyon",
       "Id": "08eb89ce-74c6-5965-9b7a-4e9c09a670f3",
-      "Description": "Venue 2 — Grand Canyon (beat set to unlock Encore!)",
+      "Description": "Venue 2 \u2014 Grand Canyon (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "612cabb1-2d3d-51fa-bd82-d57b37f99225",
@@ -209,7 +206,7 @@
     {
       "Name": "3. Polar Ice Cap",
       "Id": "cbbe2ee6-7e90-58b2-a777-15706cbf0ba1",
-      "Description": "Venue 3 — Polar Ice Cap (beat set to unlock Encore!)",
+      "Description": "Venue 3 \u2014 Polar Ice Cap (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "8c316ffe-38e7-5ad3-b196-f5f5a01651c2",
@@ -308,7 +305,7 @@
     {
       "Name": "4. London Sewerage System",
       "Id": "a208839e-77b0-58b0-963a-b41b6ae7b850",
-      "Description": "Venue 4 — London Sewerage System (beat set to unlock Encore!)",
+      "Description": "Venue 4 \u2014 London Sewerage System (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "6653551d-dbcd-50ef-a8a0-e497e38840c1",
@@ -407,7 +404,7 @@
     {
       "Name": "5. The Sphinx",
       "Id": "1979efdc-46e0-5403-86c5-c673051cc97e",
-      "Description": "Venue 5 — The Sphinx (beat set to unlock Encore!)",
+      "Description": "Venue 5 \u2014 The Sphinx (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "6445a8fe-0011-514a-8ca0-d477013fc190",
@@ -506,7 +503,7 @@
     {
       "Name": "6. The Great Wall of China",
       "Id": "90bdaca6-6b73-53ad-a66f-291f1e68829a",
-      "Description": "Venue 6 — The Great Wall of China (beat set to unlock Encore!)",
+      "Description": "Venue 6 \u2014 The Great Wall of China (beat set to unlock Encore!)",
       "Songs": [
         {
           "Id": "16b594d4-5a55-5b62-831e-cd8b251ba681",
@@ -605,7 +602,7 @@
     {
       "Name": "7. The Lost City of Atlantis",
       "Id": "1443167f-ddef-5503-ad57-39ec38cf8e11",
-      "Description": "Venue 7 — The Lost City of Atlantis",
+      "Description": "Venue 7 \u2014 The Lost City of Atlantis",
       "Songs": [
         {
           "Id": "45c51e7b-d1dd-5f84-ba7e-1b491e870630",
@@ -668,7 +665,7 @@
     {
       "Name": "8. Quebec City",
       "Id": "fe64bc20-608e-524e-b125-ad4121ef99d1",
-      "Description": "Venue 8 — Quebec City",
+      "Description": "Venue 8 \u2014 Quebec City",
       "Songs": [
         {
           "Id": "37d0ce9f-610b-5e8b-ad4f-8b35b999301d",
@@ -704,7 +701,7 @@
           "ShortName": null,
           "SongTuple": null,
           "Identifier": "SongHash",
-          "Description": "François Jalbert - Beenox Logo"
+          "Description": "Fran\u00e7ois Jalbert - Beenox Logo"
         },
         {
           "Id": "2d0b6fc0-3331-5be9-906e-d49bc830a339",
@@ -728,5 +725,8 @@
       "CompletionMode": "SingleSong",
       "IsBonus": true
     }
-  ]
+  ],
+  "Name": "Guitar Hero: Smash Hits",
+  "Id": "6d3bd9f5-e294-5fdd-8dec-96a0891dcd4b",
+  "Type": "Career"
 }
