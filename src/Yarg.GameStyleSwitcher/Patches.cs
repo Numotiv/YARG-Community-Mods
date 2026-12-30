@@ -81,6 +81,7 @@ internal static class Patches
     private static readonly Color DefaultBlueMult = new(0f, 0.50f, 0.69f, 1f);
 
     private static readonly List<(YargPlayer Player, GameMode OrigMode, Instrument OrigInst)> SwappedDrumPlayers = new();
+    private static readonly Dictionary<int, BasePlayer> ComboMeterPlayerCache = new();
 
     private static bool _inCreatePlayers;
     private static StyleBundle _activeGameplayBundle;
@@ -445,15 +446,28 @@ internal static class Patches
             if (!cm.material.HasProperty(MultiplierColorPropId))
                 return;
 
+            // TrackPlayer passes stats.ScoreMultiplier (already doubled during SP) as `multiplier`,
+            // so check IsStarPowerActive directly from the owning BasePlayer's engine!
+            int id = __instance.GetInstanceID();
+            if (!ComboMeterPlayerCache.TryGetValue(id, out var bp) || bp == null)
+            {
+                bp = __instance.GetComponentInParent<BasePlayer>();
+                ComboMeterPlayerCache[id] = bp;
+            }
+
+            bool spActive = bp?.BaseStats?.IsStarPowerActive == true
+                || (maxMultiplier > 0 && multiplier > maxMultiplier);
+            int baseMult = spActive && multiplier >= 2 ? multiplier / 2 : multiplier;
+
             Color col;
             if (eraColors)
             {
-                col = GetEraMultiplierColor(_activeSpecificGameKey, IsActiveRockBand, multiplier, displayMultiplier);
+                col = GetEraMultiplierColor(_activeSpecificGameKey, IsActiveRockBand, baseMult, spActive);
             }
             else
             {
                 // Keep classic blue circle (preventing YARG's red custom-engine tint)
-                col = displayMultiplier > multiplier
+                col = spActive
                     ? new Color(1.0f, 0.82f, 0.22f, 1f)
                     : DefaultBlueMult;
             }
@@ -820,6 +834,7 @@ internal static class Patches
         _activeGameplayBundle = null;
         _activeSpecificGameKey = null;
         _inCreatePlayers = false;
+        ComboMeterPlayerCache.Clear();
 
         try
         {
@@ -1037,12 +1052,12 @@ internal static class Patches
         }
     }
 
-    private static Color GetEraMultiplierColor(string key, bool isRockBand, int baseMult, int displayMult)
+    private static Color GetEraMultiplierColor(string key, bool isRockBand, int baseMult, bool spActive)
     {
         if (string.Equals(key, "StageTour", StringComparison.OrdinalIgnoreCase))
         {
-            if (displayMult > baseMult)
-                return StagePowerOrange;
+            if (spActive)
+                return new Color(1.00f, 0.86f, 0.20f, 1f); // Golden-Yellow during active Stage Power
             return baseMult switch
             {
                 <= 1 => new Color(0.16f, 0.86f, 0.30f, 1f), // 1x Green
@@ -1053,7 +1068,7 @@ internal static class Patches
         }
         if (!isRockBand)
         {
-            if (displayMult > baseMult)
+            if (spActive)
                 return GhActiveSpCyan;
             return baseMult switch
             {
@@ -1065,7 +1080,7 @@ internal static class Patches
             };
         }
 
-        if (displayMult > baseMult)
+        if (spActive)
             return GetEraAccentColor(key, isRockBand: true);
 
         if (baseMult >= 5)
