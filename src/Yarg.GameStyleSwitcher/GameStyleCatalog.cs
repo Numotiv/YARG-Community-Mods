@@ -423,7 +423,7 @@ internal static class GameStyleCatalog
             "GH1" or "GH2" or "GH80s" or "GH3" or "GHA" => "FF",   // 100% solid opaque classic GH fretboard
             "GHWT" or "GHM" or "GHSH" or "GHVH" => "E4",           // ~97% opaque dark band-era fretboard
             "GH5" or "BH" or "GHWoR" => "D4",                      // ~93% opaque sleek modern GH fretboard
-            "StageTour" => "C6",                                   // ~86% opaque modern smoked Stage Tour highway
+            "StageTour" => "FF",                                   // 100% solid opaque dark charcoal Stage Tour highway
             _ => "FF",
         };
     }
@@ -655,15 +655,16 @@ internal static class GameStyleCatalog
 
         var hwStageTour = MakeHighway(
             "Stage Tour", "FF7A14FF",
-            "0D0C10FF", "28243038", "FFFFFF00", "403448FF",
-            "1A1228FF", "42265E44", "FFFFFF00", "7A44A8FF");
+            "111115FF", "20202638", "FFFFFF00", "32323BFF",
+            "101824FF", "1D344C44", "FFFFFF00", "2C547AFF");
 
         // Straight-rail cameras calibrated against authentic gameplay screenshots (CurveFactor = 0)
         var camRb1 = MakeCamera("Authentic RB1", 53.0f, 2.36f, 1.32f, 22.0f, 1.35f, 0f);
         var camRb2Era = MakeCamera("Authentic RB2 Era", 51.5f, 2.48f, 1.15f, 22.5f, 1.30f, 0f);
         var camRb3 = MakeCamera("Authentic RB3", 57.0f, 2.26f, 1.52f, 22.0f, 1.25f, 0f);
         var camRb4 = MakeCamera("Authentic RB4", 61.5f, 2.52f, 1.22f, 19.5f, 1.25f, 0f);
-        var camStageTour = MakeCamera("Stage Tour", 56.0f, 2.40f, 1.30f, 21.0f, 1.28f, 0f);
+        // Solved directly against Stage Tour 16:9 gameplay geometry (SL_y=0.843, SL_w=0.354, Top_y=0.484, Top_w=0.146)
+        var camStageTour = MakeCamera("Stage Tour", 50.0f, 1.88f, 0.96f, 14.0f, 1.35f, 0f);
 
         _bundles = new Dictionary<GameStyleId, StyleBundle>
         {

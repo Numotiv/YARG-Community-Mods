@@ -905,11 +905,10 @@ internal static class Patches
                 return StagePowerOrange;
             return baseMult switch
             {
-                <= 1 => new Color(0.36f, 0.40f, 0.48f, 1f),
-                2 => new Color(0.92f, 0.54f, 0.10f, 1f),
-                3 => new Color(0.14f, 0.76f, 0.46f, 1f),
-                4 => new Color(0.14f, 0.54f, 1.00f, 1f),
-                _ => new Color(0.68f, 0.36f, 0.98f, 1f),
+                <= 1 => new Color(0.16f, 0.86f, 0.30f, 1f), // 1x Green
+                2 => new Color(0.95f, 0.18f, 0.18f, 1f),    // 2x Red
+                3 or 4 => new Color(0.12f, 0.68f, 1.00f, 1f), // 3x & 4x Blue
+                _ => new Color(0.16f, 0.82f, 1.00f, 1f),    // 5x/6x Bass Groove Cyan-Blue
             };
         }
         if (!isRockBand)
