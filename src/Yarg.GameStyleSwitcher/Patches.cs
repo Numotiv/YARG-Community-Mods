@@ -627,19 +627,20 @@ internal static class Patches
 
         try
         {
-            var border = new Vector4(16f, 12f, 16f, 12f);
+            bool isLegoScore = string.Equals(key, "Lego", StringComparison.OrdinalIgnoreCase);
+            var border = isLegoScore ? Vector4.zero : new Vector4(16f, 12f, 16f, 12f);
             var bg = HudSkinManager.TryLoadSprite(key, "score_bg.png", border);
             var ov = HudSkinManager.TryLoadSprite(key, "score_overlay.png", border);
 
             if (bg != null && ScoreBgField?.GetValue(__instance) is Image bgImg && bgImg != null)
             {
                 bgImg.sprite = bg;
-                bgImg.type = Image.Type.Sliced;
+                bgImg.type = isLegoScore ? Image.Type.Simple : Image.Type.Sliced;
             }
             if (ov != null && ScoreOverlayField?.GetValue(__instance) is Image ovImg && ovImg != null)
             {
                 ovImg.sprite = ov;
-                ovImg.type = Image.Type.Sliced;
+                ovImg.type = isLegoScore ? Image.Type.Simple : Image.Type.Sliced;
             }
             if (ScoreTextField?.GetValue(__instance) is TextMeshProUGUI scoreTmp && scoreTmp != null)
             {
@@ -751,8 +752,10 @@ internal static class Patches
 
         try
         {
-            var frame = HudSkinManager.TryLoadSprite(key, "fail_frame.png", new Vector4(10f, 24f, 10f, 24f));
-            var lens = HudSkinManager.TryLoadSprite(key, "fail_lens.png", new Vector4(10f, 24f, 10f, 24f));
+            bool isLegoMeter = string.Equals(key, "Lego", StringComparison.OrdinalIgnoreCase);
+            var failBorder = isLegoMeter ? Vector4.zero : new Vector4(10f, 24f, 10f, 24f);
+            var frame = HudSkinManager.TryLoadSprite(key, "fail_frame.png", failBorder);
+            var lens = HudSkinManager.TryLoadSprite(key, "fail_lens.png", failBorder);
 
             var slider = FailBandSliderField?.GetValue(__instance) as Slider;
             var fillImg = FailFillImageField?.GetValue(__instance) as Image;
@@ -763,10 +766,10 @@ internal static class Patches
                 if (frame != null && bgImg != null && bgImg != fillImg)
                 {
                     bgImg.sprite = frame;
-                    bgImg.type = Image.Type.Sliced;
+                    bgImg.type = isLegoMeter ? Image.Type.Simple : Image.Type.Sliced;
                 }
 
-                // Authentic Rock Band glossy glass lens overlay on top of the Crowd Meter bar
+                // Authentic Rock Band glossy glass lens (or tall 3D LEGO brick cap & seams!) overlay on top of the Crowd Meter bar
                 if (lens != null && slider.transform.Find("GSS_FailLens") == null)
                 {
                     var lensGo = new GameObject("GSS_FailLens", typeof(RectTransform), typeof(Image));
@@ -778,9 +781,9 @@ internal static class Patches
                     lr.offsetMax = Vector2.zero;
                     var lImg = lensGo.GetComponent<Image>();
                     lImg.sprite = lens;
-                    lImg.type = Image.Type.Sliced;
+                    lImg.type = isLegoMeter ? Image.Type.Simple : Image.Type.Sliced;
                     lImg.raycastTarget = false;
-                    lImg.color = new Color(1f, 1f, 1f, 0.55f);
+                    lImg.color = new Color(1f, 1f, 1f, isLegoMeter ? 0.85f : 0.55f);
                 }
             }
 
@@ -1237,7 +1240,7 @@ internal static class Patches
         }
     }
 
-    // 7. Authentic 3D Satin-Plastic LEGO 1x2 Brick Notes + Live Color Sync + Exploding LEGO Brick Hit Effects!
+    // 7. Authentic 3D Satin-Plastic LEGO 1x2 Brick Notes + Exploding LEGO Brick Hit Effects!
     [HarmonyPostfix]
     [HarmonyPatch(typeof(NoteGroup), nameof(NoteGroup.Initialize))]
     private static void NoteGroup_Initialize_Postfix(NoteGroup __instance)
@@ -1251,20 +1254,6 @@ internal static class Patches
         }
 
         LegoNoteBuilder.ApplyToNoteGroup(__instance);
-    }
-
-    [HarmonyPostfix]
-    [HarmonyPatch(typeof(NoteGroup), nameof(NoteGroup.SetColorWithEmission))]
-    private static void NoteGroup_SetColorWithEmission_Postfix(NoteGroup __instance, Color color)
-    {
-        if (__instance == null
-            || !string.Equals(_activeSpecificGameKey, "Lego", StringComparison.OrdinalIgnoreCase)
-            || Plugin.Instance?.EnableLegoBrickNotes.Value != true)
-        {
-            return;
-        }
-
-        LegoNoteBuilder.SyncBrickColor(__instance, color);
     }
 
     [HarmonyPostfix]

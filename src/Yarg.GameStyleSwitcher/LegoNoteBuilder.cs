@@ -1,7 +1,6 @@
 using System;
 using System.Collections.Generic;
 using System.Reflection;
-using System.Runtime.CompilerServices;
 using HarmonyLib;
 using UnityEngine;
 using YARG.Gameplay.Visuals;
@@ -10,36 +9,30 @@ using YARG.Themes;
 namespace Yarg.GameStyleSwitcher;
 
 /// <summary>
-/// Transforms YARG's rectangular notes into authentic procedural 3D satin-ABS LEGO bricks
+/// Transforms YARG's rectangular notes into authentic procedural 3D LEGO bricks
 /// (1x2 brick with 2 raised cylindrical studs, white-studded HOPOs, 1x6 studded Open bar,
 /// and round 2x2 studded Cymbal dish) whenever playing LEGO Rock Band!
-/// Uses a clean satin-plastic URP Lit material (zero chrome streaks!) synced live with
-/// NoteGroup.SetColorWithEmission so all colors and Overdrive phrases match natively.
+/// Reuses YARG's OWN live NoteGroup material (100% guaranteed visible in YARG's HighwayCamera
+/// with native colors, Overdrive glow, and horizon fade!) while flattening metallic/chrome
+/// sheen and UVs so bricks look like smooth satin ABS LEGO plastic!
 /// </summary>
 internal static class LegoNoteBuilder
 {
-    private sealed class BrickBinding
-    {
-        public Material BodyMat;
-        public Material HopoStudMat;
-        public bool IsHopo;
-    }
-
     private static readonly FieldInfo ThemeNoteField = AccessTools.Field(typeof(NoteGroup), "_themeNote");
-    private static readonly ConditionalWeakTable<NoteGroup, BrickBinding> Bindings = new();
+    private static readonly FieldInfo ColoredCacheField = AccessTools.Field(typeof(NoteGroup), "_coloredMaterialCache");
+    private static readonly FieldInfo AllColoredCacheField = AccessTools.Field(typeof(NoteGroup), "_allColoredCache");
+    private static readonly FieldInfo MetalCacheField = AccessTools.Field(typeof(NoteGroup), "_coloredMetalMaterialCache");
 
+    private static FieldInfo _matCacheField;
     private static readonly Dictionary<string, Mesh> BodyMeshCache = new();
     private static readonly Dictionary<string, Mesh> StudsMeshCache = new();
-    private static Shader _satinShader;
+    private static bool _loggedShaderInfo;
 
-    private static readonly int BaseColorId = Shader.PropertyToID("_BaseColor");
-    private static readonly int ColorId = Shader.PropertyToID("_Color");
-    private static readonly int EmissionColorId = Shader.PropertyToID("_EmissionColor");
     private static readonly int MetallicId = Shader.PropertyToID("_Metallic");
     private static readonly int SmoothnessId = Shader.PropertyToID("_Smoothness");
-    private static readonly int EnvReflectionsId = Shader.PropertyToID("_EnvironmentReflections");
-    private static readonly int BaseMapId = Shader.PropertyToID("_BaseMap");
-    private static readonly int MainTexId = Shader.PropertyToID("_MainTex");
+    private static readonly int GlossinessId = Shader.PropertyToID("_Glossiness");
+    private static readonly int SpecularId = Shader.PropertyToID("_SpecularHighlights");
+    private static readonly int EnvReflId = Shader.PropertyToID("_EnvironmentReflections");
 
     public static void ApplyToNoteGroup(NoteGroup noteGroup)
     {
@@ -118,9 +111,18 @@ internal static class LegoNoteBuilder
             if (boundsSize.y < 0.03f)
                 boundsSize.y = 0.09f;
 
-            var bodyMat = CreateSatinLegoMaterial(new Color(0.90f, 0.90f, 0.92f, 1f), 0.24f);
+            // Use YARG's OWN live NoteGroup material (guaranteed visible in HighwayCamera!)
+            Material bodyMat = ExtractFirstMaterial(ColoredCacheField?.GetValue(noteGroup))
+                ?? ExtractFirstMaterial(AllColoredCacheField?.GetValue(noteGroup))
+                ?? renderers[0].sharedMaterial;
             if (bodyMat == null)
                 return;
+
+            SoftenToSatinLegoPlastic(bodyMat);
+
+            Material metalMat = ExtractFirstMaterial(MetalCacheField?.GetValue(noteGroup));
+            if (metalMat != null)
+                SoftenToSatinLegoPlastic(metalMat);
 
             bool isHopo = noteType == ThemeNoteType.HOPO || noteType == ThemeNoteType.OpenHOPO;
             bool isOpen = noteType == ThemeNoteType.Open || noteType == ThemeNoteType.OpenHOPO;
@@ -129,10 +131,7 @@ internal static class LegoNoteBuilder
                 || noteType == ThemeNoteType.CymbalGhost;
 
             int studCount = isOpen ? 6 : (isCymbal ? 1 : 2);
-            bool splitHopoStuds = isHopo && !isCymbal;
-            Material hopoStudMat = splitHopoStuds
-                ? CreateSatinLegoMaterial(new Color(0.96f, 0.97f, 0.99f, 1f), 0.36f)
-                : null;
+            bool splitHopoStuds = isHopo && !isCymbal && metalMat != null;
 
             string key = $"{noteType}_{Mathf.RoundToInt(boundsSize.x * 100)}_{Mathf.RoundToInt(boundsSize.y * 100)}_{Mathf.RoundToInt(boundsSize.z * 100)}_{splitHopoStuds}";
             if (!BodyMeshCache.TryGetValue(key, out var bodyMesh) || bodyMesh == null)
@@ -143,7 +142,7 @@ internal static class LegoNoteBuilder
                     StudsMeshCache[key] = studsMesh;
             }
 
-            // Hide original rounded chrome gem renderers so ONLY the clean satin 3D LEGO brick renders
+            // Hide original rounded-cap gem renderers so ONLY the satin 3D LEGO brick renders
             for (int i = 0; i < renderers.Length; i++)
             {
                 if (renderers[i] != null)
@@ -164,7 +163,7 @@ internal static class LegoNoteBuilder
             brickMr.shadowCastingMode = renderers[0].shadowCastingMode;
             brickMr.receiveShadows = renderers[0].receiveShadows;
 
-            if (splitHopoStuds && hopoStudMat != null && StudsMeshCache.TryGetValue(key, out var hopoStudMesh) && hopoStudMesh != null)
+            if (splitHopoStuds && StudsMeshCache.TryGetValue(key, out var hopoStudMesh) && hopoStudMesh != null)
             {
                 var studGo = new GameObject("GSS_LegoHopoStuds");
                 studGo.transform.SetParent(themeNote.transform, false);
@@ -176,18 +175,10 @@ internal static class LegoNoteBuilder
                 var studMf = studGo.AddComponent<MeshFilter>();
                 studMf.sharedMesh = hopoStudMesh;
                 var studMr = studGo.AddComponent<MeshRenderer>();
-                studMr.sharedMaterial = hopoStudMat;
+                studMr.sharedMaterial = metalMat;
                 studMr.shadowCastingMode = renderers[0].shadowCastingMode;
                 studMr.receiveShadows = renderers[0].receiveShadows;
             }
-
-            Bindings.Remove(noteGroup);
-            Bindings.Add(noteGroup, new BrickBinding
-            {
-                BodyMat = bodyMat,
-                HopoStudMat = hopoStudMat,
-                IsHopo = isHopo,
-            });
         }
         catch (Exception ex)
         {
@@ -195,72 +186,70 @@ internal static class LegoNoteBuilder
         }
     }
 
-    public static void SyncBrickColor(NoteGroup noteGroup, Color color)
-    {
-        if (noteGroup == null || !Bindings.TryGetValue(noteGroup, out var binding) || binding.BodyMat == null)
-            return;
-
-        // Clean vibrant satin LEGO plastic color (slight saturation & brightness lift, zero harsh chrome!)
-        Color c = new(
-            Mathf.Clamp01(color.r),
-            Mathf.Clamp01(color.g),
-            Mathf.Clamp01(color.b),
-            1f);
-
-        // Detect bright white/silver Overdrive notes -> soft warm luminous plastic glow
-        bool isBrightWhite = c.r > 0.80f && c.g > 0.80f && c.b > 0.80f;
-        float emScale = isBrightWhite ? 0.42f : 0.24f;
-
-        ApplyColorToMaterial(binding.BodyMat, c, emScale);
-
-        if (binding.HopoStudMat != null)
-        {
-            Color studCol = Color.Lerp(Color.white, c, 0.14f);
-            ApplyColorToMaterial(binding.HopoStudMat, studCol, 0.36f);
-        }
-    }
-
-    private static Material CreateSatinLegoMaterial(Color initialColor, float emissionScale)
-    {
-        if (_satinShader == null)
-        {
-            _satinShader = Shader.Find("Universal Render Pipeline/Lit")
-                ?? Shader.Find("Universal Render Pipeline/Simple Lit")
-                ?? Shader.Find("Standard");
-        }
-        if (_satinShader == null)
-            return null;
-
-        var mat = new Material(_satinShader)
-        {
-            name = "GSS_LegoSatinPlastic",
-            hideFlags = HideFlags.HideAndDontSave,
-        };
-
-        if (mat.HasProperty(BaseMapId)) mat.SetTexture(BaseMapId, Texture2D.whiteTexture);
-        if (mat.HasProperty(MainTexId)) mat.SetTexture(MainTexId, Texture2D.whiteTexture);
-        if (mat.HasProperty(MetallicId)) mat.SetFloat(MetallicId, 0.0f);
-        if (mat.HasProperty(SmoothnessId)) mat.SetFloat(SmoothnessId, 0.32f); // Clean satin ABS plastic, NOT chrome!
-        if (mat.HasProperty(EnvReflectionsId)) mat.SetFloat(EnvReflectionsId, 0.0f);
-        mat.DisableKeyword("_ENVIRONMENTREFLECTIONS_OFF");
-        mat.EnableKeyword("_ENVIRONMENTREFLECTIONS_OFF");
-
-        ApplyColorToMaterial(mat, initialColor, emissionScale);
-        return mat;
-    }
-
-    private static void ApplyColorToMaterial(Material mat, Color col, float emissionScale)
+    private static void SoftenToSatinLegoPlastic(Material mat)
     {
         if (mat == null)
             return;
 
-        if (mat.HasProperty(BaseColorId)) mat.SetColor(BaseColorId, col);
-        if (mat.HasProperty(ColorId)) mat.SetColor(ColorId, col);
-        if (mat.HasProperty(EmissionColorId))
+        if (!_loggedShaderInfo && mat.shader != null)
         {
-            mat.EnableKeyword("_EMISSION");
-            mat.SetColor(EmissionColorId, col * emissionScale);
+            _loggedShaderInfo = true;
+            try
+            {
+                var texProps = mat.GetTexturePropertyNames();
+                Plugin.Log?.LogInfo($"[LEGO] Note shader='{mat.shader.name}', texProps=[{string.Join(", ", texProps)}]");
+            }
+            catch
+            {
+                // Ignore logging errors
+            }
         }
+
+        // Tone down mirror-chrome reflections & clear pill-shaped normal/metallic textures so bricks read as smooth satin ABS plastic!
+        if (mat.HasProperty(MetallicId)) mat.SetFloat(MetallicId, 0.0f);
+        if (mat.HasProperty(SmoothnessId)) mat.SetFloat(SmoothnessId, 0.28f);
+        if (mat.HasProperty(GlossinessId)) mat.SetFloat(GlossinessId, 0.28f);
+        if (mat.HasProperty(SpecularId)) mat.SetFloat(SpecularId, 1.0f);
+        if (mat.HasProperty(EnvReflId)) mat.SetFloat(EnvReflId, 0.0f);
+
+        try
+        {
+            var texNames = mat.GetTexturePropertyNames();
+            for (int i = 0; i < texNames.Length; i++)
+            {
+                string tn = texNames[i];
+                if (string.IsNullOrEmpty(tn))
+                    continue;
+                string low = tn.ToLowerInvariant();
+                if (low.Contains("bump") || low.Contains("normal"))
+                {
+                    mat.SetTexture(tn, null);
+                }
+                else if (low.Contains("metal") || low.Contains("smooth") || low.Contains("rough")
+                    || low.Contains("spec") || low.Contains("refl") || low.Contains("matcap")
+                    || low.Contains("albedo") || low.Contains("basemap") || low.Contains("maintex"))
+                {
+                    mat.SetTexture(tn, Texture2D.whiteTexture);
+                }
+            }
+        }
+        catch
+        {
+            // Keep safe if shader restricts texture property changes
+        }
+    }
+
+    private static Material ExtractFirstMaterial(object cacheObj)
+    {
+        if (cacheObj is not Array arr || arr.Length == 0)
+            return null;
+
+        object first = arr.GetValue(0);
+        if (first == null)
+            return null;
+
+        _matCacheField ??= AccessTools.Field(first.GetType(), "MaterialCache");
+        return _matCacheField?.GetValue(first) as Material;
     }
 
     private static void BuildMeshes(
@@ -283,7 +272,7 @@ internal static class LegoNoteBuilder
         var studUvs = splitStudsToSeparateMesh ? new List<Vector2>() : bodyUvs;
         var studTris = splitStudsToSeparateMesh ? new List<int>() : bodyTris;
 
-        // Sleek, authentic LEGO Rock Band 1x2 plate-brick proportions (matches real LRB gameplay!)
+        // Sleek authentic LEGO Rock Band 1x2 plate-brick proportions
         float scaleX = isHopo && studCount == 2 ? 0.85f : 0.96f;
         float scaleZ = isHopo && studCount == 2 ? 0.84f : 0.92f;
         float bw = size.x * scaleX;
@@ -334,6 +323,9 @@ internal static class LegoNoteBuilder
         return m;
     }
 
+    // Uniform clean center UV (0.5, 0.5) prevents any baked chrome reflection stripes from showing on LEGO bricks!
+    private static readonly Vector2 FlatUv = new(0.5f, 0.5f);
+
     private static void AddQuad(
         List<Vector3> verts, List<Vector3> norms, List<Vector2> uvs, List<int> tris,
         Vector3 a, Vector3 b, Vector3 c, Vector3 d, Vector3 normal)
@@ -341,8 +333,7 @@ internal static class LegoNoteBuilder
         int i = verts.Count;
         verts.Add(a); verts.Add(b); verts.Add(c); verts.Add(d);
         norms.Add(normal); norms.Add(normal); norms.Add(normal); norms.Add(normal);
-        uvs.Add(new Vector2(0, 0)); uvs.Add(new Vector2(0, 1));
-        uvs.Add(new Vector2(1, 1)); uvs.Add(new Vector2(1, 0));
+        uvs.Add(FlatUv); uvs.Add(FlatUv); uvs.Add(FlatUv); uvs.Add(FlatUv);
         tris.Add(i); tris.Add(i + 1); tris.Add(i + 2);
         tris.Add(i); tris.Add(i + 2); tris.Add(i + 3);
     }
@@ -402,19 +393,18 @@ internal static class LegoNoteBuilder
         int sideStart = verts.Count;
         for (int i = 0; i <= segs; i++)
         {
-            float t = i / (float)segs;
-            float ang = t * Mathf.PI * 2f;
+            float ang = (i / (float)segs) * Mathf.PI * 2f;
             float ca = Mathf.Cos(ang);
             float sa = Mathf.Sin(ang);
             Vector3 n = new(ca, 0f, sa);
 
             verts.Add(new Vector3(cx + ca * radius, y0, cz + sa * radius));
             norms.Add(n);
-            uvs.Add(new Vector2(t, 0f));
+            uvs.Add(FlatUv);
 
             verts.Add(new Vector3(cx + ca * radius, yMid, cz + sa * radius));
             norms.Add(n);
-            uvs.Add(new Vector2(t, 0.8f));
+            uvs.Add(FlatUv);
         }
         for (int i = 0; i < segs; i++)
         {
@@ -429,19 +419,18 @@ internal static class LegoNoteBuilder
         int bevStart = verts.Count;
         for (int i = 0; i <= segs; i++)
         {
-            float t = i / (float)segs;
-            float ang = t * Mathf.PI * 2f;
+            float ang = (i / (float)segs) * Mathf.PI * 2f;
             float ca = Mathf.Cos(ang);
             float sa = Mathf.Sin(ang);
             Vector3 n = new(ca * 0.707f, 0.707f, sa * 0.707f);
 
             verts.Add(new Vector3(cx + ca * radius, yMid, cz + sa * radius));
             norms.Add(n);
-            uvs.Add(new Vector2(t, 0.8f));
+            uvs.Add(FlatUv);
 
             verts.Add(new Vector3(cx + ca * rTop, yTop, cz + sa * rTop));
             norms.Add(n);
-            uvs.Add(new Vector2(t, 1f));
+            uvs.Add(FlatUv);
         }
         for (int i = 0; i < segs; i++)
         {
@@ -456,7 +445,7 @@ internal static class LegoNoteBuilder
         int centerIdx = verts.Count;
         verts.Add(new Vector3(cx, yTop, cz));
         norms.Add(Vector3.up);
-        uvs.Add(new Vector2(0.5f, 0.5f));
+        uvs.Add(FlatUv);
 
         for (int i = 0; i <= segs; i++)
         {
@@ -465,7 +454,7 @@ internal static class LegoNoteBuilder
             float sa = Mathf.Sin(ang);
             verts.Add(new Vector3(cx + ca * rTop, yTop, cz + sa * rTop));
             norms.Add(Vector3.up);
-            uvs.Add(new Vector2(0.5f + ca * 0.5f, 0.5f + sa * 0.5f));
+            uvs.Add(FlatUv);
         }
         for (int i = 0; i < segs; i++)
         {
