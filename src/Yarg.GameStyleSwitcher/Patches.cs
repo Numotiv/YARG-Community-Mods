@@ -561,6 +561,142 @@ internal static class Patches
             || text.IndexOf("STARPOWER", StringComparison.OrdinalIgnoreCase) >= 0;
     }
 
+    // Auto-repair broken/overlapping MIDI vocal phrase markers (e.g. Stage Tour converted charts where
+    // stacked Note 105 events orphan 80-95% of real lyrics) live in memory without modifying notes.mid!
+    [HarmonyPrefix]
+    [HarmonyPatch(typeof(LyricBar), "OnChartLoaded")]
+    private static void LyricBar_OnChartLoaded_Prefix(SongChart chart)
+    {
+        if (chart == null || chart.GlobalEvents == null || chart.GlobalEvents.Count == 0 || chart.Lyrics == null)
+            return;
+
+        try
+        {
+            const string lyricPrefix = "lyric ";
+            var rawLyrics = new List<(double Time, uint Tick, string Text)>();
+            var globals = chart.GlobalEvents;
+            for (int i = 0; i < globals.Count; i++)
+            {
+                var ev = globals[i];
+                if (ev == null || string.IsNullOrEmpty(ev.Text))
+                    continue;
+                if (ev.Text.StartsWith(lyricPrefix, StringComparison.Ordinal))
+                {
+                    string raw = ev.Text.Substring(lyricPrefix.Length).Trim();
+                    if (raw.Length > 0 && raw != "+" && !raw.StartsWith("[", StringComparison.Ordinal))
+                        rawLyrics.Add((ev.Time, ev.Tick, raw));
+                }
+            }
+
+            if (rawLyrics.Count < 8)
+                return;
+
+            int parsedCount = 0;
+            var existing = chart.Lyrics.Phrases;
+            for (int i = 0; i < existing.Count; i++)
+                parsedCount += existing[i]?.Lyrics?.Count ?? 0;
+
+            // Only repair when >25% of real lyrics were dropped by broken phrase markers
+            if (parsedCount >= rawLyrics.Count * 0.75)
+                return;
+
+            var parsed = new List<LyricEvent>(rawLyrics.Count);
+            for (int i = 0; i < rawLyrics.Count; i++)
+            {
+                var (time, tick, raw) = rawLyrics[i];
+                var flags = LyricSymbolFlags.None;
+                if (raw.IndexOf('#') >= 0 || raw.IndexOf('^') >= 0 || raw.IndexOf('*') >= 0)
+                    flags |= LyricSymbolFlags.NonPitched;
+
+                // Strip control symbols first so e.g. "Mem-#" still detects trailing '-'
+                string clean = raw
+                    .Replace("#", "")
+                    .Replace("^", "")
+                    .Replace("*", "")
+                    .Replace("$", "")
+                    .Replace("%", "")
+                    .Replace("/", "")
+                    .Replace("+", "")
+                    .Replace("§", " ")
+                    .Replace("_", " ")
+                    .Trim();
+
+                if (clean.EndsWith("-", StringComparison.Ordinal))
+                {
+                    flags |= LyricSymbolFlags.JoinWithNext;
+                    clean = clean.Substring(0, clean.Length - 1);
+                }
+                else if (clean.EndsWith("=", StringComparison.Ordinal))
+                {
+                    flags |= LyricSymbolFlags.HyphenateWithNext;
+                    clean = clean.Substring(0, clean.Length - 1);
+                }
+
+                if (clean.Length == 0)
+                    continue;
+
+                parsed.Add(new LyricEvent(flags, clean, time, tick, false));
+            }
+
+            if (parsed.Count < 4)
+                return;
+
+            var rebuilt = new List<LyricsPhrase>();
+            var cur = new List<LyricEvent>();
+            for (int i = 0; i < parsed.Count; i++)
+            {
+                var item = parsed[i];
+                if (cur.Count > 0)
+                {
+                    var prev = cur[cur.Count - 1];
+                    double gap = item.Time - prev.Time;
+                    bool midWord = prev.JoinOrHyphenateWithNext;
+
+                    if (!midWord && (gap >= 1.35 || (cur.Count >= 7 && gap >= 0.45) || cur.Count >= 11))
+                    {
+                        AddRebuiltPhrase(rebuilt, cur, item.Time, item.Tick);
+                        cur = new List<LyricEvent>();
+                    }
+                }
+                cur.Add(item);
+            }
+            if (cur.Count > 0)
+                AddRebuiltPhrase(rebuilt, cur, double.MaxValue, uint.MaxValue);
+
+            if (rebuilt.Count > 0)
+            {
+                existing.Clear();
+                existing.AddRange(rebuilt);
+                if (Plugin.Instance?.LogStyleChanges.Value == true)
+                {
+                    Plugin.Log?.LogInfo(
+                        $"[Lyrics] Repaired broken MIDI vocal phrases for '{GlobalVariables.State.CurrentSong?.Name}' (raw={parsed.Count}, was={parsedCount} -> rebuilt={rebuilt.Count} phrases).");
+                }
+            }
+        }
+        catch (Exception ex)
+        {
+            Plugin.Log?.LogWarning($"[Lyrics] Non-fatal lyric repair error: {ex.Message}");
+        }
+    }
+
+    private static void AddRebuiltPhrase(List<LyricsPhrase> target, List<LyricEvent> lyrics, double nextStartTime, uint nextStartTick)
+    {
+        var first = lyrics[0];
+        var last = lyrics[lyrics.Count - 1];
+        double endTime = Math.Max(last.Time + 0.65, first.Time + 0.50);
+        if (nextStartTime < double.MaxValue)
+            endTime = Math.Min(endTime, Math.Max(last.Time + 0.15, nextStartTime - 0.05));
+        double timeLen = Math.Max(0.25, endTime - first.Time);
+
+        uint endTick = last.Tick + 240;
+        if (nextStartTick < uint.MaxValue && endTick > nextStartTick)
+            endTick = Math.Max(last.Tick + 1, nextStartTick);
+        uint tickLen = endTick > first.Tick ? endTick - first.Tick : 1;
+
+        target.Add(new LyricsPhrase(first.Time, timeLen, first.Tick, tickLen, lyrics));
+    }
+
     // Auto-hide YARG's top-left SongInfoText intro banner when a per-song video plays
     [HarmonyPrefix]
     [HarmonyPatch(typeof(SongInfoText), "Start")]
