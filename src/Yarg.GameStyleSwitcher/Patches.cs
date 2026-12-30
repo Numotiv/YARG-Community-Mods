@@ -90,6 +90,7 @@ internal static class Patches
     private static readonly Dictionary<int, bool> LastStarpowerBarActive = new();
     private static readonly List<(Image Img, Color BaseColor)> ActiveFailMedallionRings = new();
     private static readonly List<Image> ActiveFailMedallionGlows = new();
+    private static readonly List<(YargPlayer Player, GameMode OrigMode, Instrument OrigInst)> SwappedDrumPlayers = new();
     private static bool _anyStarpowerActiveCache;
     private static int _lastStarCount = -1;
     private static bool _lastGoldAchieved;
@@ -125,6 +126,7 @@ internal static class Patches
         LastStarpowerBarActive.Clear();
         ActiveFailMedallionRings.Clear();
         ActiveFailMedallionGlows.Clear();
+        SwappedDrumPlayers.Clear();
         _anyStarpowerActiveCache = false;
         _lastStarCount = -1;
         _lastGoldAchieved = false;
@@ -132,7 +134,7 @@ internal static class Patches
         GuitarHeroOverlayFx.DestroyActive();
 
         var plugin = Plugin.Instance;
-        if (plugin == null || !plugin.EnableStyleSwitching.Value)
+        if (plugin == null)
             return;
 
         if (__instance == null || __instance.IsReplay)
@@ -140,6 +142,16 @@ internal static class Patches
 
         var song = __instance.Song ?? GlobalVariables.State.CurrentSong;
         var career = GlobalVariables.State.CurrentCareer;
+
+        // Works in BOTH Quickplay and Career Mode independently of SwitchScope!
+        if (plugin.AutoSwitchDrumLanes.Value && song != null)
+        {
+            ApplyAutoDrumLaneSwitch(__instance, song, plugin);
+        }
+
+        if (!plugin.EnableStyleSwitching.Value)
+            return;
+
         bool careerOnly = plugin.Scope.Value == SwitchScope.CareerOnly;
 
         var styleId = GameStyleCatalog.DetectStyle(song, career, careerOnly);
@@ -363,6 +375,9 @@ internal static class Patches
     [HarmonyPatch(typeof(GameManager), "OnDestroy")]
     private static void GameManager_OnDestroy_Postfix(GameManager __instance)
     {
+        // Always restore any auto-switched 4-lane / 5-lane drum players cleanly!
+        RestoreAutoDrumLaneSwitches();
+
         if (_activeGameplayBundle == null)
             return;
 
@@ -627,20 +642,20 @@ internal static class Patches
 
         try
         {
-            bool isLegoScore = string.Equals(key, "Lego", StringComparison.OrdinalIgnoreCase);
-            var border = isLegoScore ? Vector4.zero : new Vector4(16f, 12f, 16f, 12f);
+            bool useSimpleScore = ResolveActiveRbTheme() != null;
+            var border = useSimpleScore ? Vector4.zero : new Vector4(16f, 12f, 16f, 12f);
             var bg = HudSkinManager.TryLoadSprite(key, "score_bg.png", border);
             var ov = HudSkinManager.TryLoadSprite(key, "score_overlay.png", border);
 
             if (bg != null && ScoreBgField?.GetValue(__instance) is Image bgImg && bgImg != null)
             {
                 bgImg.sprite = bg;
-                bgImg.type = isLegoScore ? Image.Type.Simple : Image.Type.Sliced;
+                bgImg.type = useSimpleScore ? Image.Type.Simple : Image.Type.Sliced;
             }
             if (ov != null && ScoreOverlayField?.GetValue(__instance) is Image ovImg && ovImg != null)
             {
                 ovImg.sprite = ov;
-                ovImg.type = isLegoScore ? Image.Type.Simple : Image.Type.Sliced;
+                ovImg.type = useSimpleScore ? Image.Type.Simple : Image.Type.Sliced;
             }
             if (ScoreTextField?.GetValue(__instance) is TextMeshProUGUI scoreTmp && scoreTmp != null)
             {
@@ -763,44 +778,61 @@ internal static class Patches
             {
                 if (isLegoMeter)
                 {
-                    // Widen the Crowd Meter into LEGO Rock Band's iconic chunky tall rectangular LEGO brick!
-                    var sRect = slider.GetComponent<RectTransform>();
-                    if (sRect != null)
-                        sRect.sizeDelta = new Vector2(Mathf.Max(sRect.sizeDelta.x * 1.65f, 38f), sRect.sizeDelta.y);
-
                     var spGlowImg = FailSpGlowField?.GetValue(__instance) as Image;
+                    var pSlidersCheck = FailPlayerSlidersField?.GetValue(__instance) as Slider[];
 
-                    // Also hide any decorative rounded-tube frame images sitting directly on _meterContainer!
-                    if (FailMeterContainerField?.GetValue(__instance) is GameObject meterCont && meterCont != null)
+                    // Scale _bandSlider horizontally (works regardless of RectTransform anchors/LayoutGroups!)
+                    // so the Rock Meter visibly transforms into LEGO Rock Band's chunky tall rectangular brick!
+                    slider.transform.localScale = new Vector3(1.85f, 1.0f, 1.0f);
+
+                    // Disable rounded capsule Mask(s) inside _bandSlider so the green/yellow/red fill renders with crisp 90-degree brick corners!
+                    var masks = slider.GetComponentsInChildren<Mask>(true);
+                    for (int m = 0; m < masks.Length; m++)
                     {
-                        for (int c = 0; c < meterCont.transform.childCount; c++)
-                        {
-                            var ch = meterCont.transform.GetChild(c);
-                            if (ch == null || ch == slider.transform || ch.GetComponentInChildren<Slider>(true) != null)
-                                continue;
-                            var chImg = ch.GetComponent<Image>();
-                            if (chImg != null && chImg != spGlowImg && chImg != fillImg)
-                                chImg.enabled = false;
-                        }
+                        if (masks[m] != null)
+                            masks[m].enabled = false;
                     }
 
-                    // Strip YARG's rounded chrome tube cap/frame siblings & switch fill to sharp square rectangle!
+                    // Keep fillImg.type (Filled/Vertical) intact so YARG's vertical fill updates work, just clear rounded sprite!
                     if (fillImg != null)
-                    {
                         fillImg.sprite = null;
-                        fillImg.type = Image.Type.Simple;
-                    }
-                    var allSliderImgs = slider.GetComponentsInChildren<Image>(true);
-                    for (int k = 0; k < allSliderImgs.Length; k++)
+
+                    // Hide ANY decorative rounded-tube chrome cap / frame images anywhere under FailMeter (except fill, glow, Background, player handles, and GSS_*)
+                    var allMeterImgs = __instance.GetComponentsInChildren<Image>(true);
+                    var debugNames = new List<string>();
+                    for (int k = 0; k < allMeterImgs.Length; k++)
                     {
-                        var ci = allSliderImgs[k];
-                        if (ci == null || ci == fillImg || ci == spGlowImg || ci.gameObject.name.StartsWith("GSS_", StringComparison.Ordinal))
+                        var ci = allMeterImgs[k];
+                        if (ci == null)
+                            continue;
+                        if (debugNames.Count < 24)
+                            debugNames.Add($"{ci.gameObject.name}(en={ci.enabled})");
+
+                        if (ci == fillImg || ci == spGlowImg || ci.gameObject.name.StartsWith("GSS_", StringComparison.Ordinal))
                             continue;
                         if (ci.gameObject.name.Equals("Background", StringComparison.OrdinalIgnoreCase))
                             continue;
-                        // Hide rounded chrome endcaps / borders so ONLY the chunky LEGO brick frame + lens show!
+
+                        bool isPlayerSliderChild = false;
+                        if (pSlidersCheck != null)
+                        {
+                            for (int p = 0; p < pSlidersCheck.Length; p++)
+                            {
+                                if (pSlidersCheck[p] != null && ci.transform.IsChildOf(pSlidersCheck[p].transform))
+                                {
+                                    isPlayerSliderChild = true;
+                                    break;
+                                }
+                            }
+                        }
+                        if (isPlayerSliderChild)
+                            continue;
+
                         ci.enabled = false;
                     }
+
+                    if (Plugin.Instance?.LogStyleChanges.Value == true)
+                        Plugin.Log?.LogInfo($"[FailMeter-Lego] Transformed meter (scaleX=1.85). Images: {string.Join(", ", debugNames)}");
                 }
 
                 var bgTr = slider.transform.Find("Background");
@@ -1487,6 +1519,114 @@ internal static class Patches
             || string.Equals(key, "RB3", StringComparison.OrdinalIgnoreCase)
             || string.Equals(key, "Beatles", StringComparison.OrdinalIgnoreCase)
             || string.Equals(key, "GreenDay", StringComparison.OrdinalIgnoreCase);
+    }
+
+    private static void ApplyAutoDrumLaneSwitch(GameManager gm, SongEntry song, Plugin plugin)
+    {
+        try
+        {
+            var players = gm.YargPlayers ?? PlayerContainer.Players;
+            if (players == null || players.Count == 0)
+                return;
+
+            // Detect song origin regardless of SwitchScope (so Quickplay gets GH 5-lane drums too!)
+            var detected = GameStyleCatalog.DetectStyle(song, GlobalVariables.State.CurrentCareer, careerOnly: false);
+            bool isGhSong = detected is GameStyleId.GH1_2_80s or GameStyleId.GH3_Aerosmith or GameStyleId.GH_Modern;
+
+            bool has5Lane = song.HasInstrument(Instrument.FiveLaneDrums);
+            bool hasPro = song.HasInstrument(Instrument.ProDrums);
+            bool has4Lane = song.HasInstrument(Instrument.FourLaneDrums);
+
+            bool wantFiveLane = (isGhSong && has5Lane)
+                || (!hasPro && !has4Lane && has5Lane);
+
+            GameMode targetMode;
+            Instrument targetInst;
+            if (wantFiveLane)
+            {
+                targetMode = GameMode.FiveLaneDrums;
+                targetInst = Instrument.FiveLaneDrums;
+            }
+            else
+            {
+                targetMode = GameMode.FourLaneDrums;
+                targetInst = plugin.PreferredFourLaneDrumMode.Value == FourLaneDrumTarget.ProDrums && hasPro
+                    ? Instrument.ProDrums
+                    : (has4Lane ? Instrument.FourLaneDrums : Instrument.ProDrums);
+            }
+
+            if (!song.HasInstrument(targetInst))
+                return;
+
+            for (int i = 0; i < players.Count; i++)
+            {
+                var player = players[i];
+                if (player == null || player.IsReplay || player.SittingOut || player.Profile == null)
+                    continue;
+
+                var prof = player.Profile;
+                bool isDrumPlayer = prof.GameMode == GameMode.FourLaneDrums
+                    || prof.GameMode == GameMode.FiveLaneDrums
+                    || prof.CurrentInstrument == Instrument.FourLaneDrums
+                    || prof.CurrentInstrument == Instrument.ProDrums
+                    || prof.CurrentInstrument == Instrument.FiveLaneDrums;
+                if (!isDrumPlayer)
+                    continue;
+
+                if (prof.GameMode == targetMode && prof.CurrentInstrument == targetInst)
+                    continue;
+
+                if (player.DeviceInfo == null || !player.DeviceInfo.HasGameplayBindingsForMode(targetMode))
+                {
+                    Plugin.Log?.LogInfo($"[AutoDrums] Skipped switching '{prof.Name}' to {targetMode} for '{song.Name}' — no {targetMode} bindings mapped on this profile yet.");
+                    continue;
+                }
+
+                var origMode = prof.GameMode;
+                var origInst = prof.CurrentInstrument;
+                SwappedDrumPlayers.Add((player, origMode, origInst));
+
+                prof.GameMode = targetMode;
+                prof.CurrentInstrument = targetInst;
+                player.DeviceInfo.RefreshGameMode();
+                player.RefreshPresets();
+
+                if (plugin.LogStyleChanges.Value)
+                {
+                    Plugin.Log?.LogInfo(
+                        $"[AutoDrums] Switched '{prof.Name}' {origMode}/{origInst} -> {targetMode}/{targetInst} for '{song.Name}' (GH={isGhSong}).");
+                }
+            }
+        }
+        catch (Exception ex)
+        {
+            Plugin.Log?.LogWarning($"[AutoDrums] Error switching drum mode: {ex.Message}");
+        }
+    }
+
+    private static void RestoreAutoDrumLaneSwitches()
+    {
+        if (SwappedDrumPlayers.Count == 0)
+            return;
+
+        for (int i = 0; i < SwappedDrumPlayers.Count; i++)
+        {
+            var (player, origMode, origInst) = SwappedDrumPlayers[i];
+            if (player == null || player.Profile == null)
+                continue;
+            try
+            {
+                player.Profile.GameMode = origMode;
+                player.Profile.CurrentInstrument = origInst;
+                player.DeviceInfo?.RefreshGameMode();
+                player.RefreshPresets();
+            }
+            catch (Exception ex)
+            {
+                Plugin.Log?.LogWarning($"[AutoDrums] Non-fatal error restoring drum mode: {ex.Message}");
+            }
+        }
+        SwappedDrumPlayers.Clear();
     }
 
     private static void HideSongInfoImmediate(SongInfoText songInfo, string reason)

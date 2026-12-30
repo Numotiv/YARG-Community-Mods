@@ -25,12 +25,18 @@ public enum HighwayPickMode
     FirstOnly,
 }
 
+public enum FourLaneDrumTarget
+{
+    ProDrums,
+    FourLaneDrums,
+}
+
 [BepInPlugin(PluginGuid, PluginName, PluginVersion)]
 public sealed class Plugin : BaseUnityPlugin
 {
     public const string PluginGuid = "community.yarg.gamestyleswitcher";
     public const string PluginName = "YARG Game Style Switcher";
-    public const string PluginVersion = "1.7.3";
+    public const string PluginVersion = "1.8.0";
 
     internal static ManualLogSource Log { get; private set; }
     internal static Plugin Instance { get; private set; }
@@ -57,6 +63,8 @@ public sealed class Plugin : BaseUnityPlugin
     internal ConfigEntry<bool> EnableLegoBrickNotes { get; private set; }
     internal ConfigEntry<SongInfoVideoMode> HideSongInfoOnVideo { get; private set; }
     internal ConfigEntry<bool> HideNightlyWatermark { get; private set; }
+    internal ConfigEntry<bool> AutoSwitchDrumLanes { get; private set; }
+    internal ConfigEntry<FourLaneDrumTarget> PreferredFourLaneDrumMode { get; private set; }
     internal ConfigEntry<bool> LogStyleChanges { get; private set; }
 
     private Harmony _harmony;
@@ -193,8 +201,20 @@ public sealed class Plugin : BaseUnityPlugin
             "Hide the 'NIGHTLY' build tag watermark in the top-left corner of YARG Nightly (live-toggleable in F1).");
         HideNightlyWatermark.SettingChanged += (_, _) => Patches.ApplyNightlyWatermarkVisibility();
 
+        AutoSwitchDrumLanes = Config.Bind(
+            "5. Auto Drum Mode (Quickplay + Career)",
+            "Auto-Switch 4-Lane Pro / 5-Lane Drums",
+            true,
+            "Automatically switch active drum players to 5-Lane Drums (Purple Kick + Orange Cymbal!) on Guitar Hero songs and 4-Lane Pro Drums on Rock Band / 4-lane songs — works in BOTH Quickplay and Career Mode! Cleanly restores your original drum mode on exit.");
+
+        PreferredFourLaneDrumMode = Config.Bind(
+            "5. Auto Drum Mode (Quickplay + Career)",
+            "Preferred 4-Lane Mode (Rock Band / 4-Lane Songs)",
+            FourLaneDrumTarget.ProDrums,
+            "Which 4-lane drum instrument to switch to on Rock Band and non-GH songs: ProDrums (default, with cymbals) or FourLaneDrums (pads only).");
+
         LogStyleChanges = Config.Bind(
-            "4. Diagnostics",
+            "6. Diagnostics",
             "Log Active Style Changes",
             true,
             "Write a summary line to BepInEx/LogOutput.log whenever a song style, custom highway texture, or HUD override is applied.");

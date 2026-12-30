@@ -28,6 +28,7 @@ internal static class LegoNoteBuilder
     private static readonly Dictionary<string, Mesh> TrayMeshCache = new();
     private static readonly Dictionary<string, Mesh> StudsMeshCache = new();
     private static Texture2D _legoShadingGradTex;
+    private static Texture2D _legoTrayGradTex;
     private static Texture2D _legoSubtleShineTex;
 
     private static readonly int BaseMapId = Shader.PropertyToID("_BaseMap");
@@ -152,10 +153,14 @@ internal static class LegoNoteBuilder
             // 1. Sleek colored 1x2 LEGO plate + 2 cylindrical studs
             var brickGo = CreateChildMesh("GSS_LegoBrick", themeNote.transform, bodyMesh, bodyMat, renderers[0]);
 
-            // 2. Iconic metallic Rock Band note tray & side endcap border cradling the LEGO brick!
+            // 2. Iconic dark-chrome Rock Band note tray & slim silver side endcap collar cradling the LEGO brick!
             if (buildTray && TrayMeshCache.TryGetValue(key, out var cachedTray) && cachedTray != null)
             {
-                CreateChildMesh("GSS_LegoTray", themeNote.transform, cachedTray, metalMat, renderers[0]);
+                var trayMat = new Material(metalMat) { hideFlags = HideFlags.HideAndDontSave };
+                EnsureShadingTextures();
+                if (trayMat.HasProperty(BaseMapId)) trayMat.SetTexture(BaseMapId, _legoTrayGradTex);
+                if (trayMat.HasProperty(ShineMapId)) trayMat.SetTexture(ShineMapId, _legoSubtleShineTex);
+                CreateChildMesh("GSS_LegoTray", themeNote.transform, cachedTray, trayMat, renderers[0]);
             }
 
             // 3. Crisp bright white/silver studs on HOPO LEGO bricks for instant readability
@@ -243,6 +248,25 @@ internal static class LegoNoteBuilder
             _legoShadingGradTex = tex;
         }
 
+        if (_legoTrayGradTex == null)
+        {
+            // Sleek dark-gunmetal / brushed-silver collar LUT (so the note tray frames the brick cleanly instead of glaring pure white!)
+            var ttex = new Texture2D(8, 32, TextureFormat.RGBA32, false);
+            ttex.wrapMode = TextureWrapMode.Clamp;
+            ttex.filterMode = FilterMode.Bilinear;
+            ttex.hideFlags = HideFlags.HideAndDontSave;
+            for (int y = 0; y < 32; y++)
+            {
+                float v = y / 31f;
+                float lum = Mathf.Lerp(0.14f, 0.56f, v);
+                var col = new Color(lum, lum, lum * 1.04f, 1f);
+                for (int x = 0; x < 8; x++)
+                    ttex.SetPixel(x, y, col);
+            }
+            ttex.Apply();
+            _legoTrayGradTex = ttex;
+        }
+
         if (_legoSubtleShineTex == null)
         {
             // Very soft uniform satin plastic specular map (removes harsh black chrome streaks while keeping gentle ABS shine!)
@@ -314,26 +338,26 @@ internal static class LegoNoteBuilder
         }
         else
         {
-            // Metallic base tray + crisp silver left/right endcap bumpers cradling the LEGO brick (matches real LRB!)
-            float trayBaseH = Mathf.Max(size.y * 0.24f, 0.022f);
-            float bumperW = studCount == 2 ? fullW * 0.085f : fullW * 0.03f;
-            float bumperH = Mathf.Max(size.y * 0.46f, 0.040f);
+            // Slim dark-chrome base rim + brushed-silver left/right endcap bumpers cradling the LEGO brick!
+            float trayBaseH = Mathf.Max(size.y * 0.16f, 0.014f);
+            float bumperW = studCount == 2 ? fullW * 0.060f : fullW * 0.025f;
+            float bumperH = Mathf.Max(size.y * 0.44f, 0.036f);
 
-            float bw = buildTray ? (fullW - bumperW * 1.90f) : fullW;
-            float bd = buildTray ? (fullD * 0.88f) : fullD;
-            float brickBaseY = buildTray ? (minY + trayBaseH * 0.52f) : minY;
-            float bodyH = Mathf.Max(size.y * (isHopo ? 0.38f : 0.46f), 0.036f);
-            float studH = Mathf.Max(size.y * (isHopo ? 0.26f : 0.27f), 0.026f);
+            float bw = buildTray ? (fullW - bumperW * 1.75f) : fullW;
+            float bd = buildTray ? (fullD * 0.92f) : fullD;
+            float brickBaseY = buildTray ? (minY + trayBaseH * 0.45f) : minY;
+            float bodyH = Mathf.Max(size.y * (isHopo ? 0.42f : 0.50f), 0.038f);
+            float studH = Mathf.Max(size.y * (isHopo ? 0.27f : 0.29f), 0.028f);
             float bodyTopY = brickBaseY + bodyH;
 
             if (buildTray)
             {
-                // Sleek lower metallic base plate framing front, back, and bottom of the LEGO brick!
-                AddShadedBeveledBox(trayVerts, trayNorms, trayUvs, trayTris, center.x, minY, center.z, fullW, trayBaseH, fullD, fullD * 0.08f, vSideBot: 0.22f, vSideTop: 0.58f, vTop: 0.84f, vBevel: 0.94f);
-                // Left & right metallic Rock Band side endcap bumpers hugging the LEGO brick!
+                // Thin dark gunmetal base plate rim underneath the LEGO brick
+                AddShadedBeveledBox(trayVerts, trayNorms, trayUvs, trayTris, center.x, minY, center.z, fullW, trayBaseH, fullD, fullD * 0.06f, vSideBot: 0.10f, vSideTop: 0.35f, vTop: 0.45f, vBevel: 0.65f);
+                // Slim brushed-silver left & right endcap bumpers hugging both sides of the brick!
                 float sideX = fullW * 0.5f - bumperW * 0.5f;
-                AddShadedBeveledBox(trayVerts, trayNorms, trayUvs, trayTris, center.x - sideX, minY, center.z, bumperW, bumperH, fullD * 0.96f, bumperW * 0.25f, vSideBot: 0.28f, vSideTop: 0.72f, vTop: 0.92f, vBevel: 0.98f);
-                AddShadedBeveledBox(trayVerts, trayNorms, trayUvs, trayTris, center.x + sideX, minY, center.z, bumperW, bumperH, fullD * 0.96f, bumperW * 0.25f, vSideBot: 0.28f, vSideTop: 0.72f, vTop: 0.92f, vBevel: 0.98f);
+                AddShadedBeveledBox(trayVerts, trayNorms, trayUvs, trayTris, center.x - sideX, minY, center.z, bumperW, bumperH, fullD * 0.96f, bumperW * 0.28f, vSideBot: 0.18f, vSideTop: 0.58f, vTop: 0.85f, vBevel: 0.95f);
+                AddShadedBeveledBox(trayVerts, trayNorms, trayUvs, trayTris, center.x + sideX, minY, center.z, bumperW, bumperH, fullD * 0.96f, bumperW * 0.28f, vSideBot: 0.18f, vSideTop: 0.58f, vTop: 0.85f, vBevel: 0.95f);
             }
 
             // Sleek glossy-satin 1x2 LEGO plate nested cleanly inside the metallic tray
