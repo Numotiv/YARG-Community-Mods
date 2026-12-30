@@ -761,19 +761,67 @@ internal static class Patches
             var fillImg = FailFillImageField?.GetValue(__instance) as Image;
             if (slider != null)
             {
+                if (isLegoMeter)
+                {
+                    // Widen the Crowd Meter into LEGO Rock Band's iconic chunky tall rectangular LEGO brick!
+                    var sRect = slider.GetComponent<RectTransform>();
+                    if (sRect != null)
+                        sRect.sizeDelta = new Vector2(Mathf.Max(sRect.sizeDelta.x * 1.65f, 38f), sRect.sizeDelta.y);
+
+                    var spGlowImg = FailSpGlowField?.GetValue(__instance) as Image;
+
+                    // Also hide any decorative rounded-tube frame images sitting directly on _meterContainer!
+                    if (FailMeterContainerField?.GetValue(__instance) is GameObject meterCont && meterCont != null)
+                    {
+                        for (int c = 0; c < meterCont.transform.childCount; c++)
+                        {
+                            var ch = meterCont.transform.GetChild(c);
+                            if (ch == null || ch == slider.transform || ch.GetComponentInChildren<Slider>(true) != null)
+                                continue;
+                            var chImg = ch.GetComponent<Image>();
+                            if (chImg != null && chImg != spGlowImg && chImg != fillImg)
+                                chImg.enabled = false;
+                        }
+                    }
+
+                    // Strip YARG's rounded chrome tube cap/frame siblings & switch fill to sharp square rectangle!
+                    if (fillImg != null)
+                    {
+                        fillImg.sprite = null;
+                        fillImg.type = Image.Type.Simple;
+                    }
+                    var allSliderImgs = slider.GetComponentsInChildren<Image>(true);
+                    for (int k = 0; k < allSliderImgs.Length; k++)
+                    {
+                        var ci = allSliderImgs[k];
+                        if (ci == null || ci == fillImg || ci == spGlowImg || ci.gameObject.name.StartsWith("GSS_", StringComparison.Ordinal))
+                            continue;
+                        if (ci.gameObject.name.Equals("Background", StringComparison.OrdinalIgnoreCase))
+                            continue;
+                        // Hide rounded chrome endcaps / borders so ONLY the chunky LEGO brick frame + lens show!
+                        ci.enabled = false;
+                    }
+                }
+
                 var bgTr = slider.transform.Find("Background");
                 var bgImg = bgTr != null ? bgTr.GetComponent<Image>() : slider.GetComponent<Image>();
                 if (frame != null && bgImg != null && bgImg != fillImg)
                 {
                     bgImg.sprite = frame;
                     bgImg.type = isLegoMeter ? Image.Type.Simple : Image.Type.Sliced;
+                    if (isLegoMeter)
+                    {
+                        bgImg.enabled = true;
+                        bgImg.color = Color.white;
+                    }
                 }
 
-                // Authentic Rock Band glossy glass lens (or tall 3D LEGO brick cap & seams!) overlay on top of the Crowd Meter bar
+                // Authentic Rock Band glossy glass lens (or tall 3D LEGO brick cap & outline!) overlay on top of the Crowd Meter bar
                 if (lens != null && slider.transform.Find("GSS_FailLens") == null)
                 {
                     var lensGo = new GameObject("GSS_FailLens", typeof(RectTransform), typeof(Image));
                     lensGo.transform.SetParent(slider.transform, false);
+                    lensGo.transform.SetAsLastSibling();
                     var lr = lensGo.GetComponent<RectTransform>();
                     lr.anchorMin = Vector2.zero;
                     lr.anchorMax = Vector2.one;
@@ -783,7 +831,7 @@ internal static class Patches
                     lImg.sprite = lens;
                     lImg.type = isLegoMeter ? Image.Type.Simple : Image.Type.Sliced;
                     lImg.raycastTarget = false;
-                    lImg.color = new Color(1f, 1f, 1f, isLegoMeter ? 0.85f : 0.55f);
+                    lImg.color = new Color(1f, 1f, 1f, isLegoMeter ? 1.0f : 0.55f);
                 }
             }
 
