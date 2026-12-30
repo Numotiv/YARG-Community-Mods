@@ -7,7 +7,7 @@ Clean, plug-and-play community mods and progression-based Career Mode setlists f
 | Component | What It Does | YARG Version | Requires BepInEx? |
 | :--- | :--- | :--- | :--- |
 | **[1. Pro Cymbal Toggles](#1-yarg-pro-cymbal-toggles-yargcymbaltogglesdll)** | Rock Band-style selective Pro Drum cymbal toggles (play Pro Drums with 1 or 2 cymbals!) + anti-static burst & noise filter | **Stable & Nightly** | Yes (auto-installed) |
-| **[2. Game Style Switcher](#2-yarg-game-style-switcher-yarggamestyleswitcherdll)** | Auto-switches authentic visuals (round vs rectangular gems, camera, fretboard, Star Power colors) **and** authentic era timing engines per GH/RB game + keeps the classic blue multiplier circle + auto-hides overlapping intro text on Rock Band videos | **Nightly** | Yes (auto-installed) |
+| **[2. Game Style Switcher](#2-yarg-game-style-switcher-yarggamestyleswitcherdll)** | Pure-native per-game switcher for Guitar Hero, Rock Band, and Stage Tour — swaps YARG's built-in themes, straight-rail cameras, highway translucency, timing engines, Rock Meter difficulty, Band Streak mode, Star Power / Overdrive / Stage Power colors & ready text, **Auto 4-Lane Pro ↔ 5-Lane Drums** (Quickplay + Career), and clean HUD toggles | **Nightly** | Yes (auto-installed) |
 | **[3. 33 Classic Careers](#3-33-classic-career-mode-campaigns-careers)** | Authentic venue-by-venue campaigns with real city/venue names, mandatory Encores, Boss Battles & Quest Mode for Guitar Hero 1–Warriors of Rock + On Tour, Rock Band 1–4, LEGO (w/ Rock Power Challenges), Beatles & Green Day — including dedicated Solo Instrument Tours! | **Nightly** | No |
 
 ---
@@ -15,9 +15,9 @@ Clean, plug-and-play community mods and progression-based Career Mode setlists f
 ## 1-Click Install (Windows — Easiest Method)
 
 1. Download whichever `.zip` you want from **[Releases](https://github.com/Numotiv/YARG-Community-Mods/releases/latest)**:
-   - `YARG-Complete-Community-Pack-v1.8.0.zip` *(all 3 together — pick what you want in the installer)*
+   - `YARG-Complete-Community-Pack-v2.1.0.zip` *(all 3 together — pick what you want in the installer)*
    - `YARG-Pro-Cymbal-Toggles-v1.0.0.zip` *(just the 1/2/3-cymbal Pro Drums & anti-static mod)*
-   - `YARG-Game-Style-Switcher-v1.8.0.zip` *(just the era style/timing/Rock Meter/Band Streak switcher — CareerOnly by default, **Auto 4-Lane Pro ↔ 5-Lane Drums in Quickplay + Career**, full Rock Band Overdrive/Beatlemania FX, metallic-tray 3D LEGO brick notes + exploding LEGO hit bricks, Guitar Hero native era-skinned/repositioned HUD & crackling lightning, and Nightly watermark toggle!)*
+   - `YARG-Game-Style-Switcher-v2.1.0.zip` *(just the pure-native era style, timing engine, Rock Meter, Band Streak, Auto 4-Lane/5-Lane Drums & clean HUD mod)*
    - `YARG-Classic-Careers-Pack-v1.2.0.zip` *(just the 33 authentic Career Mode setlists)*
 2. **Close YARG** if it is currently running.
 3. Extract the `.zip` anywhere (Desktop, Downloads, etc.) and double-click **`Install.bat`**.
@@ -48,49 +48,35 @@ Finally play **Pro Drums** on a 1-cymbal or 2-cymbal drum kit (such as Hi-Hat + 
 ---
 
 ### 2. YARG Game Style Switcher (`Yarg.GameStyleSwitcher.dll`)
-Automatically hot-swaps YARG Nightly's **look and timing feel** to match whichever Guitar Hero or Rock Band game you're playing — and cleanly restores your default profile when you exit back to menus (never overwrites your saved profile on disk!).
+**Pure Native Edition (`v2.1.0`) — Zero external images, meshes, or custom HUD overlays!**  
+Automatically hot-swaps YARG Nightly's **built-in** themes, cameras, highway translucency, note/rail/bar colors, timing engines, Rock Meter difficulty, and Band Streak rules to match whichever Guitar Hero, Rock Band, or Stage Tour game you're playing — and cleanly restores your default profile when you exit back to menus (never overwrites your saved profile on disk!).
 
-| Detected Game Era | Gems / Theme | Camera | Fretboard & Star Power | Authentic Timing Engine |
+| Detected Game Era | Native Theme | Camera | Native Fretboard & Power Color | Authentic Timing Engine |
 | :--- | :--- | :--- | :--- | :--- |
-| **GH1 / GH2 / GH80s / On Tour** | `Circular (Beta)` | `Hero 2` | Dark PS2 GH + Cyan SP | Strict `±70 ms` (no infinite FE) |
-| **GH3 / GH: Aerosmith** | `Circular (Beta)` | `Hero 3` | Obsidian/Crimson GH3 + Cyan SP | Classic loose `±90 ms` + Infinite FE |
-| **GHWT / GHM / GHSH / GH5 / Band Hero / GHVH / WoR** | `Circular (Beta)` | `Hero Traveling the World` | Steel-Blue GH + Cyan SP | `±80 ms` Guitar / `±75 ms` Drums + Infinite FE |
-| **Rock Band 1 / AC/DC** | `Rectangular` | Straight-rail `RB1` (`Curve=0`) | ~72% translucent dark smoked glass + Gold OD scrollwork | Tight `±50 ms` (no lanes) |
-| **Rock Band 2 / Beatles / LEGO / Green Day** | `Rectangular` | Straight-rail `RB2 Era` (`Curve=0`) | ~72–76% translucent game-themed smoked glass + Gold OD | `±55 ms` (no lanes) |
-| **Rock Band 3 / Blitz** | `Rectangular` | Straight-rail `RB3` (`Curve=0`) | ~82% smoky navy glass w/ blue filigree + Gold OD | `±55 ms` + **Lanes enabled** |
-| **Rock Band 4 / Rivals / VR** | `Rectangular` | Straight-rail `RB4` (`Curve=0`) | ~89% sleek dark modern glass + Gold OD | `±60 ms` + **Lanes enabled** |
+| **GH1 / GH2 / GH80s / On Tour** | `Circular (Beta)` | Straight-rail `Hero 2` | Dark PS2 GH + **Cyan** Star Power | Strict `±70 ms` (no infinite FE) |
+| **GH3 / GH: Aerosmith** | `Circular (Beta)` | Straight-rail `Hero 3` | Obsidian/Crimson GH3 + **Cyan** Star Power | Classic loose `±90 ms` + Infinite FE |
+| **GHWT / GHM / GHSH / GH5 / Band Hero / GHVH / WoR** | `Circular (Beta)` | Straight-rail `Hero World` | Steel-Blue GH + **Cyan** Star Power | `±80 ms` Guitar / `±75 ms` Drums + Infinite FE |
+| **Rock Band 1 / AC/DC** | `Rectangular` | Straight-rail `RB1` (`Curve=0`) | ~72% translucent dark smoked glass + **Gold** Overdrive | Tight `±50 ms` (no lanes) |
+| **Rock Band 2 / Beatles / LEGO / Green Day** | `Rectangular` | Straight-rail `RB2 Era` (`Curve=0`) | ~72–76% translucent smoked glass + **Gold** Overdrive | `±55 ms` (no lanes) |
+| **Rock Band 3 / Blitz** | `Rectangular` | Straight-rail `RB3` (`Curve=0`) | ~82% smoky navy glass + **Gold** Overdrive | `±55 ms` + **Lanes enabled** |
+| **Rock Band 4 / Rivals / VR** | `Rectangular` | Straight-rail `RB4` (`Curve=0`) | ~89% sleek dark modern glass + **Gold** Overdrive | `±60 ms` + **Lanes enabled** |
+| **Stage Tour** | `Rectangular` | Straight-rail `Modern` (`Curve=0`) | ~85% deep dark slate glass + **Fiery Orange** Stage Power | Modern `±70 ms` + Infinite FE + **Lanes enabled** |
 
-- **Authentic Guitar Hero Era Native HUD & Rail-Calibrated Crackling Lightning (`Authentic Guitar Hero Era FX & Lightning`):**
-  - **Era-Authentic Native YARG HUD (Zero Duplicate Widgets!):** Skins YARG's own native ScoreBox, 5 Stars, Solo Box, and Rock Meter with Guitar Hero era frames, sharp beveled 5-point GH stars, era-colored condensed rock numerals (neon green-gold on GH3!), and cyan-pulsing instrument medallions — and cleanly repositions ScoreBox to the lower-left highway flank and Rock Meter to the right flank in GH single-player (without modifying saved HUD positions!).
-  - **Live Crackling Moving Lightning Rails & `"STAR POWER!"` Callout:** Real animated 28fps jagged electric-cyan lightning bolts + outward forks crackling along the exact measured angle of both outer rails during Star Power + blazing HDR cyan 3D rails + popping electric sparks + `"STAR POWER!"` rock callout!
-- **Authentic Per-Game Rock Meter Difficulty & Band Streak Mode (`Switch Rock Meter Difficulty` & `Switch Band Streak Mode`):**
-  - Automatically matches each game's real Rock/Crowd Meter feel (unforgiving RB1 & GH1/2/3, balanced RB2/RB3/GHWT/GH5, family-friendly LEGO RB & Band Hero, accessible RB4) without modifying your saved profile.
-  - Automatically configures Band Note Streak per game (`Off` for all Rock Band games, `Strict` for GH1–GHVH where any miss resets the shared streak, `Lenient` for GH5 / Band Hero / Warriors of Rock).
-- **Authentic Rock Band Era FX & Animations (`Authentic Rock Band Era FX & Animations`):**
-  - **Reactive 3D Metallic Side Rails:** Brushed chrome (RB1/2/3/LEGO), vintage champagne-bronze (Beatles), dark titanium (RB4) rails smoothly shift to electric blue in Bass Groove and ignite in pulsing HDR gold during Overdrive!
-  - **Authentic Overdrive / Beatlemania Callouts & Sunbursts:** Rewrites `STAR POWER READY!` → `OVERDRIVE READY!` (or `BEATLEMANIA READY!` on The Beatles: Rock Band), and triggers an animated spinning golden sunburst `OVERDRIVE!` / `BEATLEMANIA!` callout banner + `GOLD STARS!` celebration burst!
-  - **Overdrive Golden Screen Aura & Rising Sparkles:** Subtle warm golden perimeter flash/breathing aura + rising golden sparkles along the Crowd Meter and highway flanks while Overdrive is draining (toggleable in `F1`).
-  - **Progressive Multiplier Colors & Punch Animations:** Classic RB1/2 blue → gold OD, and authentic RB3/RB4 progressive ramp (`2x` amber → `3x` emerald → `4x` sapphire → `5x/6x` Bass Groove cyan → `OD` gold) with a snappy scale-pop on multiplier jumps!
-  - **Crowd Meter Glossy Glass Lens, Instrument Medallions & Overdrive Halo:** Wraps every sliding instrument icon in an authentic era-matched circular medallion (black disc + white ring + crisp white Fender/Gibson/Drums/Mic/Keys silhouettes!) with a pulsing golden sunburst halo during Overdrive!
-  - **Procedural 3D LEGO Brick Notes (`3D LEGO Brick Notes`):** On **LEGO Rock Band**, dynamically replaces rectangular notes with procedural 3D glossy 1x2 LEGO bricks topped with two raised cylindrical LEGO studs (plus white-studded HOPOs, 1x6 studded Open bars, and round studded Cymbal dishes) inheriting YARG's live note colors & Overdrive glow!
-  - **Auto-Switch 4-Lane Pro ↔ 5-Lane Drums (Quickplay + Career!):** Automatically switches drum players to **5-Lane Drums** (Purple Kick + Orange Cymbal!) on Guitar Hero songs and native 5-lane charts, and **4-Lane Pro Drums** on Rock Band / 4-lane songs — works in **both Quickplay and Career Mode** independently of `Switch Scope`, uses your existing profile bindings (`DeviceInfo.RefreshGameMode()`), and cleanly restores your original mode on exit!
-  - **Hide Nightly Build Watermark (`Hide Nightly Build Watermark`):** Cleanly hides YARG Nightly's top-left `NIGHTLY` build tag (live-toggleable in `F1`).
-- **Authentic Per-Game Highway Translucency (`Authentic Per-Game Highway Transparency`):** Calibrated directly against real gameplay footage — Rock Band 1/2/LEGO/Green Day/Beatles render as authentic smoked glass (~72–76% opacity) letting stage venues & videos shine through behind crisp notes and rails, while RB3 (~82%), RB4 (~89%), and GH eras (~79–96%) each match their real transparency (toggleable in `F1`).
-- **Authentic Straight-Rail Rock Band Cameras (`Authentic Straight-Rail Rock Band Cameras`):** Replaces YARG's curved downward-bending `The Band 1–4` presets (`CurveFactor = 0.5`) with flat, straight-rail cameras (`CurveFactor = 0`) calibrated to real RB1–RB4 gameplay angles (toggleable in `F1`).
-- **Classic Blue Multiplier Circle Fix:** YARG normally tints the `1x / 2x / 3x / 4x` streak circle red whenever a custom timing engine is active. **`Keep Classic Blue Multiplier Circle`** (ON by default in `F1`) keeps the normal blue multiplier circle while keeping the authentic era timing engine active.
-- **Authentic Guitar Hero Cyan Star Power Notes:** When Star Power is actively draining on any Guitar Hero game, **every note and sustain tail on the highway turns electric cyan blue** (works on Guitar/Bass and Drums!), snapping right back to normal colors when Star Power ends.
-- **Drop-In Per-Game / Per-Instrument / Multi-Character Highway Textures:** Automatically creates `Highways/<Game>/` folders next to the plugin DLL (`GH1`, `GH2`, `GH80s`, `GH3`, `GHA`, `GHWT`, `GHM`, `GHSH`, `GH5`, `BH`, `GHVH`, `GHWoR`, `RB1`, `RB2`, `RB3`, `RB4`, `Beatles`, `Lego`, `GreenDay`):
-  - **Rock Band per-instrument highways:** Drop `guitar.png`, `bass.png`, `drums.png`, or `keys.png` inside e.g. `Highways/RB1/` to give each instrument its own authentic track pattern!
-  - **Guitar Hero character highways:** Drop multiple `.png`/`.jpg` character highways into e.g. `Highways/GH3/` (`axel_steel.png`, `johnny_napalm.png`, `slash.png`, etc.) and the mod picks one automatically per song (`RandomPerSong` or `FirstOnly` in `F1`)!
-  - **Optional side rails:** Add `side.png` or `<name>_side.png` to customize track trim edges too.
-- **Drop-In Per-Game 2D HUD Skins (`HUD/<Game>/`):** Automatically creates `HUD/<Game>/` folders next to the plugin DLL (`RB1`, `RB2`, `RB3`, `RB4`, `Beatles`, `Lego`, `GreenDay`, `GH1`–`GHWoR`). Drop in `star_empty.png`, `star_progress.png`, `star_filled.png`, `star_gold.png`, `score_bg.png`, `score_overlay.png`, `solo_normal.png`, `solo_perfect.png`, `solo_messy.png`, `fail_frame.png`, `fail_lens.png`, `inst_badge_ring.png`, or `icon_guitar/bass/drums/vocals/keys.png` to hot-swap Stars, Score Box, Solo Box, Rock Meter frames, and instrument medallions per game (toggleable in `F1`)!
-- **Pro Drums Safe:** On Guitar Hero games, 4-Lane / Pro Drums keeps standard Rock Band pad/cymbal & Orange kick colors while turning Star Power cyan.
-- **Smart Video Intro Banner Fix:** Pre-recorded Rock Band venue videos bake their own top-left song title card into the video, overlapping YARG's `SongInfoText` banner. This mod **automatically hides YARG's top-left intro text on Rock Band per-song videos** while keeping it visible on Guitar Hero videos (which have clean stage footage without baked-in text) and non-video songs.
-- **Live `F1` Settings:**
-  - `Switch Scope`: **CareerOnly** (default — keeps Quickplay pure vanilla YARG!) or **Always** (Career + Quickplay)
-  - Independently toggle **Switch Visuals**, **Switch Timing Engine**, **Keep Classic Blue Multiplier Circle**, **Guitar Hero Cyan Notes During Star Power**, and **Enable Custom Highway Textures**
-  - `Multiple Highway Selection Mode`: **RandomPerSong** / **FirstOnly**
-  - `Auto-Hide Song Intro Banner on Videos`: **RockBandVideosOnly** (default) / **AllSongVideos** / **Never**
+- **100% Native YARG Visuals (Zero External Art):** Keeps YARG's clean native Score Box, Stars, Rock Meter, Solo Box, and Strikeline across every game — no hacky overlays, no broken shaders, and zero extra asset folders required.
+- **CareerOnly by Default:** Keeps Quickplay pure vanilla YARG visually while automatically styling Career Mode per game (switchable to `Always` in `F1` if you want it in Quickplay too).
+- **Auto-Switch 4-Lane Pro ↔ 5-Lane Drums (Quickplay + Career!):** Automatically switches active drum players to **5-Lane Drums** (Purple Kick + Orange Cymbal) on Guitar Hero songs and native 5-lane charts, and **4-Lane Pro Drums** (or 4-Lane Pads) on Rock Band / 4-lane songs — works in **both Quickplay and Career Mode** independently of `Switch Scope`, uses your existing profile bindings, and cleanly restores your original drum mode on exit!
+- **Authentic Per-Game Rock Meter Difficulty & Band Streak Mode:**
+  - Automatically matches each game's real Rock/Crowd Meter feel (`Hard` for RB1 & GH1/2/3/WoR, `Normal` for RB2/RB3/GHWT/GH5/Stage Tour, `Casual` for LEGO RB / Band Hero / RB4).
+  - Automatically sets Band Note Streak per game (`Off` for Rock Band & Stage Tour, `Strict` for GH1–GHVH, `Lenient` for GH5 / Band Hero / Warriors of Rock).
+- **Active Power Note, Rail & Ready-Banner Tints:**
+  - **Guitar Hero:** Turns all notes, sustain tails, 3D side rails, and Star Power bar **electric cyan blue** while Star Power is actively draining.
+  - **Stage Tour:** Turns all notes, sustain tails, 3D side rails, and energy bar **fiery orange** during Stage Power, and rewrites YARG's native ready callout to **`STAGE POWER READY!`**.
+  - **Rock Band / Beatles:** Tints 3D side rails & energy bar **warm gold** (with **electric blue** Bass Groove rails) and rewrites YARG's native ready callout to **`OVERDRIVE READY!`** or **`BEATLEMANIA READY!`**.
+- **Classic Blue Multiplier Circle Fix:** YARG normally tints the `1x / 2x / 3x / 4x` streak circle red whenever a custom timing engine is active. **`Keep Classic Blue Multiplier Circle`** (ON by default) restores the classic blue multiplier circle (and progressive RB3/RB4/GH/Stage Tour ring colors) while keeping authentic era timing engines active!
+- **Authentic Per-Game Highway Transparency & Straight-Rail Cameras:** Uses YARG's native shader alpha (~72–76% smoked glass on classic RB, ~82–89% on RB3/RB4/Stage Tour, ~79–96% on GH) and flat straight-rail camera angles (`CurveFactor = 0`), both toggleable in `F1`.
+- **Smart Video Intro Banner & Nightly Watermark Toggles:**
+  - **Auto-Hide Song Intro Banner on Videos (`RockBandVideosOnly` default):** Hides YARG's top-left `SongInfoText` banner on pre-recorded Rock Band venue videos (which already bake their own song title card into the footage), while keeping it visible on Guitar Hero videos and non-video songs.
+  - **Hide Nightly Build Watermark:** Cleanly hides YARG Nightly's top-left `NIGHTLY` build tag (live-toggleable in `F1`).
 
 ---
 
