@@ -60,7 +60,7 @@ Automatically hot-swaps YARG Nightly's **built-in** themes, cameras, highway tra
 | **Rock Band 2 / Beatles / LEGO / Green Day** | `Rectangular` | Straight-rail `RB2 Era` (`Curve=0`) | ~72–76% translucent smoked glass + **Gold** Overdrive | `±55 ms` (no lanes) |
 | **Rock Band 3 / Blitz** | `Rectangular` | Straight-rail `RB3` (`Curve=0`) | ~82% smoky navy glass + **Gold** Overdrive | `±55 ms` + **Lanes enabled** |
 | **Rock Band 4 / Rivals / VR** | `Rectangular` | Straight-rail `RB4` (`Curve=0`) | ~89% sleek dark modern glass + **Gold** Overdrive | `±60 ms` + **Lanes enabled** |
-| **Stage Tour** | `Circular (Beta)` | Straight-rail `Stage Tour` (`Curve=0`) | 100% solid dark charcoal + **Fiery Orange** Stage Power | Authentic `±100 ms` + Infinite FE + **Lanes enabled** |
+| **Stage Tour** | `Rectangular` | Straight-rail `Stage Tour` (`Curve=0`) | 100% solid dark charcoal + **Fiery Orange** Stage Power | Authentic `±100 ms` + Infinite FE + **Lanes enabled** |
 
 - **100% Native YARG Visuals (Zero External Art):** Keeps YARG's clean native Score Box, Stars, Rock Meter, Solo Box, and Strikeline across every game — no hacky overlays, no broken shaders, and zero extra asset folders required.
 - **CareerOnly by Default:** Keeps Quickplay pure vanilla YARG visually while automatically styling Career Mode per game (switchable to `Always` in `F1` if you want it in Quickplay too).
