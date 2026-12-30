@@ -34,14 +34,15 @@ public enum FourLaneDrumTarget
 [BepInPlugin(PluginGuid, PluginName, PluginVersion)]
 public sealed class Plugin : BaseUnityPlugin
 {
-    public const string PluginGuid = "community.yarg.gamestyleswitcher";
+    public const string PluginGuid = "com.tyler.yarg.gamestyleswitcher";
     public const string PluginName = "YARG Game Style Switcher";
-    public const string PluginVersion = "1.8.0";
+    public const string PluginVersion = "1.9.0";
 
     internal static ManualLogSource Log { get; private set; }
     internal static Plugin Instance { get; private set; }
     internal static string HighwaysRootDir { get; private set; }
     internal static string HudRootDir { get; private set; }
+    internal static string MeshesRootDir { get; private set; }
 
     internal ConfigEntry<bool> EnableStyleSwitching { get; private set; }
     internal ConfigEntry<SwitchScope> Scope { get; private set; }
@@ -61,6 +62,8 @@ public sealed class Plugin : BaseUnityPlugin
     internal ConfigEntry<bool> RepositionHudForGuitarHero { get; private set; }
     internal ConfigEntry<bool> EnableOverdriveScreenAura { get; private set; }
     internal ConfigEntry<bool> EnableLegoBrickNotes { get; private set; }
+    internal ConfigEntry<bool> EnableCustom3DMeshes { get; private set; }
+    internal ConfigEntry<bool> EnableCustomStrikelines { get; private set; }
     internal ConfigEntry<SongInfoVideoMode> HideSongInfoOnVideo { get; private set; }
     internal ConfigEntry<bool> HideNightlyWatermark { get; private set; }
     internal ConfigEntry<bool> AutoSwitchDrumLanes { get; private set; }
@@ -77,8 +80,10 @@ public sealed class Plugin : BaseUnityPlugin
         string dllDir = Path.GetDirectoryName(Info.Location) ?? Paths.PluginPath;
         HighwaysRootDir = Path.Combine(dllDir, "Highways");
         HudRootDir = Path.Combine(dllDir, "HUD");
+        MeshesRootDir = Path.Combine(dllDir, "Meshes");
         GameStyleCatalog.EnsureHighwayFoldersExist(HighwaysRootDir);
         HudSkinManager.EnsureHudFoldersExist(HudRootDir);
+        OfficialMeshLoader.EnsureMeshFoldersExist(MeshesRootDir);
 
         EnableStyleSwitching = Config.Bind(
             "1. Style Switching",
@@ -186,7 +191,19 @@ public sealed class Plugin : BaseUnityPlugin
             "3. Custom HUD Skins",
             "3D LEGO Brick Notes (LEGO Rock Band)",
             true,
-            "Transform rectangular notes into authentic procedural 3D 1x2 LEGO bricks with raised cylindrical studs (plus 1x6 studded Open bars and round studded Cymbal dishes) whenever playing LEGO Rock Band!");
+            "Transform rectangular notes into authentic 3D 1x2 LEGO bricks (using official Meshes/Lego/*.obj when present, or procedural fallback) with raised cylindrical studs and exploding brick hit bursts whenever playing LEGO Rock Band!");
+
+        EnableCustom3DMeshes = Config.Bind(
+            "3. Custom HUD Skins",
+            "Load Custom Per-Game 3D Gem Meshes (Meshes/<Game>/)",
+            true,
+            "Automatically swap YARG's 3D note geometry with Wavefront .obj files found in Meshes/<Game>/ (gem_normal.obj, gem_hopo.obj, gem_drum.obj, gem_cymbal.obj, or LEGO gem_base.obj + gem_body.obj).");
+
+        EnableCustomStrikelines = Config.Bind(
+            "3. Custom HUD Skins",
+            "Load Custom Per-Game Strikelines (HUD/<Game>/fret_*.png)",
+            true,
+            "Apply per-game strikeline fret art (fret_0..4.png / drum_fret_0..3.png) cleanly onto YARG's 3D strikeline buttons.");
 
         HideSongInfoOnVideo = Config.Bind(
             "4. Video Background HUD",
@@ -221,6 +238,7 @@ public sealed class Plugin : BaseUnityPlugin
 
         _harmony = new Harmony(PluginGuid);
         _harmony.PatchAll(typeof(Patches));
+        Patches.PatchFretArrayInitializers(_harmony);
 
         Log.LogInfo($"{PluginName} v{PluginVersion} loaded (Scope={Scope.Value}, Visuals={SwitchVisuals.Value}, Transp={AuthenticHighwayTransparency.Value}, StraightCam={UseAuthenticStraightCameras.Value}, RbEraFx={EnableRockBandEraFx.Value}, GhEraFx={EnableGuitarHeroEraFx.Value}, Engine={SwitchEngineTiming.Value}, RockMeter={SwitchRockMeterDifficulty.Value}, BandStreak={SwitchBandStreakMode.Value}, CyanSPNotes={CyanNotesDuringStarPower.Value}, CustomHW={EnableCustomHighwayTextures.Value}).");
     }

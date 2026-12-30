@@ -90,6 +90,7 @@ internal static class Patches
     private static readonly Dictionary<int, bool> LastStarpowerBarActive = new();
     private static readonly List<(Image Img, Color BaseColor)> ActiveFailMedallionRings = new();
     private static readonly List<Image> ActiveFailMedallionGlows = new();
+    private static readonly List<(Slider Slider, Image FillImg)> ActiveCustomFillMeters = new();
     private static readonly List<(YargPlayer Player, GameMode OrigMode, Instrument OrigInst)> SwappedDrumPlayers = new();
     private static bool _anyStarpowerActiveCache;
     private static int _lastStarCount = -1;
@@ -126,6 +127,7 @@ internal static class Patches
         LastStarpowerBarActive.Clear();
         ActiveFailMedallionRings.Clear();
         ActiveFailMedallionGlows.Clear();
+        ActiveCustomFillMeters.Clear();
         SwappedDrumPlayers.Clear();
         _anyStarpowerActiveCache = false;
         _lastStarCount = -1;
@@ -389,6 +391,7 @@ internal static class Patches
         LastStarpowerBarActive.Clear();
         ActiveFailMedallionRings.Clear();
         ActiveFailMedallionGlows.Clear();
+        ActiveCustomFillMeters.Clear();
         _anyStarpowerActiveCache = false;
         _lastStarCount = -1;
         _lastGoldAchieved = false;
@@ -770,22 +773,23 @@ internal static class Patches
             bool isLegoMeter = string.Equals(key, "Lego", StringComparison.OrdinalIgnoreCase);
             var failBorder = isLegoMeter ? Vector4.zero : new Vector4(10f, 24f, 10f, 24f);
             var frame = HudSkinManager.TryLoadSprite(key, "fail_frame.png", failBorder);
+            var bgSprite = HudSkinManager.TryLoadSprite(key, "fail_bg.png", failBorder);
+            var customFill = HudSkinManager.TryLoadSprite(key, "fail_fill.png", Vector4.zero);
             var lens = HudSkinManager.TryLoadSprite(key, "fail_lens.png", failBorder);
 
             var slider = FailBandSliderField?.GetValue(__instance) as Slider;
             var fillImg = FailFillImageField?.GetValue(__instance) as Image;
             if (slider != null)
             {
-                if (isLegoMeter)
+                if (isLegoMeter || customFill != null)
                 {
                     var spGlowImg = FailSpGlowField?.GetValue(__instance) as Image;
                     var pSlidersCheck = FailPlayerSlidersField?.GetValue(__instance) as Slider[];
 
-                    // Scale _bandSlider horizontally (works regardless of RectTransform anchors/LayoutGroups!)
-                    // so the Rock Meter visibly transforms into LEGO Rock Band's chunky tall rectangular brick!
-                    slider.transform.localScale = new Vector3(1.85f, 1.0f, 1.0f);
+                    // Scale _bandSlider horizontally so LEGO Rock Band's tall rectangular brick has authentic width!
+                    if (isLegoMeter)
+                        slider.transform.localScale = new Vector3(1.80f, 1.0f, 1.0f);
 
-                    // Disable rounded capsule Mask(s) inside _bandSlider so the green/yellow/red fill renders with crisp 90-degree brick corners!
                     var masks = slider.GetComponentsInChildren<Mask>(true);
                     for (int m = 0; m < masks.Length; m++)
                     {
@@ -793,21 +797,37 @@ internal static class Patches
                             masks[m].enabled = false;
                     }
 
-                    // Keep fillImg.type (Filled/Vertical) intact so YARG's vertical fill updates work, just clear rounded sprite!
+                    // Wire official vertical LEGO CrowdMeter_Stud.png onto fillImg with Image.Type.Filled (Vertical)
+                    // so the 10 beveled LEGO brick segments reveal cleanly brick-by-brick without ever squashing!
                     if (fillImg != null)
-                        fillImg.sprite = null;
+                    {
+                        if (customFill != null)
+                        {
+                            fillImg.sprite = customFill;
+                            fillImg.type = Image.Type.Filled;
+                            fillImg.fillMethod = Image.FillMethod.Vertical;
+                            fillImg.fillOrigin = (int)Image.OriginVertical.Bottom;
+                            fillImg.fillAmount = slider.normalizedValue;
+                            fillImg.preserveAspect = false;
+                            var frt = fillImg.rectTransform;
+                            frt.anchorMin = Vector2.zero;
+                            frt.anchorMax = Vector2.one;
+                            frt.offsetMin = Vector2.zero;
+                            frt.offsetMax = Vector2.zero;
+                            ActiveCustomFillMeters.Add((slider, fillImg));
+                        }
+                        else
+                        {
+                            fillImg.sprite = null;
+                        }
+                    }
 
-                    // Hide ANY decorative rounded-tube chrome cap / frame images anywhere under FailMeter (except fill, glow, Background, player handles, and GSS_*)
                     var allMeterImgs = __instance.GetComponentsInChildren<Image>(true);
-                    var debugNames = new List<string>();
                     for (int k = 0; k < allMeterImgs.Length; k++)
                     {
                         var ci = allMeterImgs[k];
                         if (ci == null)
                             continue;
-                        if (debugNames.Count < 24)
-                            debugNames.Add($"{ci.gameObject.name}(en={ci.enabled})");
-
                         if (ci == fillImg || ci == spGlowImg || ci.gameObject.name.StartsWith("GSS_", StringComparison.Ordinal))
                             continue;
                         if (ci.gameObject.name.Equals("Background", StringComparison.OrdinalIgnoreCase))
@@ -832,24 +852,25 @@ internal static class Patches
                     }
 
                     if (Plugin.Instance?.LogStyleChanges.Value == true)
-                        Plugin.Log?.LogInfo($"[FailMeter-Lego] Transformed meter (scaleX=1.85). Images: {string.Join(", ", debugNames)}");
+                        Plugin.Log?.LogInfo($"[FailMeter-{key}] Applied official tall brick meter (customFill={customFill != null}, frame={frame != null}, bg={bgSprite != null}).");
                 }
 
                 var bgTr = slider.transform.Find("Background");
                 var bgImg = bgTr != null ? bgTr.GetComponent<Image>() : slider.GetComponent<Image>();
-                if (frame != null && bgImg != null && bgImg != fillImg)
+                var chosenBg = bgSprite ?? frame;
+                if (chosenBg != null && bgImg != null && bgImg != fillImg)
                 {
-                    bgImg.sprite = frame;
-                    bgImg.type = isLegoMeter ? Image.Type.Simple : Image.Type.Sliced;
-                    if (isLegoMeter)
+                    bgImg.sprite = chosenBg;
+                    bgImg.type = (isLegoMeter || customFill != null) ? Image.Type.Simple : Image.Type.Sliced;
+                    if (isLegoMeter || customFill != null)
                     {
                         bgImg.enabled = true;
                         bgImg.color = Color.white;
                     }
                 }
 
-                // Authentic Rock Band glossy glass lens (or tall 3D LEGO brick cap & outline!) overlay on top of the Crowd Meter bar
-                if (lens != null && slider.transform.Find("GSS_FailLens") == null)
+                var chosenOverlay = (isLegoMeter && customFill != null && frame != null) ? frame : lens;
+                if (chosenOverlay != null && slider.transform.Find("GSS_FailLens") == null)
                 {
                     var lensGo = new GameObject("GSS_FailLens", typeof(RectTransform), typeof(Image));
                     lensGo.transform.SetParent(slider.transform, false);
@@ -859,11 +880,11 @@ internal static class Patches
                     lr.anchorMax = Vector2.one;
                     lr.offsetMin = Vector2.zero;
                     lr.offsetMax = Vector2.zero;
-                    var lImg = lensGo.GetComponent<Image>();
-                    lImg.sprite = lens;
-                    lImg.type = isLegoMeter ? Image.Type.Simple : Image.Type.Sliced;
+                    var lImg = lensGo.AddComponent<Image>();
+                    lImg.sprite = chosenOverlay;
+                    lImg.type = (isLegoMeter || customFill != null) ? Image.Type.Simple : Image.Type.Sliced;
                     lImg.raycastTarget = false;
-                    lImg.color = new Color(1f, 1f, 1f, isLegoMeter ? 1.0f : 0.55f);
+                    lImg.color = new Color(1f, 1f, 1f, (isLegoMeter || customFill != null) ? 0.96f : 0.55f);
                 }
             }
 
@@ -928,9 +949,24 @@ internal static class Patches
                         Instrument slotInst = (playersList != null && i < playersList.Count && playersList[i] != null)
                             ? playersList[i].Instrument
                             : Instrument.FiveFretGuitar;
-                        Color legoInstColor = isLegoGame ? GetLegoInstrumentColor(slotInst) : Color.white;
 
-                        if (ringSprite != null && ps.handleRect.Find("GSS_MedallionRing") == null)
+                        Sprite customIcon = null;
+                        if (playersList != null && i < playersList.Count && playersList[i] != null)
+                        {
+                            string iconFile = MapInstrumentToIconFile(slotInst);
+                            customIcon = HudSkinManager.TryLoadSprite(key, iconFile, Vector4.zero);
+                        }
+
+                        // Official Harmonix all_icons.tex medallions (Lego, RB1, RB2, GreenDay) already include
+                        // the authentic black disc + crisp double ring baked in! Skip duplicate ring when present.
+                        bool hasCompleteOfficialMedallion = customIcon != null
+                            && (isLegoGame
+                                || string.Equals(key, "RB1", StringComparison.OrdinalIgnoreCase)
+                                || string.Equals(key, "RB2", StringComparison.OrdinalIgnoreCase)
+                                || string.Equals(key, "GreenDay", StringComparison.OrdinalIgnoreCase));
+                        Color legoInstColor = (isLegoGame && !hasCompleteOfficialMedallion) ? GetLegoInstrumentColor(slotInst) : Color.white;
+
+                        if (!hasCompleteOfficialMedallion && ringSprite != null && ps.handleRect.Find("GSS_MedallionRing") == null)
                         {
                             var ringGo = new GameObject("GSS_MedallionRing", typeof(RectTransform), typeof(Image));
                             ringGo.transform.SetParent(ps.handleRect, false);
@@ -939,7 +975,7 @@ internal static class Patches
                             rr.anchorMax = new Vector2(0.5f, 0.5f);
                             rr.anchoredPosition = Vector2.zero;
                             rr.sizeDelta = new Vector2(54f, 54f);
-                            var rImg = ringGo.GetComponent<Image>();
+                            var rImg = ringGo.AddComponent<Image>();
                             rImg.sprite = ringSprite;
                             rImg.raycastTarget = false;
                             rImg.color = legoInstColor;
@@ -948,16 +984,8 @@ internal static class Patches
 
                         if (ps.handleRect.Find("GSS_InstrumentIcon") == null)
                         {
-                            Sprite chosenIcon = origSprite;
-                            bool keepHarmonyTint = false;
-                            if (playersList != null && i < playersList.Count && playersList[i] != null)
-                            {
-                                string iconFile = MapInstrumentToIconFile(slotInst);
-                                var customIcon = HudSkinManager.TryLoadSprite(key, iconFile, Vector4.zero);
-                                if (customIcon != null)
-                                    chosenIcon = customIcon;
-                                keepHarmonyTint = !isLegoGame && slotInst == Instrument.Harmony;
-                            }
+                            Sprite chosenIcon = customIcon ?? origSprite;
+                            bool keepHarmonyTint = !isLegoGame && !hasCompleteOfficialMedallion && slotInst == Instrument.Harmony;
 
                             var iconGo = new GameObject("GSS_InstrumentIcon", typeof(RectTransform), typeof(Image));
                             iconGo.transform.SetParent(ps.handleRect, false);
@@ -966,12 +994,15 @@ internal static class Patches
                             ir.anchorMin = new Vector2(0.5f, 0.5f);
                             ir.anchorMax = new Vector2(0.5f, 0.5f);
                             ir.anchoredPosition = Vector2.zero;
-                            ir.sizeDelta = new Vector2(38f, 38f);
-                            var iImg = iconGo.GetComponent<Image>();
+                            float iconDim = hasCompleteOfficialMedallion ? 56f : 38f;
+                            ir.sizeDelta = new Vector2(iconDim, iconDim);
+                            var iImg = iconGo.AddComponent<Image>();
                             iImg.sprite = chosenIcon;
                             iImg.preserveAspect = true;
                             iImg.raycastTarget = false;
                             iImg.color = keepHarmonyTint ? origColor : legoInstColor;
+                            if (hasCompleteOfficialMedallion)
+                                ActiveFailMedallionRings.Add((iImg, Color.white));
                         }
                     }
                 }
@@ -1261,12 +1292,35 @@ internal static class Patches
         }
     }
 
-    // 5. Animate Crowd / Rock Meter Instrument Medallion Glow During Overdrive (Gold) or GH Star Power (Cyan)
+    // 5. Animate Crowd / Rock Meter Instrument Medallion Glow + Sync Brick-by-Brick Official Fill
     [HarmonyPostfix]
     [HarmonyPatch(typeof(FailMeter), "Update")]
     private static void FailMeter_Update_Postfix(FailMeter __instance)
     {
-        if (ActiveFailMedallionRings.Count == 0 || __instance == null)
+        if (__instance == null)
+            return;
+
+        // Keep official vertical LEGO brick fill anchored 0..1 and reveal brick-by-brick via fillAmount (zero squashing!)
+        for (int i = ActiveCustomFillMeters.Count - 1; i >= 0; i--)
+        {
+            var entry = ActiveCustomFillMeters[i];
+            if (entry.Slider == null || entry.FillImg == null)
+            {
+                ActiveCustomFillMeters.RemoveAt(i);
+                continue;
+            }
+            var frt = entry.FillImg.rectTransform;
+            if (frt.anchorMin != Vector2.zero || frt.anchorMax != Vector2.one)
+            {
+                frt.anchorMin = Vector2.zero;
+                frt.anchorMax = Vector2.one;
+                frt.offsetMin = Vector2.zero;
+                frt.offsetMax = Vector2.zero;
+            }
+            entry.FillImg.fillAmount = entry.Slider.normalizedValue;
+        }
+
+        if (ActiveFailMedallionRings.Count == 0)
             return;
 
         var rbTheme = ResolveActiveRbTheme();
@@ -1320,20 +1374,70 @@ internal static class Patches
         }
     }
 
-    // 7. Authentic 3D Satin-Plastic LEGO 1x2 Brick Notes + Exploding LEGO Brick Hit Effects!
+    // 7. Official Per-Game 3D Gem Meshes (Meshes/<Game>/*.obj) + Procedural LEGO Brick Fallback!
     [HarmonyPostfix]
     [HarmonyPatch(typeof(NoteGroup), nameof(NoteGroup.Initialize))]
     private static void NoteGroup_Initialize_Postfix(NoteGroup __instance)
     {
+        var plugin = Plugin.Instance;
+        if (__instance == null || plugin == null || !plugin.EnableStyleSwitching.Value)
+            return;
+
+        string key = _activeSpecificGameKey;
+        if (string.IsNullOrEmpty(key))
+            return;
+
+        bool isLego = string.Equals(key, "Lego", StringComparison.OrdinalIgnoreCase);
+        if (plugin.EnableCustom3DMeshes.Value && (!isLego || plugin.EnableLegoBrickNotes.Value))
+        {
+            if (OfficialMeshLoader.TryApplyOfficialGems(__instance, key))
+                return;
+        }
+
+        if (isLego && plugin.EnableLegoBrickNotes.Value)
+        {
+            LegoNoteBuilder.ApplyToNoteGroup(__instance);
+        }
+    }
+
+    // 8. Official Per-Game Strikelines (patched dynamically onto all FretArray.Initialize overloads)
+    internal static void PatchFretArrayInitializers(Harmony harmony)
+    {
+        try
+        {
+            var postfix = new HarmonyMethod(typeof(Patches), nameof(FretArray_Initialize_Postfix));
+            var methods = AccessTools.GetDeclaredMethods(typeof(FretArray));
+            int count = 0;
+            for (int i = 0; i < methods.Count; i++)
+            {
+                if (methods[i].Name == "Initialize")
+                {
+                    harmony.Patch(methods[i], postfix: postfix);
+                    count++;
+                }
+            }
+            if (Plugin.Instance?.LogStyleChanges.Value == true)
+                Plugin.Log?.LogInfo($"[Strikeline] Hooked {count} FretArray.Initialize overload(s).");
+        }
+        catch (Exception ex)
+        {
+            Plugin.Log?.LogWarning($"Failed to hook FretArray.Initialize: {ex.Message}");
+        }
+    }
+
+    private static void FretArray_Initialize_Postfix(FretArray __instance)
+    {
+        var plugin = Plugin.Instance;
         if (__instance == null
-            || !string.Equals(_activeSpecificGameKey, "Lego", StringComparison.OrdinalIgnoreCase)
-            || Plugin.Instance?.EnableStyleSwitching.Value != true
-            || Plugin.Instance?.EnableLegoBrickNotes.Value != true)
+            || plugin == null
+            || !plugin.EnableStyleSwitching.Value
+            || !plugin.EnableCustomStrikelines.Value
+            || string.IsNullOrEmpty(_activeSpecificGameKey))
         {
             return;
         }
 
-        LegoNoteBuilder.ApplyToNoteGroup(__instance);
+        OfficialMeshLoader.TryApplyOfficialStrikelines(__instance, _activeSpecificGameKey);
     }
 
     [HarmonyPostfix]
