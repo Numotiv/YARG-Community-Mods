@@ -68,13 +68,36 @@ function Ensure-BepInEx([string]$installDir) {
     if (-not (Test-Path $cm1) -and -not (Test-Path $cm2)) {
         $cmZip = Join-Path $cacheDir "BepInEx.ConfigurationManager_BepInEx5_v19.1.zip"
         if (-not (Test-Path $cmZip)) {
-            Write-Host "  Downloading BepInEx.ConfigurationManager v19.1 (F1 menu)..." -ForegroundColor Gray
+            Write-Host "  Downloading BepInEx.ConfigurationManager v19.1 (F7 menu)..." -ForegroundColor Gray
             Invoke-WebRequest -Uri "https://github.com/BepInEx/BepInEx.ConfigurationManager/releases/download/v19.1/BepInEx.ConfigurationManager_BepInEx5_v19.1.zip" -OutFile $cmZip -UseBasicParsing
         }
-        Write-Host "  Installing ConfigurationManager (press F1 in-game)..." -ForegroundColor Gray
+        Write-Host "  Installing ConfigurationManager (press F7 in-game)..." -ForegroundColor Gray
         Expand-Archive -Path $cmZip -DestinationPath $installDir -Force
     } else {
-        Write-Host "  ConfigurationManager (F1 menu) already installed." -ForegroundColor DarkGray
+        Write-Host "  ConfigurationManager (F7 menu) already installed." -ForegroundColor DarkGray
+    }
+
+    # Configure ConfigurationManager hotkey to F7 (works for fresh installs AND upgrading over an existing F1 install!)
+    $cfgDir = Join-Path $installDir "BepInEx\config"
+    New-Item -ItemType Directory -Force -Path $cfgDir | Out-Null
+    $cmCfg = Join-Path $cfgDir "com.bepis.bepinex.configurationmanager.cfg"
+    if (Test-Path $cmCfg) {
+        $raw = Get-Content -Path $cmCfg -Raw
+        if ($raw -match "(?m)^\s*Show config manager\s*=") {
+            $updated = [regex]::Replace($raw, "(?m)^\s*Show config manager\s*=.*$", "Show config manager = F7")
+        } elseif ($raw -match "(?m)^\s*\[General\]\s*$") {
+            $updated = [regex]::Replace($raw, "(?m)^(\s*\[General\]\s*)$", "`$1`r`nShow config manager = F7")
+        } else {
+            $updated = $raw.TrimEnd() + "`r`n`r`n[General]`r`nShow config manager = F7`r`n"
+        }
+        Set-Content -Path $cmCfg -Value $updated -Encoding UTF8 -NoNewline
+        Write-Host "  [OK] Updated mod menu hotkey -> F7 in com.bepis.bepinex.configurationmanager.cfg" -ForegroundColor Green
+    } else {
+        @"
+[General]
+Show config manager = F7
+"@ | Set-Content -Path $cmCfg -Encoding UTF8
+        Write-Host "  [OK] Set default mod menu hotkey -> F7 in com.bepis.bepinex.configurationmanager.cfg" -ForegroundColor Green
     }
 }
 
@@ -129,9 +152,11 @@ function Install-CymbalMod([string]$installDir) {
     Ensure-BepInEx $installDir
     $destDir = Join-Path $installDir "BepInEx\plugins\CymbalToggles"
     New-Item -ItemType Directory -Force -Path $destDir | Out-Null
+    $legacy = Join-Path $installDir "BepInEx\plugins\Yarg.CymbalToggles.dll"
+    if (Test-Path $legacy) { Remove-Item $legacy -Force }
     Copy-Item $cymbalDll (Join-Path $destDir "Yarg.CymbalToggles.dll") -Force
     Write-Host "  [OK] Installed Yarg.CymbalToggles.dll -> $destDir" -ForegroundColor Green
-    Write-Host "       Press F1 in YARG to disable any cymbal(s) your drum kit doesn't have!" -ForegroundColor Gray
+    Write-Host "       Press F7 in YARG to disable any cymbal(s) your drum kit doesn't have!" -ForegroundColor Gray
 }
 
 function Install-StyleMod([string]$installDir, [string]$channel) {
@@ -149,9 +174,11 @@ function Install-StyleMod([string]$installDir, [string]$channel) {
     Ensure-BepInEx $installDir
     $destDir = Join-Path $installDir "BepInEx\plugins\GameStyleSwitcher"
     New-Item -ItemType Directory -Force -Path $destDir | Out-Null
+    $legacy = Join-Path $installDir "BepInEx\plugins\Yarg.GameStyleSwitcher.dll"
+    if (Test-Path $legacy) { Remove-Item $legacy -Force }
     Copy-Item $styleDll (Join-Path $destDir "Yarg.GameStyleSwitcher.dll") -Force
     Write-Host "  [OK] Installed Yarg.GameStyleSwitcher.dll -> $destDir" -ForegroundColor Green
-    Write-Host "       Press F1 in YARG to toggle CareerOnly/Always, Engine Switching, and Video HUD Hide." -ForegroundColor Gray
+    Write-Host "       Press F7 in YARG to toggle CareerOnly/Always, Engine Switching, and Video HUD Hide." -ForegroundColor Gray
 }
 
 function Install-Careers {
@@ -277,5 +304,5 @@ if ($doCareers) { Install-Careers }
 
 Write-Host ""
 Write-Host "==========================================================" -ForegroundColor Green
-Write-Host "  All done! Launch YARG and press F1 for mod settings.    " -ForegroundColor Green
+Write-Host "  All done! Launch YARG and press F7 for mod settings.    " -ForegroundColor Green
 Write-Host "==========================================================" -ForegroundColor Green

@@ -24,7 +24,7 @@ Clean, plug-and-play community mods and progression-based Career Mode setlists f
 4. Pick your YARG installation (auto-detected from YARC Launcher, or paste a custom path) and choose what to install!
    - Automatically downloads and installs **BepInEx 5.4.23.6** and **ConfigurationManager v19.1** if you don't already have them.
    - Installs pre-compiled `.dll`s directly — no Visual Studio or `.NET SDK` needed.
-5. Launch YARG and press **`F1`** anywhere (Main Menu, Song Select, or Pause) to configure either mod live!
+5. Launch YARG and press **`F7`** anywhere (Main Menu, Song Select, or Pause) to configure either mod live! *(Installing over top of an older `F1` install automatically switches the menu hotkey to `F7` without touching your other settings.)*
 
 > **Uninstall anytime:** Double-click `Install.bat` and choose `[U] Uninstall` to cleanly remove the mods or career pack while keeping your YARG settings and scores untouched.
 
@@ -35,7 +35,7 @@ Clean, plug-and-play community mods and progression-based Career Mode setlists f
 ### 1. YARG Pro Cymbal Toggles (`Yarg.CymbalToggles.dll`)
 Finally play **Pro Drums** on a 1-cymbal or 2-cymbal drum kit (such as Hi-Hat + Crash without a Ride cymbal), just like in Rock Band!
 
-- **Selective Pro Drum Cymbals (`F1` → `YARG Pro Cymbal Toggles`):**
+- **Selective Pro Drum Cymbals (`F7` → `YARG Pro Cymbal Toggles`):**
   - Independently toggle **Yellow Cymbal (Hi-Hat)**, **Blue Cymbal (Ride)**, and **Green Cymbal (Crash)** ON or OFF.
   - Disabled cymbals automatically convert to their matching tom/pad on the highway, in chords, in activations/lanes, and in `YargDrumsEngine` — and disabled cymbal inputs remap to the matching pad.
   - **2-cymbal kit tip (Hi-Hat + Crash):** Set **Blue Cymbal = OFF** and keep Yellow & Green ON!
@@ -63,7 +63,7 @@ Automatically hot-swaps YARG Nightly's **built-in** themes, cameras, highway tra
 | **Stage Tour** | `Rectangular` | Straight-rail `Stage Tour` (`Curve=0`) | 100% solid dark charcoal + **Fiery Orange** Stage Power | Authentic `±100 ms` + Infinite FE + **Lanes enabled** |
 
 - **100% Native YARG Visuals (Zero External Art):** Keeps YARG's clean native Score Box, Stars, Rock Meter, Solo Box, and Strikeline across every game — no hacky overlays, no broken shaders, and zero extra asset folders required.
-- **CareerOnly by Default:** Keeps Quickplay pure vanilla YARG visually while automatically styling Career Mode per game (switchable to `Always` in `F1` if you want it in Quickplay too).
+- **CareerOnly by Default:** Keeps Quickplay pure vanilla YARG visually while automatically styling Career Mode per game (switchable to `Always` in `F7` if you want it in Quickplay too).
 - **Auto-Switch 4-Lane Pro ↔ 5-Lane Drums (Quickplay + Career!):** Automatically switches active drum players to **5-Lane Drums** (Purple Kick + Orange Cymbal) on Guitar Hero songs and native 5-lane charts, and **4-Lane Pro Drums** (or 4-Lane Pads) on Rock Band / 4-lane songs — works in **both Quickplay and Career Mode** independently of `Switch Scope`, uses your existing profile bindings, and cleanly restores your original drum mode on exit!
 - **Authentic Per-Game Rock Meter Difficulty & Band Streak Mode:**
   - Automatically matches each game's real Rock/Crowd Meter feel (`Hard` for RB1 & GH1/2/3/WoR, `Normal` for RB2/RB3/GHWT/GH5/Stage Tour, `Casual` for LEGO RB / Band Hero / RB4).
@@ -73,10 +73,10 @@ Automatically hot-swaps YARG Nightly's **built-in** themes, cameras, highway tra
   - **Stage Tour:** Turns all notes, sustain tails, 3D side rails, and energy bar **fiery orange** during Stage Power, and rewrites YARG's native ready callout to **`STAGE POWER READY!`**.
   - **Rock Band / Beatles:** Tints 3D side rails & energy bar **warm gold** (with **electric blue** Bass Groove rails) and rewrites YARG's native ready callout to **`OVERDRIVE READY!`** or **`BEATLEMANIA READY!`**.
 - **Classic Blue Multiplier Circle Fix:** YARG normally tints the `1x / 2x / 3x / 4x` streak circle red whenever a custom timing engine is active. **`Keep Classic Blue Multiplier Circle`** (ON by default) restores the classic blue multiplier circle (and progressive RB3/RB4/GH/Stage Tour ring colors) while keeping authentic era timing engines active!
-- **Authentic Per-Game Highway Transparency & Straight-Rail Cameras:** Uses YARG's native shader alpha (~72–76% smoked glass on classic RB, ~82–89% on RB3/RB4/Stage Tour, ~79–96% on GH) and flat straight-rail camera angles (`CurveFactor = 0`), both toggleable in `F1`.
+- **Authentic Per-Game Highway Transparency & Straight-Rail Cameras:** Uses YARG's native shader alpha (~72–76% smoked glass on classic RB, ~82–89% on RB3/RB4/Stage Tour, ~79–96% on GH) and flat straight-rail camera angles (`CurveFactor = 0`), both toggleable in `F7`.
 - **Smart Video Intro Banner & Nightly Watermark Toggles:**
   - **Auto-Hide Song Intro Banner on Videos (`RockBandVideosOnly` default):** Hides YARG's top-left `SongInfoText` banner on pre-recorded Rock Band venue videos (which already bake their own song title card into the footage), while keeping it visible on Guitar Hero videos and non-video songs.
-  - **Hide Nightly Build Watermark:** Cleanly hides YARG Nightly's top-left `NIGHTLY` build tag (live-toggleable in `F1`).
+  - **Hide Nightly Build Watermark:** Cleanly hides YARG Nightly's top-left `NIGHTLY` build tag (live-toggleable in `F7`).
 
 ---
 
