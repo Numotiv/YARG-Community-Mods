@@ -91,47 +91,6 @@ internal static class GameStyleCatalog
     private static Dictionary<GameStyleId, StyleBundle> _bundles;
     private static ColorProfile _ghHybridColorProfile;
 
-    public static void EnsureHighwayFoldersExist(string rootDir)
-    {
-        try
-        {
-            Directory.CreateDirectory(rootDir);
-            foreach (string sub in HighwaySubfolders)
-                Directory.CreateDirectory(Path.Combine(rootDir, sub));
-
-            string readme = Path.Combine(rootDir, "README.txt");
-            if (!File.Exists(readme))
-            {
-                File.WriteAllText(readme,
-@"YARG Game Style Switcher — Custom Per-Game & Per-Instrument Highway Textures
-============================================================================
-
-Drop any scrolling highway .png or .jpg files into the matching game folder!
-
-1. PER-INSTRUMENT HIGHWAYS (ideal for Rock Band 1/2/3/4):
-   Name files by instrument inside any game folder (e.g. Highways/RB1/):
-     - guitar.png   (5-fret / 6-fret / Pro Guitar)
-     - bass.png     (Bass / Pro Bass)
-     - drums.png    (4-lane / 5-lane / Pro Drums)
-     - keys.png     (Keys / Pro Keys)
-     - default.png  (fallback for any instrument)
-
-2. MULTI-CHARACTER HIGHWAYS (ideal for Guitar Hero 1/2/3/WT/GHM/GH5):
-   Drop as many character highway PNGs as you want into a game folder
-   (e.g. Highways/GH3/axel_steel.png, johnny_napalm.png, slash.png).
-   The mod automatically picks one at random each song (or FirstOnly via F1)!
-
-3. OPTIONAL SIDE RAIL TEXTURES:
-   Add side.png (or <highway_name>_side.png) to also customize the track edges.
-");
-            }
-        }
-        catch
-        {
-            // Non-fatal if plugin directory is read-only
-        }
-    }
-
     public static bool IsRockBandFamily(GameStyleId id) =>
         id is GameStyleId.RB1 or GameStyleId.RB2 or GameStyleId.BeatlesRB
             or GameStyleId.LegoRB or GameStyleId.GreenDayRB or GameStyleId.RB3 or GameStyleId.RB4;
@@ -253,187 +212,28 @@ Drop any scrolling highway .png or .jpg files into the matching game folder!
         };
     }
 
-    public static HighwayPreset TryBuildTexturedHighway(
+    public static HighwayPreset ApplyAuthenticTransparency(
         HighwayPreset basePreset,
         string gameFolderKey,
-        Instrument instrument,
-        HighwayPickMode pickMode,
-        bool authenticTransparency,
-        out string chosenTextureLabel)
+        bool authenticTransparency)
     {
-        chosenTextureLabel = null;
-        if (string.IsNullOrEmpty(gameFolderKey) || string.IsNullOrEmpty(Plugin.HighwaysRootDir))
-            return basePreset;
-
-        string dir = Path.Combine(Plugin.HighwaysRootDir, gameFolderKey);
-        if (!Directory.Exists(dir))
+        if (basePreset == null || string.IsNullOrEmpty(gameFolderKey) || !authenticTransparency)
             return basePreset;
 
         try
         {
-            string instStem = instrument switch
-            {
-                Instrument.FiveFretBass or Instrument.SixFretBass or Instrument.ProBass_17Fret or Instrument.ProBass_22Fret => "bass",
-                Instrument.FourLaneDrums or Instrument.FiveLaneDrums or Instrument.ProDrums or Instrument.EliteDrums => "drums",
-                Instrument.Keys or Instrument.ProKeys => "keys",
-                _ => "guitar",
-            };
-
-            string[] exts = { ".png", ".jpg", ".jpeg" };
-            string chosenBg = null;
-
-            // 1. Instrument-specific texture first (ideal for Rock Band's per-instrument track patterns!)
-            foreach (string ext in exts)
-            {
-                string p = Path.Combine(dir, instStem + ext);
-                if (File.Exists(p))
-                {
-                    chosenBg = p;
-                    break;
-                }
-            }
-
-            // 2. Otherwise pick from all available highway textures in this game folder (ideal for GH character highways!)
-            if (chosenBg == null)
-            {
-                var candidates = Directory.GetFiles(dir)
-                    .Where(f =>
-                    {
-                        string ext = Path.GetExtension(f).ToLowerInvariant();
-                        if (ext != ".png" && ext != ".jpg" && ext != ".jpeg")
-                            return false;
-                        string stem = Path.GetFileNameWithoutExtension(f).ToLowerInvariant();
-                        return stem != "side" && !stem.EndsWith("_side")
-                            && stem != "guitar" && stem != "bass" && stem != "drums" && stem != "keys";
-                    })
-                    .OrderBy(f => f, StringComparer.OrdinalIgnoreCase)
-                    .ToList();
-
-                if (candidates.Count > 0)
-                {
-                    chosenBg = pickMode == HighwayPickMode.RandomPerSong
-                        ? candidates[Rng.Next(candidates.Count)]
-                        : candidates[0];
-                }
-                else
-                {
-                    // Fallback to default.png if present
-                    foreach (string ext in exts)
-                    {
-                        string p = Path.Combine(dir, "default" + ext);
-                        if (File.Exists(p))
-                        {
-                            chosenBg = p;
-                            break;
-                        }
-                    }
-                }
-            }
-
-            if (chosenBg == null)
-                return basePreset;
-
-            // Check optional side rail texture (<name>_side.png or side.png)
-            string chosenSide = null;
-            string bgStem = Path.GetFileNameWithoutExtension(chosenBg);
-            foreach (string sideName in new[] { bgStem + "_side", "side" })
-            {
-                foreach (string ext in exts)
-                {
-                    string p = Path.Combine(dir, sideName + ext);
-                    if (File.Exists(p))
-                    {
-                        chosenSide = p;
-                        break;
-                    }
-                }
-                if (chosenSide != null)
-                    break;
-            }
-
-            var clone = (HighwayPreset)basePreset.CopyWithNewName($"{basePreset.Name} ({bgStem})");
-            // Keep DefaultPreset = true so TrackMaterial.Preset.FromHighwayPreset uses our exact FileInfo path
-            // without trying to rebase it into YARG's custom/highwayPresets extra-content directory!
+            var clone = (HighwayPreset)basePreset.CopyWithNewName(basePreset.Name);
             clone.DefaultPreset = true;
-            clone.BackgroundImage = new FileInfo(chosenBg);
-            clone.SideImage = chosenSide != null ? new FileInfo(chosenSide) : null;
-
-            // In YARG's Track.shadergraph:
-            //   SurfaceDescription.Alpha = smoothstep(0, 1, _Layer_1_Color.a) -> controls real highway translucency over stage/video!
-            //   Layer 1 = dark smoked-glass backing color + overall highway translucency alpha
-            //   Layer 2 = BackgroundImage (_Layer_2_Texture) -> FFFFFFFF (or subtle tint) so texture & lane dividers render crisply
-            //   Layer 3 = unused overlay -> 0% alpha
-            //   Layer 4 = SideImage (_Layer_4_Texture) -> normal-play side pattern tint; overridden at full brightness by _Starpower_Color during OD/SP!
-            bool isBass = instStem == "bass";
-            bool isRb = gameFolderKey is "RB1" or "RB2" or "RB3" or "RB4" or "Beatles" or "Lego" or "GreenDay";
-
-            string alphaHex = GetAuthenticAlphaHex(gameFolderKey, authenticTransparency);
-            string base1Rgb = gameFolderKey switch
-            {
-                "Beatles" => "0E1812",
-                "Lego" => "07080D",
-                "RB3" => "080C18",
-                "RB4" => "090B11",
-                "GreenDay" => "060A08",
-                _ => "06070B",
-            };
-            string groove1Rgb = (isBass || isRb) ? "001E5C" : base1Rgb;
-
-            // Normal-play Layer 2 tint: keep bright crisp lane lines, subtle cool sheen on RB3, warm sage on Beatles
-            string base2Rgba = gameFolderKey switch
-            {
-                "RB3" => "DCE6FFFF",
-                "Beatles" => "ECF5E8FF",
-                _ => "FFFFFFFF",
-            };
-
-            // Authentic normal-play Layer 4 (side pattern) visibility:
-            //   RB1 / RB2 / LEGO / Green Day: clean smoked glass during normal play (ornate gold filigree erupts ONLY in Overdrive!)
-            //   RB3: subtle royal-blue ornate filigree during normal play -> blazing gold in Overdrive
-            //   Beatles: soft sage botanical leaves during normal play -> warm golden-cream in Overdrive
-            //   RB4: clean dark charcoal with faint sheen -> crisp gold in Overdrive
-            //   Guitar Hero: clean character/dark highway -> electric cyan lightning edges during Star Power
-            string normalPat = chosenSide == null
-                ? "FFFFFF00"
-                : gameFolderKey switch
-                {
-                    "RB3" => "244CB858",
-                    "Beatles" => "9AC4A058",
-                    "RB4" => "38466028",
-                    "RB1" or "RB2" or "Lego" or "GreenDay" => "20202008",
-                    _ => "30587008",
-                };
-
-            string groovePat = chosenSide == null
-                ? "FFFFFF00"
-                : gameFolderKey switch
-                {
-                    "RB3" => isBass ? "60B4FFAA" : "3A6AE078",
-                    "Beatles" => "B8D8AE70",
-                    "RB4" => isBass ? "60B0FFA8" : "4878C048",
-                    "RB1" or "RB2" or "Lego" or "GreenDay" => isBass ? "58A8FF90" : "28487818",
-                    _ => "38688814",
-                };
-
-            clone.BackgroundBaseColor1 = Hex(base1Rgb + alphaHex);
-            clone.BackgroundBaseColor2 = Hex(base2Rgba);
-            clone.BackgroundBaseColor3 = Hex("FFFFFF00");
-            clone.BackgroundPatternColor = Hex(normalPat);
-            clone.BackgroundGrooveBaseColor1 = Hex(groove1Rgb + alphaHex);
-            clone.BackgroundGrooveBaseColor2 = isBass
-                ? Hex("6BB4FFFF")
-                : (isRb ? Hex("C4DCFFFF") : Hex(base2Rgba));
-            clone.BackgroundGrooveBaseColor3 = Hex("FFFFFF00");
-            clone.BackgroundGroovePatternColor = Hex(groovePat);
-            clone.BaseWaviness = 0f;
-            clone.SideWaviness = 0f;
-
-            chosenTextureLabel = $"{gameFolderKey}/{Path.GetFileName(chosenBg)}";
+            string alphaHex = GetAuthenticAlphaHex(gameFolderKey, true);
+            byte a = byte.Parse(alphaHex, System.Globalization.NumberStyles.HexNumber);
+            clone.BackgroundBaseColor1 = System.Drawing.Color.FromArgb(
+                a, clone.BackgroundBaseColor1.R, clone.BackgroundBaseColor1.G, clone.BackgroundBaseColor1.B);
+            clone.BackgroundGrooveBaseColor1 = System.Drawing.Color.FromArgb(
+                a, clone.BackgroundGrooveBaseColor1.R, clone.BackgroundGrooveBaseColor1.G, clone.BackgroundGrooveBaseColor1.B);
             return clone;
         }
-        catch (Exception ex)
+        catch
         {
-            Plugin.Log?.LogWarning($"Could not load custom highway texture for {gameFolderKey}: {ex.Message}");
             return basePreset;
         }
     }
