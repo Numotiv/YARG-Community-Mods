@@ -76,6 +76,8 @@ internal static class Patches
 
     private static readonly Color GhActiveSpCyan = new(0.08f, 0.91f, 1.0f, 1.0f);
     private static readonly Color GhActiveSpMetal = new(0.60f, 0.96f, 1.0f, 1.0f);
+    private static readonly Color StagePowerOrange = new(1.00f, 0.46f, 0.06f, 1.0f);
+    private static readonly Color StagePowerOrangeMetal = new(1.00f, 0.74f, 0.34f, 1.0f);
     private static readonly Color DefaultBlueMult = new(0f, 0.50f, 0.69f, 1f);
 
     private static readonly List<(YargPlayer Player, GameMode OrigMode, Instrument OrigInst)> SwappedDrumPlayers = new();
@@ -85,7 +87,8 @@ internal static class Patches
     private static string _activeSpecificGameKey;
 
     private static bool IsActiveRockBand => _activeGameplayBundle != null && GameStyleCatalog.IsRockBandFamily(_activeGameplayBundle.Id);
-    private static bool IsActiveGuitarHero => _activeGameplayBundle != null && !GameStyleCatalog.IsRockBandFamily(_activeGameplayBundle.Id);
+    private static bool IsActiveStageTour => _activeGameplayBundle != null && _activeGameplayBundle.Id == GameStyleId.StageTour;
+    private static bool IsActiveGuitarHero => _activeGameplayBundle != null && !IsActiveRockBand && !IsActiveStageTour;
 
     [HarmonyPrefix]
     [HarmonyPatch(typeof(GameManager), "CreatePlayers")]
@@ -229,18 +232,22 @@ internal static class Patches
         }
     }
 
-    // Authentic Guitar Hero active Star Power electric-cyan notes & sustain tails
+    // Authentic active Star Power / Stage Power note tinting (Cyan on Guitar Hero, fiery Orange on Stage Tour!)
     [HarmonyPostfix]
     [HarmonyPatch(typeof(FiveFretGuitarNoteElement), "UpdateColor")]
     private static void FiveFretGuitarNoteElement_UpdateColor_Postfix(FiveFretGuitarNoteElement __instance)
     {
         if (__instance == null
             || _activeGameplayBundle == null
-            || !_activeGameplayBundle.UseGuitarHeroColors
             || Plugin.Instance?.CyanNotesDuringStarPower.Value != true)
         {
             return;
         }
+
+        bool isGh = _activeGameplayBundle.UseGuitarHeroColors;
+        bool isSt = IsActiveStageTour;
+        if (!isGh && !isSt)
+            return;
 
         try
         {
@@ -252,16 +259,19 @@ internal static class Patches
             if (note == null || note.WasMissed)
                 return;
 
+            Color activeCol = isSt ? StagePowerOrange : GhActiveSpCyan;
+            Color activeMetal = isSt ? StagePowerOrangeMetal : GhActiveSpMetal;
+
             if (GuitarNoteGroupField?.GetValue(__instance) is NoteGroup ng && ng != null)
             {
-                ng.SetColorWithEmission(GhActiveSpCyan, GhActiveSpCyan);
-                ng.SetMetalColor(GhActiveSpMetal);
+                ng.SetColorWithEmission(activeCol, activeCol);
+                ng.SetMetalColor(activeMetal);
             }
 
             if (note.IsSustain && GuitarSustainLineField?.GetValue(__instance) is SustainLine sl && sl != null)
             {
                 var state = (SustainState)(GuitarSustainStateProp?.GetValue(__instance) ?? SustainState.Waiting);
-                sl.SetState(state, GhActiveSpCyan);
+                sl.SetState(state, activeCol);
             }
         }
         catch
@@ -276,11 +286,15 @@ internal static class Patches
     {
         if (__instance == null
             || _activeGameplayBundle == null
-            || !_activeGameplayBundle.UseGuitarHeroColors
             || Plugin.Instance?.CyanNotesDuringStarPower.Value != true)
         {
             return;
         }
+
+        bool isGh = _activeGameplayBundle.UseGuitarHeroColors;
+        bool isSt = IsActiveStageTour;
+        if (!isGh && !isSt)
+            return;
 
         try
         {
@@ -292,10 +306,13 @@ internal static class Patches
             if (note == null || note.WasMissed)
                 return;
 
+            Color activeCol = isSt ? StagePowerOrange : GhActiveSpCyan;
+            Color activeMetal = isSt ? StagePowerOrangeMetal : GhActiveSpMetal;
+
             if (DrumNoteGroupField?.GetValue(__instance) is NoteGroup ng && ng != null)
             {
-                ng.SetColorWithEmission(GhActiveSpCyan, GhActiveSpCyan);
-                ng.SetMetalColor(GhActiveSpMetal);
+                ng.SetColorWithEmission(activeCol, activeCol);
+                ng.SetMetalColor(activeMetal);
             }
         }
         catch
@@ -470,6 +487,13 @@ internal static class Patches
                     if (TextNotifBgField?.GetValue(__instance) is Image bg && bg != null)
                         bg.color = gold;
                 }
+                else if (IsActiveStageTour)
+                {
+                    notificationText = "STAGE POWER READY!";
+                    TextNotifSpColorField?.SetValue(__instance, StagePowerOrange);
+                    if (TextNotifBgField?.GetValue(__instance) is Image bg && bg != null)
+                        bg.color = StagePowerOrange;
+                }
                 else if (IsActiveGuitarHero)
                 {
                     TextNotifSpColorField?.SetValue(__instance, GhActiveSpCyan);
@@ -505,6 +529,12 @@ internal static class Patches
                     tmp.text = isBeatles ? "BEATLEMANIA READY!" : "OVERDRIVE READY!";
                     if (TextNotifBgField?.GetValue(__instance) is Image bg && bg != null)
                         bg.color = GetEraAccentColor(_activeSpecificGameKey, isRockBand: true);
+                }
+                else if (IsActiveStageTour)
+                {
+                    tmp.text = "STAGE POWER READY!";
+                    if (TextNotifBgField?.GetValue(__instance) is Image bg && bg != null)
+                        bg.color = StagePowerOrange;
                 }
                 else if (IsActiveGuitarHero)
                 {
@@ -779,6 +809,8 @@ internal static class Patches
     // Pure native era color helpers (zero external images!)
     private static Color GetEraAccentColor(string key, bool isRockBand)
     {
+        if (string.Equals(key, "StageTour", StringComparison.OrdinalIgnoreCase))
+            return StagePowerOrange;
         if (!isRockBand)
             return GhActiveSpCyan;
 
@@ -793,6 +825,13 @@ internal static class Patches
 
     private static void GetEraRailColors(string key, bool isRockBand, out Color normal, out Color groove, out Color active)
     {
+        if (string.Equals(key, "StageTour", StringComparison.OrdinalIgnoreCase))
+        {
+            normal = new Color(0.70f, 0.68f, 0.78f, 1f);
+            groove = new Color(0.68f, 0.38f, 0.96f, 1f);
+            active = StagePowerOrange;
+            return;
+        }
         if (!isRockBand)
         {
             normal = new Color(0.68f, 0.72f, 0.78f, 1f);
@@ -823,6 +862,13 @@ internal static class Patches
 
     private static void GetEraBarColors(string key, bool isRockBand, out Color mainCol, out Color flowCol, out Color pulseCol)
     {
+        if (string.Equals(key, "StageTour", StringComparison.OrdinalIgnoreCase))
+        {
+            mainCol = new Color(1.00f, 0.44f, 0.04f, 1f);
+            flowCol = new Color(1.00f, 0.76f, 0.24f, 1f);
+            pulseCol = new Color(4.00f, 2.10f, 0.40f, 1f);
+            return;
+        }
         if (!isRockBand)
         {
             mainCol = new Color(0.06f, 0.82f, 1.00f, 1f);
@@ -853,6 +899,19 @@ internal static class Patches
 
     private static Color GetEraMultiplierColor(string key, bool isRockBand, int baseMult, int displayMult)
     {
+        if (string.Equals(key, "StageTour", StringComparison.OrdinalIgnoreCase))
+        {
+            if (displayMult > baseMult)
+                return StagePowerOrange;
+            return baseMult switch
+            {
+                <= 1 => new Color(0.36f, 0.40f, 0.48f, 1f),
+                2 => new Color(0.92f, 0.54f, 0.10f, 1f),
+                3 => new Color(0.14f, 0.76f, 0.46f, 1f),
+                4 => new Color(0.14f, 0.54f, 1.00f, 1f),
+                _ => new Color(0.68f, 0.36f, 0.98f, 1f),
+            };
+        }
         if (!isRockBand)
         {
             if (displayMult > baseMult)

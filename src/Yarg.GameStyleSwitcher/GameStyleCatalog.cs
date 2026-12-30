@@ -26,6 +26,7 @@ public enum GameStyleId
     GreenDayRB,
     RB3,
     RB4,
+    StageTour,
 }
 
 internal sealed class StyleBundle
@@ -84,8 +85,8 @@ internal static class GameStyleCatalog
         [new Guid("5ff8d486-638e-5a14-b4b1-3e7ec01e31db")] = GameStyleId.RB3,           // Rock Band 3
         [new Guid("b0851f58-d529-51b6-9863-0ea8ebe0209c")] = GameStyleId.RB4,           // Rock Band 4
 
-        // Stage Tour keeps default profile
-        [new Guid("d6bed649-2d32-5d69-87f8-824c1114d270")] = GameStyleId.None,
+        // Stage Tour (RedOctane) — fiery Orange Stage Power, modern dynamic engine
+        [new Guid("d6bed649-2d32-5d69-87f8-824c1114d270")] = GameStyleId.StageTour,
     };
 
     private static Dictionary<GameStyleId, StyleBundle> _bundles;
@@ -195,6 +196,7 @@ internal static class GameStyleCatalog
         if (t.Contains("rock band 3") || t.Contains("blitz")) return "RB3";
         if (t.Contains("rock band 2")) return "RB2";
         if (t.Contains("rock band 1") || t.Contains("acdc")) return "RB1";
+        if (t.Contains("stage tour")) return "StageTour";
 
         return fallbackStyle switch
         {
@@ -208,6 +210,7 @@ internal static class GameStyleCatalog
             GameStyleId.GreenDayRB => "GreenDay",
             GameStyleId.RB3 => "RB3",
             GameStyleId.RB4 => "RB4",
+            GameStyleId.StageTour => "StageTour",
             _ => null,
         };
     }
@@ -263,7 +266,7 @@ internal static class GameStyleCatalog
             "gdrb" or "gdrbdlc" => GameStyleId.GreenDayRB,
             "rb3" or "rb3dlc" or "rbb" or "rbblitz" => GameStyleId.RB3,
             "rb4" or "rb4dlc" or "rb4_rivals" or "rbrivals" or "rbvr" => GameStyleId.RB4,
-            "stagetour" => GameStyleId.None,
+            "stagetour" => GameStyleId.StageTour,
             _ => GameStyleId.None,
         };
     }
@@ -273,7 +276,7 @@ internal static class GameStyleCatalog
         string t = text.ToLowerInvariant();
 
         if (t.Contains("stage tour"))
-            return GameStyleId.None;
+            return GameStyleId.StageTour;
 
         if (t.Contains("guitar hero iii") || t.Contains("legends of rock") || t.Contains("aerosmith"))
             return GameStyleId.GH3_Aerosmith;
@@ -420,6 +423,7 @@ internal static class GameStyleCatalog
             "GH1" or "GH2" or "GH80s" or "GH3" or "GHA" => "FF",   // 100% solid opaque classic GH fretboard
             "GHWT" or "GHM" or "GHSH" or "GHVH" => "E4",           // ~97% opaque dark band-era fretboard
             "GH5" or "BH" or "GHWoR" => "D4",                      // ~93% opaque sleek modern GH fretboard
+            "StageTour" => "C6",                                   // ~86% opaque modern smoked Stage Tour highway
             _ => "FF",
         };
     }
@@ -441,6 +445,7 @@ internal static class GameStyleCatalog
                 GameStyleId.GreenDayRB => "GreenDay",
                 GameStyleId.RB3 => "RB3",
                 GameStyleId.RB4 => "RB4",
+                GameStyleId.StageTour => "StageTour",
                 _ => null,
             };
 
@@ -456,6 +461,7 @@ internal static class GameStyleCatalog
             "GHWT" or "GHM" or "GHSH" or "GHVH" => MakeRockMeter("Authentic GH Band (Normal)", 0.55f, 1.10f, 0.35f, 0.95f, 4.5f, 1.05f, 0.95f),
             "GH5" or "GHWoR" => MakeRockMeter("Authentic Modern GH (Normal+)", 0.62f, 0.95f, 0.30f, 1.10f, 5.0f, 0.90f, 1.10f),
             "BH" => MakeRockMeter("Authentic Band Hero (Easy)", 0.82f, 0.65f, 0.18f, 1.65f, 5.0f, 0.55f, 1.65f),
+            "StageTour" => MakeRockMeter("Stage Tour (Normal)", 0.72f, 0.90f, 0.30f, 1.15f, 4.8f, 0.90f, 1.15f),
             _ => RockMeterPreset.Normal,
         };
     }
@@ -467,7 +473,7 @@ internal static class GameStyleCatalog
 
         return gameFolderKey switch
         {
-            "RB1" or "RB2" or "RB3" or "RB4" or "Beatles" or "Lego" or "GreenDay" => BandComboType.Off,
+            "RB1" or "RB2" or "RB3" or "RB4" or "Beatles" or "Lego" or "GreenDay" or "StageTour" => BandComboType.Off,
             "GH5" or "BH" or "GHWoR" => BandComboType.Lenient,
             "GH1" or "GH2" or "GH80s" or "GH3" or "GHA" or "GHWT" or "GHM" or "GHSH" or "GHVH" => BandComboType.Strict,
             _ => fallbackStyle == GameStyleId.None ? BandComboType.Off : BandComboType.Strict,
@@ -593,6 +599,7 @@ internal static class GameStyleCatalog
         var engRb2 = MakeEngine("Rock Band 2 (±55ms)", false, true, false, 0.08, 0.05, 0.11, 0.11);
         var engRb3 = MakeEngine("Rock Band 3 (±55ms, Lanes)", false, true, true, 0.08, 0.05, 0.11, 0.11);
         var engRb4Fallback = MakeEngine("Rock Band 4 (±60ms, Lanes)", false, true, true, 0.08, 0.05, 0.12, 0.12);
+        var engStageTour = MakeEngine("Stage Tour (±70ms, Modern)", false, true, true, 0.08, 0.06, 0.14, 0.14);
 
         // Clean, readable, zero-swirl era fretboards (subtle Groove highlights instead of jarring swirls)
         var hwGh2 = MakeHighway(
@@ -645,11 +652,17 @@ internal static class GameStyleCatalog
             "0C0E14FF", "2A324438", "FFFFFF00", "3A4458FF",
             "001B44FF", "1A5CD648", "FFFFFF00", "3B82F6FF");
 
-        // Straight-rail Rock Band cameras calibrated against authentic gameplay screenshots (CurveFactor = 0)
+        var hwStageTour = MakeHighway(
+            "Stage Tour", "FF7A14FF",
+            "0D0C10FF", "28243038", "FFFFFF00", "403448FF",
+            "1A1228FF", "42265E44", "FFFFFF00", "7A44A8FF");
+
+        // Straight-rail cameras calibrated against authentic gameplay screenshots (CurveFactor = 0)
         var camRb1 = MakeCamera("Authentic RB1", 53.0f, 2.36f, 1.32f, 22.0f, 1.35f, 0f);
         var camRb2Era = MakeCamera("Authentic RB2 Era", 51.5f, 2.48f, 1.15f, 22.5f, 1.30f, 0f);
         var camRb3 = MakeCamera("Authentic RB3", 57.0f, 2.26f, 1.52f, 22.0f, 1.25f, 0f);
         var camRb4 = MakeCamera("Authentic RB4", 61.5f, 2.52f, 1.22f, 19.5f, 1.25f, 0f);
+        var camStageTour = MakeCamera("Stage Tour", 56.0f, 2.40f, 1.30f, 21.0f, 1.28f, 0f);
 
         _bundles = new Dictionary<GameStyleId, StyleBundle>
         {
@@ -769,6 +782,18 @@ internal static class GameStyleCatalog
                 Highway = hwRb4Fallback,
                 Engine = engRb4Fallback,
                 IsRockBandFamily = true,
+            },
+            [GameStyleId.StageTour] = new StyleBundle
+            {
+                Id = GameStyleId.StageTour,
+                DisplayName = "Stage Tour",
+                ThemeName = "Rectangular",
+                CameraName = "Default",
+                AuthenticCamera = camStageTour,
+                UseGuitarHeroColors = false,
+                Highway = hwStageTour,
+                Engine = engStageTour,
+                IsRockBandFamily = false,
             },
         };
     }
