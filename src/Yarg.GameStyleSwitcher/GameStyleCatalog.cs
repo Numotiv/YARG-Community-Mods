@@ -789,7 +789,7 @@ internal static class GameStyleCatalog
             {
                 Id = GameStyleId.StageTour,
                 DisplayName = "Stage Tour",
-                ThemeName = "Rectangular",
+                ThemeName = "Circular (Beta)",
                 CameraName = "Default",
                 AuthenticCamera = camStageTour,
                 UseGuitarHeroColors = false,

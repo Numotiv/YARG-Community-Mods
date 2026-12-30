@@ -259,7 +259,9 @@ internal static class Patches
             if (note == null || note.WasMissed)
                 return;
 
-            Color activeCol = isSt ? StagePowerOrange : GhActiveSpCyan;
+            Color activeCol = isSt
+                ? (note.IsStarPower ? new Color(1.00f, 0.92f, 0.72f, 1f) : StagePowerOrange)
+                : (note.IsStarPower ? new Color(0.84f, 0.98f, 1.00f, 1f) : GhActiveSpCyan);
             Color activeMetal = isSt ? StagePowerOrangeMetal : GhActiveSpMetal;
 
             if (GuitarNoteGroupField?.GetValue(__instance) is NoteGroup ng && ng != null)
@@ -306,7 +308,9 @@ internal static class Patches
             if (note == null || note.WasMissed)
                 return;
 
-            Color activeCol = isSt ? StagePowerOrange : GhActiveSpCyan;
+            Color activeCol = isSt
+                ? (note.IsStarPower ? new Color(1.00f, 0.92f, 0.72f, 1f) : StagePowerOrange)
+                : (note.IsStarPower ? new Color(0.84f, 0.98f, 1.00f, 1f) : GhActiveSpCyan);
             Color activeMetal = isSt ? StagePowerOrangeMetal : GhActiveSpMetal;
 
             if (DrumNoteGroupField?.GetValue(__instance) is NoteGroup ng && ng != null)
