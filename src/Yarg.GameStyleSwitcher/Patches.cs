@@ -51,6 +51,8 @@ internal static class Patches
     private static readonly FieldInfo StarpowerBarRendererField = AccessTools.Field(typeof(StarpowerBar), "_starpowerBar");
     private static readonly FieldInfo ComboMeshField = AccessTools.Field(typeof(ComboMeter), "_comboMesh");
     private static readonly FieldInfo TextNotifBgField = AccessTools.Field(typeof(TextNotifications), "_notificationBackground");
+    private static readonly FieldInfo TextNotifTextField = AccessTools.Field(typeof(TextNotifications), "_text");
+    private static readonly FieldInfo TextNotifSpColorField = AccessTools.Field(typeof(TextNotifications), "_starpowerColor");
 
     private static readonly int BaseColorPropId = Shader.PropertyToID("_BaseColor");
     private static readonly int ColorPropId = Shader.PropertyToID("_Color");
@@ -359,7 +361,7 @@ internal static class Patches
     // Native Star Power / Overdrive energy bar color (Gold on RB, Electric Cyan on GH)
     [HarmonyPostfix]
     [HarmonyPatch(typeof(StarpowerBar), nameof(StarpowerBar.SetStarpower))]
-    private static void StarpowerBar_SetStarpower_Postfix(StarpowerBar __instance, float amount, bool isActive)
+    private static void StarpowerBar_SetStarpower_Postfix(StarpowerBar __instance, bool starpowerActive)
     {
         if (__instance == null || _activeGameplayBundle == null || Plugin.Instance?.EraMatchedRailAndBarColors.Value != true)
             return;
@@ -373,7 +375,7 @@ internal static class Patches
             var mat = mr.material;
             if (mat.HasProperty(MainColorPropId)) mat.SetColor(MainColorPropId, mainCol);
             if (mat.HasProperty(FlowColorPropId)) mat.SetColor(FlowColorPropId, flowCol);
-            if (mat.HasProperty(PulseColorPropId)) mat.SetColor(PulseColorPropId, isActive ? pulseCol * 1.15f : pulseCol);
+            if (mat.HasProperty(PulseColorPropId)) mat.SetColor(PulseColorPropId, starpowerActive ? pulseCol * 1.15f : pulseCol);
         }
         catch
         {
@@ -381,7 +383,21 @@ internal static class Patches
         }
     }
 
-    // Keep classic blue multiplier circle (prevent custom engine red tint) + authentic era multiplier ring colors!
+    // Keep classic blue multiplier circle (prevent YARG's red custom-engine tint) + authentic era multiplier ring colors!
+    [HarmonyPrefix]
+    [HarmonyPatch(typeof(ComboMeter), nameof(ComboMeter.Initialize))]
+    private static void ComboMeter_Initialize_Prefix(ref EnginePreset preset)
+    {
+        if (_activeGameplayBundle != null
+            && Plugin.Instance?.KeepBlueMultiplierCircle.Value == true
+            && preset != null
+            && preset != EnginePreset.SoloTaps
+            && !EnginePreset.Defaults.Contains(preset))
+        {
+            preset = EnginePreset.Default;
+        }
+    }
+
     [HarmonyPostfix]
     [HarmonyPatch(typeof(ComboMeter), nameof(ComboMeter.Initialize))]
     private static void ComboMeter_Initialize_Postfix(ComboMeter __instance)
@@ -429,7 +445,7 @@ internal static class Patches
         }
     }
 
-    // Native TextNotifications text rewrite ("STAR POWER READY!" -> "OVERDRIVE READY!" / "BEATLEMANIA READY!")
+    // Native TextNotifications text rewrite ("STAR POWER READY!" / "STARPOWER READY!" -> "OVERDRIVE READY!" / "BEATLEMANIA READY!")
     [HarmonyPrefix]
     [HarmonyPatch(typeof(TextNotifications), "ShowNextNotification")]
     private static void TextNotifications_ShowNextNotification_Prefix(TextNotifications __instance, ref string notificationText)
@@ -443,26 +459,72 @@ internal static class Patches
 
         try
         {
-            if (notificationText.IndexOf("STAR POWER", StringComparison.OrdinalIgnoreCase) < 0)
-                return;
-
-            if (IsActiveRockBand)
+            if (IsStarPowerReadyText(notificationText))
             {
-                bool isBeatles = string.Equals(_activeSpecificGameKey, "Beatles", StringComparison.OrdinalIgnoreCase);
-                notificationText = isBeatles ? "BEATLEMANIA READY!" : "OVERDRIVE READY!";
-                if (TextNotifBgField?.GetValue(__instance) is Image bg && bg != null)
-                    bg.color = GetEraAccentColor(_activeSpecificGameKey, isRockBand: true);
-            }
-            else if (IsActiveGuitarHero)
-            {
-                if (TextNotifBgField?.GetValue(__instance) is Image bg && bg != null)
-                    bg.color = GhActiveSpCyan;
+                if (IsActiveRockBand)
+                {
+                    bool isBeatles = string.Equals(_activeSpecificGameKey, "Beatles", StringComparison.OrdinalIgnoreCase);
+                    notificationText = isBeatles ? "BEATLEMANIA READY!" : "OVERDRIVE READY!";
+                    var gold = GetEraAccentColor(_activeSpecificGameKey, isRockBand: true);
+                    TextNotifSpColorField?.SetValue(__instance, gold);
+                    if (TextNotifBgField?.GetValue(__instance) is Image bg && bg != null)
+                        bg.color = gold;
+                }
+                else if (IsActiveGuitarHero)
+                {
+                    TextNotifSpColorField?.SetValue(__instance, GhActiveSpCyan);
+                    if (TextNotifBgField?.GetValue(__instance) is Image bg && bg != null)
+                        bg.color = GhActiveSpCyan;
+                }
             }
         }
         catch
         {
             // Non-fatal
         }
+    }
+
+    [HarmonyPostfix]
+    [HarmonyPatch(typeof(TextNotifications), "ShowNextNotification")]
+    private static void TextNotifications_ShowNextNotification_Postfix(TextNotifications __instance)
+    {
+        if (__instance == null
+            || _activeGameplayBundle == null
+            || Plugin.Instance?.EraMatchedRailAndBarColors.Value != true)
+        {
+            return;
+        }
+
+        try
+        {
+            if (TextNotifTextField?.GetValue(__instance) is TextMeshProUGUI tmp && tmp != null && IsStarPowerReadyText(tmp.text))
+            {
+                if (IsActiveRockBand)
+                {
+                    bool isBeatles = string.Equals(_activeSpecificGameKey, "Beatles", StringComparison.OrdinalIgnoreCase);
+                    tmp.text = isBeatles ? "BEATLEMANIA READY!" : "OVERDRIVE READY!";
+                    if (TextNotifBgField?.GetValue(__instance) is Image bg && bg != null)
+                        bg.color = GetEraAccentColor(_activeSpecificGameKey, isRockBand: true);
+                }
+                else if (IsActiveGuitarHero)
+                {
+                    if (TextNotifBgField?.GetValue(__instance) is Image bg && bg != null)
+                        bg.color = GhActiveSpCyan;
+                }
+            }
+        }
+        catch
+        {
+            // Non-fatal
+        }
+    }
+
+    private static bool IsStarPowerReadyText(string text)
+    {
+        if (string.IsNullOrEmpty(text))
+            return false;
+        return text.IndexOf("STAR POWER", StringComparison.OrdinalIgnoreCase) >= 0
+            || text.IndexOf("STARPOWER", StringComparison.OrdinalIgnoreCase) >= 0;
     }
 
     // Auto-hide YARG's top-left SongInfoText intro banner when a per-song video plays
