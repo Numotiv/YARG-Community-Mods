@@ -599,7 +599,8 @@ internal static class GameStyleCatalog
         var engRb2 = MakeEngine("Rock Band 2 (±55ms)", false, true, false, 0.08, 0.05, 0.11, 0.11);
         var engRb3 = MakeEngine("Rock Band 3 (±55ms, Lanes)", false, true, true, 0.08, 0.05, 0.11, 0.11);
         var engRb4Fallback = MakeEngine("Rock Band 4 (±60ms, Lanes)", false, true, true, 0.08, 0.05, 0.12, 0.12);
-        var engStageTour = MakeEngine("Stage Tour (±70ms, Modern)", false, true, true, 0.08, 0.06, 0.14, 0.14);
+        // Measured live from Stage Tour's TimingWindow: MaxFrontEnd=100ms, MaxBackEnd=100ms (±100ms total 200ms)
+        var engStageTour = MakeEngine("Stage Tour (±100ms, Authentic)", true, false, true, 0.10, 0.07, 0.20, 0.20);
 
         // Clean, readable, zero-swirl era fretboards (subtle Groove highlights instead of jarring swirls)
         var hwGh2 = MakeHighway(
