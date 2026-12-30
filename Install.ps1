@@ -170,12 +170,16 @@ function Uninstall-Components([string]$installDir) {
     Write-Host ""
     Write-Host "Uninstalling community pack components..." -ForegroundColor Yellow
     if ($installDir) {
-        foreach ($p in @(
-            (Join-Path $installDir "BepInEx\plugins\CymbalToggles"),
-            (Join-Path $installDir "BepInEx\plugins\GameStyleSwitcher"),
-            (Join-Path $installDir "BepInEx\plugins\Yarg.CymbalToggles.dll"),
-            (Join-Path $installDir "BepInEx\plugins\Yarg.GameStyleSwitcher.dll")
-        )) {
+        $pathsToRemove = @()
+        if ($hasCymbal) {
+            $pathsToRemove += (Join-Path $installDir "BepInEx\plugins\CymbalToggles")
+            $pathsToRemove += (Join-Path $installDir "BepInEx\plugins\Yarg.CymbalToggles.dll")
+        }
+        if ($hasStyle) {
+            $pathsToRemove += (Join-Path $installDir "BepInEx\plugins\GameStyleSwitcher")
+            $pathsToRemove += (Join-Path $installDir "BepInEx\plugins\Yarg.GameStyleSwitcher.dll")
+        }
+        foreach ($p in $pathsToRemove) {
             if (Test-Path $p) {
                 Remove-Item $p -Recurse -Force
                 Write-Host "  Removed: $p" -ForegroundColor Gray
