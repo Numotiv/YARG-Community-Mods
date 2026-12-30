@@ -335,20 +335,29 @@ with YARG's native highway note shader.
             if (FretArrayFretsField?.GetValue(fretArray) is not Dictionary<int, Fret> frets || frets.Count == 0)
                 return;
 
-            // 4-lane drums vs 5-fret guitar / 5-lane drums
-            bool isFourLane = frets.Count == 4;
-            int applied = 0;
-
+            // Sort all frets cleanly left-to-right by localPosition.x so lane 0..4 ALWAYS maps
+            // Green -> Red -> Yellow -> Blue -> Orange (and 0..3 -> Red -> Yellow -> Blue -> Green on drums),
+            // completely independent of YARG's internal _frets dictionary key numbering!
+            var orderedFrets = new List<Fret>(frets.Count);
             foreach (var kv in frets)
             {
-                int idx = kv.Key;
-                var fret = kv.Value;
+                if (kv.Value != null)
+                    orderedFrets.Add(kv.Value);
+            }
+            orderedFrets.Sort((a, b) => a.transform.localPosition.x.CompareTo(b.transform.localPosition.x));
+
+            bool isFourLane = orderedFrets.Count == 4;
+            int applied = 0;
+
+            for (int lane = 0; lane < orderedFrets.Count; lane++)
+            {
+                var fret = orderedFrets[lane];
                 if (fret == null)
                     continue;
                 if (fret.transform.Find("GSS_OfficialStrikeline") != null)
                     continue;
 
-                string fileName = isFourLane ? $"drum_fret_{idx}.png" : $"fret_{idx}.png";
+                string fileName = isFourLane ? $"drum_fret_{lane}.png" : $"fret_{lane}.png";
                 var sprite = HudSkinManager.TryLoadSprite(gameKey, fileName, Vector4.zero);
                 if (sprite == null)
                     continue;
@@ -360,30 +369,30 @@ with YARG's native highway note shader.
                 if (!MeasureThemeNoteBounds(fret.transform, renderers, out var center, out var size))
                     continue;
 
-                // Attach directly onto the animated top/first child if available so it depresses with the fret!
-                Transform attachTo = fret.transform;
                 var decalGo = new GameObject("GSS_OfficialStrikeline");
-                decalGo.transform.SetParent(attachTo, false);
+                decalGo.transform.SetParent(fret.transform, false);
                 decalGo.layer = fret.gameObject.layer;
 
-                // Position flush across the top face of the 3D fret button (+0.008 above top to prevent z-fighting)
-                float topY = center.y + size.y * 0.50f + 0.008f;
+                // Sit flush across the FULL top face of the 3D fret button (edge-to-edge covering YARG's inner frame!)
+                float topY = center.y + size.y * 0.50f + 0.012f;
                 decalGo.transform.localPosition = new Vector3(center.x, topY, center.z);
-                // SpriteRenderer lies in XY plane facing -Z -> rotate +90 around X so it lies flat on XZ facing +Y!
                 decalGo.transform.localRotation = Quaternion.Euler(90f, 0f, 0f);
 
                 var sr = decalGo.AddComponent<SpriteRenderer>();
                 sr.sprite = sprite;
-                sr.color = new Color(1f, 1f, 1f, 0.96f);
-                sr.sortingOrder = 5;
+                sr.color = Color.white;
+                sr.sortingOrder = 10;
 
-                // Scale sprite cleanly to cover the fret top face width (X) & depth (Z)
                 Vector2 spriteSize = sprite.bounds.size;
                 if (spriteSize.x > 0.0001f && spriteSize.y > 0.0001f)
                 {
-                    float sx = (size.x * 0.98f) / spriteSize.x;
-                    float sy = (size.z * 0.96f) / spriteSize.y;
+                    float sx = (size.x * 1.05f) / spriteSize.x;
+                    float sy = (size.z * 1.12f) / spriteSize.y;
                     decalGo.transform.localScale = new Vector3(sx, sy, 1f);
+                    if (lane == 0 && Plugin.Instance?.LogStyleChanges.Value == true)
+                    {
+                        Plugin.Log?.LogInfo($"[Strikeline] Fret0 bounds=({size.x:F3},{size.y:F3},{size.z:F3}) sprite=({spriteSize.x:F3},{spriteSize.y:F3}) scale=({sx:F3},{sy:F3})");
+                    }
                 }
 
                 applied++;
@@ -867,16 +876,20 @@ with YARG's native highway note shader.
         return tex;
     }
 
-    private static Material ExtractFirstMaterial(object listObj)
+    private static Material ExtractFirstMaterial(object cacheObj)
     {
-        if (listObj is not System.Collections.IList list || list.Count == 0)
+        if (cacheObj is not Array arr || arr.Length == 0)
             return null;
-        var first = list[0];
+
+        object first = arr.GetValue(0);
         if (first == null)
             return null;
+
         if (first is Material m)
             return m;
-        _matCacheField ??= AccessTools.Field(first.GetType(), "Material")
+
+        _matCacheField ??= AccessTools.Field(first.GetType(), "MaterialCache")
+            ?? AccessTools.Field(first.GetType(), "Material")
             ?? AccessTools.Field(first.GetType(), "_material");
         return _matCacheField?.GetValue(first) as Material;
     }

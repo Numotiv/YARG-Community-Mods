@@ -788,7 +788,7 @@ internal static class Patches
 
                     // Scale _bandSlider horizontally so LEGO Rock Band's tall rectangular brick has authentic width!
                     if (isLegoMeter)
-                        slider.transform.localScale = new Vector3(1.80f, 1.0f, 1.0f);
+                        slider.transform.localScale = new Vector3(2.25f, 1.0f, 1.0f);
 
                     var masks = slider.GetComponentsInChildren<Mask>(true);
                     for (int m = 0; m < masks.Length; m++)
@@ -880,7 +880,7 @@ internal static class Patches
                     lr.anchorMax = Vector2.one;
                     lr.offsetMin = Vector2.zero;
                     lr.offsetMax = Vector2.zero;
-                    var lImg = lensGo.AddComponent<Image>();
+                    var lImg = lensGo.GetComponent<Image>();
                     lImg.sprite = chosenOverlay;
                     lImg.type = (isLegoMeter || customFill != null) ? Image.Type.Simple : Image.Type.Sliced;
                     lImg.raycastTarget = false;
@@ -975,7 +975,7 @@ internal static class Patches
                             rr.anchorMax = new Vector2(0.5f, 0.5f);
                             rr.anchoredPosition = Vector2.zero;
                             rr.sizeDelta = new Vector2(54f, 54f);
-                            var rImg = ringGo.AddComponent<Image>();
+                            var rImg = ringGo.GetComponent<Image>();
                             rImg.sprite = ringSprite;
                             rImg.raycastTarget = false;
                             rImg.color = legoInstColor;
@@ -996,7 +996,7 @@ internal static class Patches
                             ir.anchoredPosition = Vector2.zero;
                             float iconDim = hasCompleteOfficialMedallion ? 56f : 38f;
                             ir.sizeDelta = new Vector2(iconDim, iconDim);
-                            var iImg = iconGo.AddComponent<Image>();
+                            var iImg = iconGo.GetComponent<Image>();
                             iImg.sprite = chosenIcon;
                             iImg.preserveAspect = true;
                             iImg.raycastTarget = false;
@@ -1010,7 +1010,7 @@ internal static class Patches
         }
         catch (Exception ex)
         {
-            Plugin.Log?.LogWarning($"FailMeter skinning error ({key}): {ex.Message}");
+            Plugin.Log?.LogWarning($"FailMeter skinning error ({key}): {ex}");
         }
     }
 

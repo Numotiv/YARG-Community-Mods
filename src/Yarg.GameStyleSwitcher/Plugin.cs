@@ -36,7 +36,7 @@ public sealed class Plugin : BaseUnityPlugin
 {
     public const string PluginGuid = "com.tyler.yarg.gamestyleswitcher";
     public const string PluginName = "YARG Game Style Switcher";
-    public const string PluginVersion = "1.9.0";
+    public const string PluginVersion = "1.9.1";
 
     internal static ManualLogSource Log { get; private set; }
     internal static Plugin Instance { get; private set; }
